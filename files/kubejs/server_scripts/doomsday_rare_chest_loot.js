@@ -6,11 +6,11 @@
 
 LootJS.modifiers(event => {
     // =========================================================================
-    // 1. TẦNG 1 — NGUYÊN LIỆU & VẬT PHẨM ĐA MOD HIẾM (18% mỗi rương, tối đa 1 món)
+    // 1. TẦNG 1 — NGUYÊN LIỆU & VẬT PHẨM ĐA MOD HIẾM (38% mỗi rương, 1–2 món)
     // =========================================================================
     event.addLootTypeModifier(LootType.CHEST).pool(pool => {
-        pool.randomChance(0.18);
-        pool.addWeightedLoot(1, [
+        pool.randomChance(0.38);
+        pool.addWeightedLoot([1, 2], [
             // Iron's Spells: mực phép, tinh chất, rune cổ
             LootEntry.of("irons_spellbooks:common_ink", 2).withWeight(14),
             LootEntry.of("irons_spellbooks:uncommon_ink", 1).withWeight(10),
@@ -75,10 +75,10 @@ LootJS.modifiers(event => {
     });
 
     // =========================================================================
-    // 2. TẦNG 2 — CỔ VẬT, RELIC & TRANG SỨC CỰC HIẾM (6.5% mỗi rương, 1 món)
+    // 2. TẦNG 2 — CỔ VẬT, RELIC & TRANG SỨC CỰC HIẾM (16% mỗi rương, 1 món)
     // =========================================================================
     event.addLootTypeModifier(LootType.CHEST).pool(pool => {
-        pool.randomChance(0.065);
+        pool.randomChance(0.16);
         pool.addWeightedLoot(1, [
             // Artifacts
             LootEntry.of("artifacts:cloud_in_a_bottle").withWeight(6),
@@ -140,12 +140,12 @@ LootJS.modifiers(event => {
     });
 
     // =========================================================================
-    // 3. TẦNG 3A — KHO BÁU HIẾM RIÊNG TRONG NETHER (10% mỗi rương, 1 món)
+    // 3. TẦNG 3A — KHO BÁU HIẾM RIÊNG TRONG NETHER (24% mỗi rương, 1 món)
     // =========================================================================
     event.addLootTypeModifier(LootType.CHEST)
         .anyDimension("minecraft:the_nether")
         .pool(pool => {
-            pool.randomChance(0.10);
+            pool.randomChance(0.24);
             pool.addWeightedLoot(1, [
                 LootEntry.of("irons_spellbooks:epic_ink", 1).withWeight(9),
                 LootEntry.of("irons_spellbooks:arcane_ingot", 1).withWeight(8),
@@ -175,12 +175,12 @@ LootJS.modifiers(event => {
         });
 
     // =========================================================================
-    // 4. TẦNG 3B — KHO BÁU HIẾM RIÊNG TRONG THE AETHER (10% mỗi rương, 1 món)
+    // 4. TẦNG 3B — KHO BÁU HIẾM RIÊNG TRONG THE AETHER (24% mỗi rương, 1 món)
     // =========================================================================
     event.addLootTypeModifier(LootType.CHEST)
         .anyDimension("aether:the_aether")
         .pool(pool => {
-            pool.randomChance(0.10);
+            pool.randomChance(0.24);
             pool.addWeightedLoot(1, [
                 LootEntry.of("irons_spellbooks:epic_ink", 1).withWeight(9),
                 LootEntry.of("irons_spellbooks:arcane_ingot", 1).withWeight(8),
@@ -203,12 +203,12 @@ LootJS.modifiers(event => {
         });
 
     // =========================================================================
-    // 5. TẦNG 3C — KHO BÁU THẦN THOẠI TRONG THE END & MACABRE (12% mỗi rương)
+    // 5. TẦNG 3C — KHO BÁU THẦN THOẠI TRONG THE END & MACABRE (28% mỗi rương)
     // =========================================================================
     event.addLootTypeModifier(LootType.CHEST)
         .anyDimension("minecraft:the_end", "macabre:the_pit", "macabre:limbo")
         .pool(pool => {
-            pool.randomChance(0.12);
+            pool.randomChance(0.28);
             pool.addWeightedLoot(1, [
                 LootEntry.of("irons_spellbooks:legendary_ink", 1).withWeight(8),
                 LootEntry.of("irons_spellbooks:upgrade_orb", 1).withWeight(6),
