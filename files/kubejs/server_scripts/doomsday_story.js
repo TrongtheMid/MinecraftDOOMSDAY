@@ -1059,13 +1059,13 @@ function playStoryScene(server, sceneId, forceReplay) {
     server.scheduleInTicks(2, () => {
         const titleNbt = `{bold:1, size:2.3f, wrap:1, slideup:1, slideoutdown:1, y:-24.0f, color:"${scene.titleColor}"}`;
         const subNbt = `{italic:1, size:1.35f, wrap:1, slideup:1, slideoutdown:1, y:8.0f, color:"${scene.subtitleColor}"}`;
-        server.runCommandSilent(`immersivemessages sendcustom @a ${titleNbt} 5.5 ${scene.title}`);
-        server.runCommandSilent(`immersivemessages sendcustom @a ${subNbt} 5.5 ${scene.subtitle}`);
+        server.runCommandSilent(`immersivemessages sendcustom @a ${titleNbt} 4.2 ${scene.title}`);
+        server.runCommandSilent(`immersivemessages sendcustom @a ${subNbt} 4.2 ${scene.subtitle}`);
         server.runCommandSilent(`playsound ${scene.sound} master @a ~ ~ ~ 0.85 ${scene.pitch}`);
     });
 
-    // Chờ tiêu đề + phụ đề giữa màn hình (5.5s + hiệu ứng tắt ~1.5s) tắt hẳn rồi mới hiện thoại bên trái
-    let cursorTick = 150;
+    // Chờ tiêu đề + phụ đề giữa màn hình (4.2s + hiệu ứng tắt) biến mất hẳn rồi mới hiện thoại bên trái
+    let cursorTick = 155;
 
     scene.lines.forEach((line) => {
         const showTick = cursorTick;

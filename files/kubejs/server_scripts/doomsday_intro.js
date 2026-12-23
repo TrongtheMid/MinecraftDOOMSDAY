@@ -41,8 +41,8 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(36, () => {
         const titleNbt = `{bold:1, size:2.5f, wrap:1, slideup:1, slideoutdown:1, y:-24.0f, color:"gold"}`;
         const subNbt = `{italic:1, size:1.35f, wrap:1, slideup:1, slideoutdown:1, y:10.0f, color:"gray"}`;
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 5.5 BIÊN NIÊN SỬ TRO TÀN`);
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 5.5 Ngày Ấn Tín Bình Minh Vỡ Tan`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 BIÊN NIÊN SỬ TRO TÀN`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Ngày Ấn Tín Bình Minh Vỡ Tan`);
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
@@ -54,8 +54,8 @@ function playIntroCutscene(server, player) {
         "Từ hôm nay, mọi chúa tể bóng tối trên đại lục này sẽ phải biết đến tên của chúng ta!"
     ];
 
-    // Chờ tiêu đề + phụ đề giữa màn hình (t=36, 5.5s + hiệu ứng tắt ~1.5s) tắt hẳn rồi mới hiện thoại bên trái
-    let cursorTick = 184; // 9.2s
+    // Chờ tiêu đề + phụ đề giữa màn hình (t=36, 4.2s + hiệu ứng tắt) biến mất hẳn rồi mới hiện thoại bên trái
+    let cursorTick = 190; // 9.5s
     introLines.forEach(line => {
         const t = cursorTick;
         const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));
