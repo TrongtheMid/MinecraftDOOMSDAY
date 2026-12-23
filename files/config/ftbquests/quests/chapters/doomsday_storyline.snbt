@@ -9,595 +9,1314 @@
 	images: [
 		{
 			color: 0
-			height: 180.0d
+			height: 200.0d
 			image: "minecraft:block/black_stained_glass"
 			order: -10
 			rotation: 0.0d
-			width: 180.0d
-			x: 0.0d
-			y: 0.0d
+			width: 200.0d
+			x: -1.5d
+			y: 2.0d
 		}
 		{
-			alpha: 210
+			alpha: 190
 			color: 16766720
 			height: 0.14d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 27.52d
-			x: 0.0d
-			y: -10.89d
+			width: 35.6d
+			x: -2.0d
+			y: -14.2d
 		}
 		{
-			alpha: 210
+			alpha: 190
 			color: 16766720
 			height: 0.14d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 27.52d
-			x: 0.0d
-			y: 10.89d
+			width: 35.6d
+			x: -2.0d
+			y: 19.5d
 		}
 		{
-			alpha: 165
+			alpha: 150
 			color: 16766720
-			height: 21.78d
+			height: 33.7d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.14d
-			x: -13.76d
-			y: 0.0d
+			x: -19.8d
+			y: 2.65d
 		}
 		{
-			alpha: 165
+			alpha: 150
 			color: 16766720
-			height: 21.78d
+			height: 33.7d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.14d
-			x: 13.76d
-			y: 0.0d
+			x: 15.8d
+			y: 2.65d
+		}
+		{
+			alpha: 65
+			color: 16766720
+			height: 32.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -7
+			rotation: 0.0d
+			width: 0.06d
+			x: -9.75d
+			y: 2.65d
+		}
+		{
+			alpha: 65
+			color: 65535
+			height: 32.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -7
+			rotation: 0.0d
+			width: 0.06d
+			x: 9.85d
+			y: 2.65d
 		}
 		{
 			color: 16766720
-			height: 2.35d
+			height: 2.9d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -3
 			rotation: 0.0d
-			width: 2.35d
-			x: -1.29d
-			y: -9.66d
+			width: 2.9d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			color: 16755200
-			height: 2.35d
+			height: 2.9d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -3
 			rotation: 45.0d
-			width: 2.35d
-			x: -1.29d
-			y: -9.66d
+			width: 2.9d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			color: 16766720
-			height: 3.02d
+			height: 3.8d
 			image: "terramity:textures/entities/shadowflame_ring.png"
 			order: -4
 			rotation: 22.5d
-			width: 3.02d
-			x: -1.29d
-			y: -9.66d
+			width: 3.8d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
-			alpha: 75
-			height: 20.46d
+			alpha: 160
+			color: 16766720
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 3.4d
+			x: -1.6d
+			y: -12.0d
+		}
+		{
+			alpha: 70
+			height: 2.35d
+			image: "minecraft:block/lime_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 15.6d
+			x: 0.0d
+			y: -8.8d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 2.08d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 15.3d
+			x: 0.0d
+			y: -8.8d
+		}
+		{
+			alpha: 210
+			color: 5635925
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 15.6d
+			x: 0.0d
+			y: -9.98d
+		}
+		{
+			alpha: 210
+			color: 5635925
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 15.6d
+			x: 0.0d
+			y: -7.62d
+		}
+		{
+			alpha: 130
+			color: 5635925
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -6
+			rotation: 45.0d
+			width: 1.68d
+			x: -7.8d
+			y: -8.8d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 1.48d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 45.0d
+			width: 1.48d
+			x: -7.8d
+			y: -8.8d
+		}
+		{
+			alpha: 130
+			color: 5635925
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -6
+			rotation: 45.0d
+			width: 1.68d
+			x: 7.8d
+			y: -8.8d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 1.48d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 45.0d
+			width: 1.48d
+			x: 7.8d
+			y: -8.8d
+		}
+		{
+			height: 0.78d
+			hover: [
+				"&a&lCHẶNG 1: MẶT ĐẤT"
+				"&7Bellringer → Swampjaw → Chaos Spawner → Dead King → Lich"
+			]
+			image: "minecraft:block/grass_block_side"
+			order: -2
+			rotation: 0.0d
+			width: 0.78d
+			x: -7.8d
+			y: -8.8d
+		}
+		{
+			alpha: 70
+			height: 2.15d
+			image: "minecraft:block/green_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 15.4d
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			alpha: 100
+			color: 0
+			height: 1.88d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 15.1d
+			x: 0.0d
+			y: -5.4d
+		}
+		{
+			alpha: 205
+			color: 43520
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 15.4d
+			x: 0.0d
+			y: -6.48d
+		}
+		{
+			alpha: 205
+			color: 43520
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 15.4d
+			x: 0.0d
+			y: -4.32d
+		}
+		{
+			alpha: 210
+			color: 43520
+			height: 2.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 0.0d
+			width: 0.24d
+			x: -7.7d
+			y: -5.4d
+		}
+		{
+			alpha: 210
+			color: 43520
+			height: 2.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 0.0d
+			width: 0.24d
+			x: 7.7d
+			y: -5.4d
+		}
+		{
+			height: 0.78d
+			hover: [
+				"&2&lCHẶNG 2: MINECELLS VÀ TERRAMITY I"
+				"&7Concierge → Conjunctivius → Gob → Super Sniffer"
+			]
+			image: "minecraft:block/mossy_stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 0.78d
+			x: 7.7d
+			y: -5.4d
+		}
+		{
+			alpha: 180
+			color: 16755200
+			height: 0.16d
+			image: "minecraft:block/white_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 6.0d
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			alpha: 110
+			height: 2.35d
+			image: "minecraft:block/red_stained_glass"
+			order: -6
+			rotation: 45.0d
+			width: 2.35d
+			x: -3.0d
+			y: -2.2d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 2.12d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 45.0d
+			width: 2.12d
+			x: -3.0d
+			y: -2.2d
+		}
+		{
+			color: 16733525
+			height: 2.3d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -4
+			rotation: 45.0d
+			width: 2.3d
+			x: -3.0d
+			y: -2.2d
+		}
+		{
+			height: 0.68d
+			hover: [
+				"&c&lCHẶNG 3A: ĐỊA NGỤC NETHER"
+				"&7Hạ The Wither để mở The End và Giai Đoạn 2"
+			]
+			image: "minecraft:block/crimson_nylium"
+			order: -2
+			rotation: 0.0d
+			width: 0.68d
+			x: -5.2d
+			y: -2.2d
+		}
+		{
+			alpha: 110
+			height: 2.35d
+			image: "minecraft:block/cyan_stained_glass"
+			order: -6
+			rotation: 45.0d
+			width: 2.35d
+			x: 3.0d
+			y: -2.2d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 2.12d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 45.0d
+			width: 2.12d
+			x: 3.0d
+			y: -2.2d
+		}
+		{
+			color: 16766720
+			height: 2.3d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -4
+			rotation: 0.0d
+			width: 2.3d
+			x: 3.0d
+			y: -2.2d
+		}
+		{
+			height: 0.68d
+			hover: [
+				"&b&lCHẶNG 3B: THÁP THỬ THÁCH"
+				"&7Hạ Trial Guardian để mở Giai Đoạn 3"
+			]
+			image: "minecraft:block/gold_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.68d
+			x: 5.2d
+			y: -2.2d
+		}
+		{
+			color: 11141290
+			height: 4.4d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -5
+			rotation: 0.0d
+			width: 4.4d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			color: 16733695
+			height: 3.6d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -4
+			rotation: 30.0d
+			width: 3.6d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			color: 11141290
+			height: 2.8d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 45.0d
+			width: 2.8d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			alpha: 100
+			height: 2.0d
+			image: "minecraft:block/purple_stained_glass"
+			order: -6
+			rotation: 45.0d
+			width: 2.0d
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			height: 0.65d
+			hover: [
+				"&5&lCHẶNG 4: BẦU TRỜI KHÔNG SAO"
+				"&7Hạ Ender Dragon để mở Tam Đại Chiến Dịch"
+			]
+			image: "minecraft:block/end_stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 0.65d
+			x: -2.55d
+			y: 1.0d
+		}
+		{
+			alpha: 68
+			height: 7.4d
+			image: "minecraft:block/orange_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 2.8d
+			x: -6.2d
+			y: 6.9d
+		}
+		{
+			alpha: 102
+			color: 0
+			height: 7.18d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 2.58d
+			x: -6.2d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 16755200
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -7.6d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 16755200
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -4.8d
+			y: 6.9d
+		}
+		{
+			alpha: 210
+			color: 16755200
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 2.8d
+			x: -6.2d
+			y: 3.2d
+		}
+		{
+			alpha: 210
+			color: 16755200
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 2.8d
+			x: -6.2d
+			y: 10.6d
+		}
+		{
+			alpha: 145
+			color: 16755200
+			height: 0.95d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.95d
+			x: -6.2d
+			y: 2.75d
+		}
+		{
+			height: 0.65d
+			hover: [
+				"&6&lNHÁNH 5A: TỨ ĐẠI CHIẾN THẦN"
+				"&7Dungeons and Combat → Ổ khóa Macabre 1/3"
+			]
+			image: "minecraft:block/gilded_blackstone"
+			order: -2
+			rotation: 0.0d
+			width: 0.65d
+			x: -6.2d
+			y: 2.75d
+		}
+		{
+			alpha: 68
+			height: 7.4d
+			image: "minecraft:block/blue_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 4.6d
+			x: 0.0d
+			y: 6.9d
+		}
+		{
+			alpha: 102
+			color: 0
+			height: 7.18d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 4.38d
+			x: 0.0d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 5592575
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -2.3d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 5592575
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 2.3d
+			y: 6.9d
+		}
+		{
+			alpha: 210
+			color: 5592575
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 4.6d
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			alpha: 210
+			color: 5592575
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 4.6d
+			x: 0.0d
+			y: 10.6d
+		}
+		{
+			alpha: 145
+			color: 5592575
+			height: 0.95d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.95d
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			height: 0.65d
+			hover: [
+				"&9&lNHÁNH 5B: BÁT ĐẠI CÔ VƯƠNG"
+				"&7Soulslike Weaponry → Ổ khóa Macabre 2/3"
+			]
+			image: "minecraft:block/crying_obsidian"
+			order: -2
+			rotation: 0.0d
+			width: 0.65d
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			alpha: 68
+			height: 7.4d
+			image: "minecraft:block/magenta_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 2.8d
+			x: 6.2d
+			y: 6.9d
+		}
+		{
+			alpha: 102
+			color: 0
+			height: 7.18d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 2.58d
+			x: 6.2d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 16733695
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 4.8d
+			y: 6.9d
+		}
+		{
+			alpha: 200
+			color: 16733695
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 7.6d
+			y: 6.9d
+		}
+		{
+			alpha: 210
+			color: 16733695
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 2.8d
+			x: 6.2d
+			y: 3.2d
+		}
+		{
+			alpha: 210
+			color: 16733695
+			height: 0.09d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 2.8d
+			x: 6.2d
+			y: 10.6d
+		}
+		{
+			alpha: 145
+			color: 16733695
+			height: 0.95d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.95d
+			x: 6.2d
+			y: 2.75d
+		}
+		{
+			height: 0.65d
+			hover: [
+				"&d&lNHÁNH 5C: ĐỈNH CAO TERRAMITY"
+				"&7Merlin, Circe, Gundalf, Ultra Sniffer → Ổ khóa 3/3"
+			]
+			image: "minecraft:block/amethyst_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.65d
+			x: 6.2d
+			y: 2.75d
+		}
+		{
+			color: 16711680
+			height: 9.6d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.6d
+			x: 0.0d
+			y: 14.2d
+		}
+		{
+			color: 11141120
+			height: 7.6d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -5
+			rotation: 36.0d
+			width: 7.6d
+			x: 0.0d
+			y: 14.2d
+		}
+		{
+			color: 16733525
+			height: 5.2d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -4
+			rotation: 18.0d
+			width: 5.2d
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			color: 16755200
+			height: 3.6d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -3
+			rotation: 54.0d
+			width: 3.6d
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			color: 16711680
+			height: 3.0d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -2
+			rotation: 45.0d
+			width: 3.0d
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			height: 0.78d
+			hover: [
+				"&4&lCHẶNG 6: TẾ ĐÀN ÁC MỘNG MACABRE"
+				"&7Năm chúa tể vây quanh Trùm Cuối Dead Soul ở chính tâm"
+			]
+			image: "minecraft:block/nether_wart_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.78d
+			x: -5.2d
+			y: 14.2d
+		}
+		{
+			color: 16766720
+			height: 1.9d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.9d
+			x: -14.5d
+			y: -12.0d
+		}
+		{
+			height: 0.92d
+			hover: [
+				"&e&lBOSS PHỤ TỰ DO (27)"
+				"&7Đã mở khóa 100% — đánh bất cứ lúc nào!"
+			]
+			image: "minecraft:block/amethyst_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.92d
+			x: -14.5d
+			y: -12.0d
+		}
+		{
+			alpha: 70
+			height: 3.7d
+			image: "minecraft:block/lime_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: -8.35d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 3.45d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 6.95d
+			x: -14.5d
+			y: -8.35d
+		}
+		{
+			alpha: 200
+			color: 5635925
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: -10.2d
+		}
+		{
+			alpha: 200
+			color: 5635925
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: -6.5d
+		}
+		{
+			alpha: 150
+			color: 5635925
+			height: 3.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -18.1d
+			y: -8.35d
+		}
+		{
+			alpha: 150
+			color: 5635925
+			height: 3.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -10.9d
+			y: -8.35d
+		}
+		{
+			alpha: 150
+			color: 5635925
+			height: 0.72d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.72d
+			x: -14.5d
+			y: -10.2d
+		}
+		{
+			height: 0.52d
+			hover: [
+				"&a&lPHỤ 1: CỔ THÚ MẶT ĐẤT & ĐỀN LƯỠNG CỰC"
+				"&77 boss phụ tự do"
+			]
+			image: "minecraft:block/moss_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.52d
+			x: -14.5d
+			y: -10.2d
+		}
+		{
+			alpha: 70
+			height: 3.6d
+			image: "minecraft:block/red_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: -4.05d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 3.35d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 5.55d
+			x: -14.5d
+			y: -4.05d
+		}
+		{
+			alpha: 200
+			color: 16733525
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: -5.85d
+		}
+		{
+			alpha: 200
+			color: 16733525
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: -2.25d
+		}
+		{
+			alpha: 150
+			color: 16733525
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -17.4d
+			y: -4.05d
+		}
+		{
+			alpha: 150
+			color: 16733525
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -11.6d
+			y: -4.05d
+		}
+		{
+			alpha: 150
+			color: 16733525
+			height: 0.72d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.72d
+			x: -14.5d
+			y: -5.85d
+		}
+		{
+			height: 0.52d
+			hover: [
+				"&c&lPHỤ 2: QUÁI THÚ ĐỊA NGỤC"
+				"&75 boss phụ Nether tự do"
+			]
+			image: "minecraft:block/netherrack"
+			order: -2
+			rotation: 0.0d
+			width: 0.52d
+			x: -14.5d
+			y: -5.85d
+		}
+		{
+			alpha: 70
+			height: 3.7d
+			image: "minecraft:block/cyan_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: 0.3d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 3.45d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 6.95d
+			x: -14.5d
+			y: 0.3d
+		}
+		{
+			alpha: 200
+			color: 5636095
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: -1.55d
+		}
+		{
+			alpha: 200
+			color: 5636095
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 7.2d
+			x: -14.5d
+			y: 2.15d
+		}
+		{
+			alpha: 150
+			color: 5636095
+			height: 3.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -18.1d
+			y: 0.3d
+		}
+		{
+			alpha: 150
+			color: 5636095
+			height: 3.7d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -10.9d
+			y: 0.3d
+		}
+		{
+			alpha: 150
+			color: 5636095
+			height: 0.72d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.72d
+			x: -14.5d
+			y: -1.55d
+		}
+		{
+			height: 0.52d
+			hover: [
+				"&b&lPHỤ 3: THIÊN GIỚI THE AETHER"
+				"&77 boss phụ The Aether tự do"
+			]
+			image: "minecraft:block/glowstone"
+			order: -2
+			rotation: 0.0d
+			width: 0.52d
+			x: -14.5d
+			y: -1.55d
+		}
+		{
+			alpha: 70
+			height: 3.6d
+			image: "minecraft:block/purple_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 4.95d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 3.35d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 5.55d
+			x: -14.5d
+			y: 4.95d
+		}
+		{
+			alpha: 200
+			color: 11141290
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 3.15d
+		}
+		{
+			alpha: 200
+			color: 11141290
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 6.75d
+		}
+		{
+			alpha: 150
+			color: 11141290
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -17.4d
+			y: 4.95d
+		}
+		{
+			alpha: 150
+			color: 11141290
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -11.6d
+			y: 4.95d
+		}
+		{
+			alpha: 150
+			color: 11141290
+			height: 0.72d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.72d
+			x: -14.5d
+			y: 3.15d
+		}
+		{
+			height: 0.52d
+			hover: [
+				"&5&lPHỤ 4: THE END & MEET YOUR FIGHT"
+				"&75 boss phụ tự do"
+			]
+			image: "minecraft:block/purpur_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.52d
+			x: -14.5d
+			y: 3.15d
+		}
+		{
+			alpha: 70
+			height: 2.2d
+			image: "minecraft:block/orange_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 9.45d
+		}
+		{
+			alpha: 105
+			color: 0
+			height: 1.95d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 5.55d
+			x: -14.5d
+			y: 9.45d
+		}
+		{
+			alpha: 200
+			color: 16742195
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 8.35d
+		}
+		{
+			alpha: 200
+			color: 16742195
+			height: 0.08d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 5.8d
+			x: -14.5d
+			y: 10.55d
+		}
+		{
+			alpha: 150
+			color: 16742195
+			height: 2.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -17.4d
+			y: 9.45d
+		}
+		{
+			alpha: 150
+			color: 16742195
+			height: 2.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -11.6d
+			y: 9.45d
+		}
+		{
+			alpha: 150
+			color: 16742195
+			height: 0.72d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.72d
+			x: -14.5d
+			y: 8.35d
+		}
+		{
+			height: 0.52d
+			hover: [
+				"&6&lPHỤ 5: AZAZEL & TRẠM KHÔNG GIAN"
+				"&73 boss phụ tự do"
+			]
+			image: "minecraft:block/crying_obsidian"
+			order: -2
+			rotation: 0.0d
+			width: 0.52d
+			x: -14.5d
+			y: 8.35d
+		}
+		{
+			alpha: 68
+			height: 29.6d
 			image: "minecraft:block/blue_stained_glass"
 			order: -6
 			rotation: 0.0d
 			width: 3.1d
-			x: 11.61d
-			y: 0.11d
+			x: 12.8d
+			y: 2.8d
 		}
 		{
-			alpha: 95
+			alpha: 102
 			color: 0
-			height: 20.33d
+			height: 29.3d
 			image: "minecraft:block/black_stained_glass"
 			order: -5
 			rotation: 0.0d
 			width: 2.84d
-			x: 11.61d
-			y: 0.11d
+			x: 12.8d
+			y: 2.8d
 		}
 		{
 			alpha: 200
 			color: 65535
-			height: 20.46d
+			height: 29.6d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.1d
-			x: 10.06d
-			y: 0.11d
+			width: 0.09d
+			x: 11.25d
+			y: 2.8d
 		}
 		{
 			alpha: 200
 			color: 65535
-			height: 20.46d
+			height: 29.6d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.1d
-			x: 13.16d
-			y: 0.11d
+			width: 0.09d
+			x: 14.35d
+			y: 2.8d
 		}
 		{
-			height: 0.9d
+			color: 65535
+			height: 1.9d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.9d
+			x: 12.8d
+			y: -12.0d
+		}
+		{
+			height: 0.92d
 			hover: [
-				"&e&lTHƯ VIỆN TIỂU THUYẾT"
+				"&b&lTHƯ VIỆN TIỂU THUYẾT"
 				"&7Hoàn thành từng Chặng để mở khóa các chương truyện"
 			]
 			image: "minecraft:block/bookshelf"
 			order: -2
 			rotation: 0.0d
-			width: 0.9d
-			x: 11.61d
-			y: -9.66d
-		}
-		{
-			color: 65535
-			height: 1.57d
-			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
-			order: -3
-			rotation: 0.0d
-			width: 1.57d
-			x: 11.61d
-			y: -9.66d
-		}
-		{
-			alpha: 78
-			height: 2.55d
-			image: "minecraft:block/lime_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -7.15d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 2.42d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: -7.15d
-		}
-		{
-			alpha: 200
-			color: 5635925
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -8.43d
-		}
-		{
-			alpha: 200
-			color: 5635925
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -5.87d
-		}
-		{
-			alpha: 125
-			color: 5635925
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: -7.15d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&a&lCHẶNG 1: PHIÊU LƯU MẶT ĐẤT"
-				"&7Hành trình đầu tiên trên thế giới đổ nát"
-			]
-			image: "minecraft:block/grass_block_side"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: -7.15d
-		}
-		{
-			alpha: 78
-			height: 1.23d
-			image: "minecraft:block/green_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -4.73d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 1.1d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: -4.73d
-		}
-		{
-			alpha: 200
-			color: 43520
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -5.35d
-		}
-		{
-			alpha: 200
-			color: 43520
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -4.11d
-		}
-		{
-			alpha: 125
-			color: 43520
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: -4.73d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&2&lCHẶNG 2: NHÀ TÙ MINECELLS VÀ TERRAMITY"
-				"&7Gỡ khóa cổng Địa Ngục và đánh thức Giai Đoạn 1"
-			]
-			image: "minecraft:block/mossy_stone_bricks"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: -4.73d
-		}
-		{
-			alpha: 78
-			height: 3.43d
-			image: "minecraft:block/cyan_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -1.87d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 3.3d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: -1.87d
-		}
-		{
-			alpha: 200
-			color: 5636095
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -3.59d
-		}
-		{
-			alpha: 200
-			color: 5636095
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: -0.15d
-		}
-		{
-			alpha: 125
-			color: 5636095
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: -1.87d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&b&lCHẶNG 3: ĐỊA NGỤC, THIÊN GIỚI VÀ THÁP THỬ THÁCH"
-				"&7Chinh phạt Nether, chín tầng mây The Aether và Trial Spire"
-			]
-			image: "minecraft:block/crimson_nylium"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: -1.87d
-		}
-		{
-			alpha: 78
-			height: 1.23d
-			image: "minecraft:block/purple_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 0.99d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 1.1d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: 0.99d
-		}
-		{
-			alpha: 200
-			color: 11141290
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 0.37d
-		}
-		{
-			alpha: 200
-			color: 11141290
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 1.61d
-		}
-		{
-			alpha: 125
-			color: 11141290
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: 0.99d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&5&lCHẶNG 4: BẦU TRỜI KHÔNG SAO"
-				"&7Đánh bại Ender Dragon và khám phá ngoại đảo The End"
-			]
-			image: "minecraft:block/end_stone_bricks"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: 0.99d
-		}
-		{
-			alpha: 78
-			height: 4.31d
-			image: "minecraft:block/orange_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 4.29d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 4.18d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: 4.29d
-		}
-		{
-			alpha: 200
-			color: 16755200
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 2.13d
-		}
-		{
-			alpha: 200
-			color: 16755200
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 6.45d
-		}
-		{
-			alpha: 125
-			color: 16755200
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: 4.29d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&6&lCHẶNG 5: TAM ĐẠI CHIẾN DỊCH"
-				"&7Chinh phục ba thế lực cổ xưa để rèn con dao mở cõi Ác Mộng"
-			]
-			image: "minecraft:block/gilded_blackstone"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: 4.29d
-		}
-		{
-			alpha: 78
-			height: 2.11d
-			image: "minecraft:block/red_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 7.68d
-		}
-		{
-			alpha: 92
-			color: 0
-			height: 1.98d
-			image: "minecraft:block/black_stained_glass"
-			order: -5
-			rotation: 0.0d
-			width: 22.1d
-			x: -1.72d
-			y: 7.68d
-		}
-		{
-			alpha: 200
-			color: 16733525
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 6.62d
-		}
-		{
-			alpha: 200
-			color: 16733525
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.36d
-			x: -1.72d
-			y: 8.73d
-		}
-		{
-			alpha: 125
-			color: 16733525
-			height: 0.9d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 0.9d
-			x: -11.95d
-			y: 7.68d
-		}
-		{
-			height: 0.7d
-			hover: [
-				"&4&lCHẶNG 6: CÕI ÁC MỘNG MACABRE"
-				"&7Đối mặt năm chúa tể ác mộng và Giáo Phái Azazel"
-			]
-			image: "minecraft:block/nether_wart_block"
-			order: -2
-			rotation: 0.0d
-			width: 0.7d
-			x: -11.95d
-			y: 7.68d
-		}
-		{
-			color: 16711680
-			height: 2.91d
-			image: "terramity:textures/entities/shadowflame_ring.png"
-			order: -2
-			rotation: 0.0d
-			width: 2.91d
-			x: -1.29d
-			y: 9.7d
-		}
-		{
-			color: 16755200
-			height: 3.7d
-			image: "terramity:textures/entities/shadowflame_ring.png"
-			order: -3
-			rotation: 30.0d
-			width: 3.7d
-			x: -1.29d
-			y: 9.7d
-		}
-		{
-			color: 10093523
-			height: 4.48d
-			image: "terramity:textures/entities/shadowflame_ring.png"
-			order: -4
-			rotation: 60.0d
-			width: 4.48d
-			x: -1.29d
-			y: 9.7d
-		}
-		{
-			color: 16733525
-			height: 2.13d
-			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
-			order: -2
-			rotation: 45.0d
-			width: 2.13d
-			x: -1.29d
-			y: 9.7d
+			width: 0.92d
+			x: 12.8d
+			y: -12.0d
 		}
 	]
 	order_index: 0
@@ -685,7 +1404,7 @@
 				xp_levels: 1
 			}]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.15d
 			subtitle: "Xem nhanh toàn bộ nút bấm trong game (hoặc gõ /phim)"
 			tasks: [{
 				id: "387C8680EBF7CF33"
@@ -693,8 +1412,8 @@
 				type: "checkmark"
 			}]
 			title: "&b&lHướng Dẫn Phím Tắt và HUD"
-			x: -7.31d
-			y: -9.66d
+			x: -3.2d
+			y: -12.0d
 		}
 		{
 			description: [
@@ -742,7 +1461,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.22d
+			size: 1.5d
 			subtitle: "Khởi đầu hành trình của sáu kẻ không tên"
 			tasks: [{
 				id: "73623A1527D1EF31"
@@ -750,8 +1469,8 @@
 				type: "checkmark"
 			}]
 			title: "&6&lLời Thức Tỉnh Giữa Tro Tàn"
-			x: -1.29d
-			y: -9.66d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["57FCAD66FBCB1907"]
@@ -792,7 +1511,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.1d
 			subtitle: "Linh hồn gõ chuông giữa đồng sương"
 			tasks: [{
 				entity: "meetyourfight:bellringer"
@@ -803,8 +1522,8 @@
 				value: 1L
 			}]
 			title: "&aBellringer — Tiếng Chuông Ma Quái"
-			x: -9.03d
-			y: -7.77d
+			x: -6.0d
+			y: -8.8d
 		}
 		{
 			dependencies: ["2DF4D3DE7733D7A8"]
@@ -845,7 +1564,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.1d
 			subtitle: "Hàm răng cổ đại ẩn dưới bùn đen"
 			tasks: [{
 				entity: "meetyourfight:swampjaw"
@@ -856,8 +1575,8 @@
 				value: 1L
 			}]
 			title: "&aSwampjaw — Quái Thú Đầm Lầy"
-			x: -5.59d
-			y: -7.77d
+			x: -3.0d
+			y: -8.8d
 		}
 		{
 			dependencies: ["7C9B01F7CDF3D8A9"]
@@ -898,7 +1617,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.1d
 			subtitle: "Cỗ máy cổ đại bơm quái vật ra mặt đất"
 			tasks: [{
 				entity: "dungeonnowloading:chaos_spawner"
@@ -909,8 +1628,8 @@
 				value: 1L
 			}]
 			title: "&aChaos Spawner — Lõi Mê Cung Hỗn Mang"
-			x: -2.15d
-			y: -7.77d
+			x: 0.0d
+			y: -8.8d
 		}
 		{
 			dependencies: ["74A734EBF63B1D20"]
@@ -952,7 +1671,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.1d
 			subtitle: "Kẻ bị giam cầm trên chính ngai vàng của mình"
 			tasks: [{
 				entity: "irons_spellbooks:dead_king"
@@ -963,8 +1682,8 @@
 				value: 1L
 			}]
 			title: "&aDead King — Vị Vua Pháp Sư Bất Tử"
-			x: 1.29d
-			y: -7.77d
+			x: 3.0d
+			y: -8.8d
 		}
 		{
 			dependencies: ["2D469AF007556D96"]
@@ -1005,7 +1724,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Trùm cuối của hành trình trên mặt đất"
 			tasks: [{
 				entity: "graveyard:lich"
@@ -1016,8 +1735,8 @@
 				value: 1L
 			}]
 			title: "&aCorrupted Lich — Chúa Tể Nghĩa Địa"
-			x: 4.73d
-			y: -7.77d
+			x: 6.0d
+			y: -8.8d
 		}
 		{
 			description: [
@@ -1051,7 +1770,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Người khổng lồ ngủ quên trong đền rêu cổ"
 			tasks: [{
 				entity: "legendary_monsters:overgrown_colossus"
@@ -1062,8 +1781,8 @@
 				value: 1L
 			}]
 			title: "&aOvergrown Colossus"
-			x: -9.03d
-			y: -6.53d
+			x: -16.9d
+			y: -9.2d
 		}
 		{
 			description: [
@@ -1097,7 +1816,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Cự nhân băng giá nơi đền tuyết hoang"
 			tasks: [{
 				entity: "legendary_monsters:frostbitten_golem"
@@ -1108,8 +1827,8 @@
 				value: 1L
 			}]
 			title: "&aFrostbitten Golem"
-			x: -6.62d
-			y: -6.53d
+			x: -15.3d
+			y: -9.2d
 		}
 		{
 			description: [
@@ -1143,7 +1862,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Bộ xương cổ thú vùng dậy giữa tổ đá"
 			tasks: [{
 				entity: "legendary_monsters:skeletosaurus"
@@ -1154,8 +1873,8 @@
 				value: 1L
 			}]
 			title: "&aSkeletosaurus"
-			x: -4.21d
-			y: -6.53d
+			x: -13.7d
+			y: -9.2d
 		}
 		{
 			description: [
@@ -1189,7 +1908,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Hộ vệ sa mạc trong kim tự tháp đổ nát"
 			tasks: [{
 				entity: "legendary_monsters:dune_sentinel"
@@ -1200,8 +1919,8 @@
 				value: 1L
 			}]
 			title: "&aDune Sentinel"
-			x: -1.81d
-			y: -6.53d
+			x: -12.1d
+			y: -9.2d
 		}
 		{
 			description: [
@@ -1246,7 +1965,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Hiệp sĩ bị nguyền giữa vương quốc sụp đổ"
 			tasks: [{
 				entity: "legendary_monsters:posessed_paladin"
@@ -1263,8 +1982,8 @@
 				value: 1L
 			}]
 			title: "&aPossessed Paladin"
-			x: 0.6d
-			y: -6.53d
+			x: -16.1d
+			y: -7.6d
 		}
 		{
 			description: [
@@ -1299,7 +2018,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Hộ vệ của Sức Mạnh tại Đền Lưỡng Cực"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_boros"
@@ -1310,8 +2029,8 @@
 				value: 1L
 			}]
 			title: "&aFairkeeper Boros"
-			x: 3.87d
-			y: -6.53d
+			x: -14.5d
+			y: -7.6d
 		}
 		{
 			description: [
@@ -1350,7 +2069,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Hộ vệ của Trí Tuệ tại Đền Lưỡng Cực"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_ouros"
@@ -1361,8 +2080,8 @@
 				value: 1L
 			}]
 			title: "&aFairkeeper Ouros"
-			x: 6.62d
-			y: -6.53d
+			x: -12.9d
+			y: -7.6d
 		}
 		{
 			description: [
@@ -1481,7 +2200,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Ngày Tro Rơi — Ngọn Lửa Đầu Tiên Giữa Sáu Kẻ Không Tên"
 			tasks: [{
 				id: "1F675A1E2960C7BF"
@@ -1489,8 +2208,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương I"
-			x: 11.61d
-			y: -7.15d
+			x: 12.8d
+			y: -8.8d
 		}
 		{
 			dependencies: ["27E21D3FC270A809"]
@@ -1533,7 +2252,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.1d
 			subtitle: "Người lính gác bị lãng quên giữa nhà tù không bầu trời"
 			tasks: [{
 				entity: "minecells:concierge"
@@ -1544,8 +2263,8 @@
 				value: 1L
 			}]
 			title: "&2Concierge — Kẻ Gác Cây Cầu Đen"
-			x: 4.73d
-			y: -4.73d
+			x: 6.0d
+			y: -5.4d
 		}
 		{
 			dependencies: ["23D39F67CAF3A48E"]
@@ -1587,7 +2306,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.2d
 			subtitle: "Đoạt Boss Stem Cell để mở khóa cổng Nether"
 			tasks: [{
 				entity: "minecells:conjunctivius"
@@ -1598,8 +2317,8 @@
 				value: 1L
 			}]
 			title: "&2Conjunctivius — Con Mắt Vực Sâu"
-			x: 0.43d
-			y: -4.73d
+			x: 2.0d
+			y: -5.4d
 		}
 		{
 			dependencies: ["703A4A874D760984"]
@@ -1646,7 +2365,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.2d
 			subtitle: "Đánh thức Giai Đoạn 1 trên toàn thế giới"
 			tasks: [{
 				entity: "terramity:gob"
@@ -1663,8 +2382,8 @@
 				value: 1L
 			}]
 			title: "&2Gob — Vị Vua Nổi Loạn"
-			x: -3.87d
-			y: -4.73d
+			x: -2.0d
+			y: -5.4d
 		}
 		{
 			dependencies: ["4FC6D8D469C13F34"]
@@ -1705,7 +2424,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.92d
+			size: 1.25d
 			subtitle: "Thử thách cuối cùng trước khi bước xuống biển lửa"
 			tasks: [{
 				entity: "terramity:super_sniffer"
@@ -1716,8 +2435,8 @@
 				value: 1L
 			}]
 			title: "&2Super Sniffer — Cổ Thú Lôi Đình"
-			x: -8.17d
-			y: -4.73d
+			x: -6.0d
+			y: -5.4d
 		}
 		{
 			dependencies: ["0F9FEC5E63AF16A3"]
@@ -1802,6 +2521,7 @@
 			hide_details_until_startable: true
 			hide_until_deps_complete: true
 			icon: "minecraft:writable_book"
+			hide_dependency_lines: true
 			id: "6D9D898448F0E016"
 			rewards: [
 				{
@@ -1827,7 +2547,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Cây Cầu Đen và Lời Hứa Dưới Cơn Mưa Tro"
 			tasks: [{
 				id: "54F10D03995FAA68"
@@ -1835,8 +2555,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương II"
-			x: 11.61d
-			y: -4.73d
+			x: 12.8d
+			y: -5.4d
 		}
 		{
 			dependencies: ["0F9FEC5E63AF16A3"]
@@ -1884,7 +2604,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.35d
 			subtitle: "Đoạt Nether Star mở cổng The End và kích hoạt Giai Đoạn 2"
 			tasks: [{
 				entity: "minecraft:wither"
@@ -1895,8 +2615,8 @@
 				value: 1L
 			}]
 			title: "&bThe Wither — Khô Héo Địa Ngục"
-			x: -8.17d
-			y: -2.97d
+			x: -3.0d
+			y: -2.2d
 		}
 		{
 			dependencies: ["2978A6FB49129452"]
@@ -1950,7 +2670,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.35d
 			subtitle: "Đánh thức Giai Đoạn 3 và mở đường tới The End"
 			tasks: [{
 				entity: "terramity:trial_guardian"
@@ -1967,8 +2687,8 @@
 				value: 1L
 			}]
 			title: "&bTrial Guardian — Người Phán Xét"
-			x: -4.73d
-			y: -2.97d
+			x: 3.0d
+			y: -2.2d
 		}
 		{
 			description: [
@@ -2003,7 +2723,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Ác linh gào thét trên đỉnh tháp địa ngục"
 			tasks: [{
 				entity: "stalwart_dungeons:awful_ghast"
@@ -2014,8 +2734,8 @@
 				value: 1L
 			}]
 			title: "&7Awful Ghast"
-			x: -1.72d
-			y: -2.97d
+			x: -16.1d
+			y: -4.9d
 		}
 		{
 			description: [
@@ -2050,7 +2770,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Chúa tể thiết giáp của pháo đài địa ngục"
 			tasks: [{
 				entity: "stalwart_dungeons:nether_keeper"
@@ -2061,8 +2781,8 @@
 				value: 1L
 			}]
 			title: "&7Nether Keeper"
-			x: 0.52d
-			y: -2.97d
+			x: -14.5d
+			y: -4.9d
 		}
 		{
 			description: [
@@ -2096,7 +2816,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Cự thú nuốt chửng dung nham"
 			tasks: [{
 				entity: "legendary_monsters:lava_eater"
@@ -2107,8 +2827,8 @@
 				value: 1L
 			}]
 			title: "&7Lava Eater"
-			x: 2.75d
-			y: -2.97d
+			x: -12.9d
+			y: -4.9d
 		}
 		{
 			description: [
@@ -2142,7 +2862,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Quái thai khô héo giữa tàn tích linh hồn"
 			tasks: [{
 				entity: "legendary_monsters:withered_abomination"
@@ -2153,8 +2873,8 @@
 				value: 1L
 			}]
 			title: "&7Withered Abomination"
-			x: 4.99d
-			y: -2.97d
+			x: -15.3d
+			y: -3.4d
 		}
 		{
 			description: [
@@ -2187,7 +2907,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Cổ nấm đột biến giữa rừng xanh dị giới"
 			tasks: [{
 				entity: "legendary_monsters:warped_fungussus"
@@ -2198,8 +2918,8 @@
 				value: 1L
 			}]
 			title: "&7Warped Fungussus"
-			x: 7.22d
-			y: -2.97d
+			x: -13.7d
+			y: -3.4d
 		}
 		{
 			description: [
@@ -2239,7 +2959,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Khối đá sống chỉ khuất phục trước lưỡi cúp"
 			tasks: [{
 				entity: "aether:slider"
@@ -2256,8 +2976,8 @@
 				value: 1L
 			}]
 			title: "&bSlider — Cổ Máy Đền Đồng"
-			x: -8.17d
-			y: -0.99d
+			x: -16.9d
+			y: -0.6d
 		}
 		{
 			description: [
@@ -2291,7 +3011,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Cuộc đấu danh dự giữa biển mây trắng"
 			tasks: [{
 				entity: "aether:valkyrie_queen"
@@ -2302,8 +3022,8 @@
 				value: 1L
 			}]
 			title: "&bValkyrie Queen — Nữ Hoàng Đền Bạc"
-			x: -5.76d
-			y: -0.99d
+			x: -15.3d
+			y: -0.6d
 		}
 		{
 			description: [
@@ -2338,7 +3058,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Ngọn lửa vĩnh cửu thiêu đốt tầng mây"
 			tasks: [{
 				entity: "aether:sun_spirit"
@@ -2349,8 +3069,8 @@
 				value: 1L
 			}]
 			title: "&bSun Spirit — Thần Mặt Trời Đền Vàng"
-			x: -3.35d
-			y: -0.99d
+			x: -13.7d
+			y: -0.6d
 		}
 		{
 			description: [
@@ -2390,7 +3110,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Sinh vật thống trị bầu trời Đền Bạch Kim"
 			tasks: [{
 				entity: "lost_aether_content:aerwhale_king"
@@ -2407,8 +3127,8 @@
 				value: 1L
 			}]
 			title: "&bAerwhale King — Vua Cá Voi Mây"
-			x: -0.95d
-			y: -0.99d
+			x: -12.1d
+			y: -0.6d
 		}
 		{
 			description: [
@@ -2442,7 +3162,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Cổ hoa đột biến trong phòng thí nghiệm bỏ hoang"
 			tasks: [{
 				entity: "ancient_aether:mutated_aechor_plant"
@@ -2453,8 +3173,8 @@
 				value: 1L
 			}]
 			title: "&bMutated Aechor Plant"
-			x: 1.46d
-			y: -0.99d
+			x: -16.1d
+			y: 1.0d
 		}
 		{
 			description: [
@@ -2494,7 +3214,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Cơn cuồng phong bất tận của Đền Đồng Thau"
 			tasks: [{
 				entity: "deep_aether:eots_controller"
@@ -2505,8 +3225,8 @@
 				value: 1L
 			}]
 			title: "&bEye of the Storm — Con Mắt Bão Tố"
-			x: 3.87d
-			y: -0.99d
+			x: -14.5d
+			y: 1.0d
 		}
 		{
 			description: [
@@ -2552,7 +3272,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.92d
+			size: 1.2d
 			subtitle: "Chúa tể tối thượng cuối cùng của chín tầng mây"
 			tasks: [{
 				entity: "aether_dragon:aetherdragon"
@@ -2563,8 +3283,8 @@
 				value: 1L
 			}]
 			title: "&bAether Dragon — Rồng Thiên Giới"
-			x: 6.62d
-			y: -0.99d
+			x: -12.9d
+			y: 1.0d
 		}
 		{
 			dependencies: ["0A8E314BF2FC1801"]
@@ -2651,6 +3371,7 @@
 			hide_details_until_startable: true
 			hide_until_deps_complete: true
 			icon: "minecraft:writable_book"
+			hide_dependency_lines: true
 			id: "386C1CCF7FF09E0B"
 			rewards: [
 				{
@@ -2676,7 +3397,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Biển Lửa Địa Ngục và Cánh Hoa Trên Biển Mây"
 			tasks: [{
 				id: "7FAB7B9B1383F1F7"
@@ -2684,8 +3405,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương III"
-			x: 11.61d
-			y: -1.87d
+			x: 12.8d
+			y: -2.2d
 		}
 		{
 			dependencies: ["0A8E314BF2FC1801"]
@@ -2731,7 +3452,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.02d
+			size: 1.65d
 			subtitle: "Phá vỡ ổ khóa cuối cùng của Tam Đại Chiến Dịch"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
@@ -2742,8 +3463,8 @@
 				value: 1L
 			}]
 			title: "&5Ender Dragon — Con Rồng Hư Không"
-			x: -7.31d
-			y: 0.99d
+			x: 0.0d
+			y: 1.0d
 		}
 		{
 			description: [
@@ -2783,7 +3504,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Kẻ ẩn mình trong pháo đài Shulker ngoài đảo xa"
 			tasks: [{
 				entity: "stalwart_dungeons:shelterer"
@@ -2794,8 +3515,8 @@
 				value: 1L
 			}]
 			title: "&7Shelterer — Pháo Đài Sống"
-			x: -2.58d
-			y: 0.99d
+			x: -16.1d
+			y: 4.1d
 		}
 		{
 			description: [
@@ -2828,7 +3549,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Sinh vật dị biến nơi tàn tích tháp The End"
 			tasks: [{
 				entity: "legendary_monsters:endersent"
@@ -2839,8 +3560,8 @@
 				value: 1L
 			}]
 			title: "&7Chorusent — Bóng Đêm Tháp Cổ"
-			x: 1.72d
-			y: 0.99d
+			x: -14.5d
+			y: 4.1d
 		}
 		{
 			description: [
@@ -2880,7 +3601,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Cái bẫy tử thần trên đỉnh tháp Shulker"
 			tasks: [{
 				entity: "legendary_monsters:shulker_mimic"
@@ -2891,8 +3612,8 @@
 				value: 1L
 			}]
 			title: "&7Shulker Mimic — Rương Giả Hư Không"
-			x: 6.02d
-			y: 0.99d
+			x: -12.9d
+			y: 4.1d
 		}
 		{
 			dependencies: ["3954D4953B27DFF9"]
@@ -2975,6 +3696,7 @@
 			hide_details_until_startable: true
 			hide_until_deps_complete: true
 			icon: "minecraft:writable_book"
+			hide_dependency_lines: true
 			id: "4728CC8CBAB3A983"
 			rewards: [
 				{
@@ -3000,7 +3722,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Bầu Trời Không Sao — Hồi Kết Giả Dối"
 			tasks: [{
 				id: "6F7D6F392B6404BE"
@@ -3008,8 +3730,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương IV"
-			x: 11.61d
-			y: 0.99d
+			x: 12.8d
+			y: 1.0d
 		}
 		{
 			dependencies: ["3954D4953B27DFF9"]
@@ -3043,7 +3765,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Chiến thần đầu tiên của Pháo Đài Lửa"
 			tasks: [{
 				entity: "dungeons_and_combat:pyro_knight"
@@ -3054,8 +3776,8 @@
 				value: 1L
 			}]
 			title: "&6Pyro Knight — Kỵ Sĩ Liệt Hỏa"
-			x: -9.03d
-			y: 2.75d
+			x: -6.2d
+			y: 4.2d
 		}
 		{
 			dependencies: ["7F0F38D0BD435152"]
@@ -3089,7 +3811,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Tiếng thánh ca méo mó trong ngôi giáo đường cổ"
 			tasks: [{
 				entity: "dungeons_and_combat:high_priest"
@@ -3100,8 +3822,8 @@
 				value: 1L
 			}]
 			title: "&6High Priest — Đại Tư Tế Sa Ngã"
-			x: -6.28d
-			y: 2.75d
+			x: -6.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["10F5445BFCEDAED7"]
@@ -3137,7 +3859,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Ánh sáng chói lòa trong Thần Điện cổ"
 			tasks: [{
 				entity: "dungeons_and_combat:sunleia"
@@ -3148,8 +3870,8 @@
 				value: 1L
 			}]
 			title: "&6Sunleia — Thánh Nữ Ánh Dương"
-			x: -3.53d
-			y: 2.75d
+			x: -6.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["32E00294CE2A90F6"]
@@ -3196,7 +3918,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.95d
+			size: 1.3d
 			subtitle: "Ổ khóa thứ nhất dẫn tới cõi Ác Mộng Macabre"
 			tasks: [{
 				entity: "dungeons_and_combat:kamath"
@@ -3213,8 +3935,8 @@
 				value: 1L
 			}]
 			title: "&6Kamath — Chiến Thần Tàn Tích"
-			x: -0.77d
-			y: 2.75d
+			x: -6.2d
+			y: 9.4d
 		}
 		{
 			description: [
@@ -3248,7 +3970,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Ván cược sinh tử giữa những lá bài ma thuật"
 			tasks: [{
 				entity: "meetyourfight:dame_fortuna"
@@ -3259,8 +3981,8 @@
 				value: 1L
 			}]
 			title: "&7Dame Fortuna — Nữ Thần Cờ Bạc"
-			x: 3.44d
-			y: 2.75d
+			x: -15.3d
+			y: 5.6d
 		}
 		{
 			description: [
@@ -3294,7 +4016,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Khúc bi ca cuối cùng của bóng tối"
 			tasks: [{
 				entity: "meetyourfight:rosalyne"
@@ -3305,8 +4027,8 @@
 				value: 1L
 			}]
 			title: "&7Rosalyne — Bản Nhạc Đêm Sâu"
-			x: 6.45d
-			y: 2.75d
+			x: -13.7d
+			y: 5.6d
 		}
 		{
 			dependencies: ["3954D4953B27DFF9"]
@@ -3340,7 +4062,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Di hài nhà vô địch dưới phần mộ cổ"
 			tasks: [{
 				entity: "soulsweapons:draugr_boss"
@@ -3351,8 +4073,8 @@
 				value: 1L
 			}]
 			title: "&6Old Champion"
-			x: -9.03d
-			y: 4.29d
+			x: -1.3d
+			y: 4.2d
 		}
 		{
 			dependencies: ["39FBE66F98BC2A52"]
@@ -3393,7 +4115,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Hiệp sĩ trở về từ cõi chết nơi thánh đường"
 			tasks: [{
 				entity: "soulsweapons:returning_knight"
@@ -3410,8 +4132,8 @@
 				value: 1L
 			}]
 			title: "&6Returning Knight"
-			x: -6.71d
-			y: 4.29d
+			x: 1.3d
+			y: 4.2d
 		}
 		{
 			dependencies: ["2E58A0336DEE1D89"]
@@ -3446,7 +4168,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Vị vua suy tàn giữa vương quốc tro lửa"
 			tasks: [{
 				entity: "soulsweapons:accursed_lord_boss"
@@ -3457,8 +4179,8 @@
 				value: 1L
 			}]
 			title: "&6Decaying King"
-			x: -4.39d
-			y: 4.29d
+			x: 1.3d
+			y: 5.6d
 		}
 		{
 			dependencies: ["0275A605C20238EE"]
@@ -3499,7 +4221,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Bóng trăng tàn bước ra từ tế đàn cổ"
 			tasks: [{
 				entity: "soulsweapons:moonknight"
@@ -3516,8 +4238,8 @@
 				value: 1L
 			}]
 			title: "&6Fallen Icon"
-			x: -2.06d
-			y: 4.29d
+			x: -1.3d
+			y: 5.6d
 		}
 		{
 			dependencies: ["7E0DAA4853807BCB"]
@@ -3552,7 +4274,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Sinh vật kỳ bí ẩn sâu trong rừng sồi tối"
 			tasks: [{
 				entity: "soulsweapons:big_chungus"
@@ -3563,8 +4285,8 @@
 				value: 1L
 			}]
 			title: "&6Big Chungus"
-			x: 0.26d
-			y: 4.29d
+			x: -1.3d
+			y: 7.0d
 		}
 		{
 			dependencies: ["49A8107CD377AAAD"]
@@ -3599,7 +4321,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Nửa ánh sáng của Song Thần Nhật Nguyệt"
 			tasks: [{
 				entity: "soulsweapons:day_stalker"
@@ -3610,8 +4332,8 @@
 				value: 1L
 			}]
 			title: "&6Day Stalker"
-			x: 2.58d
-			y: 4.29d
+			x: 1.3d
+			y: 7.0d
 		}
 		{
 			dependencies: ["5229347EBA8281E6"]
@@ -3645,7 +4367,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Nửa bóng tối của Song Thần Nhật Nguyệt"
 			tasks: [{
 				entity: "soulsweapons:night_prowler"
@@ -3656,8 +4378,8 @@
 				value: 1L
 			}]
 			title: "&6Night Prowler"
-			x: 4.9d
-			y: 4.29d
+			x: 1.3d
+			y: 8.4d
 		}
 		{
 			dependencies: ["4F633CF27E1ED59A"]
@@ -3697,7 +4419,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.95d
+			size: 1.3d
 			subtitle: "Ổ khóa thứ hai dẫn tới cõi Ác Mộng Macabre"
 			tasks: [{
 				entity: "soulsweapons:chaos_monarch"
@@ -3708,8 +4430,8 @@
 				value: 1L
 			}]
 			title: "&6Chaos Monarch — Quân Vương Hỗn Mang"
-			x: 7.31d
-			y: 4.29d
+			x: 0.0d
+			y: 9.4d
 		}
 		{
 			dependencies: ["3954D4953B27DFF9"]
@@ -3744,7 +4466,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Nửa thứ nhất của Hội Pháp Sư Bóng Tối"
 			tasks: [{
 				entity: "terramity:enchanter_merlin"
@@ -3755,8 +4477,8 @@
 				value: 1L
 			}]
 			title: "&6Enchanter Merlin"
-			x: -7.31d
-			y: 5.83d
+			x: 6.2d
+			y: 4.2d
 		}
 		{
 			dependencies: ["3896AE882F271213"]
@@ -3790,7 +4512,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Nửa thứ hai của Hội Pháp Sư Bóng Tối"
 			tasks: [{
 				entity: "terramity:sorceress_circe"
@@ -3801,8 +4523,8 @@
 				value: 1L
 			}]
 			title: "&6Sorceress Circe"
-			x: -3.01d
-			y: 5.83d
+			x: 6.2d
+			y: 5.8d
 		}
 		{
 			dependencies: ["1F6DD51E98CEA6FA"]
@@ -3843,7 +4565,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.85d
+			size: 1.05d
 			subtitle: "Đại Pháp Sư hợp thể tối thượng"
 			tasks: [{
 				entity: "terramity:gundalf"
@@ -3854,8 +4576,8 @@
 				value: 1L
 			}]
 			title: "&6Archmage Gundalf"
-			x: 1.29d
-			y: 5.83d
+			x: 6.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["01E9982064F91B8C"]
@@ -3896,7 +4618,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.99d
+			size: 1.3d
 			subtitle: "Ổ khóa thứ ba của Macabre và đánh thức Giai Đoạn 4"
 			tasks: [{
 				entity: "terramity:ultra_sniffer"
@@ -3907,8 +4629,8 @@
 				value: 1L
 			}]
 			title: "&6Ultra Sniffer — Siêu Cổ Thú"
-			x: 6.02d
-			y: 5.83d
+			x: 6.2d
+			y: 9.4d
 		}
 		{
 			dependencies: [
@@ -3999,6 +4721,7 @@
 			hide_details_until_startable: true
 			hide_until_deps_complete: true
 			icon: "minecraft:writable_book"
+			hide_dependency_lines: true
 			id: "7E513D2C1AF749F0"
 			rewards: [
 				{
@@ -4024,7 +4747,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.99d
+			size: 1.25d
 			subtitle: "Tam Đại Chiến Dịch — Lời Hẹn Đêm Trước Cổng Ác Mộng"
 			tasks: [{
 				id: "5996AAF5B27A7955"
@@ -4032,8 +4755,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương V"
-			x: 11.61d
-			y: 4.29d
+			x: 12.8d
+			y: 6.6d
 		}
 		{
 			dependencies: [
@@ -4074,7 +4797,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.82d
+			size: 1.15d
 			subtitle: "Chúa tể đầu tiên của chiều không gian Macabre"
 			tasks: [{
 				entity: "macabre:morphegor_split"
@@ -4085,8 +4808,8 @@
 				value: 1L
 			}]
 			title: "&4Morphegor — Kẻ Dối Trá Phân Thân"
-			x: -9.03d
-			y: 7.15d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["7D5C24AD0F40991B"]
@@ -4122,7 +4845,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.82d
+			size: 1.15d
 			subtitle: "Chúa tể thứ hai của Macabre"
 			tasks: [{
 				entity: "macabre:valamon"
@@ -4133,8 +4856,8 @@
 				value: 1L
 			}]
 			title: "&4Valamon — Đồ Tể Xác Thịt"
-			x: -6.45d
-			y: 7.15d
+			x: -3.8d
+			y: 13.2d
 		}
 		{
 			dependencies: ["2B9D25E21E0BBD79"]
@@ -4169,7 +4892,7 @@
 				}
 			]
 			shape: "circle"
-			size: 0.82d
+			size: 1.15d
 			subtitle: "Chúa tể thứ ba của Macabre"
 			tasks: [{
 				entity: "macabre:gomoria"
@@ -4180,8 +4903,8 @@
 				value: 1L
 			}]
 			title: "&4Gomoria — Tu Sĩ Huyết Nhục"
-			x: -3.87d
-			y: 7.15d
+			x: -2.6d
+			y: 16.2d
 		}
 		{
 			dependencies: ["4F0B053650595919"]
@@ -4221,7 +4944,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.92d
+			size: 1.25d
 			subtitle: "Kích hoạt Giai Đoạn Cuối trên toàn thế giới"
 			tasks: [{
 				entity: "macabre:baal"
@@ -4232,8 +4955,8 @@
 				value: 1L
 			}]
 			title: "&4Baal — Tai Họa Bất Động"
-			x: -1.29d
-			y: 7.15d
+			x: 2.6d
+			y: 16.2d
 		}
 		{
 			dependencies: ["749A190AD2A83AFC"]
@@ -4274,7 +4997,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 0.92d
+			size: 1.25d
 			subtitle: "Chúa tể hung bạo nhất Macabre và Giai Đoạn 5"
 			tasks: [{
 				entity: "macabre:gargamaw"
@@ -4285,8 +5008,8 @@
 				value: 1L
 			}]
 			title: "&4Gargamaw — Cơn Đói Vô Tận"
-			x: 1.29d
-			y: 7.15d
+			x: 3.8d
+			y: 13.2d
 		}
 		{
 			description: [
@@ -4321,7 +5044,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.0d
 			subtitle: "Kẻ canh giữ mê cung của Giáo Phái Azazel"
 			tasks: [{
 				entity: "netherman:bell_guardian"
@@ -4332,8 +5055,8 @@
 				value: 1L
 			}]
 			title: "&4Bellemoth — Hộ Vệ Chuông Tà"
-			x: 3.87d
-			y: 7.15d
+			x: -16.1d
+			y: 9.4d
 		}
 		{
 			description: [
@@ -4373,7 +5096,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Thủ lĩnh tối cao của Giáo Phái Địa Ngục"
 			tasks: [{
 				entity: "netherman:azazel"
@@ -4384,8 +5107,8 @@
 				value: 1L
 			}]
 			title: "&4Azazel — Chiến Xa Thần Thánh"
-			x: 6.02d
-			y: 7.15d
+			x: -14.5d
+			y: 9.4d
 		}
 		{
 			description: [
@@ -4425,7 +5148,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.0d
 			subtitle: "Vũ khí cổ đại ngủ quên ngoài trạm không gian"
 			tasks: [{
 				entity: "legendary_monsters:the_obliterator"
@@ -4436,8 +5159,8 @@
 				value: 1L
 			}]
 			title: "&4The Obliterator — Cỗ Máy Hủy Diệt"
-			x: 8.17d
-			y: 7.15d
+			x: -12.9d
+			y: 9.4d
 		}
 		{
 			dependencies: ["1B7DEE9C888DDC0A"]
@@ -4490,7 +5213,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.5d
+			size: 2.0d
 			subtitle: "Thực thể tổng hợp sức mạnh của cả năm chúa tể"
 			tasks: [{
 				entity: "macabre:dead_god"
@@ -4501,8 +5224,8 @@
 				value: 1L
 			}]
 			title: "&4&lDead Soul — Trùm Cuối Ác Mộng"
-			x: -1.29d
-			y: 9.7d
+			x: 0.0d
+			y: 14.4d
 		}
 		{
 			dependencies: ["44655ECB1AE16C67"]
@@ -4613,6 +5336,7 @@
 			hide_details_until_startable: true
 			hide_until_deps_complete: true
 			icon: "minecraft:written_book"
+			hide_dependency_lines: true
 			id: "4256B615E1DF6CB0"
 			rewards: [
 				{
@@ -4643,7 +5367,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.09d
+			size: 1.25d
 			subtitle: "Đêm Dài Nhất — Bình Minh Sau Ngày Tận Thế"
 			tasks: [{
 				id: "31FA45202B303B1A"
@@ -4651,8 +5375,8 @@
 				type: "checkmark"
 			}]
 			title: "&6&lTiểu Thuyết — Chương VI và Lời Kết"
-			x: 11.61d
-			y: 9.7d
+			x: 12.8d
+			y: 14.4d
 		}
 	]
 	title: "&6&lCốt Truyện: Biên Niên Sử Tro Tàn&r"

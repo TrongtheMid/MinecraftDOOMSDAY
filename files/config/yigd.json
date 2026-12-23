@@ -25,15 +25,15 @@
     "dropOnGroundSlots": []
   },
   "expConfig": {
-    "dropBehaviour": "BEST_OF_BOTH",
+    "dropBehaviour": "PERCENTAGE",
     "dropPercentage": 0,
-    "keepPercentage": 0
+    "keepPercentage": 100
   },
   "graveConfig": {
     "enabled": true,
     "logGraveGenerationFailures": true,
     "storeItems": true,
-    "storeXp": true,
+    "storeXp": false,
     "informGraveLocation": true,
     "requireItem": false,
     "requiredItem": "yigd:grave",
@@ -52,7 +52,7 @@
     "overrideSpawnProtection": true,
     "claimPriority": "GRAVE",
     "graveRobbing": {
-      "enabled": true,
+      "enabled": false,
       "killerSkipWaitTime": false,
       "afterTime": 1,
       "timeUnit": "HOURS",

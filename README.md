@@ -1,7 +1,7 @@
 # MODDOOMSDAY — Biên Niên Sử Tro Tàn (Auto-Update Repo)
 
-- **Phiên bản hiện tại:** `2026.12.24.0441` (2026-12-24 04:41:55)
-- **Ghi chú:** Mo khoa toan bo 27 boss nhanh phu trong FTB Quests
-- **Tổng file theo dõi:** `3357` (`3023` file đồng bộ trực tiếp qua GitHub)
+- **Phiên bản hiện tại:** `2026.12.24.0453` (2026-12-24 04:53:53)
+- **Ghi chú:** Sap xep lai bo cuc FTB Quests 3 khu vuc + ve hinh dang moi cho tung giai doan
+- **Tổng file theo dõi:** `3360` (`3026` file đồng bộ trực tiếp qua GitHub)
 
 Mở **`MODDOOMSDAY-Updater.exe`** để tự động đồng bộ chỉ những file thay đổi!
