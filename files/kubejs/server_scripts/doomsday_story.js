@@ -953,14 +953,21 @@ function playStoryScene(server, sceneId, forceReplay) {
 
     scene.lines.forEach((line) => {
         const showTick = cursorTick;
-        // Tự tính thời gian hiển thị theo độ dài câu (5.5s – 8.0s), lệch trái và nhỏ gọn không mất chữ
+        // Tự tính thời gian hiển thị theo độ dài câu (5.5s – 8.0s), gửi sang client vẽ bằng Painter lệch trái
         const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));
+        const lineTicks = Math.round(lineSec * 20);
         server.scheduleInTicks(showTick, () => {
-            const boxNbt = `{italic:1, size:1.0f, anchor:1, align:0, x:16.0f, y:20.0f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, color:"white"}`;
-            server.runCommandSilent(`immersivemessages sendcustom @a ${boxNbt} ${lineSec} ${line}`);
+            server.players.forEach(p => {
+                try {
+                    p.sendData("doomsday_story_line", {
+                        text: String(line),
+                        ticks: lineTicks
+                    });
+                } catch (sendErr) {}
+            });
             server.runCommandSilent("playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 0.22 0.78");
         });
-        cursorTick += Math.round(lineSec * 20) + 14;
+        cursorTick += lineTicks + 14;
     });
 
     // Sau khi hiển thị hết tất cả các dòng trên màn hình mới hiện gợi ý cuối
@@ -969,13 +976,11 @@ function playStoryScene(server, sceneId, forceReplay) {
         server.scheduleInTicks(hintDelay, () => {
             const barJson = JSON.stringify({ text: scene.actionbar, color: "gold", bold: true });
             server.runCommandSilent(`title @a actionbar ${barJson}`);
-            const hintNbt = `{bold:1, size:1.25f, wrap:1, slideup:1, slideoutdown:1, y:34.0f, color:"gold"}`;
-            server.runCommandSilent(`immersivemessages sendcustom @a ${hintNbt} 6.5 ${scene.actionbar}`);
         });
     }
 
-    // Chờ thêm ~3.5 giây sau khi dòng gợi ý cuối tắt hẳn mới in bản lưu cốt truyện vào khung chat
-    const chatDelay = scene.actionbar ? (hintDelay + 200) : (cursorTick + 75);
+    // Chờ thêm ~2.5 giây sau khi dòng gợi ý cuối tắt hẳn mới in bản lưu cốt truyện vào khung chat
+    const chatDelay = scene.actionbar ? (hintDelay + 120) : (cursorTick + 75);
     server.scheduleInTicks(chatDelay, () => {
         let storyHeaderJson = JSON.stringify([
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },

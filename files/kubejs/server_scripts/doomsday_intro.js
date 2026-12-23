@@ -46,7 +46,7 @@ function playIntroCutscene(server, player) {
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
-    // 5. Các dòng độc thoại thức tỉnh ngắn gọn, lệch trái và nhỏ gọn (size:1.0f, anchor:1, align:1, x:16.0f, y:20.0f)
+    // 5. Các dòng độc thoại thức tỉnh ngắn gọn, gửi sang client vẽ bằng KubeJS Painter lệch trái rõ nét
     const introLines = [
         "Tôi không còn nhớ bầu trời thực sự có màu gì nữa...",
         "Ấn Tín Bình Minh vỡ tan, tro rơi phủ kín nhân gian.",
@@ -57,12 +57,19 @@ function playIntroCutscene(server, player) {
     introLines.forEach(line => {
         const t = cursorTick;
         const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));
+        const lineTicks = Math.round(lineSec * 20);
         server.scheduleInTicks(t, () => {
-            const boxNbt = `{italic:1, size:1.0f, anchor:1, align:0, x:16.0f, y:20.0f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, color:"white"}`;
-            server.runCommandSilent(`immersivemessages sendcustom ${name} ${boxNbt} ${lineSec} ${line}`);
+            try {
+                if (player && player.isAlive()) {
+                    player.sendData("doomsday_story_line", {
+                        text: String(line),
+                        ticks: lineTicks
+                    });
+                }
+            } catch (sendErr) {}
             server.runCommandSilent(`playsound minecraft:block.amethyst_block.chime master ${name} ~ ~ ~ 0.22 0.75`);
         });
-        cursorTick += Math.round(lineSec * 20) + 14;
+        cursorTick += lineTicks + 14;
     });
 
     // 6. Sau khi hiển thị hết tất cả các dòng trên màn hình mới hiện gợi ý cuối
@@ -71,13 +78,11 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(hintTick, () => {
         const barJson = JSON.stringify({ text: hint, color: "gold", bold: true });
         server.runCommandSilent(`title ${name} actionbar ${barJson}`);
-        const hintNbt = `{bold:1, size:1.25f, wrap:1, slideup:1, slideoutdown:1, y:34.0f, color:"gold"}`;
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${hintNbt} 6.5 ${hint}`);
         server.runCommandSilent(`playsound minecraft:ui.toast.challenge_complete master ${name} ~ ~ ~ 0.65 0.95`);
     });
 
-    // 7. Chờ thêm ~3.5 giây sau khi dòng gợi ý cuối tắt hẳn mới in bản lưu cốt truyện vào khung chat
-    server.scheduleInTicks(hintTick + 200, () => {
+    // 7. Chờ thêm ~2.5 giây sau khi dòng gợi ý cuối tắt hẳn mới in bản lưu cốt truyện vào khung chat
+    server.scheduleInTicks(hintTick + 120, () => {
         let introHeaderJson = JSON.stringify([
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
             { text: "✦ BIÊN NIÊN SỬ TRO TÀN ✦", color: "gold", bold: true },
