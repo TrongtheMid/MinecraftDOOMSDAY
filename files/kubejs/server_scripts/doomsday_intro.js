@@ -46,19 +46,19 @@ function playIntroCutscene(server, player) {
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
-    // 5. Các dòng độc thoại thức tỉnh (lúc này nhân vật đã tự do di chuyển & nhìn quanh!)
+    // 5. Các dòng độc thoại thức tỉnh ngắn gọn, lệch trái và nhỏ gọn (size:1.0f, anchor:1, align:1, x:16.0f, y:20.0f)
     const introLines = [
         "Tôi không còn nhớ bầu trời thực sự có màu gì nữa...",
-        "Khi Ấn Tín Bình Minh vỡ tan, tro bụi rơi xuống như tuyết — và các vị thần dần biến mất.",
-        "Tỉnh dậy giữa đống lửa tàn này, chỉ còn thanh thép trong tay và những người đồng đội đứng cạnh tôi."
+        "Ấn Tín Bình Minh vỡ tan, tro rơi phủ kín nhân gian.",
+        "Chỉ còn thanh thép trong tay và đồng đội ngay cạnh bên."
     ];
 
     let cursorTick = 152; // 7.6s
     introLines.forEach(line => {
         const t = cursorTick;
-        const lineSec = Math.max(7.5, Math.min(10.5, Math.round((4.5 + line.length * 0.048) * 10) / 10));
+        const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));
         server.scheduleInTicks(t, () => {
-            const boxNbt = `{italic:1, size:1.45f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, y:24.0f, color:"white"}`;
+            const boxNbt = `{italic:1, size:1.0f, anchor:1, align:1, x:16.0f, y:20.0f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, color:"white"}`;
             server.runCommandSilent(`immersivemessages sendcustom ${name} ${boxNbt} ${lineSec} ${line}`);
             server.runCommandSilent(`playsound minecraft:block.amethyst_block.chime master ${name} ~ ~ ~ 0.22 0.75`);
         });
