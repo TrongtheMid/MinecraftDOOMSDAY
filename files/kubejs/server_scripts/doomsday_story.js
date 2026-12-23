@@ -252,8 +252,7 @@ const STORY_SCENES = {
         "lines": [
             "Vua của loài Gnome đổ sập xuống sảnh đá vàng giữa những tàn lửa cuối cùng, kết thúc cơn thịnh nộ bùng lên từ bức tượng cổ.",
             "Thế nhưng bầu trời bên ngoài không hề sáng lên — trái lại, một hồi chuông vô hình trầm đục bất ngờ vang dội khắp đại lục.",
-            "Gió bỗng đổi chiều lạnh buốt, những đám mây tro kéo về dày đặc hơn như thể cả thế giới vừa thực sự nhận ra sự tồn tại của chúng tôi.",
-            "Giai Đoạn 1 chính thức thức tỉnh. Kể từ đêm nay, toàn bộ lũ quái vật trên thế giới sẽ khoác giáp trụ và vũ khí mạnh hơn trước rất nhiều."
+            "Gió bỗng đổi chiều lạnh buốt, những đám mây tro kéo về dày đặc hơn như thể cả thế giới vừa thực sự nhận ra sự tồn tại của chúng tôi."
         ],
         "actionbar": "» Giai Đoạn 1 kích hoạt! Tiếp theo: Gọi sét gần Sniffer triệu hồi Super Sniffer «"
     },
@@ -267,7 +266,6 @@ const STORY_SCENES = {
         "lines": [
             "Tia sét cuối cùng tan biến trên mặt đất cháy xém; dòng điện cổ đại rút khỏi thân thể khổng lồ của Super Sniffer trước khi nó khuỵu xuống yên lặng.",
             "Sức mạnh tiền sử ngủ yên trong dòng máu của sinh vật cổ đại ấy là bài thử thách cuối cùng của mặt đất trước khi bước sang tầng thế giới khắc nghiệt hơn.",
-            "Chương II Tiểu Thuyết đã mở khóa, ghi lại trọn vẹn hành trình từ nhà tù Minecells đến hồi chuông thức tỉnh đầu tiên.",
             "Khung cổng Hắc Diện Thạch bập bùng ánh tím đã sẵn sàng — biển lửa Nether đang chờ ở phía bên kia."
         ],
         "actionbar": "» Đã mở Chương II Tiểu Thuyết! Chặng 3: Xuống Nether hạ The Wither «"
@@ -280,7 +278,6 @@ const STORY_SCENES = {
         "sound": "minecraft:item.book.page_turn",
         "pitch": 0.9,
         "lines": [
-            "Hồi chuông của Giai Đoạn 1 đã vang khắp chân trời. Thế giới ngoài kia bắt đầu trở nên hung tàn hơn bao giờ hết.",
             "Bên ánh lửa đêm mưa tro, sáu con người lặng lẽ tựa lưng vào nhau để đi tiếp xuống cánh cổng Địa Ngục."
         ],
         "actionbar": "» Đã đọc xong Chương II! Chặng 3: Xuống Nether hạ The Wither «"
@@ -295,7 +292,6 @@ const STORY_SCENES = {
         "lines": [
             "Tiếng nổ cuối cùng rung chuyển căn hầm đá dưới lòng Nether, đánh tan thực thể ba đầu mang hơi thở khô héo rút cạn mọi sự sống.",
             "Giữa làn khói đen đặc chỉ còn lại viên Nether Star trắng muốt lơ lửng, tỏa ra thứ ánh sáng lạnh lẽo đủ sức phá vỡ phong ấn cánh cổng The End.",
-            "Thế nhưng cái giá phải trả lập tức giáng xuống: một làn sóng áp lực nặng nề quét qua toàn bộ thế giới, kích hoạt Giai Đoạn 2.",
             "Trước khi liều lĩnh đối mặt Con Rồng Hư Không, chúng tôi cần vượt qua khung cổng ánh sáng bước lên Thiên Giới The Aether để rèn luyện sức mạnh mới."
         ],
         "actionbar": "» Cổng The End mở! Tiếp theo: The Aether và Trial Guardian «"
@@ -309,9 +305,7 @@ const STORY_SCENES = {
         "pitch": 0.9,
         "lines": [
             "Dưới tầng hầm tĩnh lặng của Trial Spire, Trial Guardian không gầm thét mà lặng lẽ thu vũ khí, khuỵu một gối rồi cúi đầu công nhận những kẻ vượt qua khảo nghiệm.",
-            "Hắn không phải quái vật sinh ra từ lời nguyền — mà là người phán xét cuối cùng được đặt lại để ngăn những kẻ yếu đuối bước vào Hư Không.",
-            "Khi bóng giáp sắt tan thành luồng sáng vàng, hồi chuông Giai Đoạn 3 vang lên, mở khóa những nguồn quặng và sức mạnh tầng cuối cùng.",
-            "Chương III Tiểu Thuyết đã mở khóa. Đã đến lúc mang theo mười hai con mắt Ender tìm tới Stronghold và tiến vào The End."
+            "Hắn không phải quái vật sinh ra từ lời nguyền — mà là người phán xét cuối cùng được đặt lại để ngăn những kẻ yếu đuối bước vào Hư Không."
         ],
         "actionbar": "» Đã mở Chương III Tiểu Thuyết! Chặng 4: Tiêu diệt Ender Dragon «"
     },
@@ -519,8 +513,7 @@ const STORY_SCENES = {
             "Giữa bầu trời không một ánh sao, cơ thể Ender Dragon — kẻ bị ba tầng bóng tối cường hóa đến mức kinh hoàng — vỡ tung thành muôn vàn tia sáng tím.",
             "Cả hòn đảo đá vàng bừng sáng trong vài giây rồi rơi vào sự tĩnh lặng rợn người, như thể hành trình sinh tử cuối cùng đã đi đến hồi kết.",
             "Thế nhưng ngay sau lưng ánh sáng ấy, ba vết nứt đỏ thẫm bất ngờ xé toạc nền trời đen của Hư Không.",
-            "Ender Dragon chưa bao giờ là trùm cuối: nó chỉ là ổ khóa cuối cùng giữ Tam Đại Chiến Dịch không tràn ra ngoài — và chúng tôi vừa tự tay mở khóa nó.",
-            "Chương IV Tiểu Thuyết đã mở khóa. Ba thế lực cổ xưa nhất đang đồng loạt thức tỉnh."
+            "Ender Dragon chưa bao giờ là trùm cuối: nó chỉ là ổ khóa cuối cùng giữ Tam Đại Chiến Dịch không tràn ra ngoài — và chúng tôi vừa tự tay mở khóa nó."
         ],
         "actionbar": "» Đã mở Chương IV Tiểu Thuyết! Chặng 5: Tam Đại Chiến Dịch «"
     },
@@ -846,9 +839,7 @@ const STORY_SCENES = {
         "pitch": 0.8,
         "lines": [
             "Cơn bão sét điên cuồng cuối cùng cũng tan rã khi siêu cổ thú Ultra Sniffer gục xuống nền đất cháy đen khét lẹt.",
-            "Gần như ngay lập tức, Giai Đoạn 4 ập xuống — nhuộm cả bầu trời thành một lớp sương đỏ mỏng lạnh lẽo bao trùm đại lục.",
-            "Và rồi ổ khóa thứ ba vỡ tan! Từ khoảng không phía trước, luồng ánh sáng đen thẫm tụ lại thành hình con dao tế lễ Sacrificial Dirk sắc lạnh.",
-            "Chương V Tiểu Thuyết đã sẵn sàng. Chỉ một nhát rạch nhẹ vào không khí, cánh cửa dẫn tới cõi Ác Mộng Macabre sẽ mở ra."
+            "Và rồi ổ khóa thứ ba vỡ tan! Từ khoảng không phía trước, luồng ánh sáng đen thẫm tụ lại thành hình con dao tế lễ Sacrificial Dirk sắc lạnh."
         ],
         "actionbar": "★ Giai Đoạn 4 + Khóa Macabre 3/3! Mở Macabre và đọc Chương V! ★"
     },
@@ -919,7 +910,6 @@ const STORY_SCENES = {
         "pitch": 0.65,
         "lines": [
             "Trái tim đen kịt của Baal ngừng đập sau một trận chiến dài như vô tận, đẩy cả sức chịu đựng lẫn ý chí chạm tới ranh giới cuối cùng.",
-            "Vừa dứt hơi thở của tai họa bất động ấy, cả thế giới bên ngoài lập tức chìm vào bóng tối sâu nhất — Giai Đoạn Cuối chính thức giáng lâm!",
             "Mọi thế lực tà ác còn sót lại trên khắp các chiều không gian đều điên cuồng trỗi dậy như cảm nhận được ngày tàn đang đến gần.",
             "Giờ đây chỉ còn duy nhất Gargamaw — chúa tể hung bạo nhất Macabre — đứng chắn trước cánh cửa dẫn tới trận chiến cuối cùng."
         ],
@@ -934,7 +924,6 @@ const STORY_SCENES = {
         "pitch": 0.6,
         "lines": [
             "Tiếng gào rung chuyển cả chiều không gian của Gargamaw tắt ngấm, khép lại triều đại của toàn bộ năm chúa tể cai quản cõi Ác Mộng.",
-            "Sức ép của Giai Đoạn 5 tràn qua khiến bầu không khí lạnh ngắt, báo hiệu mọi chướng ngại ngăn đường đều đã bị quét sạch.",
             "Thế nhưng từ tro tàn của cả năm kẻ vừa ngã xuống, nỗi thống khổ và quyền năng của họ đang hòa quyện thành một thực thể tối thượng duy nhất: Dead Soul.",
             "Mọi con đường đều đã dẫn về khoảnh khắc này — hãy chế tạo Perturbation và chuẩn bị cho trận chiến sinh tử cuối cùng."
         ],
