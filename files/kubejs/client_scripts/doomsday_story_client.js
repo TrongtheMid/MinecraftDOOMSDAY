@@ -23,7 +23,9 @@ var dsAllIds = [
     "dd_story_bar",
     "dd_story_l1",
     "dd_story_l2",
-    "dd_story_l3"
+    "dd_story_l3",
+    "dd_story_l4",
+    "dd_story_l5"
 ];
 
 function dsEnsureClasses() {
@@ -150,8 +152,8 @@ function dsWrapText(text, maxPx, scale) {
         if (current.length > 0) {
             lines.push(current);
             current = "";
-            if (lines.length >= 2) {
-                // Dòng cuối cùng (tối đa 3 dòng): nối phần còn lại nếu vừa, ngược lại vẫn giữ đủ chữ
+            if (lines.length >= 4) {
+                // Dòng cuối cùng (tối đa 5 dòng): nối phần còn lại để không bao giờ mất chữ
                 var rest = words.slice(i).join(" ");
                 lines.push(rest);
                 return lines;
@@ -169,7 +171,7 @@ function dsWrapText(text, maxPx, scale) {
                 if (chunk.length > 0 && dsMeasureScaled("§o" + nextChunk, scale) > maxPx) {
                     lines.push(chunk);
                     chunk = ch;
-                    if (lines.length >= 2) {
+                    if (lines.length >= 4) {
                         lines.push(chunk + word.substring(c + 1));
                         return lines;
                     }
@@ -252,7 +254,7 @@ function dsMakeText(txt, x, y, scale, color, z) {
 
 function dsComputeWrapped(sw) {
     var scale = 0.85;
-    var maxTextW = Math.min(220, Math.max(120, Math.round(sw * 0.36)));
+    var maxTextW = Math.min(250, Math.max(135, Math.round(sw * 0.40)));
     dsLines = dsWrapText(dsFullText, maxTextW, scale);
     var total = 0;
     for (var i = 0; i < dsLines.length; i++) {
@@ -301,7 +303,7 @@ function dsDrawStory() {
         nextActive["dd_story_bar"] = true;
 
         var remaining = dsVisibleChars;
-        for (var j = 0; j < 3; j++) {
+        for (var j = 0; j < 5; j++) {
             var lineId = "dd_story_l" + (j + 1);
             if (j < dsLines.length && remaining > 0) {
                 var fullLine = dsLines[j];

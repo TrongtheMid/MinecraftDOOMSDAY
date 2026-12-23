@@ -46,11 +46,12 @@ function playIntroCutscene(server, player) {
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
-    // 5. Các dòng độc thoại thức tỉnh ngắn gọn, gửi sang client vẽ bằng KubeJS Painter lệch trái rõ nét
+    // 5. Các dòng độc thoại thức tỉnh hào hùng, gửi sang client vẽ bằng KubeJS Painter lệch trái rõ nét
     const introLines = [
-        "Tôi không còn nhớ bầu trời thực sự có màu gì nữa...",
-        "Ấn Tín Bình Minh vỡ tan, tro rơi phủ kín nhân gian.",
-        "Chỉ còn thanh thép trong tay và đồng đội ngay cạnh bên."
+        "Ấn Tín Bình Minh đã vỡ, tro tàn phủ kín nhân gian, còn các vị thần thì quay lưng bỏ mặc thế giới.",
+        "Nhưng lửa chiến chưa từng tắt — sáu chiến binh Tro Tàn đứng dậy giữa đổ nát, không cúi đầu trước số phận.",
+        "Một thanh thép lạnh trong tay, chiếc la bàn cổ chỉ lối, và những người đồng đội kề vai sát cánh.",
+        "Từ hôm nay, mọi chúa tể bóng tối trên đại lục này sẽ phải biết đến tên của chúng ta!"
     ];
 
     // Chờ tiêu đề + phụ đề giữa màn hình (t=36, 5.5s + hiệu ứng tắt ~1.5s) tắt hẳn rồi mới hiện thoại bên trái
