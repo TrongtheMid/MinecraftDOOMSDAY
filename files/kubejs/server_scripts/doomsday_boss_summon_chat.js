@@ -4,7 +4,7 @@
 // Chống lặp khi load lại chunk / restart server / cặp boss sinh cùng lúc.
 
 var ddBsCooldown = {};
-var ddBsCooldownTicks = 300; // 15 giây giữa hai lần thoại cùng nhóm boss
+var ddBsCooldownMs = 15000;  // 15 giây giữa hai lần thoại cùng nhóm boss
 var ddBsMaxRadius = 110;     // chỉ gửi tới người chơi cùng dimension trong bán kính 110 block
 
 var ddBsDialogues = {
@@ -369,15 +369,14 @@ EntityEvents.spawned(function (event) {
         if (ddBsTargets.length === 0) return;
 
         // Chống lặp cặp boss cùng spawn hoặc animation tạo lại entity trong 15 giây
-        var ddBsNowTick = 0;
-        try { ddBsNowTick = Number(ddBsSrv.tickCount) || 0; } catch (ddBsTkErr) { ddBsNowTick = 0; }
-        var ddBsLastTick = ddBsCooldown[ddBsCfg.group];
-        if (typeof ddBsLastTick === "number" && ddBsNowTick >= ddBsLastTick && (ddBsNowTick - ddBsLastTick) < ddBsCooldownTicks) {
+        var ddBsNowMs = Date.now();
+        var ddBsLastMs = ddBsCooldown[ddBsCfg.group];
+        if (typeof ddBsLastMs === "number" && ddBsNowMs >= ddBsLastMs && (ddBsNowMs - ddBsLastMs) < ddBsCooldownMs) {
             if (ddBsEnt.persistentData) ddBsEnt.persistentData.putBoolean("dd_summon_spoke", true);
             return;
         }
 
-        ddBsCooldown[ddBsCfg.group] = ddBsNowTick;
+        ddBsCooldown[ddBsCfg.group] = ddBsNowMs;
         try {
             if (ddBsEnt.persistentData) ddBsEnt.persistentData.putBoolean("dd_summon_spoke", true);
         } catch (ddBsPdErr2) {}
