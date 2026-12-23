@@ -1020,7 +1020,6 @@
 			y: -7.77d
 		}
 		{
-			dependencies: ["74A734EBF63B1D20"]
 			description: [
 				"&7Rễ cây và rêu xanh đã quấn kín thân thể bằng đá của người bảo vệ cổ xưa. Khi bước chân kẻ lạ vang lên, cả ngôi đền rùng mình thức giấc.&r"
 				""
@@ -1067,7 +1066,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["4C09C6F309617758"]
 			description: [
 				"&7Hơi lạnh thấu xương tỏa ra từ ngôi đền phủ tuyết. Kẻ gác đền bằng băng vẫn chưa từng rời bỏ vị trí suốt mùa đông dài bất tận.&r"
 				""
@@ -1114,7 +1112,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["051C4BF96FF5DDC9"]
 			description: [
 				"&7Những mảnh xương khổng lồ lẽ ra đã hóa bụi từ thời tiền sử lại ghép vào nhau bằng thứ oán khí kỳ dị của tro tàn.&r"
 				""
@@ -1161,7 +1158,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["70FD2805E9F7E4BB"]
 			description: [
 				"&7Cát vàng chôn vùi tên của vị pharaoh năm xưa, nhưng người gác lăng mộ vẫn cầm giáo chờ bất kỳ kẻ nào dám đặt chân xuống hầm tối.&r"
 				""
@@ -1208,7 +1204,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["314A4762CF9FF681"]
 			description: [
 				"&7Áo giáp sáng loáng năm nào nay ám đầy bóng tối. Thanh kiếm của anh ta không còn bảo vệ ai nữa, chỉ còn vung lên trong cơn điên loạn.&r"
 				""
@@ -1272,7 +1267,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["74A734EBF63B1D20"]
 			description: [
 				"&7Một nửa của song thần canh giữ cổ điện Lưỡng Cực. Boros kiểm tra ý chí của những kẻ bước vào bằng mưa tên và sức mạnh áp đảo.&r"
 				""
@@ -1320,7 +1314,6 @@
 			y: -6.53d
 		}
 		{
-			dependencies: ["41F4E12C226A1FBD"]
 			description: [
 				"&7Nửa còn lại của Đền Lưỡng Cực — nơi mọi sai lầm trong nhịp di chuyển đều phải trả giá đắt.&r"
 				""
@@ -1978,7 +1971,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["2978A6FB49129452"]
 			description: [
 				"&7Tiếng khóc ai oán vang từ đỉnh tháp dung nham. Quả cầu lửa của nó có thể thiêu rụi cả một tiểu đội nếu mất cảnh giác.&r"
 				""
@@ -2026,7 +2018,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["07A5C92779232187"]
 			description: [
 				"&7Ẩn trong đại sảnh đá đen của Keeping Castle, kẻ cai ngục địa ngục canh giữ những bản rèn cổ xưa bằng sức mạnh tàn bạo.&r"
 				""
@@ -2074,7 +2065,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["18256F96A3B33C94"]
 			description: [
 				"&7Sinh vật khổng lồ sinh ra từ chính lõi nóng chảy của Nether, xem biển dung nham như nguồn sống bất tận.&r"
 				""
@@ -2121,7 +2111,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["19FEC2168DAE6D40"]
 			description: [
 				"&7Kết tinh từ hàng nghìn linh hồn cháy rụi dưới thung lũng cát linh hồn, nó mang cơn phẫn nộ không bao giờ nguôi.&r"
 				""
@@ -2168,7 +2157,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["7A33CF7F19F1597E"]
 			description: [
 				"&7Nơi cánh rừng nấm xanh u tịch, một tổ nấm khổng lồ đã tự sinh ra ý thức và nuốt chửng mọi kẻ lạc bước.&r"
 				""
@@ -2214,7 +2202,6 @@
 			y: -2.97d
 		}
 		{
-			dependencies: ["2978A6FB49129452"]
 			description: [
 				"&7Xếp khung Glowstone và đổ xô nước để bước lên biển mây The Aether. Cánh cửa đầu tiên của thiên đường bỏ hoang được canh giữ bởi khối thạch giáp ngàn năm.&r"
 				""
@@ -2273,7 +2260,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["67089447238A7793"]
 			description: [
 				"&7Giữa ngôi đền trắng lơ lửng trên mây, Nữ Hoàng Chiến Thần chỉ chấp nhận giao đấu với những kẻ đủ bản lĩnh thu thập đủ mười tấm huy chương chiến thắng.&r"
 				""
@@ -2320,7 +2306,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["095A95781A713DC7"]
 			description: [
 				"&7Sức nóng từ hang vàng làm méo mó cả bầu không khí. Lưỡi kiếm thường không chạm tới hắn — chỉ có băng giá phản đòn mới phá nổi lớp khiên lửa.&r"
 				""
@@ -2368,7 +2353,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["159779C778CD2EE3"]
 			description: [
 				"&7Tiếng ngân trầm lắng từng ru ngủ cả biển mây nay biến thành tiếng gầm đầy cảnh giác trên đỉnh Đền Bạch Kim.&r"
 				""
@@ -2427,7 +2411,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["019681D4491A6C41"]
 			description: [
 				"&7Một thí nghiệm thất bại từ kỷ nguyên Thiên Giới bị phong kín suốt trăm năm, để lại chất độc lan tràn khắp căn phòng đá.&r"
 				""
@@ -2474,7 +2457,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["34DB5C5EA16B7053"]
 			description: [
 				"&7Giữa cơn bão không bao giờ ngừng trên Đền Đồng Thau, một con mắt cổ đại điều khiển cuồng phong hất văng mọi kẻ yếu lòng xuống vực mây.&r"
 				""
@@ -2527,7 +2509,6 @@
 			y: -0.99d
 		}
 		{
-			dependencies: ["5009C14A76A12CAB"]
 			description: [
 				"&7Con rồng cổ đại mang ánh cực quang ngủ say trên tầng mây cao nhất. Đánh bại nó là khép lại hoàn toàn khúc bi ca của Thiên Giới The Aether.&r"
 				""
@@ -2765,7 +2746,6 @@
 			y: 0.99d
 		}
 		{
-			dependencies: ["3954D4953B27DFF9"]
 			description: [
 				"&7Ngoài những hòn đảo trơ trọi tận cùng Hư Không, lớp vỏ bất khả xâm phạm của Shelterer giữ chặt kho báu của những người đi trước.&r"
 				""
@@ -2818,7 +2798,6 @@
 			y: 0.99d
 		}
 		{
-			dependencies: ["0372DFA8500AFBD4"]
 			description: [
 				"&7Cao lêu nghêu giữa ánh sáng tím mờ ảo, Chorusent bước ra từ tòa tháp đổ nát với những cú giáng làm nứt toác đá End.&r"
 				""
@@ -2864,7 +2843,6 @@
 			y: 0.99d
 		}
 		{
-			dependencies: ["4CE176B1BE8FFCCC"]
 			description: [
 				"&7Đừng vội tin vào những chiếc rương nằm lặng lẽ giữa tòa tháp cao — đôi khi chính kho báu lại đang chờ nuốt chửng kẻ tìm kiếm nó.&r"
 				""
@@ -3239,7 +3217,6 @@
 			y: 2.75d
 		}
 		{
-			dependencies: ["3954D4953B27DFF9"]
 			description: [
 				"&7Nụ cười giễu cợt sau chiếc mặt nạ quý tộc — bà ta sẵn sàng đặt cược mọi thứ, miễn là đối thủ dám đánh đổi chính mạng sống mình.&r"
 				""
@@ -3286,7 +3263,6 @@
 			y: 2.75d
 		}
 		{
-			dependencies: ["5DF9BD726F8971E6"]
 			description: [
 				"&7Khi chiếc chìa khóa hoàng hôn xoay mở, giai điệu u buồn vang lên báo hiệu một vũ điệu kiếm sắc lạnh giữa đêm khuya.&r"
 				""
@@ -4313,7 +4289,6 @@
 			y: 7.15d
 		}
 		{
-			dependencies: ["51496A6AC6F3BCAC"]
 			description: [
 				"&7Sâu dưới những hành lang đá đen của Giáo Phái Azazel, tiếng chuông rền vang triệu tập những tín đồ cuồng tín.&r"
 				""
@@ -4361,7 +4336,6 @@
 			y: 7.15d
 		}
 		{
-			dependencies: ["45FA6660AA4BFB82"]
 			description: [
 				"&7Tự xưng là sứ giả mang ánh sáng tới Địa Ngục, Azazel sẵn sàng nghiền nát bất kỳ ai dám khước từ lời đầu hàng.&r"
 				""
@@ -4414,7 +4388,6 @@
 			y: 7.15d
 		}
 		{
-			dependencies: ["531799F435C1546C"]
 			description: [
 				"&7Một cỗ máy chiến tranh còn sót lại từ nền văn minh cổ xưa, mang hỏa lực đủ san phẳng cả một vùng đất.&r"
 				""
