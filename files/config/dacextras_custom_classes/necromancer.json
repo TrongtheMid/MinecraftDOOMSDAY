@@ -1,0 +1,17 @@
+{
+  "max_health": 10,
+  "damage": 4,
+  "speed": 0.1,
+  "swing": 4,
+  "armor": 0,
+  "toughness": 0,
+  "description1": "start with a full",
+  "description2": "early gear",
+  "description3": "",
+  "helmet": "irons_spellbooks:pumpkin_helmet",
+  "leggings": "irons_spellbooks:pumpkin_leggings",
+  "chestplate": "irons_spellbooks:pumpkin_chestplate",
+  "boots": "irons_spellbooks:pumpkin_boots",
+  "main_hand": "dacxirons:sanguine_scepter_staff",
+  "off_hand": "irons_spellbooks:copper_spell_book"
+}

@@ -1,0 +1,16 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+disableParticles = false
+maxParticlesPerSheet = 4096
+particleRenderDistanceMultiplier = 0.75
+asynchronousTicking = true
+reduceAllChance = 0.0
+reduceDecreasedChance = 0.0
+turnOffPotionParticlesV2 = [
+    "NONE"
+]
+
+[byTypeReductions]
+"minecraft:bubble_column_up" = 0.049019607843137254
+"minecraft:bubble" = 0.104575163398693
+"minecraft:white_ash" = 0.104575163398693

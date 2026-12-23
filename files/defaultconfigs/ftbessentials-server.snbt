@@ -1,0 +1,68 @@
+# Default config file that will be copied to world's serverconfig/ftbessentials.snbt location
+# Chỉ bật duy nhất lệnh /tpa cho người chơi thường
+
+{
+	misc: {
+		anvil: {
+			enabled: false
+		}
+		crafting: {
+			enabled: false
+		}
+		enderchest: {
+			enabled: false
+		}
+		hat: {
+			enabled: false
+		}
+		kickme: {
+			enabled: false
+		}
+		leaderboard: {
+			enabled: false
+		}
+		near: {
+			enabled: false
+		}
+		nick: {
+			enabled: false
+		}
+		rec: {
+			enabled: false
+		}
+		smithing: {
+			enabled: false
+		}
+		stonecutter: {
+			enabled: false
+		}
+		trashcan: {
+			enabled: false
+		}
+	}
+	teleportation: {
+		back: {
+			enabled: false
+		}
+		home: {
+			enabled: false
+		}
+		playerspawn: {
+			enabled: false
+		}
+		rtp: {
+			enabled: false
+		}
+		spawn: {
+			enabled: false
+		}
+		tpa: {
+			cooldown: 10
+			enabled: true
+			warmup: 0
+		}
+		warp: {
+			enabled: false
+		}
+	}
+}

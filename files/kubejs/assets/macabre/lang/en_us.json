@@ -1,0 +1,13 @@
+{
+  "item.macabre.gomoria_spawner_spawn_egg": "False King Gomoria  Spawn Maw",
+  "item.macabre.morphegor_spawner_spawn_egg": "False King Morphegor Spawn Maw",
+  "item.macabre.baal_spawner_spawn_egg": "False King Baal Spawn Maw",
+  "entity.macabre.gargamaw_spawner": "False King Gargamaw",
+  "entity.macabre.baal_spawner": "False King Baal",
+  "item.macabre.valamon_spawner_spawn_egg": "False King Valamon Spawn Maw",
+  "advancements.ach_4.title": "§4Dead King knows pain.",
+  "entity.macabre.gomoria_spawner": "False King Gomoria ",
+  "entity.macabre.valamon_spawner": "False King Valamon",
+  "entity.macabre.morphegor_spawner": "False King Morphegor",
+  "item.macabre.gargamaw_spawner_spawn_egg": "False King Gargamaw Spawn Maw"
+}

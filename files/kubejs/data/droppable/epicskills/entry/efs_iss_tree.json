@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "skill": "efs_iss:reserve_mana",
+      "position_in_screen": [150, 40],
+      "ability_points": 5,
+      "hidden": false
+    },
+    {
+      "skill": "efs_iss:against_magic",
+      "position_in_screen": [70, 110],
+      "ability_points": 8,
+      "hidden": false,
+      "parents": [{ "skill": "efs_iss:reserve_mana" }]
+    },
+    {
+      "skill": "efs_iss:rapid_chant",
+      "position_in_screen": [150, 110],
+      "ability_points": 8,
+      "hidden": false,
+      "parents": [{ "skill": "efs_iss:reserve_mana" }]
+    },
+    {
+      "skill": "efs_iss:blood_into_mana",
+      "position_in_screen": [230, 110],
+      "ability_points": 8,
+      "hidden": false,
+      "parents": [{ "skill": "efs_iss:reserve_mana" }]
+    },
+    {
+      "skill": "efs_iss:hasty_casting",
+      "position_in_screen": [150, 180],
+      "ability_points": 12,
+      "hidden": false,
+      "parents": [{ "skill": "efs_iss:rapid_chant" }]
+    },
+    {
+      "skill": "efs_iss:magic_sword",
+      "position_in_screen": [150, 250],
+      "ability_points": 14,
+      "hidden": false,
+      "parents": [{ "skill": "efs_iss:hasty_casting" }]
+    },
+    {
+      "skill": "efs_iss:mana_shield",
+      "position_in_screen": [70, 250],
+      "ability_points": 20,
+      "hidden": false,
+      "parents": [
+        { "skill": "efs_iss:against_magic" },
+        { "skill": "efs_iss:hasty_casting" }
+      ]
+    },
+    {
+      "skill": "efs_iss:breathe_again",
+      "position_in_screen": [150, 330],
+      "ability_points": 15,
+      "hidden": false,
+      "parents": [
+        { "skill": "efs_iss:mana_shield" },
+        { "skill": "efs_iss:magic_sword" }
+      ]
+    }
+  ]
+}

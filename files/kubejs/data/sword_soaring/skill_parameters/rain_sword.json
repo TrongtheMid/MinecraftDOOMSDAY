@@ -1,0 +1,8 @@
+{
+    "min_count": 3,
+    "max_count": 7,
+    "interval": 5,
+    "cooldown": 800,
+    "life_time": 200,
+    "xp_requirement": 5
+}

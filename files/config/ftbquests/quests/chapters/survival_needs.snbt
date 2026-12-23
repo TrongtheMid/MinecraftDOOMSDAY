@@ -1,0 +1,1122 @@
+{
+	autofocus_id: "6E385C3A097A01A4"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "survival_needs"
+	group: "3BDABC1977584ED4"
+	id: "7E0D6C8EFCABDC31"
+	images: [
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/gold_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/iron_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/oak_log"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/oak_log"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/oak_log"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/campfire"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: -2.85d
+		}
+		{
+			height: 0.8d
+			image: "minecraft:block/campfire_fire"
+			order: -1
+			rotation: 0.0d
+			width: 0.8d
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -8.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: -7.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			color: 43520
+			height: 1.2d
+			image: "minecraft:block/oak_leaves"
+			rotation: 90.0d
+			width: 1.2d
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/gold_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/gold_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			color: 0
+			height: 10000.0d
+			image: "minecraft:block/black_stained_glass"
+			order: -10
+			rotation: 0.0d
+			width: 10000.0d
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/stone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/coal_ore"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/dirt"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecraft:block/grass_block_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -3.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependency_requirement: "one_completed"
+			description: ["Mở rộng thêm sức chứa hành trang!"]
+			id: "276B8A17ABB76111"
+			rewards: [{
+				id: "2BBD93AA229D6D6B"
+				item: "minecraft:cookie"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "29134A97757959DA"
+				item: {
+					Count: 1
+					id: "travelersbackpack:standard"
+					tag: {
+						StarterUpgrades: {
+							Items: [{
+								Count: 1b
+								id: "travelersbackpack:tanks_upgrade"
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.9d
+		}
+		{
+			dependency_requirement: "one_completed"
+			description: ["Giờ bạn có thể chế tạo trực tiếp ngay trong ba lô."]
+			id: "30C5B843605EBDB1"
+			tasks: [{
+				id: "49797415E02F08BA"
+				item: "travelersbackpack:crafting_upgrade"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			description: ["Sức chứa ba lô rộng rãi hơn nữa!"]
+			id: "29323DCCC7F647B6"
+			shape: "circle"
+			tasks: [{
+				id: "2F0D6B7DFC1A50EA"
+				item: "travelersbackpack:iron_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			description: ["Giờ bạn có thể nấu nướng trực tiếp ngay trong ba lô!"]
+			id: "3B1F41D2F7D5BB1F"
+			tasks: [{
+				id: "215B2062AD0DFA9E"
+				item: "travelersbackpack:furnace_upgrade"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "6BC968DC1902484C"
+			tasks: [{
+				id: "734950233E40BE21"
+				item: "travelersbackpack:blank_upgrade"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"Vũ khí cận chiến kiêm dụng cụ nấu ăn lợi hại."
+				""
+				"Bạn chỉ nhận được 3 hình nộm tập đánh, hãy giữ cẩn thận kẻo mất."
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "1C220DC47D6017C4"
+			rewards: [{
+				count: 3
+				id: "73DE8EEA482A7561"
+				item: "dummmmmmy:target_dummy"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "73FE79ABEEF8443F"
+				item: {
+					Count: 1
+					id: "farmersdelight:skillet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Chiếc Chảo Đa Năng"
+			x: -1.0d
+			y: -3.4d
+		}
+		{
+			id: "08E3B767D5F3A419"
+			tasks: [{
+				id: "7691BEBDBE40F220"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			id: "3D04501731D5D702"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2E237EDB6CCBF2AB"
+					item: "ftbquests:book"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3BA316B589A78452"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "/eta queue @s popup \"<dur:200>[anchor value=MIDDLE][fade in=8 out=8][slam height=20 bounces=2 dur=0.6][bg color=#60000000]<color value=#FFFFFF><neon radius=1 intensity=1>Consider Reading General Information Quest!</neon></color>\""
+					elevate_perms: true
+					icon: "minecraft:oak_sign"
+					id: "71A8DC0AC690184F"
+					silent: true
+					title: "?"
+					type: "command"
+				}
+				{
+					id: "1AB07785D5CEF504"
+					item: {
+						Count: 1
+						id: "epicfight:skillbook"
+						tag: {
+							skill: "epicfight:roll"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66F15862759D75B7"
+					item: {
+						Count: 1
+						id: "epicfight:skillbook"
+						tag: {
+							skill: "epicfight:guard"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79121BAA3AA4B47A"
+					item: {
+						Count: 1
+						id: "epicfight:skillbook"
+						tag: {
+							skill: "epicfight:parrying"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "785ACBB21F173D82"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "Khởi Đầu Sinh Tồn"
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			id: "644F623CF7CC8BDB"
+			rewards: [{
+				id: "47C2979D227DBEA4"
+				item: "soulsweapons:chungus_emerald"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1EBE0AF4F85A7DAF"
+				item: "naturescompass:naturescompass"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["644F623CF7CC8BDB"]
+			id: "4D7B9D706180B881"
+			rewards: [{
+				count: 3
+				id: "5F0F994314D15825"
+				item: "soulsweapons:chungus_emerald"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "23B70465CDFE2C33"
+				item: "explorerscompass:explorerscompass"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"&6&lPHÍM ĐIỀU KHIỂN CƠ BẢN VÀ CHIẾN ĐẤU&r"
+				"&7Trang 1 / 4 — Di chuyển và Epic Fight&r"
+				""
+				"&eW / A / S / D&r — Di chuyển"
+				"&eSpace&r — Nhảy"
+				"&eLeft Shift&r — Ngồi / Lén"
+				"&eLeft Ctrl&r — Chạy nhanh"
+				"&eE&r — Mở túi đồ  |  &eQ&r — Vứt đồ  |  &eF&r — Đổi tay phụ"
+				"&eChuột Trái&r — Tấn công / Phá khối"
+				"&eChuột Phải&r — Dùng vật phẩm / Đỡ đòn"
+				"&eChuột Giữa&r — Khóa mục tiêu khi đánh quái"
+				"&eCtrl + Chuột Giữa&r — Sắp xếp nhanh túi đồ"
+				"&e`&r — Chuyển chế độ Chiến đấu / Đào khoáng"
+				"&eR&r — Lộn nhào / Né đòn"
+				"&eG&r — Tuyệt kỹ vũ khí"
+				"&eX&r — Kết liễu đối thủ"
+				"&eAlt + Space&r — Kỹ năng cơ động"
+				"&eMũi tên Trái / Phải&r — Đổi mục tiêu khóa"
+				"&eN&r — Mở Bảng Kỹ Năng Epic Fight"
+				"&e[&r — Mở trình trang bị kỹ năng Epic Fight"
+				"&eAlt + I&r — Giữ trong túi đồ để xem Tuyệt Kỹ"
+				"{@pagebreak}"
+				"&6&lGIAO DIỆN, CO-OP VÀ TIỆN ÍCH&r"
+				"&7Trang 2 / 4&r"
+				""
+				"&e]&r — Mở Sách Nhiệm Vụ FTB Quests"
+				"&eF8&r hoặc &e/hud&r — Bật / tắt bảng nhiệm vụ cốt truyện trên màn hình"
+				"&e/phim&r — Xem nhanh toàn bộ hướng dẫn phím tắt ngay trên chat"
+				"&eM&r — Mở bản đồ lớn Xaero"
+				"&eCtrl + P&r — Cài đặt nhóm và Claim đất"
+				"&e.&r — Đánh dấu vị trí cho đồng đội"
+				"&eI&r — Cài đặt và nói chuyện Voice Chat"
+				"&eB&r — Mở Ba lô Traveler's Backpack"
+				"&eAlt + B&r — Đổi nhanh công cụ trong Ba lô"
+				"&e'&r — Mở Tom's Simple Storage từ xa"
+				"&eC&r — Phóng to tầm nhìn SimpleZoom"
+				"&eK&r — Bật / tắt Shader"
+				"&eO&r — Đổi vai camera góc nhìn thứ ba"
+				"&eAlt + F&r — Xoay góc nhìn tự do"
+				"&eF5&r — Đổi góc nhìn thứ nhất / thứ ba"
+				"&eT&r — Mở Chat  |  &eAlt + T&r — Thùng rác túi đồ"
+				"&eAlt + U&r — Xem lịch sử xác chết Corpse"
+				"&eCtrl + R&r — Xem công thức JEI"
+				"&eCtrl + U&r — Xem công dụng vật phẩm JEI"
+				"&eAlt + A&r — Ghim vật phẩm JEI"
+				"&eCtrl + O&r — Ẩn / hiện bảng JEI"
+				"&eShift + R&r — Đổi hàng bán của dân làng"
+				"{@pagebreak}"
+				"&6&lPHÉP THUẬT, VŨ KHÍ VÀ KỸ NĂNG ĐẶC BIỆT&r"
+				"&7Trang 3 / 4&r"
+				""
+				"&bIron's Spells:&r"
+				"  &eV&r — Thi triển phép  |  &eZ&r — Vòng chọn phép  |  &eLeft Alt&r — Giữ + lăn chuột đổi phép"
+				""
+				"&bTerramity:&r"
+				"  &eH&r — Kỹ năng chủ động  |  &eCtrl + V&r — Lướt Dash"
+				"  &eCtrl + X&r — Hiệu ứng bộ giáp  |  &eCtrl + C&r — Dậm đất Slam"
+				"  &eAlt + Chuột Phải&r — Bắn súng  |  &eAlt + Chuột Trái&r — Chém kỹ năng kiếm"
+				""
+				"&bSoulsWeapons:&r"
+				"  &eY&r — Đổi dạng vũ khí  |  &eAlt + Y&r — Kỹ năng vũ khí"
+				"  &eAlt + H&r — Bắn tia ánh trăng  |  &eAlt + R&r — Gọi Freyr Sword"
+				"  &eAlt + N&r — Gọi lại vũ khí ném  |  &eShift + V&r — Thu linh hồn Soul Reaper"
+				""
+				"&bEFN, Sword Soaring và Mahou Tsukai:&r"
+				"  &eMouse 4 / 5&r — Chiêu đặc biệt vũ khí EFN"
+				"  &eAlt + G&r — Nightfall Arts  |  &eAlt + V&r — Phân thân  |  &eAlt + 1/2/3&r — Đổi thế Yamato"
+				"  &eShift + Space&r — Cất cánh Ngự kiếm  |  &eCtrl + W&r — Tăng tốc bay"
+				"  &eCtrl + Chuột Phải&r — Kiếm kỹ Ngự kiếm  |  &e-&r — Đổi chế độ bay"
+				"  &eCtrl + M&r — Vẽ vòng phép Mahou Tsukai  |  &eCtrl + Y&r — Đổi Mystic Code"
+				"{@pagebreak}"
+				"&6&lTRANG SỨC, TRANG BỊ VÀ MẸO CO-OP&r"
+				"&7Trang 4 / 4&r"
+				""
+				"&e;&r — Mở ô phụ kiện Aether  |  &e\\&r — Nhẫn Ender Ring"
+				"&eU&r — Kỹ năng Spellstone  |  &eAlt + L&r — Kỹ năng Relics  |  &eAlt + K&r — Nghiên cứu Relic"
+				"&eNumpad 1 đến 9&r — 9 ô kỹ năng mắt Macabre  |  &eNumpad 0&r — Bật/tắt bảng thông tin Jade"
+				"&eCtrl + 1 đến 4&r — Kỹ năng trang bị Legendary Monsters"
+				"&eCtrl + 5 đến 9&r — Kỹ năng Aether / Deep Aether / Endergetic"
+				"&eAlt + Tab&r — So sánh trang bị Tooltip Overhaul"
+				"&eAlt + J&r — Xem chi tiết Jade  |  &eAlt + C&r — Vác khối/mob Carry On"
+				"&eShift + Mũi tên&r — Căn chỉnh vị trí camera  |  &ePage Up / Down&r — Nâng hạ camera"
+				""
+				"&a&lMẹo chơi Co-op 6 người:&r"
+				"- Bấm icon &eFTB Teams&r ở góc trên trái túi đồ để lập nhóm 1 lần duy nhất."
+				"- Đã chung nhóm thì 1 người hạ boss là cả đội cùng hoàn thành nhiệm vụ."
+				"- Dùng lệnh &e/tpa&r để dịch chuyển tới đồng đội."
+				"- Chỉnh đồ họa nếu tụt FPS: Render Distance 8–14, Shadow 6–10, hoặc đổi sang &eMakeUp-UltraFast&r trong Shader Packs."
+			]
+			icon: "minecraft:writable_book"
+			id: "54D9EDAE34569352"
+			rewards: [{
+				id: "3D92651753660976"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"celestisynth:celestisynthitemstackcapabilities": {
+							cs.aquaSkin: 0
+						}
+					}
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Đọc kỹ hướng dẫn phím tắt"
+			tasks: [{
+				id: "1BEA600BF97FC1AE"
+				title: "Phím Tắt Chiến Đấu"
+				type: "checkmark"
+			}]
+			title: "Thông Tin Cơ Bản"
+			x: 5.5d
+			y: -3.0d
+		}
+	]
+	title: "&l&fNhu Cầu Sinh Tồn&r"
+}

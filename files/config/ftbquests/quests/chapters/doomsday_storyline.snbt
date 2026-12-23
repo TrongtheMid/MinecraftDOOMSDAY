@@ -1,0 +1,4686 @@
+{
+	autofocus_id: "4CE176B1BE8FFCCC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "doomsday_storyline"
+	group: ""
+	icon: "explorerscompass:explorerscompass"
+	id: "684569DA9D19C128"
+	images: [
+		{
+			color: 0
+			height: 180.0d
+			image: "minecraft:block/black_stained_glass"
+			order: -10
+			rotation: 0.0d
+			width: 180.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 210
+			color: 16766720
+			height: 0.14d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 27.52d
+			x: 0.0d
+			y: -10.89d
+		}
+		{
+			alpha: 210
+			color: 16766720
+			height: 0.14d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 27.52d
+			x: 0.0d
+			y: 10.89d
+		}
+		{
+			alpha: 165
+			color: 16766720
+			height: 21.78d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.14d
+			x: -13.76d
+			y: 0.0d
+		}
+		{
+			alpha: 165
+			color: 16766720
+			height: 21.78d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.14d
+			x: 13.76d
+			y: 0.0d
+		}
+		{
+			color: 16766720
+			height: 2.35d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 0.0d
+			width: 2.35d
+			x: -1.29d
+			y: -9.66d
+		}
+		{
+			color: 16755200
+			height: 2.35d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 45.0d
+			width: 2.35d
+			x: -1.29d
+			y: -9.66d
+		}
+		{
+			color: 16766720
+			height: 3.02d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -4
+			rotation: 22.5d
+			width: 3.02d
+			x: -1.29d
+			y: -9.66d
+		}
+		{
+			alpha: 75
+			height: 20.46d
+			image: "minecraft:block/blue_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 3.1d
+			x: 11.61d
+			y: 0.11d
+		}
+		{
+			alpha: 95
+			color: 0
+			height: 20.33d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 2.84d
+			x: 11.61d
+			y: 0.11d
+		}
+		{
+			alpha: 200
+			color: 65535
+			height: 20.46d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.1d
+			x: 10.06d
+			y: 0.11d
+		}
+		{
+			alpha: 200
+			color: 65535
+			height: 20.46d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.1d
+			x: 13.16d
+			y: 0.11d
+		}
+		{
+			height: 0.9d
+			hover: [
+				"&e&lTHƯ VIỆN TIỂU THUYẾT"
+				"&7Hoàn thành từng Chặng để mở khóa các chương truyện"
+			]
+			image: "minecraft:block/bookshelf"
+			order: -2
+			rotation: 0.0d
+			width: 0.9d
+			x: 11.61d
+			y: -9.66d
+		}
+		{
+			color: 65535
+			height: 1.57d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.57d
+			x: 11.61d
+			y: -9.66d
+		}
+		{
+			alpha: 78
+			height: 2.55d
+			image: "minecraft:block/lime_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -7.15d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 2.42d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: -7.15d
+		}
+		{
+			alpha: 200
+			color: 5635925
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -8.43d
+		}
+		{
+			alpha: 200
+			color: 5635925
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -5.87d
+		}
+		{
+			alpha: 125
+			color: 5635925
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: -7.15d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&a&lCHẶNG 1: PHIÊU LƯU MẶT ĐẤT"
+				"&7Hành trình đầu tiên trên thế giới đổ nát"
+			]
+			image: "minecraft:block/grass_block_side"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: -7.15d
+		}
+		{
+			alpha: 78
+			height: 1.23d
+			image: "minecraft:block/green_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -4.73d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 1.1d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: -4.73d
+		}
+		{
+			alpha: 200
+			color: 43520
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -5.35d
+		}
+		{
+			alpha: 200
+			color: 43520
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -4.11d
+		}
+		{
+			alpha: 125
+			color: 43520
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: -4.73d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&2&lCHẶNG 2: NHÀ TÙ MINECELLS VÀ TERRAMITY"
+				"&7Gỡ khóa cổng Địa Ngục và đánh thức Giai Đoạn 1"
+			]
+			image: "minecraft:block/mossy_stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: -4.73d
+		}
+		{
+			alpha: 78
+			height: 3.43d
+			image: "minecraft:block/cyan_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -1.87d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 3.3d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: -1.87d
+		}
+		{
+			alpha: 200
+			color: 5636095
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -3.59d
+		}
+		{
+			alpha: 200
+			color: 5636095
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: -0.15d
+		}
+		{
+			alpha: 125
+			color: 5636095
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: -1.87d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&b&lCHẶNG 3: ĐỊA NGỤC, THIÊN GIỚI VÀ THÁP THỬ THÁCH"
+				"&7Chinh phạt Nether, chín tầng mây The Aether và Trial Spire"
+			]
+			image: "minecraft:block/crimson_nylium"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: -1.87d
+		}
+		{
+			alpha: 78
+			height: 1.23d
+			image: "minecraft:block/purple_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 0.99d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 1.1d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: 0.99d
+		}
+		{
+			alpha: 200
+			color: 11141290
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 0.37d
+		}
+		{
+			alpha: 200
+			color: 11141290
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 1.61d
+		}
+		{
+			alpha: 125
+			color: 11141290
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: 0.99d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&5&lCHẶNG 4: BẦU TRỜI KHÔNG SAO"
+				"&7Đánh bại Ender Dragon và khám phá ngoại đảo The End"
+			]
+			image: "minecraft:block/end_stone_bricks"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: 0.99d
+		}
+		{
+			alpha: 78
+			height: 4.31d
+			image: "minecraft:block/orange_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 4.29d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 4.18d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: 4.29d
+		}
+		{
+			alpha: 200
+			color: 16755200
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 2.13d
+		}
+		{
+			alpha: 200
+			color: 16755200
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 6.45d
+		}
+		{
+			alpha: 125
+			color: 16755200
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: 4.29d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&6&lCHẶNG 5: TAM ĐẠI CHIẾN DỊCH"
+				"&7Chinh phục ba thế lực cổ xưa để rèn con dao mở cõi Ác Mộng"
+			]
+			image: "minecraft:block/gilded_blackstone"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: 4.29d
+		}
+		{
+			alpha: 78
+			height: 2.11d
+			image: "minecraft:block/red_stained_glass"
+			order: -6
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 7.68d
+		}
+		{
+			alpha: 92
+			color: 0
+			height: 1.98d
+			image: "minecraft:block/black_stained_glass"
+			order: -5
+			rotation: 0.0d
+			width: 22.1d
+			x: -1.72d
+			y: 7.68d
+		}
+		{
+			alpha: 200
+			color: 16733525
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 6.62d
+		}
+		{
+			alpha: 200
+			color: 16733525
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.36d
+			x: -1.72d
+			y: 8.73d
+		}
+		{
+			alpha: 125
+			color: 16733525
+			height: 0.9d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 0.9d
+			x: -11.95d
+			y: 7.68d
+		}
+		{
+			height: 0.7d
+			hover: [
+				"&4&lCHẶNG 6: CÕI ÁC MỘNG MACABRE"
+				"&7Đối mặt năm chúa tể ác mộng và Giáo Phái Azazel"
+			]
+			image: "minecraft:block/nether_wart_block"
+			order: -2
+			rotation: 0.0d
+			width: 0.7d
+			x: -11.95d
+			y: 7.68d
+		}
+		{
+			color: 16711680
+			height: 2.91d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -2
+			rotation: 0.0d
+			width: 2.91d
+			x: -1.29d
+			y: 9.7d
+		}
+		{
+			color: 16755200
+			height: 3.7d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -3
+			rotation: 30.0d
+			width: 3.7d
+			x: -1.29d
+			y: 9.7d
+		}
+		{
+			color: 10093523
+			height: 4.48d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -4
+			rotation: 60.0d
+			width: 4.48d
+			x: -1.29d
+			y: 9.7d
+		}
+		{
+			color: 16733525
+			height: 2.13d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -2
+			rotation: 45.0d
+			width: 2.13d
+			x: -1.29d
+			y: 9.7d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&6&lPHÍM ĐIỀU KHIỂN CƠ BẢN VÀ CHIẾN ĐẤU&r"
+				"&7Trang 1 / 4 — Gõ &a/phim&7 bất cứ lúc nào để xem trên chat&r"
+				""
+				"&eF8&r hoặc &e/hud&r — Bật / tắt bảng nhiệm vụ cốt truyện trên màn hình"
+				"&e/phim&r — Mở nhanh bảng hướng dẫn phím tắt ngay trong khung chat"
+				"&eW / A / S / D&r — Di chuyển  |  &eSpace&r — Nhảy"
+				"&eLeft Shift&r — Ngồi / Lén  |  &eLeft Ctrl&r — Chạy nhanh"
+				"&eE&r — Mở túi đồ  |  &eQ&r — Vứt đồ  |  &eF&r — Đổi tay phụ"
+				"&eChuột Trái&r — Tấn công / Phá khối"
+				"&eChuột Phải&r — Dùng vật phẩm / Đỡ đòn"
+				"&eChuột Giữa&r — Khóa mục tiêu khi đánh quái"
+				"&eCtrl + Chuột Giữa&r — Sắp xếp nhanh túi đồ"
+				"&e`&r — Chuyển chế độ Chiến đấu / Đào khoáng"
+				"&eR&r — Lộn nhào / Né đòn  |  &eG&r — Tuyệt kỹ vũ khí  |  &eX&r — Kết liễu"
+				"&eAlt + Space&r — Kỹ năng cơ động  |  &eMũi tên Trái / Phải&r — Đổi mục tiêu khóa"
+				"&eN&r — Bảng Kỹ Năng Epic Fight  |  &e[&r — Trang bị kỹ năng  |  &eAlt + I&r — Xem Tuyệt Kỹ"
+				"{@pagebreak}"
+				"&6&lGIAO DIỆN, CO-OP VÀ TIỆN ÍCH&r"
+				"&7Trang 2 / 4&r"
+				""
+				"&e]&r — Mở Sách Nhiệm Vụ FTB Quests"
+				"&eF8&r hoặc &e/hud&r — Bật / tắt HUD theo dõi nhiệm vụ cốt truyện chính"
+				"&eM&r — Mở bản đồ lớn Xaero  |  &e.&r — Đánh dấu vị trí cho đồng đội"
+				"&eCtrl + P&r — Cài đặt nhóm và Claim đất  |  &e/tpa&r — Dịch chuyển tới bạn"
+				"&eI&r — Cài đặt và nói chuyện Voice Chat"
+				"&eB&r — Mở Ba lô Traveler's Backpack  |  &eAlt + B&r — Đổi công cụ Ba lô"
+				"&e'&r — Mở Tom's Simple Storage từ xa  |  &eC&r — Phóng to tầm nhìn"
+				"&eK&r — Bật / tắt Shader  |  &eO&r — Đổi vai camera  |  &eAlt + F&r — Xoay góc nhìn tự do"
+				"&eF5&r — Đổi góc nhìn  |  &eT&r — Chat  |  &eAlt + T&r — Thùng rác túi đồ"
+				"&eAlt + U&r — Lịch sử xác chết Corpse  |  &eShift + R&r — Đổi hàng dân làng"
+				"&eCtrl + R&r — Công thức JEI  |  &eCtrl + U&r — Công dụng JEI"
+				"&eAlt + A&r — Ghim vật phẩm JEI  |  &eCtrl + O&r — Ẩn / hiện bảng JEI"
+				"{@pagebreak}"
+				"&6&lPHÉP THUẬT, VŨ KHÍ VÀ KỸ NĂNG ĐẶC BIỆT&r"
+				"&7Trang 3 / 4&r"
+				""
+				"&bIron's Spells:&r"
+				"  &eV&r — Thi triển phép  |  &eZ&r — Vòng chọn phép  |  &eLeft Alt&r — Giữ + lăn chuột đổi phép"
+				""
+				"&bTerramity:&r"
+				"  &eH&r — Kỹ năng chủ động  |  &eCtrl + V&r — Lướt Dash"
+				"  &eCtrl + X&r — Hiệu ứng bộ giáp  |  &eCtrl + C&r — Dậm đất Slam"
+				"  &eAlt + Chuột Phải&r — Bắn súng  |  &eAlt + Chuột Trái&r — Chém kỹ năng kiếm"
+				""
+				"&bSoulsWeapons:&r"
+				"  &eY&r — Đổi dạng vũ khí  |  &eAlt + Y&r — Kỹ năng vũ khí"
+				"  &eAlt + H&r — Bắn tia ánh trăng  |  &eAlt + R&r — Gọi Freyr Sword"
+				"  &eAlt + N&r — Gọi lại vũ khí ném  |  &eShift + V&r — Thu linh hồn Soul Reaper"
+				""
+				"&bEFN, Sword Soaring và Mahou Tsukai:&r"
+				"  &eMouse 4 / 5&r — Chiêu đặc biệt vũ khí EFN"
+				"  &eAlt + G&r — Nightfall Arts  |  &eAlt + V&r — Phân thân  |  &eAlt + 1/2/3&r — Đổi thế Yamato"
+				"  &eShift + Space&r — Cất cánh Ngự kiếm  |  &eCtrl + W&r — Tăng tốc bay"
+				"  &eCtrl + Chuột Phải&r — Kiếm kỹ Ngự kiếm  |  &e-&r — Đổi chế độ bay"
+				"  &eCtrl + M&r — Vẽ vòng phép Mahou Tsukai  |  &eCtrl + Y&r — Đổi Mystic Code"
+				"{@pagebreak}"
+				"&6&lTRANG SỨC, TRANG BỊ VÀ MẸO CO-OP&r"
+				"&7Trang 4 / 4&r"
+				""
+				"&e;&r — Mở ô phụ kiện Aether  |  &e\\&r — Nhẫn Ender Ring"
+				"&eU&r — Kỹ năng Spellstone  |  &eAlt + L&r — Kỹ năng Relics  |  &eAlt + K&r — Nghiên cứu Relic"
+				"&eNumpad 1 đến 9&r — 9 ô kỹ năng mắt Macabre  |  &eNumpad 0&r — Bật / tắt bảng Jade"
+				"&eCtrl + 1 đến 4&r — Kỹ năng trang bị Legendary Monsters"
+				"&eCtrl + 5 đến 9&r — Kỹ năng Aether / Deep Aether / Endergetic"
+				"&eAlt + Tab&r — So sánh trang bị Tooltip Overhaul  |  &eAlt + J&r — Chi tiết Jade"
+				"&eAlt + C&r — Vác khối / mob Carry On  |  &eShift + Mũi tên&r — Chỉnh vị trí camera"
+				""
+				"&a&lMẹo Co-op 6 người:&r"
+				"- Bấm icon &eFTB Teams&r ở góc trên trái túi đồ để lập nhóm 1 lần duy nhất."
+				"- Chung nhóm thì 1 người hạ boss là cả đội cùng lên tiến độ và mở cốt truyện."
+				"- Bấm &eF8&r hoặc gõ &e/hud&r để bật / tắt bảng mục tiêu cốt truyện góc trên phải."
+			]
+			icon: "minecraft:knowledge_book"
+			id: "59A03E51100C7445"
+			rewards: [{
+				id: "4A53CF521801AEB3"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Xem nhanh toàn bộ nút bấm trong game (hoặc gõ /phim)"
+			tasks: [{
+				id: "387C8680EBF7CF33"
+				title: "Đã xem hướng dẫn phím tắt và HUD"
+				type: "checkmark"
+			}]
+			title: "&b&lHướng Dẫn Phím Tắt và HUD"
+			x: -7.31d
+			y: -9.66d
+		}
+		{
+			description: [
+				"&eKhi Ấn Tín Bình Minh vỡ nát, tro bụi phủ xuống nhân gian và các vị thần dần biến mất. Sáu kẻ xa lạ tỉnh dậy bên đống lửa tàn, chỉ có thanh thép và niềm tin dành cho nhau.&r"
+				""
+				"&b&lHành trang khởi hành:&r"
+				"- Dùng &aExplorer's Compass&r nhập đúng mã địa danh ghi trong từng nhiệm vụ để tìm đường."
+				"- Dùng &aWaystone&r trước cửa hầm ngục để cả nhóm dịch chuyển tới đánh chung."
+				"- Hoàn thành mỗi Chặng sẽ mở khóa một chương &eTiểu Thuyết&r ở cột màu xanh bên phải."
+			]
+			icon: "explorerscompass:explorerscompass"
+			id: "57FCAD66FBCB1907"
+			rewards: [
+				{
+					id: "2D6D1A3A86A7D17D"
+					item: "explorerscompass:explorerscompass"
+					type: "item"
+				}
+				{
+					id: "5BC25C142800A182"
+					item: "naturescompass:naturescompass"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "65782D56E1E8B742"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "064769787F4A3EB7"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q01_start"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "72434825CC816E31"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.22d
+			subtitle: "Khởi đầu hành trình của sáu kẻ không tên"
+			tasks: [{
+				id: "73623A1527D1EF31"
+				title: "Bắt đầu hành trình Biên Niên Sử Tro Tàn"
+				type: "checkmark"
+			}]
+			title: "&6&lLời Thức Tỉnh Giữa Tro Tàn"
+			x: -1.29d
+			y: -9.66d
+		}
+		{
+			dependencies: ["57FCAD66FBCB1907"]
+			description: [
+				"&7Giữa màn sương trắng bao phủ đồng cỏ, tiếng chuông ngân lên không từ một ngôi đền nào cả. Nó gọi tên những kẻ đi lạc trong đêm tro tàn.&r"
+				""
+				"&6&lCách triệu hồi:&r Chế tạo &eHaunted Bell&r rồi bấm chuột phải tại bãi đất trống."
+			]
+			icon: "meetyourfight:haunted_bell"
+			id: "2DF4D3DE7733D7A8"
+			rewards: [
+				{
+					count: 3
+					id: "6E6F60FDC03A487C"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "285C975F22ADC425"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+				{
+					id: "2BD15FC397F0A2A7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q02_bellringer"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "0ACADE059AE278FC"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Linh hồn gõ chuông giữa đồng sương"
+			tasks: [{
+				entity: "meetyourfight:bellringer"
+				icon: "meetyourfight:haunted_bell"
+				id: "51DA387CC264948F"
+				title: "Tiêu diệt Bellringer"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aBellringer — Tiếng Chuông Ma Quái"
+			x: -9.03d
+			y: -7.77d
+		}
+		{
+			dependencies: ["2DF4D3DE7733D7A8"]
+			description: [
+				"&7Đầm lầy tĩnh lặng đến mức chẳng còn tiếng côn trùng. Khi mặt bùn sôi lên bọt khí, con quái thú ngủ quên suốt nhiều thế kỷ trồi lên săn mồi.&r"
+				""
+				"&6&lCách triệu hồi:&r Chế tạo &eFossil Bait&r rồi bấm chuột phải ở vùng đất trống hoặc đầm lầy."
+			]
+			icon: "meetyourfight:fossil_bait"
+			id: "7C9B01F7CDF3D8A9"
+			rewards: [
+				{
+					count: 4
+					id: "6ECDA29ACAED725E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "31D9805E06651D2D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "48AF5043BC91E604"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q03_swampjaw"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "333FDC7E17399125"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Hàm răng cổ đại ẩn dưới bùn đen"
+			tasks: [{
+				entity: "meetyourfight:swampjaw"
+				icon: "meetyourfight:fossil_bait"
+				id: "3ED2691B7861808D"
+				title: "Tiêu diệt Swampjaw"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aSwampjaw — Quái Thú Đầm Lầy"
+			x: -5.59d
+			y: -7.77d
+		}
+		{
+			dependencies: ["7C9B01F7CDF3D8A9"]
+			description: [
+				"&7Từng hành lang đá lạnh lẽo dẫn sâu xuống lòng đất. Ở căn phòng cuối cùng, một chiếc lồng sắt đen kịt vẫn rít lên từng nhịp máy điên cuồng.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &adungeonnowloading:labyrinth&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Xuống phòng lõi sâu nhất rồi dùng skull chaos bấm chuột phải vào Chaos Spawner."
+			]
+			icon: "minecraft:spawner"
+			id: "74A734EBF63B1D20"
+			rewards: [
+				{
+					count: 6
+					id: "75EE1D9B15F86397"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "0179D75F9563C1D3"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "35E4818C2B27C7D1"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q04_chaos_spawner"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "48FF7ED7BB897A60"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Cỗ máy cổ đại bơm quái vật ra mặt đất"
+			tasks: [{
+				entity: "dungeonnowloading:chaos_spawner"
+				icon: "minecraft:spawner"
+				id: "29AE91613B4D635D"
+				title: "Tiêu diệt Chaos Spawner"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aChaos Spawner — Lõi Mê Cung Hỗn Mang"
+			x: -2.15d
+			y: -7.77d
+		}
+		{
+			dependencies: ["74A734EBF63B1D20"]
+			description: [
+				"&7Ông ta từng đánh đổi cả vương quốc để giữ lấy sự sống, để rồi ngồi mục ruỗng trên ngai vàng xương suốt hàng trăm năm, quên mất mình đã chết từ bao giờ.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &airons_spellbooks:catacombs&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Tiến vào phòng ngai vàng và đánh vào xác Dead King Corpse đang ngồi trên ngai."
+			]
+			icon: "irons_spellbooks:dead_king_phylactery"
+			id: "2D469AF007556D96"
+			rewards: [
+				{
+					count: 3
+					id: "79EA898C88C2C8B6"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F328E03172DED37"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "67D6692CBEF48391"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q05_dead_king"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "4BE04F276BE40DF2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Kẻ bị giam cầm trên chính ngai vàng của mình"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				icon: "irons_spellbooks:dead_king_phylactery"
+				id: "6BEE33C714F21648"
+				title: "Tiêu diệt Dead King"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aDead King — Vị Vua Pháp Sư Bất Tử"
+			x: 1.29d
+			y: -7.77d
+		}
+		{
+			dependencies: ["2D469AF007556D96"]
+			description: [
+				"&7Dưới vầng trăng đỏ gỉ sắt, hòn đảo nghĩa địa giữa biển sương vang lên tiếng rên rỉ của hàng trăm linh hồn không thể siêu thoát.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &agraveyard:lich_prison&r bằng Explorer's Compass."
+				"&6&lNguyên liệu:&r Gom đủ 3 mảnh &eOminous Bone Staff&r (Upper/Middle/Lower) tại &agraveyard:ruins&r và &agraveyard:dead_tree&r; cầm &eBone Dagger&r giết dân làng/mob hứng đầy &eVial of Blood&r (8/8)."
+				"&6&lCách triệu hồi:&r Ban đêm, đặt 3 mảnh gậy lên 3 bệ đá trước bàn thờ rồi bấm chuột phải &eVial of Blood&r lên &6Altar&r."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "27E21D3FC270A809"
+			rewards: [
+				{
+					id: "7F4D0ED9BB96FA5E"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					id: "28F7F5CCB2581CCF"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "082D07C23EAC1783"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q06_lich"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "5C9302B4FA440C54"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Trùm cuối của hành trình trên mặt đất"
+			tasks: [{
+				entity: "graveyard:lich"
+				icon: "minecraft:wither_skeleton_skull"
+				id: "755CF320D33A00A3"
+				title: "Tiêu diệt Corrupted Lich"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aCorrupted Lich — Chúa Tể Nghĩa Địa"
+			x: 4.73d
+			y: -7.77d
+		}
+		{
+			dependencies: ["74A734EBF63B1D20"]
+			description: [
+				"&7Rễ cây và rêu xanh đã quấn kín thân thể bằng đá của người bảo vệ cổ xưa. Khi bước chân kẻ lạ vang lên, cả ngôi đền rùng mình thức giấc.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &alegendary_monsters:mossy_temple&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:moss_block"
+			id: "4C09C6F309617758"
+			rewards: [
+				{
+					count: 4
+					id: "62DC3401F8A08214"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "38B148286C58D324"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q07_colossus"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7508A29FF7FE737F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Người khổng lồ ngủ quên trong đền rêu cổ"
+			tasks: [{
+				entity: "legendary_monsters:overgrown_colossus"
+				icon: "minecraft:moss_block"
+				id: "6E5DF284C0D59A5E"
+				title: "Tiêu diệt Overgrown Colossus"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aOvergrown Colossus"
+			x: -9.03d
+			y: -6.53d
+		}
+		{
+			dependencies: ["4C09C6F309617758"]
+			description: [
+				"&7Hơi lạnh thấu xương tỏa ra từ ngôi đền phủ tuyết. Kẻ gác đền bằng băng vẫn chưa từng rời bỏ vị trí suốt mùa đông dài bất tận.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &alegendary_monsters:frostbitten_temple&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:packed_ice"
+			id: "051C4BF96FF5DDC9"
+			rewards: [
+				{
+					count: 4
+					id: "6EF831AFC06A5FF4"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "25BA67F0B0221BFB"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q08_frostbitten"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "06E942833293D2C9"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Cự nhân băng giá nơi đền tuyết hoang"
+			tasks: [{
+				entity: "legendary_monsters:frostbitten_golem"
+				icon: "minecraft:packed_ice"
+				id: "734A3203E0086718"
+				title: "Tiêu diệt Frostbitten Golem"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aFrostbitten Golem"
+			x: -6.62d
+			y: -6.53d
+		}
+		{
+			dependencies: ["051C4BF96FF5DDC9"]
+			description: [
+				"&7Những mảnh xương khổng lồ lẽ ra đã hóa bụi từ thời tiền sử lại ghép vào nhau bằng thứ oán khí kỳ dị của tro tàn.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r (Soul Sand Valley) tìm &alegendary_monsters:skeletosaurus_nest&r bằng Explorer's Compass — hoặc dùng &eEye of Many Ribs&r trong Nether."
+			]
+			icon: "minecraft:bone_block"
+			id: "70FD2805E9F7E4BB"
+			rewards: [
+				{
+					count: 5
+					id: "6AEF88C3D520D765"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "2414557264E8FAD7"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q09_skeletosaurus"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "52BD6F5671714ED2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Bộ xương cổ thú vùng dậy giữa tổ đá"
+			tasks: [{
+				entity: "legendary_monsters:skeletosaurus"
+				icon: "minecraft:bone_block"
+				id: "72A2C9143EEE7299"
+				title: "Tiêu diệt Skeletosaurus"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aSkeletosaurus"
+			x: -4.21d
+			y: -6.53d
+		}
+		{
+			dependencies: ["70FD2805E9F7E4BB"]
+			description: [
+				"&7Cát vàng chôn vùi tên của vị pharaoh năm xưa, nhưng người gác lăng mộ vẫn cầm giáo chờ bất kỳ kẻ nào dám đặt chân xuống hầm tối.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &alegendary_monsters:ruined_pyramid&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:chiseled_sandstone"
+			id: "314A4762CF9FF681"
+			rewards: [
+				{
+					count: 5
+					id: "3B78EF1B43C8C60F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "739552D359508C15"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q10_dune_sentinel"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "39A2CEB9EDC78FF5"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Hộ vệ sa mạc trong kim tự tháp đổ nát"
+			tasks: [{
+				entity: "legendary_monsters:dune_sentinel"
+				icon: "minecraft:chiseled_sandstone"
+				id: "174C77CBB525B988"
+				title: "Tiêu diệt Dune Sentinel"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aDune Sentinel"
+			x: -1.81d
+			y: -6.53d
+		}
+		{
+			dependencies: ["314A4762CF9FF681"]
+			description: [
+				"&7Áo giáp sáng loáng năm nào nay ám đầy bóng tối. Thanh kiếm của anh ta không còn bảo vệ ai nữa, chỉ còn vung lên trong cơn điên loạn.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &alegendary_monsters:collapsed_kingdom&r bằng Explorer's Compass."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "041A99457F5AB6FD"
+			rewards: [
+				{
+					id: "059F2C199E91368C"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "138C751E3008D1B8"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					id: "14E49E954D27D5B9"
+					type: "xp_levels"
+					xp_levels: 9
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q11_paladin"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7329185905AA0142"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Hiệp sĩ bị nguyền giữa vương quốc sụp đổ"
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "557C51C2A3A148BA"
+				title: "Tiêu diệt Possessed Paladin"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aPossessed Paladin"
+			x: 0.6d
+			y: -6.53d
+		}
+		{
+			dependencies: ["74A734EBF63B1D20"]
+			description: [
+				"&7Một nửa của song thần canh giữ cổ điện Lưỡng Cực. Boros kiểm tra ý chí của những kẻ bước vào bằng mưa tên và sức mạnh áp đảo.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &adungeonnowloading:temple_of_duality&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Xuống phòng boss cuối và kích hoạt &eFairkeeper Serpent Caller&r — cả Boros lẫn Ouros sẽ cùng xuất hiện!"
+			]
+			icon: "minecraft:arrow"
+			id: "41F4E12C226A1FBD"
+			rewards: [
+				{
+					count: 6
+					id: "364462F2848A6352"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "754A39C4CE004E41"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q12_boros"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "05CE3D910EAC1712"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Hộ vệ của Sức Mạnh tại Đền Lưỡng Cực"
+			tasks: [{
+				entity: "dungeonnowloading:fairkeeper_boros"
+				icon: "minecraft:arrow"
+				id: "21F3844FB8523EB1"
+				title: "Tiêu diệt Fairkeeper Boros"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aFairkeeper Boros"
+			x: 3.87d
+			y: -6.53d
+		}
+		{
+			dependencies: ["41F4E12C226A1FBD"]
+			description: [
+				"&7Nửa còn lại của Đền Lưỡng Cực — nơi mọi sai lầm trong nhịp di chuyển đều phải trả giá đắt.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &adungeonnowloading:temple_of_duality&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Xuống phòng boss cuối và kích hoạt &eFairkeeper Serpent Caller&r — cả Boros lẫn Ouros sẽ cùng xuất hiện!"
+			]
+			icon: "minecraft:redstone_block"
+			id: "33E7FF25ECB27D1C"
+			rewards: [
+				{
+					id: "2FF7A5C79C455B46"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					id: "751258D718411266"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "2DA411F2818C5FB8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q13_ouros"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "71EB9D0AAE0F242B"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Hộ vệ của Trí Tuệ tại Đền Lưỡng Cực"
+			tasks: [{
+				entity: "dungeonnowloading:fairkeeper_ouros"
+				icon: "minecraft:redstone_block"
+				id: "059B21F12E23A80A"
+				title: "Tiêu diệt Fairkeeper Ouros"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&aFairkeeper Ouros"
+			x: 6.62d
+			y: -6.53d
+		}
+		{
+			description: [
+				"&6&lCHƯƠNG I: NGÀY TRO RƠI — NGỌN LỬA ĐẦU TIÊN&r"
+				"&7Trang 1 / 10&r"
+				""
+				"Tôi không còn nhớ bầu trời thực sự có màu gì nữa."
+				""
+				"Người ta kể rằng trước khi Ấn Tín Bình Minh vỡ tan, thế giới này từng có những buổi chiều xanh trong vắt, có tiếng chim ríu rít sau tán lá sồi, và nắng sớm ấm đến mức chẳng ai phải co ro trong áo choàng suốt bốn mùa. Nhưng với tôi — cũng như năm con người xa lạ đang ngồi quanh đống lửa sắp tàn kia — thứ duy nhất rơi xuống từ bầu trời suốt từ lúc mở mắt chỉ là tro bụi. Mỏng nhẹ như tuyết, và lạnh đến mức chẳng cần chạm vào cũng thấy rùng mình."
+				""
+				"Các vị thần đã biến mất. Có lẽ họ đã ngủ quên trong đền thờ đổ nát, cũng có lẽ họ đã bị chính sức mạnh của mình bóp méo thành những con quái vật đang gầm rú ngoài màn sương kia."
+				"{@pagebreak}"
+				"&7Trang 2 / 10&r"
+				""
+				"Sáu chúng tôi gặp nhau trong một ngôi làng hoang chẳng còn lấy một mái nhà nguyên vẹn. Không ai đeo vương miện, không ai mang lời tiên tri nào trên vai. Chúng tôi chỉ có một chiếc la bàn bằng đồng cũ kỹ trong tay tôi, một cuốn sổ da rách mép, và nỗi sợ mơ hồ rằng nếu ngồi yên ở đây thêm một đêm nữa, lớp tro xám sẽ chôn sống tất cả."
+				""
+				"Kaelen là người đầu tiên đứng dậy. Anh cao lớn, ít nói, lúc nào cũng vác trên vai thanh đại kiếm sứt mẻ. Torin thì ngược lại — anh cả vai rộng như vách núi, mang cây chiến búa nặng trịch nhưng giọng cười lại trầm ấm lạ thường, kiểu tiếng cười khiến người ta bỗng thấy đêm tối bớt đáng sợ đi một nửa."
+				""
+				"Ren luôn là kẻ nói nhiều nhất nhóm, tay xoay cặp song đao như đồ chơi, nụ cười bất cần lúc nào cũng treo trên môi dù ánh mắt đôi khi thoáng qua vẻ cô độc rất sâu. Đứng tách hẳn ở góc tối là Sera — cô gái với cặp đoản kiếm sắc lạnh, bước chân nhẹ đến mức ngay cả lá khô dưới đất cũng không kêu thành tiếng."
+				"{@pagebreak}"
+				"&7Trang 3 / 10&r"
+				""
+				"Và người cuối cùng... là Lyra."
+				""
+				"Tôi vẫn nhớ rất rõ khoảnh khắc lần đầu nhìn thấy cô dưới ánh lửa lập lòe. Mái tóc dài hơi bám bụi tro, đôi mắt ánh tím nhạt phản chiếu tia sáng đỏ của than hồng — bình tĩnh, dịu dàng, nhưng lại mang một nỗi buồn khó gọi tên. Cô ôm quyển sách phép cổ trước ngực, giọng nói nhẹ như tiếng gió luồn qua khe cửa:"
+				""
+				"&e'Nếu mọi người định rời khỏi đây, cho tôi đi cùng nhé. Tôi không giỏi cầm kiếm, nhưng tôi có thể giữ cho mọi người còn thở để quay về.'&r"
+				""
+				"Lúc đó tôi chưa biết rằng câu nói ngắn ngủi ấy sẽ trở thành lý do lớn nhất khiến tôi cố sống sót qua suốt hành trình tận thế này."
+				"{@pagebreak}"
+				"&7Trang 4 / 10&r"
+				""
+				"Tuần lễ đầu tiên trên Overworld trôi qua trong mùi sắt nung bên lò rèn, những cơn mưa lạnh buốt và những lần thoát chết trong gang tấc. Mặt đất không còn là chốn bình yên nữa: pháo đài đổ nát mọc lên giữa rừng sâu, tàu ma lướt ngoài khơi xa, còn tiếng quái vật vọng lên từ dưới lòng đất suốt thâu đêm."
+				""
+				"Khi tôi vô tình rung chiếc Haunted Bell cổ nhặt được giữa đồng sương, tiếng chuông rợn người vang vọng khắp thảo nguyên — kéo Bellringer trồi ra từ cõi âm. Rồi vài ngày sau, bên đầm lầy đen đặc mùi bùn, Swampjaw lao lên từ mặt nước bằng hàm răng sắc như dao cạo."
+				""
+				"Đó là hai trận chiến đầu tiên dạy chúng tôi thế nào là chiến đấu cùng nhau. Torin đứng chắn phía trước, Kaelen xông lên phá nhịp, Ren và Sera bọc hai bên sườn, còn tôi cầm la bàn đọc địa hình và hỗ trợ từ tuyến sau cùng Lyra."
+				"{@pagebreak}"
+				"&7Trang 5 / 10&r"
+				""
+				"Đêm sau trận Swampjaw, sương rơi dày đến mức không thấy rõ mặt nhau cách ba bước chân. Cả nhóm dựng trại tạm trong một phế tích đá. Torin bận nướng thịt, Ren lại trêu chọc Sera rồi bị cô ném cho một cái lườm sắc lẻm, còn Kaelen lặng lẽ mài lại lưỡi kiếm bên góc tường."
+				""
+				"Tôi ngồi riêng bên rìa đống lửa, cố giấu cánh tay trái đang âm ỉ đau sau cú quẹt của con quái thú đầm lầy. Tôi không muốn làm mọi người lo lắng — tôi vốn đã yếu hơn họ rất nhiều rồi."
+				""
+				"&e'Cậu định giấu vết thương ấy tới khi nào?'&r"
+				""
+				"Giọng Lyra vang lên ngay sát bên cạnh. Tôi giật mình quay sang thì đã thấy cô ngồi xuống từ lúc nào, ánh mắt tím khẽ nheo lại đầy trách móc nhưng bàn tay lại cực kỳ dịu dàng khi vén ống áo choàng đã thấm đỏ của tôi lên."
+				"{@pagebreak}"
+				"&7Trang 6 / 10&r"
+				""
+				"Một luồng ánh sáng vàng nhạt lan ra từ đầu ngón tay Lyra, làm cơn đau rát dịu xuống gần như ngay lập tức. Động tác quấn băng của cô nhanh, gọn và dứt khoát — rõ ràng cô đã quen chăm sóc vết thương từ trước khi đặt chân tới đây."
+				""
+				"&e'Đừng tự cho rằng bản thân yếu hơn người khác rồi âm thầm chịu đau một mình,'&r Lyra nói đều giọng, không ngẩng lên. &e'Nếu cậu gục xuống giữa đường, cả đội sẽ mất người đọc la bàn... và tôi cũng không muốn thấy ai trong sáu người chúng ta bỏ mạng chỉ vì cố tỏ ra ổn.'&r"
+				""
+				"Tôi khựng lại một nhịp, rồi khẽ gật đầu: &e'Tôi nhớ rồi. Lần sau có bị thương tôi sẽ báo cô trước.'&r"
+				""
+				"Lyra khẽ gật đầu, khóe môi thoáng hiện một nụ cười rất nhẹ trước khi thu gọn hũ thuốc. Giữa đêm sương lạnh buốt, chỉ một chút quan tâm bình dị như vậy cũng đủ khiến ngực tôi nhẹ hẳn đi."
+				"{@pagebreak}"
+				"&7Trang 7 / 10&r"
+				""
+				"Những ngày tiếp theo, chiếc la bàn dẫn chúng tôi xuyên qua khắp các miền đất hoang tàn của Overworld. Chúng tôi phá hủy cỗ máy Chaos Spawner sâu trong lòng Mê Cung Hỗn Mang, đánh thức vị vua pháp sư bất tử Dead King trong hầm mộ Catacombs lạnh lẽo — nơi Lyra thu được những cuộn cổ pháp giúp sức mạnh của cô bừng tỉnh rõ rệt."
+				""
+				"Trên đường đi, chúng tôi còn chạm trán những Cổ Thú khổng lồ đã ngủ quên từ trước Ngày Tận Thế: Overgrown Colossus giữa đền rêu, Frostbitten Golem trên đỉnh tuyết trắng, Skeletosaurus trong hang đá cổ, Dune Sentinel giữa kim tự tháp cát và Possessed Paladin của vương quốc sụp đổ."
+				""
+				"Ngay cả cặp hộ vệ Fairkeeper Boros và Ouros trong Đền Lưỡng Cực cũng buộc phải khuất phục trước sự ăn ý ngày càng chặt chẽ của cả sáu người."
+				"{@pagebreak}"
+				"&7Trang 8 / 10&r"
+				""
+				"Thế nhưng thử thách lớn nhất trên mặt đất chỉ thực sự đến vào đêm trăng máu tại hòn đảo nghĩa địa giữa biển sương: Lich Prison."
+				""
+				"Khi mảnh Bone Staff cuối cùng được đặt lên tế đàn đá cùng bình máu tế lễ, mặt đất dưới chân chúng tôi rung chuyển dữ dội. Corrupted Lich trỗi dậy trong cơn bão linh hồn xanh biếc, tiếng cười khô khốc vang vọng như xé toạc màn đêm."
+				""
+				"Gió lạnh quất rát mặt. Mỗi đợt cầu ma thuật của hắn đều đủ sức quét sạch cả đội hình. Torin dựng khiên hứng trọn luồng năng lượng đến mức đôi tay run bần bật; Kaelen và Sera liên tục cắt đứt vòng triệu hồi xương khô; Ren phóng nhanh qua từng cột đá để đánh lạc hướng."
+				"{@pagebreak}"
+				"&7Trang 9 / 10&r"
+				""
+				"Giữa khoảnh khắc nguy cấp nhất, khi Corrupted Lich chuẩn bị tung đòn kết liễu về phía hàng sau, tôi nhìn thấy Lyra đang niệm dở câu chú lớn nhất của mình và không thể di chuyển. Không kịp nghĩ ngợi, tôi lao lên phía trước giương tấm khiên sắt sứt mẻ chắn ngang đường bay của tia hắc ám."
+				""
+				"Cú va chạm hất tôi văng ngược lại, lưng đập vào bậc đá đau điếng. Nhưng đúng hai giây câu giờ ấy đã đủ để Lyra hoàn tất câu chú. Một cột ánh sáng tím chói lòa giáng thẳng xuống, làm vỡ nát lớp kết giới của Chúa Tể Nghĩa Địa, mở đường cho nhát đại kiếm cuối cùng của Kaelen khép lại trận chiến."
+				""
+				"Khi tro bụi của Corrupted Lich tan dần vào sương sớm, Lyra là người đầu tiên bước tới đưa tay kéo tôi đứng dậy. Ánh mắt cô nhìn vết xước trên tấm khiên sắt vỡ đôi của tôi, khẽ thở dài một tiếng nhẹ nhõm."
+				"{@pagebreak}"
+				"&7Trang 10 / 10 — Hết Chương I&r"
+				""
+				"&e'Cậu vừa hứa không tự làm mình bị thương xong đấy,'&r cô nói khẽ, giọng vừa trách vừa dịu đi thấy rõ."
+				""
+				"&e'Nếu để câu chú đó bị cắt ngang thì cả đội còn mệt hơn nhiều,'&r tôi đáp, phủi lớp tro trên áo choàng."
+				""
+				"Lyra không đáp, chỉ khẽ mỉm cười rồi quay sang giúp Torin băng lại vết rách ở vai. Thế nhưng từ sau đêm đó, mỗi lần đội hình tiến vào hầm ngục, cô luôn vô thức đứng gần phía tôi hơn một bước."
+				""
+				"Ngay lúc đó, chiếc la bàn trong túi áo tôi đột nhiên rung mạnh. Kim sắt không còn chỉ quanh mặt đất nữa — nó xoay thẳng về phía một cánh cổng đá phát sáng xanh lục ẩn sâu giữa khu rừng cổ thụ. Vết nứt đầu tiên dẫn ra khỏi thế giới phàm trần đang gọi tên chúng tôi."
+			]
+			icon: "minecraft:writable_book"
+			id: "6C851B7B6A7A7A19"
+			rewards: [
+				{
+					count: 8
+					id: "15D8AAAD6993FE9D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "5AF01F287EABD043"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q14_novel_1"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "21B662E3ED99E52F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 0.99d
+			subtitle: "Ngày Tro Rơi — Ngọn Lửa Đầu Tiên Giữa Sáu Kẻ Không Tên"
+			tasks: [{
+				id: "1F675A1E2960C7BF"
+				title: "Đọc xong Tiểu Thuyết — Chương I"
+				type: "checkmark"
+			}]
+			title: "&e&lTiểu Thuyết — Chương I"
+			x: 11.61d
+			y: -7.15d
+		}
+		{
+			dependencies: ["27E21D3FC270A809"]
+			description: [
+				"&7Minecells là nhà tù vĩnh cửu không một bóng mặt trời. Trên cây cầu đá đen bắc ngang vực sâu, The Concierge đứng lặng lẽ — năm tháng cô độc đã bào mòn hết lý trí của hắn.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &aminecells:overworld_portal&r bằng Explorer's Compass."
+				"&6&lLộ trình:&r Vào &ePrisoners' Quarters&r → qua cổng &ePromenade of The Condemned&r → &eRamparts&r → &eBlack Bridge&r."
+				"&c&lLưu ý:&r Nếu cổng nằm ngay tọa độ 0, 0 thì đó là cổng lỗi — hãy tìm cổng khác!"
+			]
+			icon: "minecraft:iron_bars"
+			id: "23D39F67CAF3A48E"
+			rewards: [
+				{
+					count: 6
+					id: "406BA84D0375C03E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4613ED05ADAFCB72"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+				{
+					id: "7AFD19AD2CF086CD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q15_concierge"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "27DB904D55B3CEEB"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Người lính gác bị lãng quên giữa nhà tù không bầu trời"
+			tasks: [{
+				entity: "minecells:concierge"
+				icon: "minecraft:iron_bars"
+				id: "32A335400847F16B"
+				title: "Tiêu diệt Concierge"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&2Concierge — Kẻ Gác Cây Cầu Đen"
+			x: 4.73d
+			y: -4.73d
+		}
+		{
+			dependencies: ["23D39F67CAF3A48E"]
+			description: [
+				"&7Bị xiềng xích giữa hầm tối Insufferable Crypt, con mắt khổng lồ ấy nhìn chằm chằm vào mọi kẻ xâm nhập. Trong cơ thể nó là chìa khóa gỡ bỏ phong ấn Địa Ngục.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &ePrisoners' Quarters&r (Minecells), tìm lối xuống cống ngầm tới cổng &eInsufferable Crypt&r."
+				"&c&lMẹo:&r Khi xúc tu trồi lên từ mặt sàn, hãy diệt hết xúc tu để phá khiên. Hạ boss lấy &6Boss Stem Cell&r mở khóa cổng Nether!"
+			]
+			icon: "minecraft:ender_eye"
+			id: "703A4A874D760984"
+			rewards: [
+				{
+					count: 14
+					id: "233BCC492D1A48B3"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3AF6A29B4361C636"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "1CC8DF1EE85DD91C"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q16_conjunctivius"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1EDA89BC35E17D6D"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Đoạt Boss Stem Cell để mở khóa cổng Nether"
+			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: "minecraft:ender_eye"
+				id: "5B5028B10883C8E5"
+				title: "Tiêu diệt Conjunctivius"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&2Conjunctivius — Con Mắt Vực Sâu"
+			x: 0.43d
+			y: -4.73d
+		}
+		{
+			dependencies: ["703A4A874D760984"]
+			description: [
+				"&7Vua của loài Gnome ẩn mình giữa thánh địa đá vàng. Khi hắn ngã xuống, cả thế giới sẽ nhận ra sự tồn tại của chúng tôi và bắt đầu phản kháng dữ dội hơn.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld (đầm lầy / rừng tối) tìm &aterramity:court_of_gnomes&r bằng Explorer's Compass."
+				"&6&lCách triệu hồi:&r Kiếm &eRed Gnome Hat&r rồi bấm chuột phải vào tượng &eGolden Gnome Statue&r bên trong."
+			]
+			icon: {
+				Count: 1
+				id: "terramity:gobs_claymore"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4FC6D8D469C13F34"
+			rewards: [
+				{
+					id: "69AF37AA9C52490D"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1A2F92786E6C3468"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					id: "5D716E44DDF95B3D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q17_gob"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "6B1CAB284734C6D2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Đánh thức Giai Đoạn 1 trên toàn thế giới"
+			tasks: [{
+				entity: "terramity:gob"
+				icon: {
+					Count: 1
+					id: "terramity:gobs_claymore"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "5B252757BAE38420"
+				title: "Tiêu diệt Gob"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&2Gob — Vị Vua Nổi Loạn"
+			x: -3.87d
+			y: -4.73d
+		}
+		{
+			dependencies: ["4FC6D8D469C13F34"]
+			description: [
+				"&7Khi tia sét giáng xuống cạnh sinh vật hiền lành thời tiền sử, dòng điện cổ đại đánh thức sức mạnh ngủ yên trong dòng máu của nó.&r"
+				""
+				"&6&lCách triệu hồi:&r Tìm hoặc ấp một con &eSniffer&r rồi gây sét đánh &etrực tiếp lên nó&r — khuyên dùng &aLightning Staff&r hoặc đinh ba &aChanneling&r khi trời mưa."
+			]
+			icon: "minecraft:sniffer_egg"
+			id: "0F9FEC5E63AF16A3"
+			rewards: [
+				{
+					count: 2
+					id: "60C5056C56AC1B32"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "13BD9F422A15A1E9"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "06B5B6AF46A7B59B"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q18_super_sniffer"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7EA56A5667833819"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.92d
+			subtitle: "Thử thách cuối cùng trước khi bước xuống biển lửa"
+			tasks: [{
+				entity: "terramity:super_sniffer"
+				icon: "minecraft:sniffer_egg"
+				id: "6AE0BF19F1204BFD"
+				title: "Tiêu diệt Super Sniffer"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&2Super Sniffer — Cổ Thú Lôi Đình"
+			x: -8.17d
+			y: -4.73d
+		}
+		{
+			dependencies: ["0F9FEC5E63AF16A3"]
+			description: [
+				"&6&lCHƯƠNG II: CÂY CẦU ĐEN VÀ LỜI HỨA DƯỚI MƯA TRO&r"
+				"&7Trang 1 / 8&r"
+				""
+				"Bước qua cánh cổng xanh lục, thứ đầu tiên ập vào mũi chúng tôi là mùi sắt gỉ, mùi rêu ẩm và sự ngột ngạt đặc quánh của một chốn không hề có bầu trời."
+				""
+				"Minecells là một nhà tù cổ quái kéo dài vô tận xuống lòng đất. Những dãy hành lang đá lạnh buốt nối tiếp nhau vào bóng tối, nơi từng đám tù nhân hóa điên vẫn lê bước trong tiếng xiềng xích leng keng. Không có ánh mặt trời, cũng chẳng có gió — chỉ có ánh đuốc xanh lập lòe soi rõ những vết cào trên tường đá."
+				""
+				"&e'Nơi này khiến tôi nổi hết cả da gà,'&r Ren lẩm bẩm, tay vẫn không rời chuôi song đao. &e'Đặt sẵn một cục Waystone ở đây đi, có chuyện gì còn chạy về kịp.'&r"
+				"{@pagebreak}"
+				"&7Trang 2 / 8&r"
+				""
+				"Trên Cây Cầu Đen bắc ngang vực thẳm không thấy đáy, chúng tôi gặp kẻ gác ngục đầu tiên: Concierge."
+				""
+				"Hắn đứng lặng lẽ giữa cầu, thân hình khổng lồ bọc trong lớp giáp sắt loang lổ vết cháy. Trong ánh mắt vô hồn sau tấm mũ sắt, tôi thoáng thấy một nỗi cô độc nặng nề — hắn từng là người gác ngục trung thành nhất, bị bỏ rơi lại đây quá lâu đến mức quên mất bản thân đang canh giữ điều gì."
+				""
+				"Khi vòng hào quang đỏ rực bùng quanh thân Concierge, Torin gầm lên một tiếng lao tới đỡ trọn cú giáng sấm sét bằng cây chiến búa. Tia lửa bắn tung tóe khắp mặt cầu đá. Kaelen và Sera đồng loạt áp sát từ hai bên, còn Lyra tung ra loạt băng tiễn làm chậm bước chân gã khổng lồ. Khi Concierge khuỵu gối gục xuống, tiếng xích sắt buông thõng như một tiếng thở dài giải thoát."
+				"{@pagebreak}"
+				"&7Trang 3 / 8&r"
+				""
+				"Sâu hơn nữa, dưới đáy hầm mộ Insufferable Crypt tối om, là nơi giam giữ Conjunctivius — một con mắt khổng lồ bị xiềng xích găm chặt vào vách đá. Mỗi lần nó gào lên, hàng chục xúc tu từ dưới nền đất phóng lên như mũi lao."
+				""
+				"Trận chiến diễn ra hỗn loạn đến nghẹt thở. Chúng tôi phải vừa né đạn độc bắn kín căn phòng, vừa chặt đứt từng đợt xúc tu mới chạm được vào con mắt ấy. Có một khoảnh khắc, Lyra trượt chân trên nền đá ẩm ngay lúc xúc tu quất tới — tôi kịp lao tới kéo mạnh vai cô lăn sang bên cạnh, tránh mũi gai trong gang tấc."
+				""
+				"&e'Cảm ơn,'&r cô thở dốc, lập tức giơ trượng dựng tường băng chắn đợt đạn tiếp theo. &e'Lần này phản xạ của cậu nhanh hơn trước nhiều rồi đấy.'&r"
+				""
+				"Tôi kéo cô đứng dậy đúng lúc lưỡi đại kiếm của Kaelen đâm xuyên con ngươi đỏ rực của Conjunctivius."
+				"{@pagebreak}"
+				"&7Trang 4 / 8&r"
+				""
+				"Từ giữa luồng sáng tan rã, một viên tế bào đỏ thẫm rơi xuống tay tôi: &cBoss Stem Cell&r. Lớp phong ấn vô hình khóa chặt cánh cổng dẫn xuống Địa Ngục cuối cùng đã rạn vỡ."
+				""
+				"Khi cả sáu người bước trở ra mặt đất, trời đang đổ một cơn mưa tro dày đặc. Ai nấy đều kiệt sức sau hai ngày ròng rã không thấy ánh sáng. Chúng tôi dựng lều dưới vách núi đá và đốt một đống lửa lớn."
+				""
+				"Đêm đó đến phiên tôi và Lyra canh gác ca đầu. Bốn người kia đã ngủ say quanh đống lửa — Torin ngáy khẽ, Ren gác chân lên bao đồ, còn Kaelen vẫn ngồi tựa lưng vào vách đá nhắm mắt nghỉ ngơi, thanh đại kiếm đặt ngang gối. Tôi tình cờ thấy Sera thức giấc giữa chừng, lặng lẽ tiến lại nhặt tấm áo choàng rơi bên cạnh phủ lại lên vai Kaelen rồi quay về góc tối nằm tiếp như chưa có chuyện gì xảy ra."
+				"{@pagebreak}"
+				"&7Trang 5 / 8&r"
+				""
+				"Tôi quay sang định hỏi Lyra xem có muốn đổi ca nghỉ trước không thì thấy cô đã dựa lưng vào vách đá, nhắm mắt ngủ thiếp đi từ lúc nào. Quyển sách phép vẫn đặt trên đùi, hơi thở đều nhưng hàng mày vẫn hơi nhíu lại. Suốt hai ngày trong Minecells, cô là người phải căng thẳng nhất để giữ mạng sống cho cả năm người còn lại."
+				""
+				"Tôi không gọi cô dậy. Tôi chỉ thêm vài thanh củi vào đống lửa cho bớt lạnh, lấy chiếc áo choàng dự phòng nhẹ nhàng đắp lên vai cô rồi tiếp tục ngồi canh chừng màn mưa tro ngoài cửa hang."
+				""
+				"Chừng nửa tiếng sau, Lyra khẽ mở mắt. Nhận ra chiếc áo choàng trên vai và đống lửa đã được nhóm lại, cô quay sang nhìn tôi, ánh mắt thoáng vẻ áy náy lẫn bình yên."
+				""
+				"&e'Xin lỗi, tôi ngủ quên mất phiên gác,'&r cô nói khẽ. &e'Cậu thức một mình suốt à?'&r"
+				""
+				"&e'Cũng chẳng có con quái nào mò tới đâu,'&r tôi đưa cho cô cốc nước ấm vừa hâm trên than. &e'Cô nghỉ thêm chút đi, tôi quen thức khuya rồi.'&r"
+				"{@pagebreak}"
+				"&7Trang 6 / 8&r"
+				""
+				"Sáng hôm sau, chúng tôi lần theo la bàn tìm đến Court of Gnomes — cung điện cổ kỳ dị nằm giữa vùng đồi vắng. Khi Ren đội chiếc Red Gnome Hat lên bức tượng Golden Gnome Statue, một luồng khí nóng bùng lên hất tung lớp bụi đá: Gob, vị vua nổi loạn của tộc Gnome, bước ra với thanh đại kiếm cháy rực."
+				""
+				"Trận đánh với Gob nhanh và dữ dội hơn mọi đối thủ trước đây. Hắn nhỏ con nhưng mỗi nhát vung kiếm lại mang sức nặng kinh hoàng. Phải mất gần nửa buổi chiều phối hợp liên tục, cả đội mới hạ gục được vị vua điên cuồng ấy."
+				""
+				"Và ngay khoảnh khắc Gob tan thành ánh sáng, một hồi chuông trầm đục vô hình vang rền từ sâu dưới lòng đất, vọng khắp bốn phương trời."
+				"{@pagebreak}"
+				"&7Trang 7 / 8&r"
+				""
+				"Gió đột ngột đổi chiều. Lạnh buốt xương sống."
+				""
+				"Tôi ngước lên nhìn bầu trời xám đang tối sầm lại một tầng rõ rệt. Trong màn sương đằng xa, tiếng gầm của lũ quái vật thường bỗng trở nên trầm và hung tợn hơn hẳn — chúng bắt đầu khoác lên mình những bộ giáp sắt thép nặng nề."
+				""
+				"&e'Thế giới đã thực sự chú ý đến chúng ta rồi,'&r tôi khẽ ghi vội vào cuốn sổ, nét chữ hơi run. &e'&cGiai Đoạn 1&e vừa thức tỉnh.'&r"
+				""
+				"Trước khi rời khỏi mặt đất, chúng tôi thực hiện nốt thử thách cuối cùng của Terramity: Lyra giơ cao cây Lightning Staff, gọi một tia sét chói lòa giáng xuống ngay cạnh chú Sniffer cổ đại. Ánh chớp lóe lên, biến nó thành Super Sniffer rực sáng lôi điện. Trận chiến giữa cơn giông kết thúc trong tiếng sấm rền vang — và phần thưởng là nguồn nguyên liệu quý giá giúp cả đội rèn bộ trang bị mới."
+				"{@pagebreak}"
+				"&7Trang 8 / 8 — Hết Chương II&r"
+				""
+				"Chiều muộn hôm ấy, khung cổng Hắc Diện Thạch dựng giữa trại bùng cháy ánh tím rực rỡ. Hơi nóng từ bên kia cánh cổng phả ra làm lớp tro quanh chân chúng tôi khô cong lại."
+				""
+				"Kaelen, Torin, Ren và Sera lần lượt kiểm tra lại vũ khí rồi bước tới trước cánh cổng. Đi sau cùng, Lyra dừng lại nửa bước bên cạnh tôi, nhìn màn ánh sáng tím đang cuộn xoáy trước mặt:"
+				""
+				"&e'Bên kia là Địa Ngục đấy. Vào trong đó rồi, giữ đúng khoảng cách với tôi nhé — đừng để lạc đội hình.'&r"
+				""
+				"Tôi khẽ gật đầu, kiểm tra lại dây đeo chiếc la bàn: &e'Yên tâm. Tôi sẽ đi ngay sau lưng cô.'&r"
+				""
+				"Chúng tôi cùng hít một hơi thật sâu, rồi bước qua màn ánh sáng tím rực."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "6D9D898448F0E016"
+			rewards: [
+				{
+					count: 12
+					id: "445F2B087B7699C6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "3BDC9A1F0351C927"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q19_novel_2"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1F712C7DD41FFA08"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 0.99d
+			subtitle: "Cây Cầu Đen và Lời Hứa Dưới Cơn Mưa Tro"
+			tasks: [{
+				id: "54F10D03995FAA68"
+				title: "Đọc xong Tiểu Thuyết — Chương II"
+				type: "checkmark"
+			}]
+			title: "&e&lTiểu Thuyết — Chương II"
+			x: 11.61d
+			y: -4.73d
+		}
+		{
+			dependencies: ["0F9FEC5E63AF16A3"]
+			description: [
+				"&7Giữa bầu trời đỏ đặc quánh của Nether, ba chiếc đầu lâu đen cháy đánh thức thực thể hủy diệt mang hơi thở khô héo rút cạn mọi sự sống.&r"
+				""
+				"&b&lĐịa điểm:&r Trong Nether tìm &aminecraft:fortress&r săn 3 đầu Wither Skeleton."
+				"&6&lCách triệu hồi:&r Xếp 4 Soul Sand hình chữ T và đặt 3 đầu Wither Skeleton lên trên."
+			]
+			icon: "minecraft:nether_star"
+			id: "2978A6FB49129452"
+			rewards: [
+				{
+					count: 4
+					id: "0016553EBD417F3D"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 14
+					id: "4B5531385DCA7EB0"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4B26AB3DD5A356F7"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "49C97071831518A0"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q20_wither"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "599BD91EEF961102"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Đoạt Nether Star mở cổng The End và kích hoạt Giai Đoạn 2"
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: "minecraft:nether_star"
+				id: "5C0960B74F7FD265"
+				title: "Tiêu diệt The Wither"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bThe Wither — Khô Héo Địa Ngục"
+			x: -8.17d
+			y: -2.97d
+		}
+		{
+			dependencies: ["2978A6FB49129452"]
+			description: [
+				"&7Hắn không gầm thét như quái thú. Người Phán Xét đứng lặng dưới tầng hầm tòa tháp, khảo nghiệm kiếm ý và niềm tin của những kẻ dám tiến vào Hư Không.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld (giữa đại dương) tìm &aterramity:trial_spire&r bằng Explorer's Compass."
+				"&6&lCách triệu hồi:&r Đánh Dungeon Effigy / Sentry hoặc mở rương tầng trên lấy &aSpire Key&r, rồi xuống tầng hầm cắm vào &6Spire Keyhole&r."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0A8E314BF2FC1801"
+			rewards: [
+				{
+					count: 2
+					id: "6660178D8B84AD39"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "0D4DDFF1134DE769"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C35ADE6FAEB29EE"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "321F678911455ADE"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q21_trial_guardian"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "03AD6A825A397C04"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Đánh thức Giai Đoạn 3 và mở đường tới The End"
+			tasks: [{
+				entity: "terramity:trial_guardian"
+				icon: {
+					Count: 1
+					id: "minecraft:netherite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2590F9FF19A86264"
+				title: "Tiêu diệt Trial Guardian"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bTrial Guardian — Người Phán Xét"
+			x: -4.73d
+			y: -2.97d
+		}
+		{
+			dependencies: ["2978A6FB49129452"]
+			description: [
+				"&7Tiếng khóc ai oán vang từ đỉnh tháp dung nham. Quả cầu lửa của nó có thể thiêu rụi cả một tiểu đội nếu mất cảnh giác.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r dùng &aNature's Compass&r tìm biome &eWarped Forest&r hoặc &eSoul Sand Valley&r để tìm tháp &6Awful Dungeon&r — Explorer's Compass không tìm được công trình này."
+				"&6&lCách triệu hồi:&r Lên tầng đỉnh và bấm chuột phải trực tiếp vào &eAwful Ghast Altar&r."
+			]
+			icon: "minecraft:ghast_tear"
+			id: "07A5C92779232187"
+			rewards: [
+				{
+					count: 2
+					id: "7D9E392BECDA9E7D"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1755EAC755EA60C5"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q22_awful_ghast"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2FF2D293C7DA14EB"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Ác linh gào thét trên đỉnh tháp địa ngục"
+			tasks: [{
+				entity: "stalwart_dungeons:awful_ghast"
+				icon: "minecraft:ghast_tear"
+				id: "18D324D7C2AA9989"
+				title: "Tiêu diệt Awful Ghast"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Awful Ghast"
+			x: -1.72d
+			y: -2.97d
+		}
+		{
+			dependencies: ["07A5C92779232187"]
+			description: [
+				"&7Ẩn trong đại sảnh đá đen của Keeping Castle, kẻ cai ngục địa ngục canh giữ những bản rèn cổ xưa bằng sức mạnh tàn bạo.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r dùng &aNature's Compass&r tìm biome &eCrimson Forest&r hoặc &eNether Wastes&r để tìm lâu đài &6Keeping Castle&r — Explorer's Compass không tìm được công trình này."
+				"&6&lCách triệu hồi:&r Vào sảnh chính và bấm chuột phải trực tiếp vào &eNether Keeper Altar&r."
+			]
+			icon: "minecraft:nether_bricks"
+			id: "18256F96A3B33C94"
+			rewards: [
+				{
+					count: 2
+					id: "1A0053E384926AE1"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "4A1DC4D4DCA435D5"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q23_nether_keeper"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2F3C43E11ED3458A"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Chúa tể thiết giáp của pháo đài địa ngục"
+			tasks: [{
+				entity: "stalwart_dungeons:nether_keeper"
+				icon: "minecraft:nether_bricks"
+				id: "355E6FF4946A3DD9"
+				title: "Tiêu diệt Nether Keeper"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Nether Keeper"
+			x: 0.52d
+			y: -2.97d
+		}
+		{
+			dependencies: ["18256F96A3B33C94"]
+			description: [
+				"&7Sinh vật khổng lồ sinh ra từ chính lõi nóng chảy của Nether, xem biển dung nham như nguồn sống bất tận.&r"
+				""
+				"&b&lĐịa điểm:&r Trong Nether tìm &alegendary_monsters:lava_eater_spawn&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:magma_cream"
+			id: "19FEC2168DAE6D40"
+			rewards: [
+				{
+					count: 2
+					id: "70A2A1FA7021495A"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1A26AC25BAC1AB14"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q24_lava_eater"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1CC57A2D3ABDF9B9"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Cự thú nuốt chửng dung nham"
+			tasks: [{
+				entity: "legendary_monsters:lava_eater"
+				icon: "minecraft:magma_cream"
+				id: "6A47530FBBB07DB8"
+				title: "Tiêu diệt Lava Eater"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Lava Eater"
+			x: 2.75d
+			y: -2.97d
+		}
+		{
+			dependencies: ["19FEC2168DAE6D40"]
+			description: [
+				"&7Kết tinh từ hàng nghìn linh hồn cháy rụi dưới thung lũng cát linh hồn, nó mang cơn phẫn nộ không bao giờ nguôi.&r"
+				""
+				"&b&lĐịa điểm:&r Trong Nether tìm &alegendary_monsters:soul_fortress_remains&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "7A33CF7F19F1597E"
+			rewards: [
+				{
+					count: 2
+					id: "166461D727A9F3D7"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "317B24420A9B6D09"
+					type: "xp_levels"
+					xp_levels: 13
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q25_withered_abom"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "32DCD8BD48A82B03"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Quái thai khô héo giữa tàn tích linh hồn"
+			tasks: [{
+				entity: "legendary_monsters:withered_abomination"
+				icon: "minecraft:wither_skeleton_skull"
+				id: "50496FBF971D135E"
+				title: "Tiêu diệt Withered Abomination"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Withered Abomination"
+			x: 4.99d
+			y: -2.97d
+		}
+		{
+			dependencies: ["7A33CF7F19F1597E"]
+			description: [
+				"&7Nơi cánh rừng nấm xanh u tịch, một tổ nấm khổng lồ đã tự sinh ra ý thức và nuốt chửng mọi kẻ lạc bước.&r"
+				""
+				"&b&lĐịa điểm:&r Trong Nether tìm &alegendary_monsters:warped_fungussus_nest&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:warped_fungus"
+			id: "55F7BC9CA66D4A3A"
+			rewards: [
+				{
+					id: "447AAC3A130B9898"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "2C4060D2345F3EC8"
+					type: "xp_levels"
+					xp_levels: 14
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q26_warped_fungus"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "51DDBD2279F4E7FC"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Cổ nấm đột biến giữa rừng xanh dị giới"
+			tasks: [{
+				entity: "legendary_monsters:warped_fungussus"
+				icon: "minecraft:warped_fungus"
+				id: "2EA15F28ADB445A6"
+				title: "Tiêu diệt Warped Fungussus"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Warped Fungussus"
+			x: 7.22d
+			y: -2.97d
+		}
+		{
+			dependencies: ["2978A6FB49129452"]
+			description: [
+				"&7Xếp khung Glowstone và đổ xô nước để bước lên biển mây The Aether. Cánh cửa đầu tiên của thiên đường bỏ hoang được canh giữ bởi khối thạch giáp ngàn năm.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &aaether:bronze_dungeon&r."
+				"&c&lLưu ý:&r Chỉ dùng Cúp mới gây sát thương lên Slider!"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "67089447238A7793"
+			rewards: [
+				{
+					id: "526FC29C0455E903"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "37CAE55A1D14989C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q27_slider"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2458A681152A1300"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Khối đá sống chỉ khuất phục trước lưỡi cúp"
+			tasks: [{
+				entity: "aether:slider"
+				icon: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "455FD2C753417977"
+				title: "Tiêu diệt Slider"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bSlider — Cổ Máy Đền Đồng"
+			x: -8.17d
+			y: -0.99d
+		}
+		{
+			dependencies: ["67089447238A7793"]
+			description: [
+				"&7Giữa ngôi đền trắng lơ lửng trên mây, Nữ Hoàng Chiến Thần chỉ chấp nhận giao đấu với những kẻ đủ bản lĩnh thu thập đủ mười tấm huy chương chiến thắng.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &aaether:silver_dungeon&r."
+				"&6&lCách thách đấu:&r Đánh Valkyrie thường gom đủ 10 Victory Medal rồi nói chuyện với Nữ Hoàng."
+			]
+			icon: "minecraft:feather"
+			id: "095A95781A713DC7"
+			rewards: [
+				{
+					id: "525A54B0C36D1B9E"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6A55239DDB0EF11A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q28_valkyrie"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "65B88AE99D8B9DEE"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Cuộc đấu danh dự giữa biển mây trắng"
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				icon: "minecraft:feather"
+				id: "3320F7A1AC19AE51"
+				title: "Tiêu diệt Valkyrie Queen"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bValkyrie Queen — Nữ Hoàng Đền Bạc"
+			x: -5.76d
+			y: -0.99d
+		}
+		{
+			dependencies: ["095A95781A713DC7"]
+			description: [
+				"&7Sức nóng từ hang vàng làm méo mó cả bầu không khí. Lưỡi kiếm thường không chạm tới hắn — chỉ có băng giá phản đòn mới phá nổi lớp khiên lửa.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &aaether:gold_dungeon&r."
+				"&c&lMẹo:&r Nói chuyện khiêu khích rồi đánh bật các quả cầu băng bay ngược vào Sun Spirit."
+			]
+			icon: "minecraft:blaze_powder"
+			id: "159779C778CD2EE3"
+			rewards: [
+				{
+					count: 2
+					id: "0B63F130CB3C41E4"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "294F9E7B34804C08"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q29_sun_spirit"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1EE8F5BDF459F253"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Ngọn lửa vĩnh cửu thiêu đốt tầng mây"
+			tasks: [{
+				entity: "aether:sun_spirit"
+				icon: "minecraft:blaze_powder"
+				id: "660951AE2BC18758"
+				title: "Tiêu diệt Sun Spirit"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bSun Spirit — Thần Mặt Trời Đền Vàng"
+			x: -3.35d
+			y: -0.99d
+		}
+		{
+			dependencies: ["159779C778CD2EE3"]
+			description: [
+				"&7Tiếng ngân trầm lắng từng ru ngủ cả biển mây nay biến thành tiếng gầm đầy cảnh giác trên đỉnh Đền Bạch Kim.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &alost_aether_content:platinum_dungeon&r."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "019681D4491A6C41"
+			rewards: [
+				{
+					count: 6
+					id: "41D93EBDD2188F3D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "59CFB6504C69657E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q30_aerwhale"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "41CBF8023A78B3A8"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Sinh vật thống trị bầu trời Đền Bạch Kim"
+			tasks: [{
+				entity: "lost_aether_content:aerwhale_king"
+				icon: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "438DB6912BD0AEC6"
+				title: "Tiêu diệt Aerwhale King"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bAerwhale King — Vua Cá Voi Mây"
+			x: -0.95d
+			y: -0.99d
+		}
+		{
+			dependencies: ["019681D4491A6C41"]
+			description: [
+				"&7Một thí nghiệm thất bại từ kỷ nguyên Thiên Giới bị phong kín suốt trăm năm, để lại chất độc lan tràn khắp căn phòng đá.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &aancient_aether:sentry_laboratory&r."
+			]
+			icon: "minecraft:spore_blossom"
+			id: "34DB5C5EA16B7053"
+			rewards: [
+				{
+					count: 2
+					id: "1C991806CE4A228C"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					id: "1CA0DDF374300CAB"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q31_aechor"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7F49A2ABEFA60D0F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Cổ hoa đột biến trong phòng thí nghiệm bỏ hoang"
+			tasks: [{
+				entity: "ancient_aether:mutated_aechor_plant"
+				icon: "minecraft:spore_blossom"
+				id: "206CBCD7454B9A82"
+				title: "Tiêu diệt Mutated Aechor Plant"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bMutated Aechor Plant"
+			x: 1.46d
+			y: -0.99d
+		}
+		{
+			dependencies: ["34DB5C5EA16B7053"]
+			description: [
+				"&7Giữa cơn bão không bao giờ ngừng trên Đền Đồng Thau, một con mắt cổ đại điều khiển cuồng phong hất văng mọi kẻ yếu lòng xuống vực mây.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &adeep_aether:brass_dungeon&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Vào phòng boss và đánh vào khối gió giữa phòng để đánh thức Eye of the Storm."
+			]
+			icon: "minecraft:ender_eye"
+			id: "5009C14A76A12CAB"
+			rewards: [
+				{
+					count: 2
+					id: "647D94F0C031EA8A"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "3D1DF028DAC2A487"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "7D71502D08CDF5B9"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q32_eots"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "35BF97E349079D28"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Cơn cuồng phong bất tận của Đền Đồng Thau"
+			tasks: [{
+				entity: "deep_aether:eots_controller"
+				icon: "minecraft:ender_eye"
+				id: "4FC78943FF3DF619"
+				title: "Tiêu diệt Eye of the Storm"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bEye of the Storm — Con Mắt Bão Tố"
+			x: 3.87d
+			y: -0.99d
+		}
+		{
+			dependencies: ["5009C14A76A12CAB"]
+			description: [
+				"&7Con rồng cổ đại mang ánh cực quang ngủ say trên tầng mây cao nhất. Đánh bại nó là khép lại hoàn toàn khúc bi ca của Thiên Giới The Aether.&r"
+				""
+				"&b&lĐịa điểm:&r Trong The Aether tìm &aaether_dragon:dragon_aether&r hoặc &aaether_dragon:dragon_overworld&r trên mặt đất."
+			]
+			icon: "minecraft:amethyst_cluster"
+			id: "6FD544125FFBF39E"
+			rewards: [
+				{
+					count: 3
+					id: "0950269DA42C3915"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3E4B7FAB84710176"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "215F81EBD6E3DB60"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "45F1B5A7796576ED"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q33_aether_dragon"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "4C961B216FB62E4E"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.92d
+			subtitle: "Chúa tể tối thượng cuối cùng của chín tầng mây"
+			tasks: [{
+				entity: "aether_dragon:aetherdragon"
+				icon: "minecraft:amethyst_cluster"
+				id: "5A271BBC59FBA5FA"
+				title: "Tiêu diệt Aether Dragon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bAether Dragon — Rồng Thiên Giới"
+			x: 6.62d
+			y: -0.99d
+		}
+		{
+			dependencies: ["0A8E314BF2FC1801"]
+			description: [
+				"&6&lCHƯƠNG III: BIỂN LỬA ĐỊA NGỤC VÀ CÁNH HOA TRÊN MÂY&r"
+				"&7Trang 1 / 10&r"
+				""
+				"Nether nóng đến mức chỉ cần hít thở sâu một chút thôi cũng thấy rát bỏng cả cổ họng."
+				""
+				"Bầu trời nơi đây là một mái vòm đá đỏ quánh không bao giờ biết đến bình minh. Dưới chân chúng tôi là những dòng sông dung nham cuồn cuộn sôi sục, còn trên những cây cầu đổ nát của Pháo Đài Địa Ngục là vô số bóng đen lặng lẽ tuần tra."
+				""
+				"Cả nhóm mất nhiều ngày ròng rã băng qua biển lửa, hạ gục những ác linh trấn giữ tầng sâu như Awful Ghast trên đỉnh tháp, Nether Keeper trong pháo đài thiết giáp, Lava Eater ẩn dưới dung nham, Withered Abomination giữa tàn tích linh hồn và Warped Fungussus trong khu rừng xanh kỳ dị — tất cả để gom đủ ba chiếc đầu lâu đen cháy."
+				"{@pagebreak}"
+				"&7Trang 2 / 10&r"
+				""
+				"Trong một căn hầm đá đào sâu dưới vách núi Nether, Kaelen hít một hơi dài rồi tự tay đặt chiếc đầu lâu thứ ba lên khối Cát Linh Hồn."
+				""
+				"Ngay lập tức, cơn bão hắc ám nổ tung. The Wither gầm lên tiếng thét làm nứt toác cả vòm đá trên đầu chúng tôi. Những đầu lâu bay tới tấp phá nát từng mảng tường, phủ kín căn hầm trong khói đen đặc quánh và lời nguyền héo mòn ăn mòn tận xương tủy."
+				""
+				"Torin bị sức ép hất văng vào vách đá, máu chảy dọc thái dương nhưng vẫn nghiến răng dựng khiên đứng dậy. Ren và Sera len lỏi trong làn khói chém đứt đường bay của con quái thú ba đầu, còn Kaelen nhảy thẳng từ gờ đá cao chém bổ xuống."
+				"{@pagebreak}"
+				"&7Trang 3 / 10&r"
+				""
+				"Thế nhưng đúng lúc The Wither phát nổ lần cuối trước khi chuyển pha, một tảng đá cháy rực trên trần hầm sập thẳng xuống đúng vị trí Lyra đang đứng. Ma lực của cô vừa cạn sạch sau khi tung vòng hồi máu cho Torin; đôi chân cô gần như khuỵu xuống không kịp né."
+				""
+				"Mọi âm thanh quanh tôi như tắt lịm. Tôi chỉ thấy bóng đá đen lao xuống bóng dáng nhỏ bé ấy — và cơ thể tôi tự lao tới trước cả khi lý trí kịp ra lệnh."
+				""
+				"Tôi ôm chặt lấy Lyra, dùng toàn lực đẩy cả hai lăn vào hốc đá ven tường. Một mảnh đá nóng rực sượt mạnh qua lưng áo choàng tôi, đốt rát da thịt. Vài giây sau, tiếng gầm cuối cùng vang lên — nhát kiếm của Kaelen và Ren kết liễu The Wither. Ngôi Sao Địa Ngục rơi xuống nền tro, tỏa ánh sáng trắng lạnh lẽo. Phong ấn The End đã mở, nhưng cùng lúc đó &cGiai Đoạn 2&r giáng xuống toàn thế giới."
+				"{@pagebreak}"
+				"&7Trang 4 / 10&r"
+				""
+				"Đêm ấy trong hang trú ẩn xây bằng đá hắc diện, vết bỏng sau lưng tôi không quá nguy hiểm nhưng rát đến mức không nằm thẳng được. Khi bốn người kia đã ra cửa hang chia phiên gác, Lyra ngồi cạnh tôi thoa thuốc. Khác với vẻ điềm tĩnh thường ngày, đôi tay cô hơi run và im lặng suốt một lúc lâu."
+				""
+				"&e'Cậu có biết lúc tảng đá đó sập xuống tôi sợ thế nào không?'&r giọng cô khàn đi, mắt vẫn nhìn vào dải băng trắng trên tay. &e'Tôi đã dặn cậu đừng liều mạng thay tôi rồi mà. Lỡ lúc đó cậu không kịp lăn vào hốc đá thì sao?'&r"
+				""
+				"Nhìn khóe mắt cô hơi đỏ lên dưới ánh đuốc, tôi bỗng thấy cổ họng mình nghẹn lại. Lần đầu tiên tôi nhận ra sự điềm tĩnh của cô pháp sư này chỉ là lớp vỏ cô cố gồng lên trước mặt mọi người."
+				"{@pagebreak}"
+				"&7Trang 5 / 10&r"
+				""
+				"Tiếng dung nham chảy ầm ầm ngoài xa bỗng trở nên thật xa xăm. Tôi khẽ đặt tay lên cổ tay đang run nhẹ của cô, cố giữ giọng mình thật vững:"
+				""
+				"&e'Xin lỗi đã làm cô lo, Lyra. Lúc đó tôi chỉ nghĩ nếu cô ngã xuống thì cả đội mất chỗ dựa, và... tôi cũng không muốn nhìn thấy cô bị thương ngay trước mắt mình.'&r"
+				""
+				"Lyra im lặng vài giây, rồi khẽ thở hắt ra một hơi dài, bàn tay cô cuối cùng cũng thả lỏng dưới tay tôi."
+				""
+				"&e'Vậy thì cả hai chúng ta phải tự biết giữ mạng mình,'&r cô nói nhỏ, ánh mắt tím nhìn thẳng vào tôi. &e'Tôi không muốn mất thêm bất kỳ ai nữa — đặc biệt là cậu.'&r"
+				""
+				"Không có lời nào thừa thãi sau đó. Nhưng từ đêm hôm ấy dưới đáy Nether, giữa tôi và cô đã có một sợi dây lặng lẽ bền chặt hơn tất cả."
+				"{@pagebreak}"
+				"&7Trang 6 / 10&r"
+				""
+				"Rời khỏi Địa Ngục, ai cũng hiểu chúng tôi vẫn chưa đủ sức để bước ngay vào Hư Không The End. Theo ghi chép trong cuốn cổ thư của Lyra, chúng tôi xếp khung Đá Phát Sáng rồi đổ xuống một dòng nước trong veo. Cánh cổng ánh vàng mở ra — dẫn lên &bThe Aether&r."
+				""
+				"Đặt chân lên đảo mây đầu tiên, tất cả chúng tôi đều đứng lặng hồi lâu. Biển mây trắng xóa trải dài tới tận chân trời, gió thổi mát rượi và ánh nắng nhạt dịu dàng phủ lên đồng cỏ xanh ngọc. Đó là nơi đẹp nhất chúng tôi từng thấy kể từ Ngày Tro Rơi — nhưng đằng sau vẻ đẹp ấy vẫn là sự tĩnh lặng rợn người của một Thiên Giới đã bị các vị thần bỏ rơi."
+				"{@pagebreak}"
+				"&7Trang 7 / 10&r"
+				""
+				"Chúng tôi lần lượt bước qua sáu ngôi đền trên mây. Trong Đền Đồng, Torin nện vỡ lớp vỏ đá của Slider bằng cây cúp kim cương. Trong Đền Vàng, cả đội đứng vòng tròn đánh bật từng quả cầu băng phá vỡ khiên lửa của Sun Spirit. Giữa cơn bão trên cao, Aerwhale King, Mutated Aechor Plant, Eye of the Storm và con rồng cổ đại Aether Dragon lần lượt gục ngã."
+				""
+				"Đáng nhớ nhất là Đền Bạc. Sau khi gom đủ mười Victory Medal, Kaelen bước lên chính điện đấu tay đôi danh dự với Valkyrie Queen. Đó là một trận kiếm thuật tuyệt đẹp đến nín thở. Tôi để ý thấy suốt trận đấu, Sera đứng im bên chân cột đá cẩm thạch, đôi tay nắm chặt chuôi đoản kiếm đến trắng bệch các đốt ngón tay. Đến khi Valkyrie Queen cúi đầu mỉm cười tan vào ánh sáng, Sera mới khẽ thở phào một tiếng gần như không ai nghe thấy — trừ tôi đang đứng ngay gần đó."
+				"{@pagebreak}"
+				"&7Trang 8 / 10&r"
+				""
+				"Buổi chiều cuối cùng trước khi rời Thiên Giới, cả nhóm dừng chân trên một mỏm đảo mây nhìn ra biển nắng nhạt. Bốn người kia tụm lại sửa giáp và chia đồ phép ở phía sau, còn tôi và Lyra ngồi cạnh nhau bên mép cỏ, lắng nghe tiếng gió trên cao."
+				""
+				"Lâu lắm rồi mới có một buổi chiều không phải nghe tiếng gầm của quái vật. Lyra cúi xuống hái một bông hoa Aether nhỏ màu xanh bạc mọc sát mép đá, rồi cẩn thận kẹp nó vào trang giữa cuốn Biên Niên Sử đang mở trên đùi tôi."
+				"{@pagebreak}"
+				"&7Trang 9 / 10&r"
+				""
+				"&e'Làm dấu trang đi,'&r cô khẽ nói, ánh mắt nhìn ra biển mây trải dài vô tận. &e'Xuống lại dưới kia rồi lại toàn tro bụi thôi. Giữ lấy bông hoa này để sau này chúng ta không quên ánh nắng thật sự trông như thế nào.'&r"
+				""
+				"Tôi khép cuốn sổ lại, khẽ mỉm cười: &e'Tôi sẽ giữ kỹ. Khi nào chuyện dưới mặt đất xong xuôi, tôi sẽ mở lại trang này cho cô xem.'&r"
+				""
+				"Lyra gật đầu nhẹ. Hai chúng tôi ngồi im bên nhau ngắm hoàng hôn phủ vàng lên tầng mây trắng — chẳng cần nói thêm gì, chỉ thấy lòng bình yên lạ thường trước khi bước tiếp vào giông bão."
+				"{@pagebreak}"
+				"&7Trang 10 / 10 — Hết Chương III&r"
+				""
+				"Trở về mặt đất với nguồn sức mạnh mới từ Thiên Giới, chúng tôi tiến thẳng tới Trial Spire. Dưới tầng hầm đá lạnh lẽo, tôi tra chiếc Spire Key vào ổ khóa cổ. Trial Guardian bước ra như một pho tượng thép hoàn mỹ."
+				""
+				"Không có sự điên cuồng hay thù hận nào ở hắn — đó là một bài khảo nghiệm lạnh lùng về nhịp thở, kỹ năng và niềm tin giữa sáu con người. Khi nhát đòn đồng loạt của cả đội khiến Trial Guardian khuỵu gối tan vào ánh sáng, hắn khẽ cúi đầu chào chúng tôi như lời công nhận cuối cùng."
+				""
+				"Bầu trời rung lên đợt chấn động thứ ba: &cGiai Đoạn 3&r đã mở. Những mạch quặng sâu thẳm nhất của thế giới hiện ra — và phía trước chúng tôi giờ chỉ còn lại cánh cổng đen dẫn tới The End."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "386C1CCF7FF09E0B"
+			rewards: [
+				{
+					count: 16
+					id: "50BB86B63654743F"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "64CE7482AB520B94"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q34_novel_3"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2B0D48F1AF039BE5"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 0.99d
+			subtitle: "Biển Lửa Địa Ngục và Cánh Hoa Trên Biển Mây"
+			tasks: [{
+				id: "7FAB7B9B1383F1F7"
+				title: "Đọc xong Tiểu Thuyết — Chương III"
+				type: "checkmark"
+			}]
+			title: "&e&lTiểu Thuyết — Chương III"
+			x: 11.61d
+			y: -1.87d
+		}
+		{
+			dependencies: ["0A8E314BF2FC1801"]
+			description: [
+				"&7Giữa bầu trời không một ánh sao, con rồng cổ đại của Hư Không đã bị ba tầng bóng tối cường hóa đến mức đáng sợ. Nhưng nó không phải điểm kết thúc — mà là cánh cửa mở ra thử thách thật sự.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &aminecraft:stronghold&r trên mặt đất, lắp đủ 12 Eye of Ender để vào The End."
+			]
+			icon: "minecraft:dragon_head"
+			id: "3954D4953B27DFF9"
+			rewards: [
+				{
+					count: 6
+					id: "42F9EF4F79B26628"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					id: "2818822500D1194A"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6506ECB15B1C8B5D"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "0DD777FB6525D962"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q35_dragon"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7094922948188BEC"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.02d
+			subtitle: "Phá vỡ ổ khóa cuối cùng của Tam Đại Chiến Dịch"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: "minecraft:dragon_head"
+				id: "0C977A874A111079"
+				title: "Tiêu diệt Ender Dragon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5Ender Dragon — Con Rồng Hư Không"
+			x: -7.31d
+			y: 0.99d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&7Ngoài những hòn đảo trơ trọi tận cùng Hư Không, lớp vỏ bất khả xâm phạm của Shelterer giữ chặt kho báu của những người đi trước.&r"
+				""
+				"&b&lĐịa điểm:&r Ngoài đảo xa &5The End&r (biome &eEnd Midlands&r hoặc &eEnd Highlands&r) tìm pháo đài &6End Dungeon&r — Explorer's Compass không tìm được công trình này."
+				"&6&lCách triệu hồi:&r Bấm chuột phải trực tiếp vào &eShelterer Altar&r bên trong."
+			]
+			icon: "minecraft:shulker_box"
+			id: "0372DFA8500AFBD4"
+			rewards: [
+				{
+					count: 2
+					id: "2D4200C8192C819A"
+					item: "minecraft:shulker_box"
+					type: "item"
+				}
+				{
+					id: "087EC8F95ACAAC5D"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "3552808B41E2BB22"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q36_shelterer"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "60BAA34E65FD63A6"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Kẻ ẩn mình trong pháo đài Shulker ngoài đảo xa"
+			tasks: [{
+				entity: "stalwart_dungeons:shelterer"
+				icon: "minecraft:shulker_box"
+				id: "2AE59372DD8CC387"
+				title: "Tiêu diệt Shelterer"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Shelterer — Pháo Đài Sống"
+			x: -2.58d
+			y: 0.99d
+		}
+		{
+			dependencies: ["0372DFA8500AFBD4"]
+			description: [
+				"&7Cao lêu nghêu giữa ánh sáng tím mờ ảo, Chorusent bước ra từ tòa tháp đổ nát với những cú giáng làm nứt toác đá End.&r"
+				""
+				"&b&lĐịa điểm:&r Ngoài đảo xa The End tìm &alegendary_monsters:ancient_tower_remains&r."
+			]
+			icon: "minecraft:chorus_fruit"
+			id: "4CE176B1BE8FFCCC"
+			rewards: [
+				{
+					id: "16482777A4369363"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "3578BEDF1B244FCF"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q37_chorusent"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "525A3DD1E3FF0A76"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Sinh vật dị biến nơi tàn tích tháp The End"
+			tasks: [{
+				entity: "legendary_monsters:endersent"
+				icon: "minecraft:chorus_fruit"
+				id: "4D3108D19E015C9D"
+				title: "Tiêu diệt Chorusent"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Chorusent — Bóng Đêm Tháp Cổ"
+			x: 1.72d
+			y: 0.99d
+		}
+		{
+			dependencies: ["4CE176B1BE8FFCCC"]
+			description: [
+				"&7Đừng vội tin vào những chiếc rương nằm lặng lẽ giữa tòa tháp cao — đôi khi chính kho báu lại đang chờ nuốt chửng kẻ tìm kiếm nó.&r"
+				""
+				"&b&lĐịa điểm:&r Ngoài đảo xa The End tìm &alegendary_monsters:shulker_tower&r."
+			]
+			icon: "minecraft:shulker_shell"
+			id: "02ACCEE0CC5C987E"
+			rewards: [
+				{
+					count: 2
+					id: "16EF8E1D7D9D67E7"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "189C41FAA713F14E"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "2696CC5586542A66"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q38_shulker_mimic"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "15E525E1637B9C67"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Cái bẫy tử thần trên đỉnh tháp Shulker"
+			tasks: [{
+				entity: "legendary_monsters:shulker_mimic"
+				icon: "minecraft:shulker_shell"
+				id: "67250AB5671FFC66"
+				title: "Tiêu diệt Shulker Mimic"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Shulker Mimic — Rương Giả Hư Không"
+			x: 6.02d
+			y: 0.99d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&6&lCHƯƠNG IV: BẦU TRỜI KHÔNG SAO — HỒI KẾT GIẢ DỐI&r"
+				"&7Trang 1 / 8&r"
+				""
+				"Khoảnh khắc cả sáu người cùng nhảy xuống khung cổng đen sâu thẳm trong Stronghold, mọi âm thanh của thế giới đột ngột bị nuốt chửng."
+				""
+				"The End hiện ra trước mắt chúng tôi như một khoảng trống bị cắt lìa khỏi thời gian. Không có mặt trời, không có mặt trăng, cũng chẳng có lấy một vì sao nhỏ. Chỉ có một hòn đảo đá vàng trơ trọi lơ lửng giữa màn đêm tím sẫm vô tận, và mười ngọn tháp hắc diện vươn lên như những mũi giáo chọc thẳng vào hư không."
+				""
+				"&e'Hơi lạnh đấy,'&r Torin siết chặt cây chiến búa, hơi thở tan thành làn khói trắng mỏng. &e'Xong con rồng này, liệu mọi chuyện có kết thúc thật không?'&r"
+				""
+				"Không ai trả lời. Nhưng trong lòng mỗi người đều thầm hy vọng câu trả lời là có."
+				"{@pagebreak}"
+				"&7Trang 2 / 8&r"
+				""
+				"Tiếng vỗ cánh khổng lồ xé toạc sự im lặng. Ender Dragon lao thẳng xuống từ bóng tối dày đặc."
+				""
+				"Nhưng đây hoàn toàn không phải con rồng trong những câu chuyện cổ tích cũ. Sức mạnh tràn ra từ ba tầng Giai Đoạn đã biến nó thành một cơn ác mộng thực sự: lớp vảy đen cứng như sắt nguội, hơi thở tím rực đủ sức thiêu rụi cả mảng đá lớn trong chớp mắt."
+				""
+				"Cuộc chiến lập tức bùng nổ giữa nền đá rung chuyển. Sera bật nhảy lên từng gờ tháp, từng mũi tên bắn ra lạnh lùng phá nát những trụ End Crystal đang hồi máu cho rồng. Ren tung móc câu lao vút giữa không trung, cặp song đao lóe sáng cắt ngang cánh rồng mỗi lần nó sà xuống."
+				"{@pagebreak}"
+				"&7Trang 3 / 8&r"
+				""
+				"Dưới mặt đất, Kaelen và Torin tạo thành bức tường thép hứng trọn những cú lao bổ long trời lở đất. Còn tôi và Lyra đứng cạnh nhau ở vòng ngoài — chẳng cần nói thành lời, chỉ cần một ánh mắt là tôi đã biết lúc nào cô cần tôi che chắn, lúc nào cô sắp tung luồng ma pháp áp chế."
+				""
+				"Một lần con rồng quét đuôi làm cả mảng đá dưới chân nứt toác, bụi tím mù mịt. Tôi theo phản xạ kéo mạnh vai Lyra lùi lại khỏi rìa vực hư không. Khi làn khói tan đi, cô nhìn tôi thở dốc rồi gật đầu dứt khoát:"
+				""
+				"&e'Kịp lúc lắm. Phía bên trái còn một trụ nữa, cậu yểm trợ nhé!'&r"
+				""
+				"Tôi giương cung bắn gãy trụ Crystal cuối cùng ngay lúc luồng phép tím của Lyra khóa chặt đường bay của con rồng."
+				"{@pagebreak}"
+				"&7Trang 4 / 8&r"
+				""
+				"Khi trụ Crystal cuối cùng vỡ tan, Ender Dragon gào lên một tiếng bi thương rồi lao xuống chính giữa đài đá. Cả sáu người cùng dồn hết sức lực còn lại cho đợt tổng công kích cuối cùng. Ánh kiếm, búa thép, song đao và cột phép tím đồng loạt giáng xuống."
+				""
+				"Con rồng cuối cùng của Hư Không từ từ nâng thân hình khổng lồ lên giữa không trung, rồi tan vỡ thành muôn vàn dải sáng tím rực rỡ như pháo hoa giữa bầu trời không sao."
+				""
+				"Tất cả chúng tôi đều ngã phịch xuống nền đá lạnh, thở dốc đến đau cả lồng ngực. Ren nằm dang tay cười lớn: &e'Thắng rồi! Thắng thật rồi mọi người ơi! Về mặt đất ăn mừng thôi!'&r"
+				"{@pagebreak}"
+				"&7Trang 5 / 8&r"
+				""
+				"Nhưng nụ cười trên môi Ren tắt lịm chỉ sau ba giây."
+				""
+				"Bầu trời đen kịt phía sau đài đá không hề sáng lên. Ngược lại, từng vết nứt dài màu đỏ thẫm bất ngờ rạch ngang khoảng không — giống hệt những mạch máu khổng lồ đang đập thình thịch ngoài rìa thực tại. Một luồng khí lạnh lẽo cổ xưa tràn qua, làm ngay cả thanh đại kiếm trong tay Kaelen cũng khẽ rung lên bần bật."
+				""
+				"Tôi vội lật nhanh cuốn Biên Niên Sử. Các trang giấy trống ở cuối sách đang tự hiện lên những dòng chữ cổ mờ ảo khi cộng hưởng với chiếc la bàn trong tay tôi."
+				""
+				"&e'Chưa xong đâu...'&r giọng tôi khàn đi. &e'Ender Dragon chưa bao giờ là cội nguồn của Ngày Tận Thế. Nó chỉ là ổ khóa cuối cùng giữ ba thế lực cổ xưa không tràn vào thế giới này. Và chúng ta... vừa tự tay phá vỡ ổ khóa ấy.'&r"
+				"{@pagebreak}"
+				"&7Trang 6 / 8&r"
+				""
+				"Sự im lặng nặng trĩu bao trùm cả hòn đảo đá. Sau bao nhiêu trận chiến tưởng chừng đã chạm tay tới hòa bình, sự thật ấy giống như một gáo nước đá dội thẳng xuống tinh thần cả đội."
+				""
+				"Chúng tôi buộc phải tiến sâu ra các ngoại đảo của The End để tìm kiếm nguồn trang bị mới và dẹp yên những sinh vật dị biến đang thức giấc sau cái chết của con rồng: Shelterer trong pháo đài đá tím, Endersent nơi tàn tích tháp cổ, và cái bẫy tử thần Shulker Mimic trên đỉnh tháp cao."
+				""
+				"Đêm nghỉ chân trên một mỏm đảo hoang vắng nhìn ra vực sâu vô tận, không ai còn đủ sức đùa giỡn như mọi khi. Torin im lặng sửa lại cán búa bị nứt. Kaelen ngồi nhìn xuống khoảng không đen ngòm, còn Sera ngồi lặng lẽ cách anh chỉ một sải tay, dùng khăn vải lau sạch từng vết bụi tím trên bao kiếm của mình."
+				"{@pagebreak}"
+				"&7Trang 7 / 8&r"
+				""
+				"Lyra đứng một mình sát mép đá, gió hư không thổi tung vạt áo choàng. Trong không gian lạnh ngắt không một bóng sao, trông cô mệt mỏi hơn bất kỳ lúc nào kể từ đầu hành trình."
+				""
+				"Tôi bước tới đứng bên cạnh cô. Tôi không biết phải nói câu an ủi hoa mỹ nào — vì chính tôi cũng cảm nhận rõ sức nặng của ba chiến dịch sắp tới. Tôi chỉ lặng lẽ đứng cạnh chắn bớt luồng gió lạnh, rồi đặt nhẹ tay mình lên bàn tay đang siết chặt cây trượng của cô."
+				""
+				"Lyra khẽ quay sang nhìn tôi, rồi thả lỏng những ngón tay lạnh buốt ấy ra, khẽ đáp nhỏ:"
+				""
+				"&e'May là vẫn còn có cậu đứng đây. Có lúc tôi thật sự sợ... chúng ta cứ đi mãi mà không bao giờ thấy được điểm dừng.'&r"
+				"{@pagebreak}"
+				"&7Trang 8 / 8 — Hết Chương IV&r"
+				""
+				"&e'Sẽ có điểm dừng thôi,'&r tôi nhìn ra khoảng không đen thẫm phía trước, giọng trầm xuống. &e'Chúng ta đã đi qua mặt đất, Địa Ngục lẫn Thiên Giới rồi. Chỉ còn vài bước nữa — tôi sẽ không để tất cả công sức của cả nhóm dừng lại ở đây.'&r"
+				""
+				"Lyra khẽ mỉm cười, ánh mắt tím lấy lại vẻ kiên định quen thuộc. Phía sau lưng chúng tôi, Kaelen đứng dậy nhấc đại kiếm lên vai, nhìn cả nhóm bằng giọng trầm tĩnh:"
+				""
+				"&e'Nếu đã lỡ mở khóa rồi, thì chính tay chúng ta sẽ khóa nó lại vĩnh viễn. Đi thôi.'&r"
+				""
+				"Sáu ngọn lửa nhỏ lại một lần nữa cùng bước về phía trước — thẳng vào Tam Đại Chiến Dịch khắc nghiệt nhất."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "4728CC8CBAB3A983"
+			rewards: [
+				{
+					count: 20
+					id: "3C39E897415230C3"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "230F89C284E79352"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q39_novel_4"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "79A4C548ED04B4E2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 0.99d
+			subtitle: "Bầu Trời Không Sao — Hồi Kết Giả Dối"
+			tasks: [{
+				id: "6F7D6F392B6404BE"
+				title: "Đọc xong Tiểu Thuyết — Chương IV"
+				type: "checkmark"
+			}]
+			title: "&e&lTiểu Thuyết — Chương IV"
+			x: 11.61d
+			y: 0.99d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&7Ngọn lửa trong Blazing Fortress chưa bao giờ tắt. Vị kỵ sĩ lửa đón tiếp kẻ xâm nhập bằng những nhát kiếm thiêu đốt cả không khí.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r (Nether Wastes) tìm &adungeons_and_combat:blazing_fortress&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:blaze_powder"
+			id: "7F0F38D0BD435152"
+			rewards: [
+				{
+					id: "4300102F7E2FCA2E"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "1EB28824DEEE8F5D"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q40_pyro_knight"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "6F4304AFD77ED414"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Chiến thần đầu tiên của Pháo Đài Lửa"
+			tasks: [{
+				entity: "dungeons_and_combat:pyro_knight"
+				icon: "minecraft:blaze_powder"
+				id: "74DC56781FFACA31"
+				title: "Tiêu diệt Pyro Knight"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Pyro Knight — Kỵ Sĩ Liệt Hỏa"
+			x: -9.03d
+			y: 2.75d
+		}
+		{
+			dependencies: ["7F0F38D0BD435152"]
+			description: [
+				"&7Khi các vị thần quay lưng, kẻ sùng đạo nhất lại hóa thành kẻ điên cuồng nhất giữa những bức tường nhà thờ hoang phế.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r (Crimson Forest / Nether Wastes) tìm &adungeons_and_combat:the_church&r hoặc &adungeons_and_combat:the_cathedral&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:gold_ingot"
+			id: "10F5445BFCEDAED7"
+			rewards: [
+				{
+					id: "6240E5B969E10F74"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "07914DC4942C61A4"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q41_high_priest"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "315056C63A1C5476"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Tiếng thánh ca méo mó trong ngôi giáo đường cổ"
+			tasks: [{
+				entity: "dungeons_and_combat:high_priest"
+				icon: "minecraft:gold_ingot"
+				id: "5380257E6E7470FF"
+				title: "Tiêu diệt High Priest"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6High Priest — Đại Tư Tế Sa Ngã"
+			x: -6.28d
+			y: 2.75d
+		}
+		{
+			dependencies: ["10F5445BFCEDAED7"]
+			description: [
+				"&7Giữa điện thờ phủ đầy tro vàng, Sunleia vẫn tin rằng ánh sáng khắc nghiệt của mình có thể thiêu rụi mọi tội lỗi trên mặt đất.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld (sa mạc) tìm &adungeons_and_combat:the_pantheon_of_sunleia&r bằng Explorer's Compass."
+				"&6&lCách triệu hồi:&r Bấm chuột phải vào khối &eSunleia Light&r bên trong điện thờ (muốn đánh lại dùng &eBlessed Beetle&r)."
+			]
+			icon: "minecraft:sunflower"
+			id: "32E00294CE2A90F6"
+			rewards: [
+				{
+					count: 2
+					id: "4B26D91DF4F1B130"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "4EF2202A317AA5CD"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q42_sunleia"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "23B5ADCD9170A83E"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Ánh sáng chói lòa trong Thần Điện cổ"
+			tasks: [{
+				entity: "dungeons_and_combat:sunleia"
+				icon: "minecraft:sunflower"
+				id: "58B6548627225A3F"
+				title: "Tiêu diệt Sunleia"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Sunleia — Thánh Nữ Ánh Dương"
+			x: -3.53d
+			y: 2.75d
+		}
+		{
+			dependencies: ["32E00294CE2A90F6"]
+			description: [
+				"&7Kẻ mạnh nhất trong Tứ Đại Chiến Thần đứng chờ giữa đống đổ nát của riêng mình. Đánh bại Kamath sẽ phá vỡ ổ khóa thứ nhất của Macabre.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &adungeons_and_combat:the_ruins_of_kamath&r bằng Explorer's Compass."
+				"&6&lCách triệu hồi:&r Bấm chuột phải vào lò lửa &eChampion Brazier&r giữa tàn tích (muốn đánh lại dùng &eImposing Soul&r)."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2AD54DD74996E682"
+			rewards: [
+				{
+					id: "25F6B5BDB9D05CA5"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3EC3154C278BA5AA"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "1E224364BC2EE72F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q43_kamath"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "73793D7D0355E0C4"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.95d
+			subtitle: "Ổ khóa thứ nhất dẫn tới cõi Ác Mộng Macabre"
+			tasks: [{
+				entity: "dungeons_and_combat:kamath"
+				icon: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "3B94B454CEDB34A6"
+				title: "Tiêu diệt Kamath"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Kamath — Chiến Thần Tàn Tích"
+			x: -0.77d
+			y: 2.75d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&7Nụ cười giễu cợt sau chiếc mặt nạ quý tộc — bà ta sẵn sàng đặt cược mọi thứ, miễn là đối thủ dám đánh đổi chính mạng sống mình.&r"
+				""
+				"&6&lCách triệu hồi:&r Chế tạo &eDevil's Ante&r rồi bấm chuột phải."
+			]
+			icon: "meetyourfight:devils_ante"
+			id: "5DF9BD726F8971E6"
+			rewards: [
+				{
+					count: 2
+					id: "539F87B33BF97335"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "4F92DC68069B8B55"
+					type: "xp_levels"
+					xp_levels: 14
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q44_dame_fortuna"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2B08DF9D02B4CCE7"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Ván cược sinh tử giữa những lá bài ma thuật"
+			tasks: [{
+				entity: "meetyourfight:dame_fortuna"
+				icon: "meetyourfight:devils_ante"
+				id: "5027C8BAE27187B3"
+				title: "Tiêu diệt Dame Fortuna"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Dame Fortuna — Nữ Thần Cờ Bạc"
+			x: 3.44d
+			y: 2.75d
+		}
+		{
+			dependencies: ["5DF9BD726F8971E6"]
+			description: [
+				"&7Khi chiếc chìa khóa hoàng hôn xoay mở, giai điệu u buồn vang lên báo hiệu một vũ điệu kiếm sắc lạnh giữa đêm khuya.&r"
+				""
+				"&6&lCách triệu hồi:&r Chế tạo &eDusk Key&r rồi bấm chuột phải tại bãi đất trống."
+			]
+			icon: "meetyourfight:dusk_key"
+			id: "0B82E377AE9670A9"
+			rewards: [
+				{
+					count: 3
+					id: "027F2367C5273B8F"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "1580998ACA0754FF"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q45_rosalyne"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1C0B4415EBF459C2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Khúc bi ca cuối cùng của bóng tối"
+			tasks: [{
+				entity: "meetyourfight:rosalyne"
+				icon: "meetyourfight:dusk_key"
+				id: "332149EC0E98DE45"
+				title: "Tiêu diệt Rosalyne"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&7Rosalyne — Bản Nhạc Đêm Sâu"
+			x: 6.45d
+			y: 2.75d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&7Từng là chiến binh bất bại của kỷ nguyên cũ, đến tận khi thịt da tan rã, đôi tay xương trắng vẫn không chịu buông chuôi kiếm.&r"
+				""
+				"&b&lĐịa điểm:&r Tìm &asoulsweapons:champions_graves&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:bone"
+			id: "39FBE66F98BC2A52"
+			rewards: [
+				{
+					id: "7249F220AD503E32"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "4230EEDA751F0676"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q46_old_champion"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "58E92594BBB0DB4E"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Di hài nhà vô địch dưới phần mộ cổ"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				icon: "minecraft:bone"
+				id: "42B6249C1378D919"
+				title: "Tiêu diệt Old Champion"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Old Champion"
+			x: -9.03d
+			y: 4.29d
+		}
+		{
+			dependencies: ["39FBE66F98BC2A52"]
+			description: [
+				"&7Lời thề bảo vệ thánh đường mạnh đến mức cái chết cũng không thể ngăn anh ta đứng dậy hết lần này đến lần khác.&r"
+				""
+				"&b&lĐịa điểm:&r Trên Overworld tìm &asoulsweapons:cathedral_of_resurrection&r hoặc &asoulsweapons:corrupt_altar&r (hoặc tự chế tạo &6Old Moon Altar&r)."
+				"&6&lCách triệu hồi:&r Bấm chuột phải &bLost Soul&r lên &6Old Moon Altar&r để gọi Returning Knight."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2E58A0336DEE1D89"
+			rewards: [
+				{
+					id: "0FC283A5D4F74724"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "002956DB42414B80"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q47_returning_knight"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7DF3C4DFCBE6AD19"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Hiệp sĩ trở về từ cõi chết nơi thánh đường"
+			tasks: [{
+				entity: "soulsweapons:returning_knight"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "11D028CDC626A00F"
+				title: "Tiêu diệt Returning Knight"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Returning Knight"
+			x: -6.71d
+			y: 4.29d
+		}
+		{
+			dependencies: ["2E58A0336DEE1D89"]
+			description: [
+				"&7Ngai vàng dưới Địa Ngục đã mục nát từ lâu, nhưng vị vua bị nguyền vẫn ôm chặt thanh đại kiếm cháy âm ỉ chờ kẻ giải thoát.&r"
+				""
+				"&b&lĐịa điểm:&r Trong Nether tìm &asoulsweapons:decaying_kingdom&r bằng Explorer's Compass."
+			]
+			icon: "minecraft:blaze_rod"
+			id: "0275A605C20238EE"
+			rewards: [
+				{
+					count: 2
+					id: "6B8B9591A0606EF3"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "3C496C10163A7145"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q48_decaying_king"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "02EF99DDA7ABB546"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Vị vua suy tàn giữa vương quốc tro lửa"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				icon: "minecraft:blaze_rod"
+				id: "75CA958039BBDCF5"
+				title: "Tiêu diệt Decaying King"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Decaying King"
+			x: -4.39d
+			y: 4.29d
+		}
+		{
+			dependencies: ["0275A605C20238EE"]
+			description: [
+				"&7Từng là biểu tượng ánh trăng được muôn người tôn kính, nay chỉ còn lại lớp vỏ trống rỗng đầy đau đớn.&r"
+				""
+				"&6&lCách triệu hồi:&r Dùng &bEssence of Eventide&r lên &6Old Moon Altar&r."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7E0DAA4853807BCB"
+			rewards: [
+				{
+					count: 2
+					id: "1FEFE4B5C59B939B"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "0EBEF9DB414C55AE"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q49_moonknight"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "206E53A47941E96F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Bóng trăng tàn bước ra từ tế đàn cổ"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				icon: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "64D9BAC3C2722A23"
+				title: "Tiêu diệt Fallen Icon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Fallen Icon"
+			x: -2.06d
+			y: 4.29d
+		}
+		{
+			dependencies: ["7E0DAA4853807BCB"]
+			description: [
+				"&7Giữa chuỗi trận chiến u ám nhất của thế giới, một huyền thoại kỳ quặc đến khó tin vẫn lặng lẽ lẩn khuất dưới tán rừng tối.&r"
+				""
+				"&b&lĐịa điểm:&r Xuất hiện tự nhiên trên khắp &aOverworld&r (mọi quần xã trên mặt đất — thường dễ gặp dưới hang sâu quanh khối &eChungus Monolith&r)."
+			]
+			icon: "minecraft:carrot"
+			id: "49A8107CD377AAAD"
+			rewards: [
+				{
+					count: 16
+					id: "6C79A7843BBB623A"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "2F762B646814483F"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q50_big_chungus"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "5123D3C97385B0CB"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Sinh vật kỳ bí ẩn sâu trong rừng sồi tối"
+			tasks: [{
+				entity: "soulsweapons:big_chungus"
+				icon: "minecraft:carrot"
+				id: "2D7AC4EAAE5A40B6"
+				title: "Tiêu diệt Big Chungus"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Big Chungus"
+			x: 0.26d
+			y: 4.29d
+		}
+		{
+			dependencies: ["49A8107CD377AAAD"]
+			description: [
+				"&7Ánh sáng rực rỡ đến chói mắt không còn mang lại hơi ấm — chỉ còn sự phán xét lạnh lùng giáng xuống từ bầu trời chiều.&r"
+				""
+				"&6&lCách triệu hồi:&r Ném &bChaos Orb&r lên trời để gọi cả Day Stalker và Night Prowler cùng lúc."
+				"&c&lLưu ý:&r Con nào chết sau mới rơi vật phẩm của con đó."
+			]
+			icon: "minecraft:gold_block"
+			id: "5229347EBA8281E6"
+			rewards: [
+				{
+					id: "490631CF2C584A99"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "057C82A975441FC7"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q51_day_stalker"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7F6C317D68840BC5"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Nửa ánh sáng của Song Thần Nhật Nguyệt"
+			tasks: [{
+				entity: "soulsweapons:day_stalker"
+				icon: "minecraft:gold_block"
+				id: "4E185C71A58B1EBA"
+				title: "Tiêu diệt Day Stalker"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Day Stalker"
+			x: 2.58d
+			y: 4.29d
+		}
+		{
+			dependencies: ["5229347EBA8281E6"]
+			description: [
+				"&7Như cái bóng song sinh của ánh sáng, Night Prowler rình rập giữa màn đêm đặc quánh, sẵn sàng xé nát đội hình lạc nhịp.&r"
+				""
+				"&6&lCách triệu hồi:&r Ném &bChaos Orb&r lên trời để gọi cùng Day Stalker."
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "4F633CF27E1ED59A"
+			rewards: [
+				{
+					id: "24D1C7AADE72B5C3"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "6CC97631CDC92406"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q52_night_prowler"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "0793FD81BBD4A42D"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.78d
+			subtitle: "Nửa bóng tối của Song Thần Nhật Nguyệt"
+			tasks: [{
+				entity: "soulsweapons:night_prowler"
+				icon: "minecraft:amethyst_shard"
+				id: "0358B8C9E332EA8E"
+				title: "Tiêu diệt Night Prowler"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Night Prowler"
+			x: 4.9d
+			y: 4.29d
+		}
+		{
+			dependencies: ["4F633CF27E1ED59A"]
+			description: [
+				"&7Vị vua cuối cùng của Bát Đại Cô Vương bước ra từ mảnh hỗn mang bất định. Nhát kiếm tiễn ông ta yên nghỉ sẽ phá vỡ ổ khóa thứ hai của Macabre.&r"
+				""
+				"&6&lCách triệu hồi:&r Dùng &bShard of Uncertainty&r lên bệ đá &6Blackstone Pedestal&r."
+			]
+			icon: "minecraft:wither_rose"
+			id: "709D46661E4F8BA8"
+			rewards: [
+				{
+					id: "2BA3E905ED5EDA68"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "397FB558BB075D54"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "46939C3446361E8C"
+					type: "xp_levels"
+					xp_levels: 28
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q53_chaos_monarch"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "0C40A42009E23EB0"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.95d
+			subtitle: "Ổ khóa thứ hai dẫn tới cõi Ác Mộng Macabre"
+			tasks: [{
+				entity: "soulsweapons:chaos_monarch"
+				icon: "minecraft:wither_rose"
+				id: "621D482AE5A39C69"
+				title: "Tiêu diệt Chaos Monarch"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Chaos Monarch — Quân Vương Hỗn Mang"
+			x: 7.31d
+			y: 4.29d
+		}
+		{
+			dependencies: ["3954D4953B27DFF9"]
+			description: [
+				"&7Giữa Thánh Đường Chthonic trên tầng mây dung nham của Nether, bậc thầy cổ pháp Merlin hiện thân từ tấm vải hắc ám.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r tìm &aterramity:chthonic_cathedral&r bằng Explorer's Compass."
+				"&6&lCách triệu hồi:&r Đánh Conjurling / Gatmancer lấy &eOccult Fabric&r rồi bấm chuột phải lên &6Offering Pedestal&r để gọi cả Merlin và Circe cùng lúc."
+			]
+			icon: "minecraft:enchanted_book"
+			id: "3896AE882F271213"
+			rewards: [
+				{
+					id: "201BCDB78D131658"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "289BDE8F93283DDE"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q54_merlin"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "42F2AE706B9CC28F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Nửa thứ nhất của Hội Pháp Sư Bóng Tối"
+			tasks: [{
+				entity: "terramity:enchanter_merlin"
+				icon: "minecraft:enchanted_book"
+				id: "75D95A053D3A84DC"
+				title: "Tiêu diệt Enchanter Merlin"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Enchanter Merlin"
+			x: -7.31d
+			y: 5.83d
+		}
+		{
+			dependencies: ["3896AE882F271213"]
+			description: [
+				"&7Nữ phù thủy nắm giữ độc dược và ma chú cổ xưa, luôn chiến đấu kề vai cùng Merlin trong đại điện u tối.&r"
+				""
+				"&6&lCách triệu hồi:&r Được triệu hồi cùng Merlin bằng &eOccult Fabric&r tại &aterramity:chthonic_cathedral&r."
+			]
+			icon: "minecraft:potion"
+			id: "1F6DD51E98CEA6FA"
+			rewards: [
+				{
+					id: "2E12D5E52B81CECF"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "4E3EE82DF4702E9A"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q55_circe"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "14B3E1931F2CC69E"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Nửa thứ hai của Hội Pháp Sư Bóng Tối"
+			tasks: [{
+				entity: "terramity:sorceress_circe"
+				icon: "minecraft:potion"
+				id: "56A75E89FED4A233"
+				title: "Tiêu diệt Sorceress Circe"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Sorceress Circe"
+			x: -3.01d
+			y: 5.83d
+		}
+		{
+			dependencies: ["1F6DD51E98CEA6FA"]
+			description: [
+				"&7Hợp thể từ sức mạnh của cả Merlin lẫn Circe, Archmage Gundalf là đỉnh cao ma pháp trước khi bước sang cánh cửa tận thế.&r"
+				""
+				"&6&lCách xuất hiện:&r Tự động xuất hiện khi cả Merlin và Circe bị hạ ở gần nhau trong Thánh Đường Chthonic."
+			]
+			icon: "minecraft:spyglass"
+			id: "01E9982064F91B8C"
+			rewards: [
+				{
+					count: 3
+					id: "002E2F5B5BE101DB"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AE28742CD831218"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "449D279C17401D39"
+					type: "xp_levels"
+					xp_levels: 24
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q56_gundalf"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "5ACFCB01BF21E87F"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "Đại Pháp Sư hợp thể tối thượng"
+			tasks: [{
+				entity: "terramity:gundalf"
+				icon: "minecraft:spyglass"
+				id: "59C6636CF659A978"
+				title: "Tiêu diệt Archmage Gundalf"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Archmage Gundalf"
+			x: 1.29d
+			y: 5.83d
+		}
+		{
+			dependencies: ["01E9982064F91B8C"]
+			description: [
+				"&7Khi tia sét thứ hai giáng thẳng xuống Super Sniffer, thực thể vượt ngoài giới hạn phàm trần bừng tỉnh trong cơn bão điện rực lửa.&r"
+				""
+				"&6&lCách triệu hồi:&r Dùng &aLightning Staff&r đánh sét thẳng lên một con &eSuper Sniffer&r."
+				"&c&lMở Macabre:&r Xong cả 3 ổ khóa 5A, 5B, 5C → mở tab Macabre nhận dao &eSacrificial Dirk&r!"
+			]
+			icon: "minecraft:netherite_block"
+			id: "51496A6AC6F3BCAC"
+			rewards: [
+				{
+					id: "477D1EFF6AFF1D52"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23D20D02F174B64E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "1ABCD8B79E59E95E"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q57_ultra_sniffer"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2EF204C6B3D641F1"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.99d
+			subtitle: "Ổ khóa thứ ba của Macabre và đánh thức Giai Đoạn 4"
+			tasks: [{
+				entity: "terramity:ultra_sniffer"
+				icon: "minecraft:netherite_block"
+				id: "1E415FDC56413282"
+				title: "Tiêu diệt Ultra Sniffer"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Ultra Sniffer — Siêu Cổ Thú"
+			x: 6.02d
+			y: 5.83d
+		}
+		{
+			dependencies: [
+				"2AD54DD74996E682"
+				"709D46661E4F8BA8"
+				"51496A6AC6F3BCAC"
+			]
+			description: [
+				"&6&lCHƯƠNG V: TAM ĐẠI CHIẾN DỊCH — LỜI HẸN TRƯỚC CỔNG ÁC MỘNG&r"
+				"&7Trang 1 / 10&r"
+				""
+				"Những tháng ngày sau The End trôi qua dài đằng đẵng như hàng năm trời. Để rèn nên &cSacrificial Dirk&r — con dao tế lễ duy nhất đủ sức rạch mở cánh cửa tới cội nguồn của Ngày Tận Thế — chúng tôi buộc phải chinh phục trọn vẹn cả Tam Đại Chiến Dịch."
+				""
+				"Mỗi trận chiến lúc này đều vượt xa mọi giới hạn của người phàm. Giáp vỡ, kiếm mẻ, thuốc cạn — có những buổi tối cả sáu người lê bước trở về căn cứ trong im lặng, đến sức nhấc thìa súp nóng của Torin cũng chẳng còn."
+				""
+				"Thế nhưng chưa một ai trong chúng tôi từng thốt ra hai chữ bỏ cuộc."
+				"{@pagebreak}"
+				"&7Trang 2 / 10&r"
+				""
+				"&eChiến dịch thứ nhất — Tứ Đại Chiến Thần:&r Chúng tôi đối mặt Pyro Knight giữa biển lửa Blazing Fortress, High Priest trong ngôi giáo đường vang tiếng thánh ca méo mó, Thánh Nữ Sunleia rực sáng giữa thần điện cổ và Chiến Thần Kamath nơi tàn tích hoang phế."
+				""
+				"Những ngọn lửa của Pyro Knight và đòn trừng phạt của Kamath đã đánh gục đội hình chúng tôi không biết bao nhiêu lần. Nhưng sau mỗi lần thất bại, chúng tôi lại ngồi quanh bản đồ, sửa từng nhịp né, từng khoảng cách ra đòn — để rồi cuối cùng lưỡi đại kiếm của Kaelen chém gãy thanh chiến đao của Kamath. Ổ khóa thứ nhất vang tiếng vỡ giòn tan."
+				""
+				"Trên hành trình ấy, chúng tôi cũng dứt điểm luôn hai đối thủ tinh quái còn lại của mặt đất: ván cược sinh tử với Dame Fortuna và khúc bi ca đêm sâu của Rosalyne."
+				"{@pagebreak}"
+				"&7Trang 3 / 10&r"
+				""
+				"&eChiến dịch thứ hai — Bát Đại Cô Vương:&r Đây lại là chặng đường khiến lòng cả sáu người nặng trĩu nhất."
+				""
+				"Từ Old Champion nằm dưới phần mộ cũ, Returning Knight trong thánh đường đổ nát, Decaying King giữa vương quốc tro lửa dưới Nether, Fallen Icon bước ra từ Old Moon Altar, cho tới Big Chungus ẩn sâu trong rừng sồi tối... không một ai trong số họ giống những con quái vật vô tri cả."
+				""
+				"Họ đều từng là những vị anh hùng lẫy lừng của một kỷ nguyên đã chết, bị lời nguyền ép buộc phải cầm vũ khí chiến đấu mãi mãi trong cô độc suốt hàng nghìn năm."
+				"{@pagebreak}"
+				"&7Trang 4 / 10&r"
+				""
+				"Khoảnh khắc tôi ném viên Chaos Orb lên nền trời chiều tím ngắt, cặp Song Thần Day Stalker và Night Prowler cùng giáng xuống trong ánh nhật thực rực lửa. Cả đội lập tức chia làm hai nhóm ba người tách rời hai nguồn sức mạnh hủy diệt ấy ra hai đầu đấu trường."
+				""
+				"Kaelen, Torin và Sera giữ chân Day Stalker giữa vầng sáng chói lòa; còn tôi, Ren và Lyra đối đầu Night Prowler giữa bóng tối cuồng bạo. Khi cả hai Song Thần cùng nhắm mắt tan vào gió hoàng hôn, Lyra hạ pháp trượng xuống, giọng nhỏ đi đầy thương cảm:"
+				""
+				"&e'Chúng ta không phải đang đánh bại họ đâu... Tôi có cảm giác đây giống một lời chúc ngủ ngon hơn.'&r"
+				"{@pagebreak}"
+				"&7Trang 5 / 10&r"
+				""
+				"Sau khi đặt Shard of Uncertainty lên bệ Blackstone Pedestal và tiễn vị Quân Vương Hỗn Mang Chaos Monarch về cõi yên nghỉ, ổ khóa thứ hai chính thức mở ra."
+				""
+				"Trời hôm đó lất phất mưa tro. Trong lúc cả đội nghỉ chân bên bệ đá đen, tôi bắt gặp một khoảnh khắc rất ngắn: Sera bị rách chiếc khăn choàng cổ trong trận Chaos Monarch và đang loay hoay buộc lại bằng một tay. Kaelen lặng lẽ bước tới, không nói câu nào, lấy một dải vải sạch từ túi đồ của anh buộc gọn lại chỗ rách trên cổ tay cô rồi xoay người đi kiểm tra lưỡi kiếm."
+				""
+				"Sera nhìn theo bóng lưng anh một giây, khẽ gật đầu như thầm cảm ơn. Giữa thế giới đổ nát này, có những sự gắn bó chẳng bao giờ cần nói thành lời."
+				"{@pagebreak}"
+				"&7Trang 6 / 10&r"
+				""
+				"&eChiến dịch thứ ba — Đỉnh Cao Terramity:&r Chúng tôi trở lại Thánh Đường Chthonic giữa lòng Nether. Khi đặt tấm Occult Fabric lên bệ tế, cặp pháp sư Enchanter Merlin và Sorceress Circe đồng thời xuất hiện — và ngay giây phút cả hai cùng ngã xuống cạnh nhau, nguồn ma lực khổng lồ hợp nhất họ thành Archmage Gundalf."
+				""
+				"Đó là trận đấu pháp thuật điên rồ nhất tôi từng chứng kiến. Lyra gần như đẩy toàn bộ ma lực tới giới hạn cuối cùng để hóa giải cơn bão phép của Gundalf, mở đường cho cả nhóm dứt điểm đại pháp sư bóng tối."
+				""
+				"Và rồi, trở về mặt đất, chúng tôi làm điều liều lĩnh cuối cùng: dùng Lightning Staff giáng sét thẳng lên một con Super Sniffer để đánh thức siêu cổ thú Ultra Sniffer. Khi nó gục ngã giữa cơn bão sét, &cGiai Đoạn 4&r ập xuống, nhuộm cả bầu trời thành một lớp sương đỏ lạnh lẽo."
+				"{@pagebreak}"
+				"&7Trang 7 / 10&r"
+				""
+				"Giữa đống tro tàn sau trận chiến, một luồng ánh sáng đen thẫm từ từ tụ lại trong lòng bàn tay tôi — hình thành một con dao tế lễ lạnh buốt: &cSacrificial Dirk&r. Chỉ cần rạch lưỡi dao này vào không khí, cánh cổng dẫn tới thế giới cuối cùng — &4Macabre&r — sẽ mở ra."
+				""
+				"Đêm hôm đó, chúng tôi quyết định không vội mở cổng ngay. Ai cũng biết bước qua ranh giới ngày mai, chưa chắc cả sáu người đều có thể quay về nguyên vẹn. Torin nấu một nồi hầm lớn nhất từ trước tới nay, cả nhóm ngồi quây quần bên đống lửa cười nói thâu đêm như muốn gom góp hết mọi hơi ấm của nhân gian."
+				"{@pagebreak}"
+				"&7Trang 8 / 10&r"
+				""
+				"Khi đêm đã về khuya, bốn người kia dần chìm vào giấc ngủ bên ánh lửa tàn. Chỉ còn tôi và Lyra vẫn thức, ngồi cạnh nhau bên những hòn than đỏ rực. Bầu trời bên trên vẫn chỉ là màn sương đỏ đục ngầu, không một ánh sao."
+				""
+				"&e'Này...'&r Lyra khẽ gọi, mắt vẫn nhìn vào đống than đỏ rực. &e'Nếu ngày mai vào trong cõi Ác Mộng ấy, mọi chuyện trở nên tệ hơn dự tính... cậu đừng cố lao ra đỡ đòn thay tôi nữa nhé.'&r"
+				""
+				"&e'Tôi không sợ chết,'&r cô nói rất bình tĩnh, nhưng đầu ngón tay siết chặt mép sách phép. &e'Tôi chỉ sợ nếu ngày mai chỉ có một mình tôi quay về, sẽ chẳng còn ai ngồi bên đống lửa nghe tôi nói chuyện như đêm nay nữa.'&r"
+				"{@pagebreak}"
+				"&7Trang 9 / 10&r"
+				""
+				"Tôi khép cuốn Biên Niên Sử lại, đặt xuống bên cạnh chiếc la bàn rồi quay sang nhìn cô. Giữa sự im lặng của đêm trước trận chiến lớn nhất đời mình, tôi chợt thấy không còn lý do gì để tiếp tục giấu giữ nữa."
+				""
+				"&e'Lyra,'&r tôi nói khẽ, giọng trầm và thẳng thắn. &e'Tôi không mạnh như Kaelen hay Torin. Ban đầu tôi đi cùng mọi người chỉ để sống sót. Nhưng càng đi xa, thứ giữ tôi đứng dậy sau mỗi lần gục ngã lại đơn giản hơn nhiều — là vì có cô đi cùng.'&r"
+				""
+				"&e'Khi mọi chuyện kết thúc, nếu cả hai chúng ta đều còn sống trở về... tôi muốn ở bên cô. Không phải giữa hầm ngục hay khói lửa, mà ở một nơi bình yên nào đó không còn phải cầm kiếm hay niệm chú nữa.'&r"
+				"{@pagebreak}"
+				"&7Trang 10 / 10 — Hết Chương V&r"
+				""
+				"Lyra im lặng một nhịp. Ánh than hồng phản chiếu trong đôi mắt tím của cô — không có vẻ ngạc nhiên, chỉ có một sự dịu dàng rất sâu lắng như thể cô đã chờ nghe câu đó từ lâu rồi."
+				""
+				"&e'Chờ mãi đến tận đêm trước cổng Ác Mộng cậu mới chịu nói ra đấy à,'&r cô khẽ cười, đặt nhẹ bàn tay mình lên mu bàn tay tôi bên ánh lửa. &e'Được thôi. Vậy thì ngày mai, tuyệt đối không ai trong hai chúng ta được phép bỏ mạng đâu đấy.'&r"
+				""
+				"Đêm đó tro vẫn rơi ngoài rìa ánh lửa, nhưng lòng tôi lại bình thản lạ thường — lần đầu tiên tôi bước vào một trận chiến không phải vì sợ chết, mà vì có một ngày mai thực sự đáng để trở về."
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "7E513D2C1AF749F0"
+			rewards: [
+				{
+					count: 24
+					id: "598589A669F84CCE"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "4B917294755024EF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q58_novel_5"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "28C8D54BEDBC56B3"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 0.99d
+			subtitle: "Tam Đại Chiến Dịch — Lời Hẹn Đêm Trước Cổng Ác Mộng"
+			tasks: [{
+				id: "5996AAF5B27A7955"
+				title: "Đọc xong Tiểu Thuyết — Chương V"
+				type: "checkmark"
+			}]
+			title: "&e&lTiểu Thuyết — Chương V"
+			x: 11.61d
+			y: 4.29d
+		}
+		{
+			dependencies: [
+				"2AD54DD74996E682"
+				"709D46661E4F8BA8"
+				"51496A6AC6F3BCAC"
+			]
+			description: [
+				"&7Bước qua vết rạch của Sacrificial Dirk là thế giới mục ruỗng không giống bất kỳ cõi nào trước đây. Morphegor đón khách bằng những ảo ảnh phân thân chết chóc.&r"
+				""
+				"&6&lVào Macabre:&r Xong 3 ổ khóa 5A+5B+5C nhận &cSacrificial Dirk&r rồi bấm chuột phải &e4 lần liên tiếp&r."
+				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:crawling_field&r để gặp tượng &eFalse Idol Morphegor&r."
+				"&6&lCách gọi:&r Săn &eThe Hollow Man&r lấy &4Root of Infestation&r rồi chuột phải lên tượng (quest tính khi hạ dạng phân thân)."
+			]
+			icon: "minecraft:fermented_spider_eye"
+			id: "7D5C24AD0F40991B"
+			rewards: [
+				{
+					count: 2
+					id: "666E2A110CAF4F73"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "1371A0B2E2113E1C"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q59_morphegor"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "42317051B4A7F592"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.82d
+			subtitle: "Chúa tể đầu tiên của chiều không gian Macabre"
+			tasks: [{
+				entity: "macabre:morphegor_split"
+				icon: "minecraft:fermented_spider_eye"
+				id: "3F2727D4B2C38249"
+				title: "Tiêu diệt Morphegor"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Morphegor — Kẻ Dối Trá Phân Thân"
+			x: -9.03d
+			y: 7.15d
+		}
+		{
+			dependencies: ["7D5C24AD0F40991B"]
+			description: [
+				"&7Mùi máu tanh đặc quánh báo hiệu lãnh địa của Valamon — kẻ cắt xé mọi sinh linh lạc vào cơn ác mộng của mình.&r"
+				""
+				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:deathless_valley&r để gặp tượng &eFalse Idol Valamon&r."
+				"&6&lCách gọi:&r Bấm chuột phải &4Root of Infestation&r (rơi từ The Hollow Man) lên tượng Valamon."
+			]
+			icon: "minecraft:bone_block"
+			id: "2B9D25E21E0BBD79"
+			rewards: [
+				{
+					count: 2
+					id: "4B28F157BC535C2E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "2CF55FF63E095658"
+					type: "xp_levels"
+					xp_levels: 24
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q60_valamon"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "796BEBE296B76D54"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.82d
+			subtitle: "Chúa tể thứ hai của Macabre"
+			tasks: [{
+				entity: "macabre:valamon"
+				icon: "minecraft:bone_block"
+				id: "07DA197A40DC1142"
+				title: "Tiêu diệt Valamon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Valamon — Đồ Tể Xác Thịt"
+			x: -6.45d
+			y: 7.15d
+		}
+		{
+			dependencies: ["2B9D25E21E0BBD79"]
+			description: [
+				"&7Từng lời kinh tụng vang lên rợn người giữa không gian đặc quánh. Gomoria là bức tường cuối cùng trước hai nỗi kinh hoàng thật sự.&r"
+				""
+				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:mortem_swamp&r để gặp tượng &eFalse Idol Gomoria&r."
+				"&6&lCách gọi:&r Bấm chuột phải &4Root of Infestation&r lên tượng Gomoria."
+			]
+			icon: "minecraft:rotten_flesh"
+			id: "4F0B053650595919"
+			rewards: [
+				{
+					id: "2EA0997B86C84C3A"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					id: "797880FB7DEA8A29"
+					type: "xp_levels"
+					xp_levels: 26
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q61_gomoria"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "1F1E5EEA438DE803"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 0.82d
+			subtitle: "Chúa tể thứ ba của Macabre"
+			tasks: [{
+				entity: "macabre:gomoria"
+				icon: "minecraft:rotten_flesh"
+				id: "7856C3ED8C360AF6"
+				title: "Tiêu diệt Gomoria"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Gomoria — Tu Sĩ Huyết Nhục"
+			x: -3.87d
+			y: 7.15d
+		}
+		{
+			dependencies: ["4F0B053650595919"]
+			description: [
+				"&7Chỉ riêng sự hiện diện của Baal cũng đủ khiến không gian nghẹt thở. Hạ gục hắn sẽ đẩy toàn bộ thế giới vào Giai Đoạn Cuối.&r"
+				""
+				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:teething_forest&r để gặp tượng &eFalse Idol Baal&r."
+				"&6&lCách gọi:&r Bấm chuột phải &4Root of Infestation&r lên tượng Baal."
+			]
+			icon: "macabre:baal_heart"
+			id: "749A190AD2A83AFC"
+			rewards: [
+				{
+					id: "613C7EC1FAB686CF"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					id: "4A00B6292F2956AB"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "4D98C70AA8BACF6D"
+					type: "xp_levels"
+					xp_levels: 32
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q62_baal"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "06DB7A0A882D0B0A"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.92d
+			subtitle: "Kích hoạt Giai Đoạn Cuối trên toàn thế giới"
+			tasks: [{
+				entity: "macabre:baal"
+				icon: "macabre:baal_heart"
+				id: "31479A0042330F65"
+				title: "Tiêu diệt Baal"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Baal — Tai Họa Bất Động"
+			x: -1.29d
+			y: 7.15d
+		}
+		{
+			dependencies: ["749A190AD2A83AFC"]
+			description: [
+				"&7Kẻ đứng đầu về sức mạnh trong năm chúa tể Macabre. Đánh bại Gargamaw là lời tuyên chiến cuối cùng gửi tới thực thể tối thượng Dead Soul.&r"
+				""
+				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:mountain_maw&r để gặp tượng &eFalse Idol Gargamaw&r."
+				"&6&lCách gọi:&r Bấm chuột phải &4Root of Infestation&r lên tượng Gargamaw."
+			]
+			icon: "minecraft:crimson_fungus"
+			id: "1B7DEE9C888DDC0A"
+			rewards: [
+				{
+					count: 2
+					id: "485147293589BD03"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					id: "1E1EF07E056DC42B"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "68A6CD760452BA47"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q63_gargamaw"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "5B03026BBA8D2A5C"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 0.92d
+			subtitle: "Chúa tể hung bạo nhất Macabre và Giai Đoạn 5"
+			tasks: [{
+				entity: "macabre:gargamaw"
+				icon: "minecraft:crimson_fungus"
+				id: "5E975ED136B8EA04"
+				title: "Tiêu diệt Gargamaw"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Gargamaw — Cơn Đói Vô Tận"
+			x: 1.29d
+			y: 7.15d
+		}
+		{
+			dependencies: ["51496A6AC6F3BCAC"]
+			description: [
+				"&7Sâu dưới những hành lang đá đen của Giáo Phái Azazel, tiếng chuông rền vang triệu tập những tín đồ cuồng tín.&r"
+				""
+				"&b&lĐịa điểm:&r Trên &aOverworld&r tìm mê cung &anetherman:maze&r bằng Explorer's Compass."
+				"&6&lCách kích hoạt:&r Kích hoạt khối &eSamsonite Carving Eye&r / cổng mê cung bên trong để chạm trán Bellemoth."
+			]
+			icon: "minecraft:bell"
+			id: "45FA6660AA4BFB82"
+			rewards: [
+				{
+					count: 2
+					id: "3DF30028C1457119"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "0B305FEF591445D6"
+					type: "xp_levels"
+					xp_levels: 24
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q64_bellemoth"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7B9EEF7FA2ABFF5E"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.78d
+			subtitle: "Kẻ canh giữ mê cung của Giáo Phái Azazel"
+			tasks: [{
+				entity: "netherman:bell_guardian"
+				icon: "minecraft:bell"
+				id: "246B08DF71A5256C"
+				title: "Tiêu diệt Bellemoth"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Bellemoth — Hộ Vệ Chuông Tà"
+			x: 3.87d
+			y: 7.15d
+		}
+		{
+			dependencies: ["45FA6660AA4BFB82"]
+			description: [
+				"&7Tự xưng là sứ giả mang ánh sáng tới Địa Ngục, Azazel sẵn sàng nghiền nát bất kỳ ai dám khước từ lời đầu hàng.&r"
+				""
+				"&b&lĐịa điểm:&r Trong &cNether&r tìm &anetherman:mansion_nether&r bằng Explorer's Compass rồi tiến sâu vào khu &4Azazel's Lair&r."
+				"&6&lCách triệu hồi:&r Đọc hướng dẫn trong thùng gỗ tại Azazel's Lair và dựng bàn thờ bằng &6Blackstone Socle&r để gọi The Divine Chariot Azazel."
+			]
+			icon: "minecraft:gilded_blackstone"
+			id: "531799F435C1546C"
+			rewards: [
+				{
+					id: "5476CCA4C75E975A"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6B56D9A59C0D4CCF"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "5295AB6CC6EB6FE8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q65_azazel"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "7FD9225E36EE20B2"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Thủ lĩnh tối cao của Giáo Phái Địa Ngục"
+			tasks: [{
+				entity: "netherman:azazel"
+				icon: "minecraft:gilded_blackstone"
+				id: "7F52E6FB5BD470DC"
+				title: "Tiêu diệt Azazel"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Azazel — Chiến Xa Thần Thánh"
+			x: 6.02d
+			y: 7.15d
+		}
+		{
+			dependencies: ["531799F435C1546C"]
+			description: [
+				"&7Một cỗ máy chiến tranh còn sót lại từ nền văn minh cổ xưa, mang hỏa lực đủ san phẳng cả một vùng đất.&r"
+				""
+				"&b&lĐịa điểm:&r Ngoài đảo xa &5The End&r tìm &alegendary_monsters:space_station&r bằng Explorer's Compass (hoặc dùng &eEye of Annihilation&r)."
+				"&6&lCách triệu hồi:&r Đặt &eEye Crystal&r vào máy &6Teleport Machine&r bên trong Space Station!"
+			]
+			icon: "minecraft:nether_star"
+			id: "59B2D29B454ACDDD"
+			rewards: [
+				{
+					id: "4D007D736BC6C794"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7678953806202B39"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "5D3491EBFE316641"
+					type: "xp_levels"
+					xp_levels: 32
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q66_obliterator"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2DF06ACC68288C04"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 0.82d
+			subtitle: "Vũ khí cổ đại ngủ quên ngoài trạm không gian"
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				icon: "minecraft:nether_star"
+				id: "4DFF4B138748525D"
+				title: "Tiêu diệt The Obliterator"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4The Obliterator — Cỗ Máy Hủy Diệt"
+			x: 8.17d
+			y: 7.15d
+		}
+		{
+			dependencies: ["1B7DEE9C888DDC0A"]
+			description: [
+				"&7Nỗi thống khổ của cả năm chúa tể Macabre hòa làm một. Đây là trận chiến cuối cùng để xé tan màn tro bụi ngàn năm và giành lại bầu trời xanh.&r"
+				""
+				"&6&lCách triệu hồi:&r Ghép &6Perturbation&r từ 5 trái tim của 5 chúa tể Macabre rồi bấm chuột phải để gọi Dead Soul."
+				"&c&lLưu ý tổ đội:&r Giữ đội hình không để cả nhóm gục cùng lúc — bằng mọi giá phải sống sót đến đòn cuối cùng!"
+			]
+			icon: "minecraft:beacon"
+			id: "44655ECB1AE16C67"
+			rewards: [
+				{
+					id: "66F391B116E32263"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3A551E6420A87088"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "22CB92EB407AE78A"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "07821E88EE0BC739"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "5C8151FC554FB475"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q67_dead_god"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "15C752E4EBF6CA04"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			subtitle: "Thực thể tổng hợp sức mạnh của cả năm chúa tể"
+			tasks: [{
+				entity: "macabre:dead_god"
+				icon: "minecraft:beacon"
+				id: "5A826A66E99DB698"
+				title: "Tiêu diệt Dead Soul"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4&lDead Soul — Trùm Cuối Ác Mộng"
+			x: -1.29d
+			y: 9.7d
+		}
+		{
+			dependencies: ["44655ECB1AE16C67"]
+			description: [
+				"&6&lCHƯƠNG VI: ĐÊM DÀI NHẤT — CÕI ÁC MỘNG MACABRE&r"
+				"&7Trang 1 / 12&r"
+				""
+				"Sáng hôm sau, tôi cầm chặt con dao tế lễ Sacrificial Dirk, rạch một đường dứt khoát giữa không trung. Màn sương đen đặc tách làm đôi, mở ra lối vào chiều không gian cuối cùng."
+				""
+				"Macabre không giống bất kỳ thế giới nào. Nó giống cơn ác mộng bị bỏ quên của một vị thần đã mục ruỗng. Mặt đất dưới chân mềm và lạnh như huyết nhục hóa đá, còn trên bầu trời đỏ đục treo lơ lửng những khung xương khổng lồ im lìm đến nghẹt thở."
+				""
+				"Trước khi bước qua ranh giới, Lyra liếc nhìn tôi, gật nhẹ một cái đầy dứt khoát. Không cần thêm lời nào nữa — cả hai đều nhớ rõ lời hẹn đêm qua."
+				"{@pagebreak}"
+				"&7Trang 2 / 12&r"
+				""
+				"Để đánh thức năm chúa tể của cõi Ác Mộng, chúng tôi phải săn lùng những bóng ma The Hollow Man lang thang khắp các vùng đất chết để thu về Root of Infestation."
+				""
+				"Trận chiến đầu tiên nổ ra trước Morphegor — kẻ dối trá phân thân. Rồi đến Đồ Tể Xác Thịt Valamon với những lưỡi dao rỉ máu, và Tu Sĩ Huyết Nhục Gomoria trong những hành lang tối đặc mùi sắt. Mỗi bước chân trong Macabre đều nặng trĩu như đi dưới đáy biển sâu."
+				""
+				"Chưa dừng lại ở đó, bên ngoài cánh cổng địa ngục, Giáo Phái Azazel cũng nhân lúc thế giới suy kiệt mà trỗi dậy. Chúng tôi phải xông thẳng vào mê cung hạ Hộ Vệ Chuông Tà Bellemoth, đánh sập chiến xa thần thánh của thủ lĩnh tối cao Azazel qua cả hai hình thái, và đập tan vũ khí cổ đại The Obliterator ngủ quên ngoài trạm không gian."
+				"{@pagebreak}"
+				"&7Trang 3 / 12&r"
+				""
+				"Rồi chúng tôi đối mặt hai thế lực khủng khiếp nhất trong năm chúa tể Macabre."
+				""
+				"Khi Baal — Tai Họa Bất Động — gục ngã giữa cơn bão năng lượng cuồng loạn, &4Giai Đoạn Cuối&r lập tức giáng xuống toàn cõi. Tiếp đó, Gargamaw — Cơn Đói Vô Tận — lao tới trong cơn điên cuồng muốn nuốt chửng cả sáu người chúng tôi. Trận chiến với Gargamaw dài đến mức tôi mất hoàn toàn khái niệm thời gian; khi con quái vật ấy cuối cùng cũng đổ sập, &4Giai Đoạn 5&r nhấn chìm cả Overworld bên ngoài vào đêm đen tuyệt đối."
+				""
+				"Nhưng chúng tôi vẫn còn đứng đây. Cả sáu người, không thiếu một ai."
+				"{@pagebreak}"
+				"&7Trang 4 / 12&r"
+				""
+				"Giờ chỉ còn lại duy nhất một thực thể nữa."
+				""
+				"Giữa quảng trường xương trắng lạnh lẽo ở tận cùng Macabre, tôi giơ cao vật phẩm tế lễ cuối cùng: &6Perturbation&r. Bầu trời đột ngột tối đen như mực. Từng dòng hắc khí từ năm phương đổ dồn về chính giữa, hội tụ thành một bóng hình khổng lồ mang trọn vẹn sức mạnh và nỗi thống khổ của cả năm chúa tể: &4&lDead Soul&r."
+				""
+				"Không có tiếng gầm mở màn. Chỉ có một áp lực khủng khiếp đè xuống khiến không khí như đông cứng lại. Trong giây lát, tôi chợt hiểu — đây chính là thứ đã làm vỡ nát Ấn Tín Bình Minh từ hàng thế kỷ trước."
+				"{@pagebreak}"
+				"&7Trang 5 / 12&r"
+				""
+				"Trận chiến cuối cùng bùng nổ dữ dội hơn tất cả những gì chúng tôi từng trải qua cộng lại."
+				""
+				"Dead Soul liên tục chuyển đổi giữa những đòn hủy diệt của Morphegor, Valamon, Gomoria, Baal và Gargamaw. Mặt đất nứt toác thành từng mảng lớn, ánh chớp đỏ thẫm xé ngang bầu trời đen. Kaelen xông lên trước, thanh đại kiếm rực sáng chém tan từng đợt sóng hắc ám. Torin gầm lên như mãnh sư, đôi vai rộng hứng trọn cú giáng long trời để bảo vệ tuyến sau."
+				""
+				"Ren và Sera di chuyển nhanh đến mức chỉ còn lại hai vệt sáng trắng bạc đan xen giữa màn sương đen, liên tục chặt đứt từng đòn kết liễu của con quái vật."
+				"{@pagebreak}"
+				"&7Trang 6 / 12&r"
+				""
+				"Thế nhưng sức mạnh của Dead Soul vẫn quá áp đảo. Khi lượng máu của nó tụt xuống một phần ba cuối cùng, cả đấu trường bùng lên một cơn bão hắc ám khổng lồ. Sóng xung kích đánh bật cả Kaelen lẫn Torin ra xa, làm nứt vỡ tấm khiên phép mà Lyra đang dốc toàn bộ ma lực cuối cùng để duy trì."
+				""
+				"Ánh sáng tím quanh người Lyra tắt phụt. Cô khuỵu một gối xuống nền đá, hơi thở đứt quãng khi một cột năng lượng đen đặc từ Dead Soul bắt đầu ngưng tụ ngay trên đỉnh đầu."
+				""
+				"&e'Lyra!!'&r tôi hét lên khản đặc, lao băng qua màn khói đen đang cuộn xoáy."
+				"{@pagebreak}"
+				"&7Trang 7 / 12&r"
+				""
+				"Cơ thể tôi đau nhức rã rời, thanh kiếm trong tay đã sứt mẻ gần hết. Nhưng ngay lúc tuyệt vọng nhất, tôi cảm nhận thấy cuốn Biên Niên Sử trong túi áo ngực ấm lên lạ thường — nơi cánh hoa Aether xanh bạc từ Thiên Giới vẫn nằm yên bên cạnh những dòng ghi chép về sáu con người chúng tôi."
+				""
+				"Tôi nhớ lời hứa đêm qua bên ánh than hồng. Tôi không thể để bóng tối cướp đi cô gái này, càng không thể để hành trình của cả sáu người kết thúc tại đây!"
+				""
+				"Tôi lao tới đỡ lấy vai Lyra, đưa lọ thuốc hồi phục cuối cùng cho cô: &e'Đứng dậy đi, Lyra! Chúng ta đã hứa không ai được gục lại ở đây mà!'&r"
+				"{@pagebreak}"
+				"&7Trang 8 / 12&r"
+				""
+				"Ánh mắt tím của Lyra sáng lên trở lại. Cô uống cạn lọ thuốc, chống trượng đứng thẳng dậy ngay bên cạnh tôi: &e'Ừ. Kết thúc chuyện này thôi!'&r"
+				""
+				"Ngay giây phút đó, phía trước chúng tôi, Kaelen cắm đại kiếm xuống đất chống người đứng lên, Sera lập tức bước tới sát vai anh. Torin bật cười khàn khàn vác chiến búa lên vai, còn Ren tung một cú xoay song đao đầy kiêu hãnh."
+				""
+				"Không ai gục ngã. Khi Dead Soul gầm lên tiếng cuối cùng định nhấn chìm cả thực tại, cả sáu ngọn lửa phàm trần cùng lao lên một lượt! Đại kiếm, chiến búa, song đao, đoản kiếm, luồng ma pháp huyết nguyệt của Lyra và nhát kiếm dồn hết sinh lực của tôi đồng thời xuyên thẳng qua trái tim đen tối của cơn ác mộng!"
+				"{@pagebreak}"
+				"&7Trang 9 / 12&r"
+				""
+				"Một ánh chớp trắng xóa hoàn toàn không tiếng động bùng lên, nuốt trọn cả quảng trường xương trắng."
+				""
+				"Bóng tối vỡ vụn thành hàng triệu hạt tro phát sáng, bay ngược lên bầu trời rồi tan biến vĩnh viễn. Cơn gió ngột ngạt của Macabre đột ngột dừng lại. Ở giữa quảng trường đổ nát, một khe sáng màu vàng ấm áp mở ra — con đường trở về nhà."
+				""
+				"Cả sáu người dìu nhau từng bước nặng nhọc bước qua cánh cổng ánh sáng ấy, không ai buông tay ai."
+				"{@pagebreak}"
+				"&6&lLỜI KẾT: BẦU TRỜI XANH ĐÃ TRỞ LẠI&r"
+				"&7Trang 10 / 12&r"
+				""
+				"Khi chúng tôi bước ra khỏi cánh cổng trên ngọn đồi quen thuộc của Overworld, tất cả đều đứng sững lại."
+				""
+				"Tro bụi đã ngừng rơi."
+				""
+				"Phía chân trời đằng đông, một tia nắng vàng ấm áp rạch ngang tầng mây xám nặng nề đã phủ kín thế giới suốt hàng trăm năm. Lớp mây đen từ từ tản ra, để lộ một khoảng trời xanh trong vắt — xanh sâu thẳm và sáng đến mức làm khóe mắt tôi cay xè. Lần đầu tiên kể từ lúc tỉnh dậy ở thế giới này, cơn gió thổi qua đồng cỏ không còn mang mùi sắt rỉ nữa, mà thoang thoảng hương cỏ non và nắng sớm."
+				"{@pagebreak}"
+				"&7Trang 11 / 12&r"
+				""
+				"Ren là người đầu tiên phá vỡ sự im lặng — cậu nằm vật xuống thảm cỏ xanh, hét vang một tiếng đầy sảng khoái rồi cười đến chảy cả nước mắt. Torin bật cười khàn khàn, lôi từ đáy ba lô ra bình rượu táo anh giấu kỹ suốt từ Chặng 1 để ăn mừng."
+				""
+				"Cách đó vài bước, Kaelen cắm thanh đại kiếm sứt mẻ xuống sườn đồi, đứng lặng lẽ ngắm bình minh. Sera tiến lại đứng ngay bên cạnh anh. Hai người chẳng nói câu nào, chỉ lặng lẽ đứng vai kề vai nhìn về phía chân trời rực nắng — vẻ lạnh lẽo thường ngày trong ánh mắt họ cuối cùng cũng tan biến."
+				""
+				"Trên đỉnh đồi bên cột sáng Beacon vừa dựng lên, Lyra bước tới đứng cạnh tôi. Lần đầu tiên sau cả hành trình dài, ánh nắng sớm thật sự chiếu sáng gương mặt không còn vương bụi tro của cô."
+				"{@pagebreak}"
+				"&7Trang 12 / 12 — HẾT&r"
+				""
+				"Tôi mở trang giữa cuốn Biên Niên Sử, nhìn cánh hoa Aether xanh bạc vẫn còn nguyên vẹn rồi mỉm cười đưa cho Lyra xem. Cô khẽ cười, ánh mắt dịu lại dưới nắng sớm:"
+				""
+				"&e'Cậu giữ kỹ thật đấy. Bầu trời xanh trở lại rồi — đi thôi, từ hôm nay chúng ta không còn phải chạy trốn cơn mưa tro nữa đâu.'&r"
+				""
+				"Tôi cầm bút viết nốt dòng kết cuối cùng lên trang giấy trắng:"
+				"&e'Các vị thần đã rời bỏ thế giới này từ rất lâu rồi. Chẳng có phép màu nào rơi xuống từ bầu trời cả. Nhưng không sao — vì chúng ta có nhau. Và thế là quá đủ để giành lại ngày mai.'&r"
+				""
+				"Tôi khép cuốn sổ lại, bước sóng vai cùng Lyra và bốn người đồng đội xuống sườn đồi ngập nắng."
+				""
+				"&6★ CHÚC MỪNG CẢ ĐỘI ĐÃ HOÀN TẤT TOÀN BỘ BIÊN NIÊN SỬ TRO TÀN! ★&r"
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			icon: "minecraft:written_book"
+			id: "4256B615E1DF6CB0"
+			rewards: [
+				{
+					id: "6E2F8E6FB19321A9"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E46630707D3109A"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "29973058987EFC0B"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					auto: "enabled"
+					command: "doomsday_story q68_novel_6"
+					elevate_perms: true
+					icon: "minecraft:writable_book"
+					id: "2E8FDB70CB644CF5"
+					silent: true
+					title: "Dẫn truyện trên màn hình"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.09d
+			subtitle: "Đêm Dài Nhất — Bình Minh Sau Ngày Tận Thế"
+			tasks: [{
+				id: "31FA45202B303B1A"
+				title: "Đọc xong Tiểu Thuyết — Chương VI và Lời Kết"
+				type: "checkmark"
+			}]
+			title: "&6&lTiểu Thuyết — Chương VI và Lời Kết"
+			x: 11.61d
+			y: 9.7d
+		}
+	]
+	title: "&6&lCốt Truyện: Biên Niên Sử Tro Tàn&r"
+}

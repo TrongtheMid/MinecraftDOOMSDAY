@@ -1,0 +1,10 @@
+
+["EpicFight Sword Light Modifications"]
+	#Range: 1 ~ 5
+	trailType = 3
+	overlayTrail = []
+	brighter = true
+	#Range: 1 ~ 5
+	PlayerTrailType = 3
+	PlayerOverlayTrail = []
+

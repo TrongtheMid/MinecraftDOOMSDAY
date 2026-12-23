@@ -1,0 +1,17 @@
+
+#Severed pack, client side (purely visual).
+[severed]
+	#Plants and vines bend around anything moving through them and spring back.
+	plantSway = true
+	#Most ragdolls kept at once (oldest vanish first).
+	#Range: 0 ~ 64
+	maxRagdolls = 14
+	#Most severed limbs lying around at once (oldest vanish first).
+	#Range: 0 ~ 256
+	maxLimbPieces = 48
+
+#The Macabre Pouch (9-slot side inventory).
+[pouch]
+	#Show the pouch tab on the side of the inventory. Its slot keybinds still work when hidden.
+	showPouchTab = false
+

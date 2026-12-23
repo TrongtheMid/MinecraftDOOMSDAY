@@ -1,0 +1,1183 @@
+[
+  {
+    "mob": [
+      "majruszsdifficulty:giant",
+      "bygonenether:wither_skeleton_horse"
+    ],
+    "result": "deny",
+    "when": "onjoin"
+  },
+  {
+    "mob": [
+      "wom:evil_skeleton"
+    ],
+    "random": 0.5,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:kamath"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 3,
+    "damagemultiply": 1,
+    "speedmultiply": 1,
+    "armormultiply": 2
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:sunleia"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 3,
+    "damagemultiply": 1,
+    "speedmultiply": 1,
+    "armormultiply": 2
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:high_priest"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 3,
+    "damagemultiply": 1,
+    "speedmultiply": 1,
+    "armormultiply": 2
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:pyro_knight"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 3,
+    "damagemultiply": 1,
+    "speedmultiply": 1,
+    "armormultiply": 2
+  },
+  {
+    "mob": [
+      "soulsweapons:accursed_lord_boss"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:draugr_boss"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:moonknight"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:returning_knight"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:night_shade"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:night_prowler"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:chaos_monarch"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "mob": [
+      "soulsweapons:day_stalker"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 4,
+    "damagemultiply": 2.4,
+    "speedmultiply": 1,
+    "armormultiply": 2.4
+  },
+  {
+    "phase": "mobcount",
+    "mob": [
+      "macabre:canine",
+      "macabre:eyebaloon",
+      "macabre:observer",
+      "macabre:molar",
+      "macabre:crawler",
+      "macabre:incisor",
+      "macabre:blood_breather",
+      "macabre:veintree_mid",
+      "macabre:stagnant",
+      "macabre:loose",
+      "macabre:eyebush",
+      "macabre:witness",
+      "macabre:baloon_eye",
+      "macabre:marauder",
+      "macabre:saliva",
+      "macabre:smiley",
+      "macabre:biter",
+      "macabre:spewer"
+    ],
+    "maxcount": 20,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:squid"
+    ],
+    "random": 0.5,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:ender_dragon"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "hard",
+    "healthmultiply": 2,
+    "damagemultiply": 3,
+    "speedmultiply": 1,
+    "armormultiply": 2,
+    "armortoughnessmultiply": 2
+  },
+  {
+    "mob": [
+      "minecraft:ender_dragon"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "normal",
+    "healthmultiply": 1.5,
+    "damagemultiply": 2,
+    "speedmultiply": 1,
+    "armormultiply": 2,
+    "armortoughnessmultiply": 2
+  },
+  {
+    "mob": [
+      "infinitygolem:infinity_golem"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "hard",
+    "healthmultiply": 1.2,
+    "damagemultiply": 2,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "infinitygolem:infinity_golem"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "normal",
+    "healthmultiply": 1.1,
+    "damagemultiply": 1.5,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "infinitygolem:infinity_golem"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "normal",
+    "healthmultiply": 1,
+    "damagemultiply": 1.2,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "terramity:ultra_sniffer"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "easy",
+    "healthmultiply": 1,
+    "damagemultiply": 0.6,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "terramity:ultra_sniffer"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "normal",
+    "healthmultiply": 1,
+    "damagemultiply": 0.6,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "terramity:ultra_sniffer"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "difficulty": "hard",
+    "healthmultiply": 1,
+    "damagemultiply": 0.6,
+    "speedmultiply": 1,
+    "armormultiply": 1,
+    "armortoughnessmultiply": 1
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:skeleton",
+      "minecraft:husk",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.4,
+    "helditem": [
+      "dungeons_and_combat:wooden_knife",
+      "dungeons_and_combat:wooden_battle_staff",
+      "dungeons_and_combat:stone_mace",
+      "dungeons_and_combat:copper_greathammer",
+      "dungeons_and_combat:pitchfork_spear"
+    ],
+    "armorhelmet": "minecraft:leather_helmet",
+    "armorchest": "minecraft:leather_chestplate",
+    "armorlegs": "minecraft:leather_leggings",
+    "armorboots": "minecraft:leather_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.05,
+    "helditem": "dungeons_and_combat:iron_greataxe",
+    "armorhelmet": "dungeons_and_combat:iron_metal_helmet",
+    "armorchest": "dungeons_and_combat:iron_metal_chestplate",
+    "armorlegs": "dungeons_and_combat:iron_metal_leggings",
+    "armorboots": "dungeons_and_combat:iron_metal_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.05,
+    "helditem": "dungeons_and_combat:iron_greataxe",
+    "armorhelmet": "dungeons_and_combat:silver_helmet",
+    "armorchest": "dungeons_and_combat:silver_chestplate",
+    "armorlegs": "dungeons_and_combat:silver_leggings",
+    "armorboots": "dungeons_and_combat:silver_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.1,
+    "helditem": "epicfight:iron_longsword",
+    "armorhelmet": "mutantmonsters:mutant_skeleton_skull",
+    "armorchest": "mutantmonsters:mutant_skeleton_chestplate",
+    "armorlegs": "mutantmonsters:mutant_skeleton_leggings",
+    "armorboots": "mutantmonsters:mutant_skeleton_boots"
+  },
+  {
+    "mob": "minecraft:drowned",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.1,
+    "armorhelmet": "aether:neptune_helmet",
+    "armorchest": "aether:neptune_chestplate",
+    "armorlegs": "aether:neptune_leggings",
+    "armorboots": "aether:neptune_boots"
+  },
+  {
+    "mob": "minecraft:zombified_piglin",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.1,
+    "helditem": "minecraft:golden_sword",
+    "armorhelmet": "dungeons_and_combat:golden_helmet",
+    "armorchest": "dungeons_and_combat:golden_chestplate",
+    "armorlegs": "dungeons_and_combat:golden_leggings",
+    "armorboots": "dungeons_and_combat:golden_boots"
+  },
+  {
+    "mob": "minecraft:piglin",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.1,
+    "helditem": "dungeons_and_combat:sandstone_axe_war",
+    "armorhelmet": "dungeons_and_combat:golden_helmet",
+    "armorchest": "dungeons_and_combat:golden_chestplate",
+    "armorlegs": "dungeons_and_combat:golden_leggings",
+    "armorboots": "dungeons_and_combat:golden_boots"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.02,
+    "helditem": [
+      "fantasy_weapons:weapon_kingslayer",
+      "dungeons_and_combat:silver_spear"
+    ],
+    "armorhelmet": "fantasy_armor:eclipse_soldier_helmet",
+    "armorchest": "fantasy_armor:eclipse_soldier_chestplate",
+    "armorlegs": "fantasy_armor:eclipse_soldier_leggings",
+    "armorboots": "fantasy_armor:eclipse_soldier_boots"
+  },
+  {
+    "mob": "minecraft:husk",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.02,
+    "helditem": "tdmweaponsreforged:jade_hammer",
+    "armorhelmet": "hazennstuff:seraph_helmet",
+    "armorchest": "hazennstuff:seraph_chestplate",
+    "armorlegs": "hazennstuff:seraph_leggings",
+    "armorboots": "hazennstuff:seraph_boots"
+  },
+  {
+    "mob": [
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.02,
+    "armorhelmet": "endlessbiomes:anklor_shell_armour_helmet",
+    "armorchest": "endlessbiomes:anklor_shell_armour_chestplate",
+    "armorlegs": "endlessbiomes:anklor_shell_armour_leggings",
+    "armorboots": "endlessbiomes:anklor_shell_armour_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.01,
+    "helditem": "fantasy_weapons:weapon_banished_knight_greatsword",
+    "armorhelmet": "fantasy_armor:old_knight_helmet",
+    "armorchest": "fantasy_armor:old_knight_chestplate",
+    "armorlegs": "fantasy_armor:old_knight_leggings",
+    "armorboots": "fantasy_armor:old_knight_boots"
+  },
+  {
+    "mob": "minecraft:wither_skeleton",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "starting",
+    "random": 0.02,
+    "helditem": "minecraft:stone_sword",
+    "armorhelmet": "fantasy_armor:old_knight_helmet",
+    "armorchest": "fantasy_armor:old_knight_chestplate",
+    "armorlegs": "fantasy_armor:old_knight_leggings",
+    "armorboots": "fantasy_armor:old_knight_boots"
+  },
+  {
+    "mob": "minecraft:piglin_brute",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.2,
+    "helditem": [
+      "fantasy_weapons:weapon_golden_horns_battleaxe",
+      "dungeons_and_combat:sandstone_twin_blade",
+      "fantasy_weapons:weapon_golden_halberd",
+      "fantasy_weapons:weapon_golden_execution_battleaxe",
+      "dungeons_and_combat:blessed_gold_sickle",
+      "tdmweaponsreforged:golden_trident"
+    ],
+    "armorhelmet": "dungeons_and_combat:blessed_gold_helmet",
+    "armorchest": "dungeons_and_combat:blessed_gold_chestplate",
+    "armorlegs": "dungeons_and_combat:blessed_gold_leggings",
+    "armorboots": "dungeons_and_combat:blessed_gold_boots"
+  },
+  {
+    "mob": "minecraft:piglin_brute",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.2,
+    "helditem": [
+      "dungeons_and_combat:sandstone_twin_blade",
+      "fantasy_weapons:weapon_golden_horns_battleaxe",
+      "fantasy_weapons:weapon_golden_halberd",
+      "fantasy_weapons:weapon_golden_execution_battleaxe",
+      "dungeons_and_combat:blessed_gold_sickle",
+      "tdmweaponsreforged:golden_trident"
+    ],
+    "armorhelmet": "fantasy_armor:golden_execution_helmet",
+    "armorchest": "fantasy_armor:golden_execution_chestplate",
+    "armorlegs": "fantasy_armor:golden_execution_leggings",
+    "armorboots": "fantasy_armor:golden_execution_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.4,
+    "helditem": "fantasy_weapons:weapon_dark_lord_sword",
+    "armorhelmet": "dungeons_and_combat:forgotten_knight_helmet",
+    "armorchest": "dungeons_and_combat:forgotten_knight_chestplate",
+    "armorlegs": "dungeons_and_combat:forgotten_knight_leggings",
+    "armorboots": "dungeons_and_combat:forgotten_knight_boots"
+  },
+  {
+    "mob": [
+      "minecraft:wither_skeleton",
+      "minecraft:skeleton"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.4,
+    "helditem": "dungeons_and_combat:titanium_sword",
+    "armorhelmet": "dungeons_and_combat:bronze_helmet",
+    "armorchest": "dungeons_and_combat:bronze_chestplate",
+    "armorlegs": "dungeons_and_combat:bronze_leggings",
+    "armorboots": "dungeons_and_combat:bronze_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:skeleton",
+      "minecraft:husk",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.05,
+    "helditem": [
+      "wom:diamond_greataxe",
+      "cdmoveset:s_diamond_spear",
+      "dungeons_and_combat:diamond_claymore",
+      "wom:diamond_staff",
+      "dungeons_and_combat:diamond_sickle"
+    ],
+    "armorhelmet": "wom:diamond_crown",
+    "armorchest": "wom:diamond_armbracelet",
+    "armorlegs": "wom:diamond_legtopseal",
+    "armorboots": "wom:diamond_legbottomseal"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:skeleton",
+      "minecraft:husk",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.05,
+    "helditem": [
+      "wom:diamond_greataxe",
+      "cdmoveset:s_diamond_spear",
+      "dungeons_and_combat:diamond_claymore",
+      "wom:diamond_staff",
+      "dungeons_and_combat:diamond_sickle"
+    ],
+    "armorhelmet": "dungeons_and_combat:diamond_metal_helmet",
+    "armorchest": "dungeons_and_combat:diamond_metal_chestplate",
+    "armorlegs": "dungeons_and_combat:diamond_metal_leggings",
+    "armorboots": "dungeons_and_combat:diamond_metal_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:wither_skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.1,
+    "helditem": [
+      "soulsweapons:dark_moon_greatsword",
+      "cdmoveset:s_iron_greatsword"
+    ],
+    "armorhelmet": "fantasy_armor:silver_knight_helmet",
+    "armorchest": "fantasy_armor:silver_knight_chestplate",
+    "armorlegs": "fantasy_armor:silver_knight_leggings",
+    "armorboots": "fantasy_armor:silver_knight_boots"
+  },
+  {
+    "mob": "minecraft:piglin",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.02,
+    "helditem": [
+      "dungeons_and_combat:sandstone_twin_blade",
+      "fantasy_weapons:weapon_golden_horns_battleaxe",
+      "fantasy_weapons:weapon_golden_halberd",
+      "fantasy_weapons:weapon_golden_execution_battleaxe",
+      "dungeons_and_combat:blessed_gold_sickle",
+      "tdmweaponsreforged:golden_trident"
+    ],
+    "armorhelmet": "fantasy_armor:golden_execution_helmet",
+    "armorchest": "fantasy_armor:golden_execution_chestplate",
+    "armorlegs": "fantasy_armor:golden_execution_leggings",
+    "armorboots": "fantasy_armor:golden_execution_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gob",
+    "random": 0.02,
+    "helditem": [
+      "majruszsdifficulty:wither_sword",
+      "dungeons_and_combat:titanium_greatsword"
+    ],
+    "armorhelmet": "dungeons_and_combat:titanium_helmet",
+    "armorchest": "dungeons_and_combat:titanium_chestplate",
+    "armorlegs": "dungeons_and_combat:titanium_leggings",
+    "armorboots": "dungeons_and_combat:titanium_boots"
+  },
+  {
+    "mob": "minecraft:husk",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.2,
+    "helditem": [
+      "cdmoveset:s_netherite_sword",
+      "fantasy_weapons:weapon_wandering_wizard_sword",
+      "fantasy_weapons:weapon_old_dagger"
+    ],
+    "armorhelmet": "fantasy_armor:thief_helmet",
+    "armorchest": "fantasy_armor:thief_chestplate",
+    "armorlegs": "fantasy_armor:thief_leggings",
+    "armorboots": "fantasy_armor:thief_boots"
+  },
+  {
+    "mob": "minecraft:husk",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.2,
+    "helditem": [
+      "cdmoveset:s_netherite_sword",
+      "fantasy_weapons:weapon_wandering_wizard_sword",
+      "fantasy_weapons:weapon_old_dagger"
+    ],
+    "armorhelmet": "fantasy_armor:wandering_wizard_helmet",
+    "armorchest": "fantasy_armor:wandering_wizard_chestplate",
+    "armorlegs": "fantasy_armor:wandering_wizard_leggings",
+    "armorboots": "fantasy_armor:wandering_wizard_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.4,
+    "helditem": [
+      "dungeons_and_combat:molten_dark_steel_dagger",
+      "soulsweapons:forlorn_scythe"
+    ],
+    "armorhelmet": "dungeons_and_combat:wolf_steel_helmet",
+    "armorchest": "dungeons_and_combat:wolf_steel_chestplate",
+    "armorlegs": "dungeons_and_combat:wolf_steel_leggings",
+    "armorboots": "dungeons_and_combat:wolf_steel_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:wither_skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.4,
+    "helditem": [
+      "dungeons_and_combat:molten_bone_sword",
+      "dungeons_and_combat:steel_sword"
+    ],
+    "armorhelmet": "dungeons_and_combat:steel_helmet",
+    "armorchest": "dungeons_and_combat:steel_chestplate",
+    "armorlegs": "dungeons_and_combat:steel_leggings",
+    "armorboots": "dungeons_and_combat:steel_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:husk",
+      "minecraft:zombie"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.1,
+    "helditem": [
+      "wom:herrscher",
+      "wom:ruine"
+    ],
+    "armorhelmet": "dungeons_and_combat:royal_steel_helmet",
+    "armorchest": "dungeons_and_combat:royal_steel_chestplate",
+    "armorlegs": "dungeons_and_combat:royal_steel_leggings",
+    "armorboots": "dungeons_and_combat:royal_steel_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin",
+      "minecraft:zombified_piglin"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.1,
+    "helditem": [
+      "tdmweaponsreforged:molten_obsidian_hammer",
+      "dungeons_and_combat:molten_dark_steel_greataxe",
+      "dungeons_and_combat:molten_dark_steel_sword"
+    ],
+    "armorhelmet": "dungeons_and_combat:netherite_helmet",
+    "armorchest": "dungeons_and_combat:netherite_chestplate",
+    "armorlegs": "dungeons_and_combat:netherite_leggings",
+    "armorboots": "dungeons_and_combat:netherite_boots"
+  },
+  {
+    "mob": "minecraft:piglin_brute",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.1,
+    "helditem": [
+      "dungeons_and_combat:blessed_gold_axe_war",
+      "dungeons_and_combat:molten_blazing_sword",
+      "dungeons_and_combat:molten_dark_steel_dagger",
+      "dungeons_and_combat:cursed_molten_blazing_fist"
+    ],
+    "armorhelmet": "dungeons_and_combat:molten_dark_steel_helmet",
+    "armorchest": "dungeons_and_combat:molten_dark_steel_chestplate",
+    "armorlegs": "dungeons_and_combat:molten_dark_steel_leggings",
+    "armorboots": "dungeons_and_combat:molten_dark_steel_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:zombie"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.02,
+    "helditem": [
+      "fantasy_weapons:weapon_hand_of_malenia"
+    ],
+    "armorhelmet": "fantasy_armor:malenia_helmet",
+    "armorchest": "fantasy_armor:malenia_chestplate",
+    "armorlegs": "fantasy_armor:malenia_leggings",
+    "armorboots": "fantasy_armor:malenia_boots"
+  },
+  {
+    "mob": [
+      "minecraft:husk"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.00672,
+    "helditem": [
+      "fantasy_weapons:weapon_golden_halberd",
+      "fantasy_weapons:weapon_cursed_blade",
+      "fantasy_weapons:weapon_forgotten_trace_spear",
+      "dungeons_and_combat:sandstorm_greatsword"
+    ],
+    "armorhelmet": "dungeons_and_combat:sandstone_helmet",
+    "armorchest": "dungeons_and_combat:sandstone_chestplate",
+    "armorlegs": "dungeons_and_combat:sandstone_leggings",
+    "armorboots": "dungeons_and_combat:sandstone_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin",
+      "minecraft:zombified_piglin"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.02,
+    "helditem": [
+      "dungeons_and_combat:cursed_molten_blazing_greathammer",
+      "dungeons_and_combat:molten_blazing_lance",
+      "dungeons_and_combat:acid_molten_blazing_sword"
+    ],
+    "armorhelmet": "dungeons_and_combat:molten_knight_helmet",
+    "armorchest": "dungeons_and_combat:molten_knight_chestplate",
+    "armorlegs": "dungeons_and_combat:molten_knight_leggings",
+    "armorboots": "dungeons_and_combat:molten_knight_boots"
+  },
+  {
+    "mob": "minecraft:piglin_brute",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.02,
+    "helditem": [
+      "tdmweaponsreforged:golden_spatula",
+      "fantasy_weapons:weapon_marai_executioner_sword",
+      "dungeons_and_combat:molten_blazing_greathammer"
+    ],
+    "armorhelmet": "dungeons_and_combat:molten_blazing_helmet",
+    "armorchest": "dungeons_and_combat:molten_blazing_chestplate",
+    "armorlegs": "dungeons_and_combat:molten_blazing_leggings",
+    "armorboots": "dungeons_and_combat:molten_blazing_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "wither",
+    "random": 0.02,
+    "helditem": [
+      "soulsweapons:shadow_assassin_scythe",
+      "lethality:real_knife",
+      "wom:satsujin"
+    ],
+    "armorhelmet": "fantasy_armor:lady_maria_helmet",
+    "armorchest": "fantasy_armor:lady_maria_chestplate",
+    "armorlegs": "fantasy_armor:lady_maria_leggings",
+    "armorboots": "fantasy_armor:lady_maria_boots"
+  },
+  {
+    "mob": "minecraft:husk",
+    "result": "allow",
+    "when": "finalize",
+    "phase": "trial_guardian",
+    "random": 0.4,
+    "helditem": [
+      "fantasy_weapons:weapon_fog_guard_dagger",
+      "fantasy_weapons:weapon_fog_guard_sword"
+    ],
+    "armorhelmet": "fantasy_armor:fog_guard_helmet",
+    "armorchest": "fantasy_armor:fog_guard_chestplate",
+    "armorlegs": "fantasy_armor:fog_guard_leggings",
+    "armorboots": "fantasy_armor:fog_guard_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "trial_guardian",
+    "random": 0.02,
+    "helditem": [
+      "terramity:stratus_storm_ruler"
+    ],
+    "armorhelmet": "deep_aether:stratus_helmet",
+    "armorchest": "deep_aether:stratus_chestplate",
+    "armorlegs": "deep_aether:stratus_leggings",
+    "armorboots": "deep_aether:stratus_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:drowned",
+      "minecraft:husk"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.4,
+    "helditem": [
+      "terramity:murasama",
+      "cdmoveset:s_netherite_tachi"
+    ],
+    "armorhelmet": "terramity:hellspec_helmet",
+    "armorchest": "terramity:hellspec_chestplate",
+    "armorlegs": "terramity:hellspec_leggings",
+    "armorboots": "terramity:hellspec_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.4,
+    "helditem": [
+      "cdmoveset:s_netherite_tachi",
+      "cdmoveset:s_diamond_tachi",
+      "cdmoveset:s_iron_tachi"
+    ],
+    "armorhelmet": "terramity:virentium_armor_helmet",
+    "armorchest": "terramity:virentium_armor_chestplate",
+    "armorlegs": "terramity:virentium_armor_leggings",
+    "armorboots": "terramity:virentium_armor_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin",
+      "minecraft:zombified_piglin"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.4,
+    "helditem": [
+      "terramity:crescent_moonblade",
+      "terramity:orders_end"
+    ],
+    "armorhelmet": "terramity:void_mage_helmet",
+    "armorchest": "terramity:void_mage_chestplate",
+    "armorlegs": "terramity:void_mage_leggings",
+    "armorboots": "terramity:void_mage_boots"
+  },
+  {
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.1,
+    "helditem": [
+      "dungeons_and_combat:crimson_bloodweave_sword",
+      "lethality:forbidden_oathblade"
+    ],
+    "armorhelmet": "ender_dragon_loot:dragon_armor_helmet",
+    "armorchest": "ender_dragon_loot:dragon_armor_chestplate",
+    "armorlegs": "ender_dragon_loot:dragon_armor_leggings",
+    "armorboots": "ender_dragon_loot:dragon_armor_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.1,
+    "helditem": [
+      "terramity:guiding_moonlight",
+      "terramity:unholy_lance"
+    ],
+    "armorhelmet": "terramity:reverium_paladin_helmet",
+    "armorchest": "terramity:reverium_paladin_chestplate",
+    "armorlegs": "terramity:reverium_paladin_leggings",
+    "armorboots": "terramity:reverium_paladin_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.1,
+    "helditem": [
+      "terramity:axe_of_unholy_divinity"
+    ],
+    "armorhelmet": "dungeons_and_combat:crimson_helmet",
+    "armorchest": "dungeons_and_combat:crimson_chestplate",
+    "armorlegs": "dungeons_and_combat:crimson_leggings",
+    "armorboots": "dungeons_and_combat:crimson_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "ultra_sniffer",
+    "random": 0.02,
+    "helditem": [
+      "lethality:midas_touch"
+    ],
+    "armorhelmet": "dungeons_and_combat:crimson_helmet",
+    "armorchest": "dungeons_and_combat:crimson_chestplate",
+    "armorlegs": "dungeons_and_combat:crimson_leggings",
+    "armorboots": "dungeons_and_combat:crimson_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gargamaw",
+    "random": 0.4,
+    "helditem": [
+      "macabre:spearplunder"
+    ],
+    "armorhelmet": "macabre:morphegor_armor_helmet",
+    "armorchest": "macabre:morphegor_armor_chestplate",
+    "armorlegs": "macabre:morphegor_armor_leggings",
+    "armorboots": "macabre:morphegor_armor_boots"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "gargamaw",
+    "random": 0.02,
+    "helditem": [
+      "enigmaticdice:unequal_exchange"
+    ],
+    "armorhelmet": "lethality:hf_battle_maid_helmet",
+    "armorchest": "lethality:hf_battle_maid_chestplate",
+    "armorlegs": "lethality:hf_battle_maid_leggings",
+    "armorboots": "lethality:hf_battle_maid_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "apostle",
+    "random": 0.4,
+    "helditem": [
+      "lethality:sacrifice",
+      "terramity:sword_of_the_imprisoned",
+      "terramity:murasama"
+    ],
+    "armorhelmet": "macabre:baal_armor_helmet",
+    "armorchest": "macabre:baal_armor_chestplate",
+    "armorlegs": "macabre:baal_armor_leggings",
+    "armorboots": "macabre:baal_armor_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "apostle",
+    "random": 0.1,
+    "helditem": [
+      "lethality:defiled_greatsword",
+      "lethality:grievance"
+    ],
+    "armorhelmet": "macabre:valamon_armor_helmet",
+    "armorchest": "macabre:valamon_armor_chestplate",
+    "armorlegs": "macabre:valamon_armor_leggings",
+    "armorboots": "macabre:valamon_armor_boots"
+  },
+  {
+    "mob": [
+      "minecraft:piglin_brute",
+      "minecraft:wither_skeleton",
+      "minecraft:piglin",
+      "minecraft:zombified_piglin",
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned"
+    ],
+    "result": "allow",
+    "when": "finalize",
+    "phase": "apostle",
+    "random": 0.02,
+    "helditem": [
+      "lethality:nightfall",
+      "lethality:violence",
+      "lethality:gaels_greatsword"
+    ],
+    "armorhelmet": "macabre:gargamaw_armor_helmet",
+    "armorchest": "macabre:gargamaw_armor_chestplate",
+    "armorlegs": "macabre:gargamaw_armor_leggings",
+    "armorboots": "macabre:gargamaw_armor_boots"
+  },
+  {
+    "mob": [
+      "dungeonnowloading:chaos_spawner",
+      "legendary_monsters:overgrown_colossus",
+      "legendary_monsters:frostbitten_golem",
+      "legendary_monsters:skeletosaurus",
+      "legendary_monsters:dune_sentinel",
+      "legendary_monsters:posessed_paladin",
+      "legendary_monsters:ancient_guardian",
+      "legendary_monsters:cloud_golem"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 1.6,
+    "damagemultiply": 1.25,
+    "speedmultiply": 1,
+    "armormultiply": 1.2
+  },
+  {
+    "mob": [
+      "dungeonnowloading:fairkeeper_boros",
+      "dungeonnowloading:fairkeeper_ouros",
+      "stalwart_dungeons:awful_ghast",
+      "stalwart_dungeons:nether_keeper",
+      "legendary_monsters:lava_eater",
+      "legendary_monsters:withered_abomination",
+      "legendary_monsters:warped_fungussus"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 2.2,
+    "damagemultiply": 1.5,
+    "speedmultiply": 1,
+    "armormultiply": 1.5
+  },
+  {
+    "mob": [
+      "aether_dragon:aetherdragon",
+      "stalwart_dungeons:shelterer",
+      "legendary_monsters:endersent",
+      "legendary_monsters:shulker_mimic"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 2.5,
+    "damagemultiply": 1.7,
+    "speedmultiply": 1,
+    "armormultiply": 1.6
+  },
+  {
+    "mob": [
+      "legendary_monsters:the_obliterator"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 3.5,
+    "damagemultiply": 2.0,
+    "speedmultiply": 1,
+    "armormultiply": 2.0
+  }
+]

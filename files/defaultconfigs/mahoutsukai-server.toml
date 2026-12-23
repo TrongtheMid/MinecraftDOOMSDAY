@@ -1,0 +1,15 @@
+# Balanced damage caps for Mahou Tsukai swords in MODDOOMSDAY (Co-op 6 players)
+# Prevents Caliburn / Morgan / Clarent / Replica from scaling to millions and one-shotting End-Game bosses.
+
+[projection]
+	[projection."power consolidation"]
+		# Highest attack Caliburn / Morgan can scale to (default: 5000000)
+		POWER_CONSOLIDATION_ATTACK_CAP = 80
+
+	[projection.clarent]
+		# Max stored damage for Clarent (default: 500000)
+		CLARENT_ATTACK_CAP = 60
+
+	[projection.replica]
+		# Replica Shockwave Max Damage (default: 5000000.0)
+		REPLICA_MAX_DAMAGE = 120.0

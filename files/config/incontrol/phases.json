@@ -1,0 +1,8 @@
+[
+	{
+    "name": "after_day10",
+    "conditions": {
+        "mindaycount": 10
+    }
+  }
+]

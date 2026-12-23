@@ -1,0 +1,15 @@
+{
+  "conditions": {
+    "location": {
+      "dimension": "minecraft:the_nether"
+    }
+  },
+  "hidden": false,
+  "locked": true,
+  "menu_color": [
+    230,
+    225,
+    225
+  ],
+  "unlock_tip": "skill_tree.epicskills.infernal_might.unlock_tip"
+}

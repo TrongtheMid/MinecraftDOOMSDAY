@@ -1,0 +1,27 @@
+
+#Maid Battle Addon Settings
+[general]
+	#Default detection range (blocks)
+	#Range: 4.0 ~ 128.0
+	defaultAttackRange = 32.0
+	#Attack cooldown (ticks, 20 = 1 sec)
+	#Range: 5 ~ 100
+	attackCooldown = 20
+	#Combat movement speed multiplier
+	#Range: 0.5 ~ 3.0
+	moveSpeedMultiplier = 1.2
+	#Target search interval (ticks)
+	#Range: 1 ~ 60
+	searchInterval = 10
+	#Protect same-owner maids from attacking each other (false = maids can fight each other)
+	protectSameOwnerMaids = false
+	#Max target types per baton
+	#Range: 1 ~ 100
+	maxTargetTypes = 20
+	#Show battle particle effects
+	showBattleParticles = true
+	#Play battle sound effects
+	playBattleSounds = true
+	#Allow targeting players (owner always protected)
+	allowTargetPlayers = true
+

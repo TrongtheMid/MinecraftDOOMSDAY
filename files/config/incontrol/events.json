@@ -1,0 +1,18 @@
+[
+	{
+		"on": "mob_killed",
+		"parameters": {"mob": "minecraft:zombie", "player": true},
+		"conditions": {
+			"phase": "after_day10",
+			"number": {
+				"name": "Phase_Counter",
+				"expression": "le(1)"
+			}
+		},
+		"phase": {"set": true, "names": "starting"},
+		"number": {
+			"name": "Phase_Counter",
+			"value": "11"
+		}
+	}
+]

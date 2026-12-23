@@ -1,0 +1,8 @@
+#The default difficulty selected for newly created worlds.
+#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
+defaultDifficulty = "NORMAL"
+#Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false
+#Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = ["vanilla", "mod_resources", "Moonlight Mods Dynamic Assets", "fabric", "builtin/add_pack_finders_test", "eatinganimations_compat", "file/Default-Dark-Mode-1.20-2023.7.0.zip", "BA fix.zip", "rubinated_nether/better_netherite_template", "file/§8§lDarkmode §f§lColourful Containers§8.zip", "file/§5§lModded §f§lContainers §8§lDark§8.zip", "file/§lBeyond §e§lAscension §f§lHUD.zip", "clientsort:clientsort-dark-mode", "file/BEF_Mob_Patch.zip", "file/BEF_Weapon_Patch.zip", "builtin/ancient_aether_texture_tweaks", "builtin/compatibility/deep_aether_assets", "file/waystones_1_20_1_update_3.zip", "minecells:ribcages", "builtin/resource/overrides_pack", "BA_fix.zip", "file/§cMine_Cells§6_3D_Weapons§8_1.0.1.zip", "builtin/client/golden_swet_ball/DAGoldenSwetBallFixClient", "file/astraliyte-s-animated-textures-v1-4.zip", "file/WOM_Vanillafied-V1.3-1.20.zip", "file/Curios_Compat.zip", "file/EFMxIronsV3.1-1.20.1.zip", "file/EF Plus - Pierced Animations - 1.20.1.zip", "generated/fragmentum_layer"]
+

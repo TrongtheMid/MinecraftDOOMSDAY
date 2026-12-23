@@ -1,0 +1,19 @@
+{
+	
+"max_health":18,
+"damage":6,
+"speed":0.12,
+"swing":5,
+"armor":0,
+"toughness":0,
+"description1": "martial art",
+"description2":"learn art skills",
+"description3":"",
+"helmet":"epicfight:stray_hat",
+"leggings":"epicfight:stray_pants",
+"chestplate":"epicfight:stray_robe",
+"boots":"mutantmonsters:mutant_skeleton_boots",
+"main_hand":"epicfight:glove",
+"off_hand":"epicfight:glove"
+
+}

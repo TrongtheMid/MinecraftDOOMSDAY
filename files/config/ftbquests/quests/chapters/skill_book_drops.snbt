@@ -1,0 +1,512 @@
+{
+	autofocus_id: "2EDDBBD19B8D3F8E"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "skill_book_drops"
+	group: ""
+	id: "773B08A88B215468"
+	images: [{
+		color: 0
+		height: 10000.0d
+		image: "minecraft:block/black_stained_glass"
+		order: -10
+		rotation: 0.0d
+		width: 10000.0d
+		x: 2.5d
+		y: -5.5d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"- Kẻ điên cuồng"
+				"- Máy cướp bóc Stamina"
+				"- Cuộn"
+				"- Bước "
+				"- Bảo vệ"
+				"- Sức bền"
+				"- Dự đoán cơn đau"
+			]
+			icon: "minecraft:zombie_head"
+			id: "791A6B8D4E7EC1A1"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "1F0BAE9E0AEC7C25"
+				title: "Zombie"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- Kẻ điên cuồng"
+				"- Máy cướp bóc Stamina"
+				"- Cuộn"
+				"- Bước "
+				"- Bảo vệ"
+				"- Sức bền"
+				"- Dự đoán cơn đau"
+			]
+			icon: "minecraft:husk_spawn_egg"
+			id: "0D7C44948FE63883"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "7E4A3CA5FBB0D5A8"
+				title: "Husk"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"- Kẻ điên cuồng"
+				"- Máy cướp bóc Stamina"
+				"- Cuộn"
+				"- Bước "
+				"- Bảo vệ"
+				"- Sức bền"
+				"- Dự đoán cơn đau"
+				"- Thao tác Aqua"
+			]
+			icon: "minecraft:drowned_spawn_egg"
+			id: "6294E0CA3BDFB503"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "626C5AB709C18BEB"
+				title: "Drowned"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- Kiếm sĩ"
+				"- Kỹ thuật viên"
+				"- Cuộn"
+				"- Bước"
+				"- Bảo vệ"
+				"- Thoát hiểm khẩn cấp"
+				"- Tư duy"
+				"- độ bền của mũi tên"
+				"- Dodge Master"
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "270B8FF2D45C94F1"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "062825A7770C0CB4"
+				title: "Skeleton"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- Kiếm sĩ"
+				"- Kỹ thuật viên"
+				"- Cuộn"
+				"- Bước"
+				"- Bảo vệ"
+				"- Thoát hiểm khẩn cấp"
+				"- Tư duy"
+				"- độ bền của mũi tên"
+				"- Dodge Master"
+			]
+			icon: "minecraft:stray_spawn_egg"
+			id: "7E8C3079CD52CF3F"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "1514706061468070"
+				title: "Stray"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"- Cuộn"
+				"- Bước"
+				"- Bảo vệ"
+				"- Kỹ thuật nhện"
+			]
+			icon: "minecraft:spider_spawn_egg"
+			id: "21A33CC5CE77AD33"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "3651F8D3615A0858"
+				title: "Spider"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"- Cuộn"
+				"- Bước"
+				"- Bảo vệ"
+				"- Kỹ thuật nhện"
+			]
+			icon: "minecraft:cave_spider_spawn_egg"
+			id: "354DD533F4F7A50D"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "324F275B7E2E5B2F"
+				title: "Cave Spider"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"- Bảo vệ tác động"
+				"- Kiến thức quan trọng"
+				"- Lưỡi dao nhảy múa"
+			]
+			icon: "minecraft:creeper_head"
+			id: "2EDDBBD19B8D3F8E"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "4252EAB467DBE051"
+				title: "Creeper"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- Sức mạnh cấm đoán"
+				"- Sức bền"
+				"- Thoát hiểm khẩn cấp"
+				"- đỡ lại"
+				"- Bảo vệ tác động"
+				"- Bước Ender"
+				"- Thiền"
+				"- Adrenanline"
+				"- Ender Obscuris"
+				"- Du hành thời gian"
+				""
+				"&9Tên kỹ năng gốc trong game hiển thị đúng như vậy.&f"
+			]
+			icon: "minecraft:enderman_spawn_egg"
+			id: "6B3931086E8DED97"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "1F147354219C485F"
+				title: "Enderman"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- Máy cướp bóc Stamina"
+				"- Bảo vệ"
+				"- Bước"
+				"- Cuộn"
+				"- Quả báo tiềm ẩn"
+				"- Cuộn chính xác"
+				"- Cú đá trừng phạt"
+			]
+			icon: "minecraft:vindicator_spawn_egg"
+			id: "7C973BDC695F832F"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "070BC7B150822F9E"
+				title: "Vindicator"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"- Máy cướp bóc Stamina"
+				"- Bảo vệ"
+				"- Bước"
+				"- Cuộn"
+				"- Quả báo tiềm ẩn"
+				"- Cuộn chính xác"
+				"- Cú đá trừng phạt"
+			]
+			icon: "minecraft:pillager_spawn_egg"
+			id: "675E1A22F2FBC74F"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "1741D402657E205E"
+				title: "Pillager"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- Sức mạnh cấm đoán"
+				"- Kẻ điên cuồng"
+				"- Khiên tim"
+				"- Phép thuật tà thuật"
+			]
+			icon: "minecraft:witch_spawn_egg"
+			id: "12B1B4EC5AA677C0"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "3536FD9C98810855"
+				title: "Witch"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- đỡ lại"
+				"- Bảo vệ tác động"
+				"- Thu hoạch tử thần"
+				"- Thoát hiểm khẩn cấp"
+				"- Khiên tim"
+				"- Phép thuật tà thuật"
+			]
+			icon: "minecraft:evoker_spawn_egg"
+			id: "25328B05223E27A5"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "61F63A43C13E86E7"
+				title: "Evoker"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -4.5d
+		}
+		{
+			description: [
+				"- Kiếm sĩ"
+				"- Máy cướp bóc Stamina"
+				"- Bảo vệ"
+				"- Bước"
+				"- Cuộn"
+				"- Phản công"
+				"- Quay lại và... TIẾN!"
+			]
+			icon: "minecraft:piglin_head"
+			id: "5CD54CDE27BD4C38"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "182AE927F6D90AD3"
+				title: "Piglin"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- đỡ lại"
+				"- Sức bền"
+				"- Bảo vệ tác động"
+				"- Phản công"
+				"- Quay lại và... TIẾN!"
+			]
+			icon: "minecraft:piglin_brute_spawn_egg"
+			id: "38354E82DCB47A41"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "4532AA89BC8B7B7A"
+				title: "Piglin Brute"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"- Kẻ điên cuồng"
+				"- Máy cướp bóc Stamina"
+				"- Bảo vệ"
+				"- Bước"
+				"- Cuộn"
+				"- Ma cà rồng"
+				"- Dự đoán cơn đau"
+			]
+			icon: "minecraft:zombified_piglin_spawn_egg"
+			id: "51A1BADDEAB0375D"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "6B0B6B9D4F35099F"
+				title: "Zombified Piglin"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- Kiếm sĩ"
+				"- Máy cướp bóc Stamina"
+				"- Bảo vệ"
+				"- Bước"
+				"- Cuộn"
+				"- Thu hoạch tử thần"
+				"- Tư duy"
+				"- Trả thù"
+				"- Bước bóng"
+				"- Bảo vệ linh hồn"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "322B50F34BE7713D"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "0C3206C8D0655544"
+				title: "Wither Skeleton"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- Bảo vệ linh hồn"
+				"- Giai đoạn ngoại chất"
+			]
+			icon: "minecraft:ghast_spawn_egg"
+			id: "76D9C89B1A3E4E7B"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "795E64DF22B8E614"
+				title: "Ghast"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"- Bức tường thành hoàn hảo"
+				"- Thao tác Aqua"
+			]
+			icon: "minecraft:guardian_spawn_egg"
+			id: "0CCDB87132BCA28D"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "6C598F2454D17E4D"
+				title: "Guardian"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			description: ["- Áo choàng Shulker"]
+			icon: "minecraft:shulker_spawn_egg"
+			id: "348080B180F09350"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "695B893801AA32B4"
+				title: "Shulker"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			description: ["- Thu hoạch tử thần"]
+			icon: "minecraft:nether_star"
+			id: "40E5E26BFDD70417"
+			subtitle: "&6Rơi các sách kỹ năng sau"
+			tasks: [{
+				id: "642D85C4761CB5C6"
+				title: "Wither"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -4.5d
+		}
+		{
+			description: [
+				"- Máy cắt mưa"
+				"- Màn mưa"
+				"- Phục hồi sao"
+				"- Kiếm tăng vọt"
+				""
+				"&9Tìm thấy tại &6Ancient City&9, &6End City&9, &6Thư viện Stronghold&9 và qua &6Câu cá&f."
+			]
+			icon: "minecraft:dolphin_spawn_egg"
+			id: "337E2B811D408635"
+			subtitle: "&6Thuộc nhóm kỹ năng Sword Soaring"
+			tasks: [{
+				id: "76D6F576CFAB8D45"
+				title: "&4Nhận Từ Rương Công Trình"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"- Kim tự tháp sa mạc"
+				"- Đền Rừng"
+				"- Tàn tích lớn dưới nước"
+				"- Thư viện thành trì"
+				"- Biệt thự rừng"
+				"- Pháo đài"
+			]
+			icon: "minecraft:phantom_membrane"
+			id: "6AFA89D54FC3B352"
+			subtitle: "&6Tìm thấy trong các công trình sau"
+			tasks: [{
+				id: "0FA1ECD80CD1B6AB"
+				title: "Phantom Ascent"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"- Mặc khải"
+				"- Sao băng Slam"
+				"- Bước nhảy phá hủy"
+				"- Bóng ma"
+				"- Bước nhảy sói"
+				"- Tia chớp chí tử"
+				"- Bước tốt hơn"
+				"- Sói máu"
+			]
+			icon: "minecraft:dragon_head"
+			id: "5B2D0C1076FCCC3E"
+			subtitle: "&6Rơi từ bất kỳ quái vật nào trong danh sách"
+			tasks: [{
+				id: "6D7A05DA8F249B31"
+				title: "Rơi Từ Nhóm Quái Này"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			description: [
+				"Bạn có thể mở khóa kỹ năng trực tiếp trong bảng kỹ năng bằng phím N"
+				"hoặc nhặt sách kỹ năng rơi ra từ quái vật và rương kho báu."
+			]
+			id: "1BB80EFAF92EF995"
+			tasks: [{
+				id: "4F1F9F03552BB2D3"
+				title: "Shulker"
+				type: "checkmark"
+			}]
+			title: "Cách Kiếm Kỹ Năng Epic Fight"
+			x: -5.0d
+			y: -6.0d
+		}
+	]
+	title: "&dSách Kỹ Năng"
+}

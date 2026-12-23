@@ -1,0 +1,1067 @@
+{
+	autofocus_id: "2C6FC2D93C93E3DC"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	disable_toast: true
+	filename: "terramity_progression"
+	group: "396150E4AFECA7AD"
+	id: "2C0D150B22C24E4F"
+	images: [
+		{
+			color: 774655
+			height: 30.0d
+			image: "minecraft:block/pearlescent_froglight_top"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 21.5d
+			y: -3.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 25.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 22.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 18.5d
+			y: 10.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 17.5d
+			y: -17.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 5.0d
+			x: 23.5d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 5.0d
+			x: 20.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 5.0d
+			x: 22.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 5.0d
+			x: 17.5d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 5.0d
+			x: 26.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 19.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 21.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 21.5d
+			y: -17.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 25.5d
+			y: -16.5d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 10.0d
+			x: 23.5d
+			y: -17.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 10.0d
+			x: 19.5d
+			y: -16.5d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 45.0d
+			width: 10.0d
+			x: 21.5d
+			y: -17.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 19.5d
+			y: -18.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 23.5d
+			y: -18.0d
+		}
+		{
+			height: 10.0d
+			image: "terramity:textures/particle/ultra_glint_5.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 21.5d
+			y: -18.0d
+		}
+		{
+			color: 0
+			height: 10000.0d
+			image: "minecraft:block/black_stained_glass"
+			order: -10
+			rotation: 0.0d
+			width: 10000.0d
+			x: 21.5d
+			y: -4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2932C7DEBC10B9D3"]
+			description: [
+				"Nếu đã đi tới chặng này, bạn đã mạnh lên rất nhiều, nhưng thử thách phía trước sẽ còn khốc liệt hơn nữa."
+				""
+				"Để rèn các bộ giáp này, bạn cần Black Matter cùng khuôn rèn rơi từ &6Trial Guardian&r hoặc &7Ultra Sniffer&r. Nên farm khuôn từ &6Trial Guardian&r vì dễ hơn nhiều."
+				"{@pagebreak}"
+				"Tìm thấy ở lớp trần Bedrock trên đỉnh Nether."
+				""
+				"Cần dùng Perish Staff từ Trial Guardian làm mục rữa trước rồi đào bằng cúp bậc 1.5 trở lên."
+				""
+				"Black Matter cũng có thể nhân bản bằng Spectral Soul."
+			]
+			icon: "terramity:black_matter"
+			id: "2C6FC2D93C93E3DC"
+			subtitle: "Hoàn thành nhiệm vụ cuối của Terramity_ii để mở khóa"
+			tasks: [
+				{
+					id: "24B395F87DFFF9B8"
+					item: "terramity:black_matter"
+					type: "item"
+				}
+				{
+					id: "007DC78ED3C06BED"
+					title: "Điểm Đọc Hướng Dẫn"
+					type: "checkmark"
+				}
+			]
+			title: "Bậc 2"
+			x: 21.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"3699BCBBF3B6FD50"
+				"6BE05A6F132665B8"
+			]
+			description: [
+				"Khi đã trang bị đầy đủ vũ khí, giáp và trang sức mạnh nhất, bạn mới nên khiêu chiến Ultra Sniffer."
+				""
+				"Ultra Sniffer rơi nguyên liệu quan trọng của hầu hết các trùm cùng nhiều trang sức cực phẩm."
+				""
+				"Hãy mang theo &6bộ trang bị mạnh nhất có thể&f trước khi bước vào trận đánh này."
+				"{@pagebreak}"
+				"Triệu hồi bằng cách giáng sét vào Super Sniffer khi nó đang ở giai đoạn 2 và còn dưới &610%&f máu."
+			]
+			icon: "terramity:kamehameha"
+			id: "05D0AF91008E3155"
+			rewards: [{
+				id: "53BF6D1C91D1C48A"
+				item: "soulsweapons:chungus_emerald_block"
+				type: "item"
+			}]
+			subtitle: "Phiên bản thức tỉnh tối thượng của cổ thú lôi đình"
+			tasks: [{
+				entity: "terramity:ultra_sniffer"
+				icon: "terramity:kamehameha"
+				id: "73EC49CF0D0ADE5A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Tiêu diệt Ultra Sniffer"
+			x: 21.5d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"2C6FC2D93C93E3DC"
+				"1A7701358F28775C"
+			]
+			description: [
+				"Sau khi gom đủ Black Matter, bạn cần thêm nguyên liệu để luyện thỏi bậc 2:"
+				""
+				"4 &dIridium Ingot&f, 1 Dark Matter và 4 nguyên liệu tương ứng:"
+				""
+				"4 &4Chthonic Crystal&f tìm tại Nether để rèn Hellspec Ingot."
+				""
+				"4 &eCircuit Board&f chế tạo để rèn Conductite Ingot."
+				""
+				"4 &7Empty Essence&f tạo ra bằng cách ném Black Matter vào Stygian Blood để rèn Void Alloy Ingot."
+			]
+			id: "770BF6E8DA6010C0"
+			tasks: [
+				{
+					count: 4L
+					id: "01E9B61997A5B0D9"
+					item: "terramity:hellspec_alloy"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "425565060EB711A8"
+					item: "terramity:conductite"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "146309B692E7A75C"
+					item: "terramity:void_alloy"
+					type: "item"
+				}
+			]
+			title: "Bậc 2"
+			x: 21.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["499A45A175DD95EC"]
+			description: [
+				"Khi sở hữu cúp bậc 2, bạn có thể khai thác Profanum Ore."
+				""
+				"&6Profanum&f là nguyên liệu nền của mọi thỏi bậc 3 và các thiết bị tối thượng như Moondrill Cannon."
+				""
+				"&6Profanum Ore&f nằm sâu dưới lòng đất và rơi Raw Profanum gây bỏng rát khi cầm trên tay."
+			]
+			icon: "terramity:profanum"
+			id: "5D9252B669B888FE"
+			tasks: [
+				{
+					id: "0A5230F6121DBEF7"
+					item: "terramity:profanum"
+					type: "item"
+				}
+				{
+					id: "06E82B89379E883D"
+					title: "Thử Thách Đã Được Báo Trước"
+					type: "checkmark"
+				}
+			]
+			title: "Bậc 2.5"
+			x: 21.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"14DDBB7CA3A71F56"
+				"5D9252B669B888FE"
+			]
+			description: [
+				"Chúc mừng bạn đã đi đến đỉnh cao này!"
+				""
+				"Bạn đang đứng ở đỉnh cao nhất của Terramity, hãy chuẩn bị cả trang bị lẫn tinh thần cho những trận chiến khắc nghiệt nhất."
+				""
+				"Đầu tiên,"
+				"ba bộ giáp bậc 3 này không cần khuôn nâng cấp."
+				""
+				"Thay vào đó, bạn cần Antiprism rơi từ Archmage Gundalf."
+				""
+				"Bạn không cần đánh Gundalf quá nhiều lần vì Antiprism có thể nhân bản bằng Prismatic Jewel."
+				"{@pagebreak}"
+				"Cách kiếm các thỏi kim loại bậc 3 cho ba bộ giáp tối thượng:"
+				""
+				"Với &9Nyxium&f, bạn cần Opaline Moonstone."
+				"Thu được bằng cách dùng Moondrill Cannon bắn thẳng lên mặt trăng vào đêm trăng tròn."
+				""
+				"Với &eReverium&f, bạn cần lông vũ rơi từ trùm phụ Virtue."
+				""
+				"Với &5Exodium&f, bạn cần Cracked Ectoprism."
+				"Tạo ra bằng cách thả Empty Essence vào hố đen Blackhole."
+			]
+			id: "3699BCBBF3B6FD50"
+			tasks: [
+				{
+					id: "36D0695F4E6BB985"
+					item: "terramity:nyxium"
+					type: "item"
+				}
+				{
+					id: "1FAE10AE8BA84C7F"
+					item: "terramity:reverium"
+					type: "item"
+				}
+				{
+					id: "48AC4EA820A435EC"
+					item: "terramity:exodium_superalloy"
+					type: "item"
+				}
+			]
+			title: "Bậc 3"
+			x: 21.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["041A90EFD4A3D846"]
+			id: "0D5CDC97F5BF3D03"
+			rewards: [{
+				id: "04FA07A4449526A6"
+				item: "soulsweapons:chungus_emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "terramity:gundalf"
+				icon: {
+					Count: 1
+					id: "terramity:fortunes_favor"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "772A49FFBABA1A5B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Tiêu diệt Archmage Gundalf"
+			x: 21.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["06406B2D8A9A618D"]
+			id: "19CBC92610B35600"
+			rewards: [{
+				count: 5
+				id: "63746D2DEFFB3C6B"
+				item: "soulsweapons:chungus_emerald"
+				type: "item"
+			}]
+			subtitle: "Trùm Tùy Chọn"
+			tasks: [{
+				entity: "terramity:virtue"
+				icon: "terramity:archangel_halo"
+				id: "1DF03EF3C9D00A9F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Tiêu diệt Virtue"
+			x: 24.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"770BF6E8DA6010C0"
+				"2C6FC2D93C93E3DC"
+				"5719F8A117BCD563"
+				"423B02C82E1E41E5"
+			]
+			id: "349AE95B807CEA1B"
+			subtitle: "Sức mạnh hắc ám nơi địa ngục"
+			tasks: [
+				{
+					id: "3ECB0F98C927A515"
+					item: {
+						Count: 1
+						id: "terramity:hellspec_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "042E573D77D10E76"
+					item: {
+						Count: 1
+						id: "terramity:hellspec_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C36CCD105C74EFD"
+					item: {
+						Count: 1
+						id: "terramity:hellspec_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "322B574124F7E32C"
+					item: {
+						Count: 1
+						id: "terramity:hellspec_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Giáp Hellspec"
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["770BF6E8DA6010C0"]
+			id: "61B1E79C8C78CB38"
+			optional: true
+			tasks: [{
+				id: "58EA82A079A95CEC"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "terramity:hellspec_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:hellspec_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:hellspec_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:hellspec_hoe"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				title: "Công Cụ Hellspec"
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"770BF6E8DA6010C0"
+				"2C6FC2D93C93E3DC"
+				"1F4C559AA247155B"
+				"423B02C82E1E41E5"
+			]
+			id: "5927CC055C447667"
+			subtitle: "Hóa thân chiến binh cơ khí điện từ"
+			tasks: [
+				{
+					id: "0ED7D5BA79B24438"
+					item: {
+						Count: 1
+						id: "terramity:conductite_scouter_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "38E09161BE7F73D5"
+					item: {
+						Count: 1
+						id: "terramity:conductite_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68EFF24972498DB7"
+					item: {
+						Count: 1
+						id: "terramity:conductite_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "395A151637272F64"
+					item: {
+						Count: 1
+						id: "terramity:conductite_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Giáp Conductite"
+			x: 21.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["770BF6E8DA6010C0"]
+			id: "643B69254E98E530"
+			optional: true
+			tasks: [{
+				id: "7AE3E7C5DD7F66DA"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "terramity:conductite_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:conductite_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:conductite_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:conductite_hoe"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				title: "Công Cụ Conductite"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"770BF6E8DA6010C0"
+				"2C6FC2D93C93E3DC"
+				"647ED4D865B8F046"
+				"423B02C82E1E41E5"
+			]
+			id: "25DC22CEA66FE826"
+			tasks: [
+				{
+					id: "587200AE7E264EA9"
+					item: {
+						Count: 1
+						id: "terramity:void_mage_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "33EBB2ED144B63BE"
+					item: {
+						Count: 1
+						id: "terramity:void_mage_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3171674D4D164A2D"
+					item: {
+						Count: 1
+						id: "terramity:void_mage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B7C124157253B39"
+					item: {
+						Count: 1
+						id: "terramity:void_mage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Giáp Void Mage"
+			x: 24.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["770BF6E8DA6010C0"]
+			id: "5CC8057AB52372FD"
+			optional: true
+			tasks: [{
+				id: "73BE940469AD0482"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "terramity:void_sword"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:void_axe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:void_shovel"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:void_hoe"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				title: "Công Cụ Void"
+				type: "item"
+			}]
+			x: 24.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["770BF6E8DA6010C0"]
+			id: "499A45A175DD95EC"
+			tasks: [{
+				id: "23494240E02CF51B"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "terramity:hellspec_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:conductite_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "terramity:void_pickaxe"
+								tag: {
+									Damage: 0
+								}
+							}
+						]
+					}
+				}
+				title: "Cúp Bậc 2"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D9252B669B888FE"]
+			description: [
+				"Triệu hồi bằng cách đặt Occult Fabric lên Offering Pedestal tại Chthonic Cathedral trong Nether."
+				""
+				"Trận chiến gồm hai giai đoạn: đầu tiên bạn phải đối đầu cùng lúc &6Enchanter Merlin&f và &6Sorceress Circe&f."
+				""
+				"Khi hạ cả hai ở gần nhau, xác họ sẽ hợp nhất để triệu hồi &6Archmage Gundalf&f."
+			]
+			id: "041A90EFD4A3D846"
+			rewards: [{
+				count: 3
+				id: "675A8E2D1F8F8821"
+				item: "soulsweapons:chungus_emerald"
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "terramity:enchanter_merlin"
+					icon: {
+						Count: 1
+						id: "irons_spellbooks:electromancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "5C14F7CCAD39B9C3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "terramity:sorceress_circe"
+					icon: {
+						Count: 1
+						id: "irons_spellbooks:archevoker_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "010DA89C829C9478"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Hội Pháp Sư Bóng Tối"
+			x: 21.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0D5CDC97F5BF3D03"]
+			description: ["[ \"Drops from the \", { \"text\": \"Shadow Wizards\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"041A90EFD4A3D846\" } }, \" and can be used to craft ingots and other items of Tier 3.\" ]"]
+			id: "14DDBB7CA3A71F56"
+			tasks: [{
+				id: "608DC1492E6F4918"
+				item: "terramity:antiprism"
+				type: "item"
+			}]
+			x: 21.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"3699BCBBF3B6FD50"
+				"4824216451CB93E3"
+				"5D9252B669B888FE"
+			]
+			description: ["Có thể sẽ rất hữu ích cho hành trình phía trước."]
+			id: "6BE05A6F132665B8"
+			tasks: [
+				{
+					id: "32D344BDCC06CA5F"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "terramity:exodium_warlock_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:nyxium_knight_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:reverium_paladin_helmet"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3C44776ACFC6EBD3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "terramity:exodium_warlock_chestplate"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:nyxium_knight_chestplate"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:reverium_paladin_chestplate"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B3C6DA72E426CE2"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "terramity:exodium_warlock_leggings"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:nyxium_knight_leggings"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:reverium_paladin_leggings"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7663679294839275"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "terramity:exodium_warlock_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:nyxium_knight_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+								{
+									Count: 1b
+									id: "terramity:reverium_paladin_boots"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Giáp Bậc 3"
+			x: 21.5d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"5D9252B669B888FE"
+				"770BF6E8DA6010C0"
+			]
+			description: ["Ném lên bầu trời để xé toạc tầng mây và gọi xuống cơn thịnh nộ..."]
+			id: "06406B2D8A9A618D"
+			tasks: [{
+				id: "6C85DE5E7FCB2D1C"
+				item: {
+					Count: 1
+					id: "terramity:unholy_lance"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 24.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5D9252B669B888FE"]
+			id: "4824216451CB93E3"
+			tasks: [{
+				id: "16176F5879D5F410"
+				item: "terramity:moondrill_cannon"
+				type: "item"
+			}]
+			x: 21.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5D9252B669B888FE"
+				"770BF6E8DA6010C0"
+			]
+			id: "7699A48EA0F36CD5"
+			tasks: [{
+				id: "068EBA36E0C4E384"
+				item: "terramity:black_hole_bomb"
+				type: "item"
+			}]
+			x: 18.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["05D0AF91008E3155"]
+			description: [
+				"Để mở khóa chặng tiếp theo, bạn cần hoàn thành:"
+				"Chương &l&6Dungeons-and-Combat&r"
+				"Chương &l&6Marium's-Bosses&r"
+			]
+			hide_until_deps_complete: true
+			icon: "terramity:artificial_blood_display"
+			id: "7E4C3F69B0D73000"
+			rewards: [{
+				auto: "enabled"
+				command: "/eta queue @s popup \"<dur:300>[anchor value=MIDDLE][bg color=#60000000]<color value=#FFFFFF><glitch frequency=2 chromatic=1.5>New Hidden Chapter Unlocked?</glitch></color>\""
+				elevate_perms: true
+				icon: "minecraft:oak_sign"
+				id: "05AF0A197D53ACCC"
+				silent: true
+				title: "???"
+				type: "command"
+			}]
+			size: 2.0d
+			subtitle: "<tần số mờ dần=0,5 pha=1><màu sáng=\"\">???</glow></fade>"
+			tasks: [{
+				id: "2BF244143195C62C"
+				title: "Chúc Mừng Chăng?"
+				type: "checkmark"
+			}]
+			title: "<glow color=\"\">Vẫn chưa kết thúc sao?</glow>"
+			x: 21.5d
+			y: -16.0d
+		}
+	]
+	title: "&l&6Terramity_iii&r"
+}
