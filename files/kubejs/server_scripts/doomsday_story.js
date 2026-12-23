@@ -956,7 +956,7 @@ function playStoryScene(server, sceneId, forceReplay) {
         // Tự tính thời gian hiển thị theo độ dài câu (5.5s – 8.0s), lệch trái và nhỏ gọn không mất chữ
         const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));
         server.scheduleInTicks(showTick, () => {
-            const boxNbt = `{italic:1, size:1.0f, anchor:1, align:1, x:16.0f, y:20.0f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, color:"white"}`;
+            const boxNbt = `{italic:1, size:1.0f, anchor:1, align:0, x:16.0f, y:20.0f, wrap:1, typewriter:1, slideup:1, slideoutdown:1, color:"white"}`;
             server.runCommandSilent(`immersivemessages sendcustom @a ${boxNbt} ${lineSec} ${line}`);
             server.runCommandSilent("playsound minecraft:block.amethyst_block.chime master @a ~ ~ ~ 0.22 0.78");
         });
