@@ -53,7 +53,8 @@ function playIntroCutscene(server, player) {
         "Chỉ còn thanh thép trong tay và đồng đội ngay cạnh bên."
     ];
 
-    let cursorTick = 152; // 7.6s
+    // Chờ tiêu đề + phụ đề giữa màn hình (t=36, 5.5s + hiệu ứng tắt ~1.5s) tắt hẳn rồi mới hiện thoại bên trái
+    let cursorTick = 184; // 9.2s
     introLines.forEach(line => {
         const t = cursorTick;
         const lineSec = Math.max(5.5, Math.min(8.0, Math.round((3.6 + line.length * 0.042) * 10) / 10));

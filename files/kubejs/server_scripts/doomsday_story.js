@@ -949,7 +949,8 @@ function playStoryScene(server, sceneId, forceReplay) {
         server.runCommandSilent(`playsound ${scene.sound} master @a ~ ~ ~ 0.85 ${scene.pitch}`);
     });
 
-    let cursorTick = 118;
+    // Chờ tiêu đề + phụ đề giữa màn hình (5.5s + hiệu ứng tắt ~1.5s) tắt hẳn rồi mới hiện thoại bên trái
+    let cursorTick = 150;
 
     scene.lines.forEach((line) => {
         const showTick = cursorTick;
