@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 5 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 4 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 5 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 4 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -33,23 +33,6 @@ function ddHeFormatHourVN(ms) {
     var mm = Math.floor((msInDay % DD_HE_INTERVAL_MS) / 60000);
     return (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
 }
-
-var ddHeArtifactPool = [
-    { id: "artifacts:cloud_in_a_bottle", count: 1, name: "Cloud in a Bottle" },
-    { id: "artifacts:crystal_heart", count: 1, name: "Crystal Heart" },
-    { id: "artifacts:running_shoes", count: 1, name: "Running Shoes" },
-    { id: "artifacts:night_vision_goggles", count: 1, name: "Night Vision Goggles" },
-    { id: "artifacts:lucky_scarf", count: 1, name: "Lucky Scarf" },
-    { id: "artifacts:panic_necklace", count: 1, name: "Panic Necklace" },
-    { id: "artifacts:feral_claws", count: 1, name: "Feral Claws" },
-    { id: "artifacts:flame_pendant", count: 1, name: "Flame Pendant" },
-    { id: "relics:hunter_belt", count: 1, name: "Hunter Belt" },
-    { id: "relics:leather_belt", count: 1, name: "Leather Belt" },
-    { id: "relics:ice_skates", count: 1, name: "Ice Skates" },
-    { id: "relics:roller_skates", count: 1, name: "Roller Skates" },
-    { id: "relics:aqua_walker", count: 1, name: "Aqua Walker" },
-    { id: "irons_spellbooks:epic_ink", count: 2, name: "Epic Ink x2" }
-];
 
 var ddHeMiningPool = [
     { id: "minecraft:diamond", count: 2, name: "Diamond x2" },
@@ -129,7 +112,8 @@ var ddHeEvents = [
                 "red",
                 "Đội quân tinh nhuệ bóng tối vừa áp sát để truy sát cả đội!",
                 [
-                    "Quái tinh nhuệ đã xuất hiện quanh các chiến binh ở Overworld (phát sáng để dễ thấy).",
+                    "Lính Huyết Nguyệt (100 HP) xuất hiện quanh các chiến binh — sấm sét giáng xuống toàn đội!",
+                    "Áp dụng lời nguyền 1 phút: Suy Yếu I • Chậm Chạp I • Bóng Tối.",
                     "Tiền thưởng chiến trường: +100 XP, 1 Táo Vàng, 3 Arcane Essence & May Mắn II (10 phút)."
                 ],
                 "minecraft:entity.wither.spawn",
@@ -145,7 +129,12 @@ var ddHeEvents = [
                 ddHeGiveItem(server, n, "minecraft:golden_apple", 1);
                 ddHeGiveItem(server, n, "irons_spellbooks:arcane_essence", 3);
                 ddHeEffect(server, n, "minecraft:luck", 600, 1);
+                ddHeEffect(server, n, "minecraft:weakness", 60, 0);
+                ddHeEffect(server, n, "minecraft:slowness", 60, 0);
+                ddHeEffect(server, n, "minecraft:darkness", 60, 0);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:crimson_spore", 50);
+
+                server.runCommandSilent("execute at " + n + " run summon minecraft:lightning_bolt ~ ~ ~");
 
                 var dim = "";
                 try { dim = String(p.level.dimension).toLowerCase(); } catch (dErr) { dim = ""; }
@@ -161,7 +150,7 @@ var ddHeEvents = [
                     var sx = Math.round(Number(p.x) + Math.cos(angle) * dist);
                     var sy = Math.round(Number(p.y) + 1);
                     var sz = Math.round(Number(p.z) + Math.sin(angle) * dist);
-                    var nbt = "{Glowing:1b,PersistenceRequired:0b,CustomName:'{\"text\":\"Lính Huyết Nguyệt\",\"color\":\"red\"}'}";
+                    var nbt = "{Glowing:1b,PersistenceRequired:0b,Health:100.0f,Attributes:[{Name:\"minecraft:generic.max_health\",Base:100.0d},{Name:\"minecraft:generic.armor\",Base:6.0d}],CustomName:'{\"text\":\"Lính Huyết Nguyệt\",\"color\":\"red\"}'}";
                     server.runCommandSilent("execute in minecraft:overworld run summon " + mobId + " " + sx + " " + sy + " " + sz + " " + nbt);
                     totalSpawned = totalSpawned + 1;
                 }
@@ -252,36 +241,6 @@ var ddHeEvents = [
                 server.runCommandSilent("tellraw " + n + " " + JSON.stringify({ text: "» Tinh thể phát lộ: " + gem.name, color: "light_purple" }));
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:portal", 45);
             }
-        }
-    },
-    {
-        id: "echo_challenge",
-        name: "Ấn Tín Ban Phúc",
-        run: function (server, players) {
-            var lucky = ddHePick(players);
-            var luckyName = String(lucky.username);
-            var artifact = ddHePick(ddHeArtifactPool);
-            ddHeAnnounce(
-                server,
-                "ẤN TÍN BAN PHÚC",
-                "light_purple",
-                "Chiến binh may mắn: " + luckyName + "!",
-                [
-                    "Cả đội nhận +120 XP & Hấp Thụ II (10 phút).",
-                    "Riêng " + luckyName + " được Ấn Tín chọn trúng, nhận cổ vật: " + artifact.name + "!"
-                ],
-                "minecraft:block.bell.resonate",
-                1.1
-            );
-            for (var i = 0; i < players.length; i++) {
-                var p = players[i];
-                var n = String(p.username);
-                server.runCommandSilent("xp add " + n + " 120 points");
-                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
-                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 30);
-            }
-            ddHeGiveItem(server, luckyName, artifact.id, artifact.count);
-            ddHeSpawnParticlesAtPlayer(server, lucky, "minecraft:totem_of_undying", 50);
         }
     }
 ];
@@ -383,7 +342,7 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("list")
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
-                        var lines = "Danh sách 5 sự kiện: ";
+                        var lines = "Danh sách 4 sự kiện: ";
                         for (var i = 0; i < ddHeEvents.length; i++) {
                             lines += (i > 0 ? ", " : "") + ddHeEvents[i].id;
                         }
