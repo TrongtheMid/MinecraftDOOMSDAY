@@ -17,6 +17,7 @@ var ddHeEnabled = true;
 var ddHeLastEventId = "";
 var ddHeNextAtMs = 0;
 var ddHeInitialized = false;
+var ddHeWarned60 = false;
 
 var ddHeSupplyPool = [
     { id: "irons_spellbooks:uncommon_ink", count: 1, name: "Uncommon Ink" },
@@ -99,7 +100,7 @@ function ddHeEffect(server, playerName, effectId, seconds, amplifier) {
 function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pitch) {
     var payload = [
         { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-        { text: "✦ SỰ KIỆN MỖI GIỜ: " + titleText + " ✦\n", color: titleColor, bold: true }
+        { text: "✦ " + titleText + " ✦\n", color: titleColor, bold: true }
     ];
     for (var i = 0; i < lines.length; i++) {
         payload.push({ text: "  " + lines[i] + "\n", color: "gray" });
@@ -108,11 +109,12 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
     payload.push({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" });
 
     server.runCommandSilent("tellraw @a " + JSON.stringify(payload));
-    server.runCommandSilent("title @a times 10 60 20");
+    server.runCommandSilent("title @a times 10 90 20");
     server.runCommandSilent("title @a subtitle " + JSON.stringify({ text: subText, color: "gray", italic: true }));
     server.runCommandSilent("title @a title " + JSON.stringify({ text: titleText, color: titleColor, bold: true }));
+    server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ " + titleText + " — " + subText + " ✦", color: titleColor, bold: true }));
     if (soundId) {
-        server.runCommandSilent("playsound " + soundId + " master @a ~ ~ ~ 0.75 " + pitch);
+        server.runCommandSilent("playsound " + soundId + " master @a ~ ~ ~ 0.85 " + pitch);
     }
 }
 
@@ -423,6 +425,7 @@ function ddHeTriggerEvent(server, evObj) {
 
     ddHeLastEventId = evObj.id;
     ddHeNextAtMs = Date.now() + DD_HE_INTERVAL_MS;
+    ddHeWarned60 = false;
     try {
         evObj.run(server, online);
         console.info("[DOOMSDAY-EVENT] Triggered '" + evObj.id + "' for " + online.length + " player(s). Next in 60 min.");
@@ -448,11 +451,19 @@ ServerEvents.tick(function (event) {
     if (!ddHeInitialized) {
         ddHeInitialized = true;
         ddHeNextAtMs = now + DD_HE_INTERVAL_MS;
-        console.info("[DOOMSDAY-EVENT] Hourly random events initialized. First event in 60 min.");
+        ddHeWarned60 = false;
+        console.info("[DOOMSDAY-EVENT] Random events initialized. First event in 60 min.");
         return;
     }
 
     if (!ddHeEnabled) return;
+    var remainMs = ddHeNextAtMs - now;
+    if (!ddHeWarned60 && remainMs > 0 && remainMs <= 60000) {
+        ddHeWarned60 = true;
+        server.runCommandSilent("tellraw @a " + JSON.stringify({ text: "✦ Một sự kiện sắp xuất hiện sau 1 phút nữa!", color: "gold", italic: true }));
+        server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ Sự kiện sắp xuất hiện sau 1 phút! ✦", color: "gold", bold: true }));
+        server.runCommandSilent("playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.65 1.0");
+    }
     if (now >= ddHeNextAtMs) {
         var nextEv = ddHePickNextEvent();
         ddHeTriggerEvent(server, nextEv);
@@ -470,8 +481,8 @@ ServerEvents.commandRegistry(function (event) {
                     var src = ctx.source;
                     var msg = ddHeEnabled
                         ? ("Sự kiện kế tiếp sau: " + ddHeFormatRemaining(ddHeNextAtMs - Date.now()))
-                        : "Hệ thống sự kiện mỗi giờ đang TẮT.";
-                    src.sendSuccess(Text.gold("[Sự kiện mỗi giờ] ").append(Text.white(msg)), false);
+                        : "Hệ thống sự kiện đang TẮT.";
+                    src.sendSuccess(Text.gold("✦ ").append(Text.white(msg)), false);
                     return 1;
                 })
             )
@@ -503,8 +514,9 @@ ServerEvents.commandRegistry(function (event) {
                         ddHeEnabled = !ddHeEnabled;
                         if (ddHeEnabled) {
                             ddHeNextAtMs = Date.now() + DD_HE_INTERVAL_MS;
+                            ddHeWarned60 = false;
                         }
-                        ctx.source.sendSuccess(Text.gold("[Sự kiện mỗi giờ] ").append(Text.white(ddHeEnabled ? "ĐÃ BẬT (hẹn 60 phút)." : "ĐÃ TẮT.")), false);
+                        ctx.source.sendSuccess(Text.gold("✦ ").append(Text.white(ddHeEnabled ? "ĐÃ BẬT sự kiện (hẹn 60 phút)." : "ĐÃ TẮT sự kiện.")), false);
                         return 1;
                     })
             )
