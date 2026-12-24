@@ -1,0 +1,25 @@
+#Range: 8 ~ 200
+radius = 100
+#Range: 0 ~ 72000
+shrineCooldownTicks = 3600
+#Range: 0 ~ 72000
+worldSlashCooldownTicks = 1500
+#Allowed Values: COSMETIC, LIGHT, NORMAL, DESTRUCTIVE, CATASTROPHIC
+terrainPreset = "COSMETIC"
+rendTerrain = false
+cleaveTerrain = false
+worldSlashTerrain = false
+domainTerrain = false
+terrainDrops = false
+#Range: 0 ~ 512
+blocksPerTick = 0
+#World Slash only, maximum edits per tick instead of blocksPerTick. Zero inherits the shared limit. A zero shared limit disables all edits.
+#Range: 0 ~ 1024
+worldSlashBurst = 0
+#Shrine edits per tick. Zero inherits blocksPerTick. A zero shared limit disables all edits.
+#Range: 0 ~ 1024
+shrineBurst = 0
+#Range: 0 ~ 24
+domainDepth = 0
+#Range: 0.0 ~ 5.0
+playerDamageScale = 0.45

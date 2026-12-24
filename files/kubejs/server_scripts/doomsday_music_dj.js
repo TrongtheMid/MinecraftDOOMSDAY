@@ -5,9 +5,10 @@
 var DD_OVERWORLD_PLAYLIST = [
     { id: "whispers_of_the_old_path", label: "Whispers of the Old Path" },
     { id: "luminous_voyage", label: "Luminous Voyage" },
-    { id: "whispers_of_the_veil", label: "Whispers of the Veil" },
     { id: "windborne_journey", label: "Windborne Journey" },
-    { id: "wandering_minstrel", label: "Wandering Minstrel" }
+    { id: "wandering_minstrel", label: "Wandering Minstrel" },
+    { id: "zoltraak", label: "Zoltraak" },
+    { id: "the_curvent_path", label: "The Curvent Path" }
 ];
 
 var DD_ROTATION_TICKS = 12000; // Đúng 10 phút (600 giây * 20 ticks)

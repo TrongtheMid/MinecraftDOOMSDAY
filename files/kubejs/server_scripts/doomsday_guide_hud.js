@@ -947,14 +947,15 @@ ServerEvents.commandRegistry(event => {
     event.register(buildHudCmd("hud"));
     event.register(buildHudCmd("nhiemvu"));
 
-    // Lệnh /nhac — Nghe thử nhanh 6 bản nhạc nền chính thức (full bài) ngay trong game
+    // Lệnh /nhac — Nghe thử nhanh 7 bản nhạc nền chính thức (full bài) ngay trong game
     const OST_LIST = [
         ["omen", "the_shadows_omen", "Menu & Boss / Nether / Macabre: The Shadow's Omen (3:44)"],
         ["oldpath", "whispers_of_the_old_path", "Overworld #1 & Aether: Whispers of the Old Path (3:26)"],
         ["voyage", "luminous_voyage", "Overworld #2 & Aether: Luminous Voyage (3:47)"],
-        ["veil", "whispers_of_the_veil", "Overworld #3 & The End: Whispers of the Veil (3:20)"],
-        ["windborne", "windborne_journey", "Overworld #4 & Aether: Windborne Journey (3:10)"],
-        ["minstrel", "wandering_minstrel", "Overworld #5: Wandering Minstrel (3:00)"]
+        ["windborne", "windborne_journey", "Overworld #3 & Aether: Windborne Journey (3:10)"],
+        ["minstrel", "wandering_minstrel", "Overworld #4: Wandering Minstrel (3:00)"],
+        ["zoltraak", "zoltraak", "Overworld #5 & The End / Aether: Zoltraak (2:21)"],
+        ["curvent", "the_curvent_path", "Overworld #6 & Aether: The Curvent Path (3:00)"]
     ];
 
     function showMusicMenu(server, pName) {

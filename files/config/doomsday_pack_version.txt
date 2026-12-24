@@ -1,3 +1,3 @@
-version=2026.12.25.0527
-released_at=2026-12-25 05:27:38
-note=Xoa mod Simple Voice Chat (voicechat-forge-1.20.1-2.6.22.jar) va config/voicechat
+version=2026.12.25.0657
+released_at=2026-12-25 06:57:30
+note=Them God Wand (khoa che tao tu do + tat pha dia hinh), cap nhat nhac nen (xoa Whispers of the Veil, them Zoltraak & The Curvent Path), giam nhe suong mu shader Photon v1.4
