@@ -74,9 +74,8 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
     payload.push({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" });
 
     server.runCommandSilent("tellraw @a " + JSON.stringify(payload));
-    server.runCommandSilent("title @a times 10 90 20");
-    server.runCommandSilent("title @a subtitle {\"text\":\"\"}");
-    server.runCommandSilent("title @a title " + JSON.stringify({ text: titleText, color: titleColor, bold: true }));
+    var evTitleNbt = "{bold:1, size:1.65f, wrap:1, slideup:1, slideoutdown:1, y:-16.0f, color:\"" + titleColor + "\"}";
+    server.runCommandSilent("immersivemessages sendcustom @a " + evTitleNbt + " 4.5 " + titleText);
     server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ " + titleText + " — " + subText + " ✦", color: titleColor, bold: true }));
     if (soundId) {
         server.runCommandSilent("playsound " + soundId + " master @a ~ ~ ~ 0.85 " + pitch);
