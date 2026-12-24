@@ -1,7 +1,7 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Mỗi Giờ (60 phút / lần)
+// Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 8 sự kiện không lặp liên tiếp; dùng Date.now() nên không bao giờ kẹt cooldown như tickCount.
+// Tự xoay vòng 8 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
 //   /doomsday_event list         (OP xem danh sách 8 sự kiện)
@@ -9,7 +9,8 @@
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
 
-var DD_HE_INTERVAL_MS = 60 * 60 * 1000; // 60 phút (1 giờ thực tế)
+var DD_HE_INTERVAL_MS = 60 * 60 * 1000; // 60 phút (đúng mốc giờ tròn)
+var DD_HE_TZ_OFFSET_MS = 7 * 60 * 60 * 1000; // Múi giờ Việt Nam (UTC+7)
 var DD_HE_CHECK_TICKS = 20;             // Kiểm tra mỗi 1 giây
 
 var ddHeTickCounter = 0;
@@ -17,7 +18,21 @@ var ddHeEnabled = true;
 var ddHeLastEventId = "";
 var ddHeNextAtMs = 0;
 var ddHeInitialized = false;
-var ddHeWarned60 = false;
+
+function ddHeComputeNextTopOfHour(nowMs) {
+    var shifted = nowMs + DD_HE_TZ_OFFSET_MS;
+    var nextHourShifted = (Math.floor(shifted / DD_HE_INTERVAL_MS) + 1) * DD_HE_INTERVAL_MS;
+    return nextHourShifted - DD_HE_TZ_OFFSET_MS;
+}
+
+function ddHeFormatHourVN(ms) {
+    var shifted = ms + DD_HE_TZ_OFFSET_MS;
+    var dayMs = 24 * 60 * 60 * 1000;
+    var msInDay = ((shifted % dayMs) + dayMs) % dayMs;
+    var hh = Math.floor(msInDay / DD_HE_INTERVAL_MS);
+    var mm = Math.floor((msInDay % DD_HE_INTERVAL_MS) / 60000);
+    return (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
+}
 
 var ddHeSupplyPool = [
     { id: "irons_spellbooks:uncommon_ink", count: 1, name: "Uncommon Ink" },
@@ -415,7 +430,7 @@ function ddHePickNextEvent() {
     return ddHePick(candidates);
 }
 
-function ddHeTriggerEvent(server, evObj) {
+function ddHeTriggerEvent(server, evObj, isManual) {
     if (!server || !evObj) return false;
     var online = [];
     server.players.forEach(function (pl) {
@@ -424,11 +439,12 @@ function ddHeTriggerEvent(server, evObj) {
     if (online.length === 0) return false;
 
     ddHeLastEventId = evObj.id;
-    ddHeNextAtMs = Date.now() + DD_HE_INTERVAL_MS;
-    ddHeWarned60 = false;
+    if (!isManual) {
+        ddHeNextAtMs = ddHeComputeNextTopOfHour(Date.now());
+    }
     try {
         evObj.run(server, online);
-        console.info("[DOOMSDAY-EVENT] Triggered '" + evObj.id + "' for " + online.length + " player(s). Next in 60 min.");
+        console.info("[DOOMSDAY-EVENT] Triggered '" + evObj.id + "' for " + online.length + " player(s). Next at " + ddHeFormatHourVN(ddHeNextAtMs) + " (UTC+7).");
         return true;
     } catch (evErr) {
         console.error("[DOOMSDAY-EVENT] Error running '" + evObj.id + "': " + evErr);
@@ -443,30 +459,28 @@ ServerEvents.tick(function (event) {
     var server = event.server;
     if (!server) return;
 
-    var hasPlayers = false;
-    try { hasPlayers = server.players.length > 0; } catch (pErr) { hasPlayers = false; }
-    if (!hasPlayers) return;
-
     var now = Date.now();
     if (!ddHeInitialized) {
         ddHeInitialized = true;
-        ddHeNextAtMs = now + DD_HE_INTERVAL_MS;
-        ddHeWarned60 = false;
-        console.info("[DOOMSDAY-EVENT] Random events initialized. First event in 60 min.");
+        ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
+        console.info("[DOOMSDAY-EVENT] Real-time top-of-hour events initialized. Next at " + ddHeFormatHourVN(ddHeNextAtMs) + " (UTC+7).");
         return;
     }
 
     if (!ddHeEnabled) return;
-    var remainMs = ddHeNextAtMs - now;
-    if (!ddHeWarned60 && remainMs > 0 && remainMs <= 60000) {
-        ddHeWarned60 = true;
-        server.runCommandSilent("tellraw @a " + JSON.stringify({ text: "✦ Một sự kiện sắp xuất hiện sau 1 phút nữa!", color: "gold", italic: true }));
-        server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ Sự kiện sắp xuất hiện sau 1 phút! ✦", color: "gold", bold: true }));
-        server.runCommandSilent("playsound minecraft:block.note_block.chime master @a ~ ~ ~ 0.65 1.0");
+
+    var hasPlayers = false;
+    try { hasPlayers = server.players.length > 0; } catch (pErr) { hasPlayers = false; }
+    if (!hasPlayers) {
+        if (now >= ddHeNextAtMs) {
+            ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
+        }
+        return;
     }
+
     if (now >= ddHeNextAtMs) {
         var nextEv = ddHePickNextEvent();
-        ddHeTriggerEvent(server, nextEv);
+        ddHeTriggerEvent(server, nextEv, false);
     }
 });
 
@@ -479,8 +493,13 @@ ServerEvents.commandRegistry(function (event) {
             .then(
                 Commands.literal("status").executes(function (ctx) {
                     var src = ctx.source;
+                    var now = Date.now();
+                    if (!ddHeInitialized || ddHeNextAtMs <= now) {
+                        ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
+                        ddHeInitialized = true;
+                    }
                     var msg = ddHeEnabled
-                        ? ("Sự kiện kế tiếp sau: " + ddHeFormatRemaining(ddHeNextAtMs - Date.now()))
+                        ? ("Sự kiện kế tiếp lúc " + ddHeFormatHourVN(ddHeNextAtMs) + " (còn " + ddHeFormatRemaining(ddHeNextAtMs - now) + ")")
                         : "Hệ thống sự kiện đang TẮT.";
                     src.sendSuccess(Text.gold("✦ ").append(Text.white(msg)), false);
                     return 1;
@@ -503,7 +522,7 @@ ServerEvents.commandRegistry(function (event) {
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
                         var ev = ddHePickNextEvent();
-                        var ok = ddHeTriggerEvent(ctx.source.server, ev);
+                        var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
                         return ok ? 1 : 0;
                     })
             )
@@ -513,10 +532,12 @@ ServerEvents.commandRegistry(function (event) {
                     .executes(function (ctx) {
                         ddHeEnabled = !ddHeEnabled;
                         if (ddHeEnabled) {
-                            ddHeNextAtMs = Date.now() + DD_HE_INTERVAL_MS;
-                            ddHeWarned60 = false;
+                            ddHeNextAtMs = ddHeComputeNextTopOfHour(Date.now());
                         }
-                        ctx.source.sendSuccess(Text.gold("✦ ").append(Text.white(ddHeEnabled ? "ĐÃ BẬT sự kiện (hẹn 60 phút)." : "ĐÃ TẮT sự kiện.")), false);
+                        var toggleMsg = ddHeEnabled
+                            ? ("ĐÃ BẬT sự kiện (mốc kế tiếp lúc " + ddHeFormatHourVN(ddHeNextAtMs) + ").")
+                            : "ĐÃ TẮT sự kiện.";
+                        ctx.source.sendSuccess(Text.gold("✦ ").append(Text.white(toggleMsg)), false);
                         return 1;
                     })
             )
@@ -532,7 +553,7 @@ ServerEvents.commandRegistry(function (event) {
                                     ctx.source.sendFailure(Text.red("Không tìm thấy sự kiện: " + id + " (dùng /doomsday_event list)"));
                                     return 0;
                                 }
-                                var ok = ddHeTriggerEvent(ctx.source.server, ev);
+                                var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
                                 return ok ? 1 : 0;
                             })
                     )
