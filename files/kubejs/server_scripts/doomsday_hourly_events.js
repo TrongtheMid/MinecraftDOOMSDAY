@@ -131,7 +131,7 @@ var ddHeEvents = [
                 "Đội quân tinh nhuệ bóng tối vừa áp sát để truy sát cả đội!",
                 [
                     "Quái tinh nhuệ đã xuất hiện quanh các chiến binh ở Overworld (phát sáng để dễ thấy).",
-                    "Tiền thưởng chiến trường: +100 XP, 1 Táo Vàng, 3 Arcane Essence & May Mắn II (3 phút)."
+                    "Tiền thưởng chiến trường: +100 XP, 1 Táo Vàng, 3 Arcane Essence & May Mắn II (10 phút)."
                 ],
                 "minecraft:entity.wither.spawn",
                 0.78
@@ -145,7 +145,7 @@ var ddHeEvents = [
                 server.runCommandSilent("xp add " + n + " 100 points");
                 ddHeGiveItem(server, n, "minecraft:golden_apple", 1);
                 ddHeGiveItem(server, n, "irons_spellbooks:arcane_essence", 3);
-                ddHeEffect(server, n, "minecraft:luck", 180, 1);
+                ddHeEffect(server, n, "minecraft:luck", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:crimson_spore", 50);
 
                 var dim = "";
@@ -180,7 +180,7 @@ var ddHeEvents = [
                 "Dòng tri thức thất truyền tràn ngập khắp thế giới",
                 [
                     "Toàn bộ chiến binh nhận ngay +220 XP, 4 Chai Kinh Nghiệm",
-                    "và hiệu ứng May Mắn III + Đào Nhanh II trong 5 phút!"
+                    "và hiệu ứng May Mắn III + Đào Nhanh II trong 10 phút!"
                 ],
                 "minecraft:entity.experience_orb.pickup",
                 0.8
@@ -190,8 +190,8 @@ var ddHeEvents = [
                 var n = String(p.username);
                 server.runCommandSilent("xp add " + n + " 220 points");
                 ddHeGiveItem(server, n, "minecraft:experience_bottle", 4);
-                ddHeEffect(server, n, "minecraft:luck", 300, 2);
-                ddHeEffect(server, n, "minecraft:haste", 300, 1);
+                ddHeEffect(server, n, "minecraft:luck", 600, 2);
+                ddHeEffect(server, n, "minecraft:haste", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:enchant", 55);
             }
         }
@@ -206,7 +206,7 @@ var ddHeEvents = [
                 "gold",
                 "Bầu trời quang đãng — thời khắc hoàn hảo để xuất quân săn Boss!",
                 [
-                    "Xua tan mưa bão; toàn đội nhận buff xuất trận 6 phút:",
+                    "Xua tan mưa bão; toàn đội nhận buff xuất trận 10 phút:",
                     "Sức Mạnh II • Hấp Thụ II • Kháng Lửa • Hồi Máu I • Tốc Độ I."
                 ],
                 "minecraft:ui.toast.challenge_complete",
@@ -216,11 +216,11 @@ var ddHeEvents = [
             for (var i = 0; i < players.length; i++) {
                 var p = players[i];
                 var n = String(p.username);
-                ddHeEffect(server, n, "minecraft:strength", 360, 1);
-                ddHeEffect(server, n, "minecraft:absorption", 360, 1);
-                ddHeEffect(server, n, "minecraft:fire_resistance", 360, 0);
-                ddHeEffect(server, n, "minecraft:regeneration", 360, 0);
-                ddHeEffect(server, n, "minecraft:speed", 360, 0);
+                ddHeEffect(server, n, "minecraft:strength", 600, 1);
+                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
+                ddHeEffect(server, n, "minecraft:fire_resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:regeneration", 600, 0);
+                ddHeEffect(server, n, "minecraft:speed", 600, 0);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:flame", 35);
             }
         }
@@ -235,7 +235,7 @@ var ddHeEvents = [
                 "light_purple",
                 "Lòng đất rung chuyển, những tinh thể quý báu phát sáng rực rỡ",
                 [
-                    "Nhận Đào Nhanh III • May Mắn III • Nhìn Đêm • Thở Dưới Nước (4 phút)",
+                    "Nhận Đào Nhanh III • May Mắn III • Nhìn Đêm • Thở Dưới Nước (10 phút)",
                     "cùng 1 phần quặng/ngọc hiếm gửi thẳng vào hành trang."
                 ],
                 "minecraft:block.amethyst_block.chime",
@@ -246,10 +246,10 @@ var ddHeEvents = [
                 var n = String(p.username);
                 var gem = ddHePick(ddHeMiningPool);
                 ddHeGiveItem(server, n, gem.id, gem.count);
-                ddHeEffect(server, n, "minecraft:haste", 240, 2);
-                ddHeEffect(server, n, "minecraft:luck", 240, 2);
-                ddHeEffect(server, n, "minecraft:night_vision", 240, 0);
-                ddHeEffect(server, n, "minecraft:water_breathing", 240, 0);
+                ddHeEffect(server, n, "minecraft:haste", 600, 2);
+                ddHeEffect(server, n, "minecraft:luck", 600, 2);
+                ddHeEffect(server, n, "minecraft:night_vision", 600, 0);
+                ddHeEffect(server, n, "minecraft:water_breathing", 600, 0);
                 server.runCommandSilent("tellraw " + n + " " + JSON.stringify({ text: "» Tinh thể phát lộ: " + gem.name, color: "light_purple" }));
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:portal", 45);
             }
@@ -268,7 +268,7 @@ var ddHeEvents = [
                 "light_purple",
                 "Chiến binh may mắn: " + luckyName + "!",
                 [
-                    "Cả đội nhận +120 XP & Hấp Thụ II (3 phút).",
+                    "Cả đội nhận +120 XP & Hấp Thụ II (10 phút).",
                     "Riêng " + luckyName + " được Ấn Tín chọn trúng, nhận cổ vật: " + artifact.name + "!"
                 ],
                 "minecraft:block.bell.resonate",
@@ -278,7 +278,7 @@ var ddHeEvents = [
                 var p = players[i];
                 var n = String(p.username);
                 server.runCommandSilent("xp add " + n + " 120 points");
-                ddHeEffect(server, n, "minecraft:absorption", 180, 1);
+                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 30);
             }
             ddHeGiveItem(server, luckyName, artifact.id, artifact.count);

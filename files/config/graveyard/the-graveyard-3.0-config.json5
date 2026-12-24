@@ -163,8 +163,8 @@
   },
   "corruptedChampionConfigEntries": {
     "corrupted_champion": {
-      "healthInCastingPhase": 400.0,
-      "healthInHuntingPhase": 200.0,
+      "healthInCastingPhase": 800.0,
+      "healthInHuntingPhase": 400.0,
       "damageCastingPhase": 30.0,
       "damageHuntingPhaseAddition": 40.0,
       "armor": 14.0,

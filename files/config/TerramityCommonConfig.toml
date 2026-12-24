@@ -1,13 +1,13 @@
 
 ["Boss Health"]
 	#Health for specified mob.
-	"Gob, King of Gnomes Health" = 550.0
+	"Gob, King of Gnomes Health" = 1100.0
 	#Health for specified mob.
-	"Super Sniffer Health" = 850.0
+	"Super Sniffer Health" = 1700.0
 	#Health for specified mob.
 	"Ultra Sniffer Health" = 1200.0
 	#Health for specified mob.
-	"Trial Guardian Health" = 900.0
+	"Trial Guardian Health" = 1800.0
 	#Health for specified mob.
 	"Virtue Health" = 800.0
 	#Health for specified mob.

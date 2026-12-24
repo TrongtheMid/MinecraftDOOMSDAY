@@ -185,7 +185,7 @@
     "when": "finalize",
     "result": "default",
     "difficulty": "hard",
-    "healthmultiply": 2,
+    "healthmultiply": 4,
     "damagemultiply": 3,
     "speedmultiply": 1,
     "armormultiply": 2,
@@ -198,7 +198,7 @@
     "when": "finalize",
     "result": "default",
     "difficulty": "normal",
-    "healthmultiply": 1.5,
+    "healthmultiply": 3,
     "damagemultiply": 2,
     "speedmultiply": 1,
     "armormultiply": 2,
@@ -1133,7 +1133,7 @@
     ],
     "when": "finalize",
     "result": "default",
-    "healthmultiply": 1.6,
+    "healthmultiply": 3.2,
     "damagemultiply": 1.25,
     "speedmultiply": 1,
     "armormultiply": 1.2
@@ -1150,7 +1150,7 @@
     ],
     "when": "finalize",
     "result": "default",
-    "healthmultiply": 2.2,
+    "healthmultiply": 4.4,
     "damagemultiply": 1.5,
     "speedmultiply": 1,
     "armormultiply": 1.5
@@ -1164,10 +1164,28 @@
     ],
     "when": "finalize",
     "result": "default",
-    "healthmultiply": 2.5,
+    "healthmultiply": 5,
     "damagemultiply": 1.7,
     "speedmultiply": 1,
     "armormultiply": 1.6
+  },
+  {
+    "mob": [
+      "irons_spellbooks:dead_king",
+      "minecells:concierge",
+      "minecells:conjunctivius",
+      "minecraft:wither",
+      "aether:slider",
+      "aether:valkyrie_queen",
+      "aether:sun_spirit",
+      "lost_aether_content:aerwhale_king",
+      "ancient_aether:mutated_aechor_plant",
+      "deep_aether:eots_controller",
+      "stalwart_dungeons:shelterer_without_armor"
+    ],
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 2
   },
   {
     "mob": [
