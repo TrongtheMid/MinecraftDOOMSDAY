@@ -88,7 +88,6 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
     for (var i = 0; i < lines.length; i++) {
         payload.push({ text: "  " + lines[i] + "\n", color: "gray" });
     }
-    payload.push({ text: "  (/doomsday_event status để xem giờ sự kiện kế tiếp)\n", color: "dark_gray", italic: true });
     payload.push({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" });
 
     server.runCommandSilent("tellraw @a " + JSON.stringify(payload));
@@ -179,7 +178,7 @@ var ddHeEvents = [
                 "green",
                 "Dòng tri thức thất truyền tràn ngập khắp thế giới",
                 [
-                    "Toàn bộ chiến binh nhận ngay +220 XP, 4 Chai Kinh Nghiệm",
+                    "Toàn bộ chiến binh nhận ngay +220 XP & +10 cấp kinh nghiệm",
                     "và hiệu ứng May Mắn III + Đào Nhanh II trong 10 phút!"
                 ],
                 "minecraft:entity.experience_orb.pickup",
@@ -189,7 +188,7 @@ var ddHeEvents = [
                 var p = players[i];
                 var n = String(p.username);
                 server.runCommandSilent("xp add " + n + " 220 points");
-                ddHeGiveItem(server, n, "minecraft:experience_bottle", 4);
+                server.runCommandSilent("xp add " + n + " 10 levels");
                 ddHeEffect(server, n, "minecraft:luck", 600, 2);
                 ddHeEffect(server, n, "minecraft:haste", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:enchant", 55);
