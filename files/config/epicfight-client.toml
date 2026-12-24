@@ -26,7 +26,7 @@ provider = "NULL"
 	use_compute_shader = true
 	enable_pov_action = false
 	#Allowed Values: NONE, INTERACTION, ITEM_USE, INTERACTION_AND_ITEMUSE
-	key_conflict_resolve_scope = "INTERACTION"
+	key_conflict_resolve_scope = "NONE"
 	#Allowed Values: ADAPTIVE, SWITCH_MODE
 	preference_work = "ADAPTIVE"
 	#Defines how the camera toggles perspectives.

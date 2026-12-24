@@ -92,7 +92,7 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
 
     server.runCommandSilent("tellraw @a " + JSON.stringify(payload));
     server.runCommandSilent("title @a times 10 90 20");
-    server.runCommandSilent("title @a subtitle " + JSON.stringify({ text: subText, color: "gray", italic: true }));
+    server.runCommandSilent("title @a subtitle {\"text\":\"\"}");
     server.runCommandSilent("title @a title " + JSON.stringify({ text: titleText, color: titleColor, bold: true }));
     server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ " + titleText + " — " + subText + " ✦", color: titleColor, bold: true }));
     if (soundId) {
