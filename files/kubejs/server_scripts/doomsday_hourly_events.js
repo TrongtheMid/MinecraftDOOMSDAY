@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 8 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 5 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 8 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 5 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -33,38 +33,6 @@ function ddHeFormatHourVN(ms) {
     var mm = Math.floor((msInDay % DD_HE_INTERVAL_MS) / 60000);
     return (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
 }
-
-var ddHeSupplyPool = [
-    { id: "irons_spellbooks:uncommon_ink", count: 1, name: "Uncommon Ink" },
-    { id: "irons_spellbooks:rare_ink", count: 1, name: "Rare Ink" },
-    { id: "irons_spellbooks:arcane_essence", count: 4, name: "Arcane Essence" },
-    { id: "irons_spellbooks:blank_rune", count: 2, name: "Blank Rune" },
-    { id: "apotheosis:gem_dust", count: 3, name: "Gem Dust" },
-    { id: "apotheosis:uncommon_material", count: 2, name: "Uncommon Material" },
-    { id: "apotheosis:rare_material", count: 1, name: "Rare Material" },
-    { id: "apotheosis:sigil_of_socketing", count: 1, name: "Sigil of Socketing" },
-    { id: "soulsweapons:moonstone", count: 3, name: "Moonstone" },
-    { id: "soulsweapons:verglas", count: 3, name: "Verglas" },
-    { id: "soulsweapons:blood_vial", count: 2, name: "Blood Vial" },
-    { id: "terramity:ruby", count: 2, name: "Ruby" },
-    { id: "terramity:sapphire", count: 2, name: "Sapphire" },
-    { id: "terramity:onyx", count: 2, name: "Onyx" },
-    { id: "terramity:topaz", count: 2, name: "Topaz" },
-    { id: "terramity:fairy_dust", count: 3, name: "Fairy Dust" },
-    { id: "dungeons_and_combat:silver_ingot", count: 3, name: "Silver Ingot" },
-    { id: "dungeons_and_combat:steel_ingot", count: 3, name: "Steel Ingot" },
-    { id: "enigmaticlegacy:recall_potion", count: 1, name: "Recall Potion" },
-    { id: "enigmaticlegacy:mending_mixture", count: 1, name: "Mending Mixture" },
-    { id: "enigmaticlegacy:astral_dust", count: 2, name: "Astral Dust" }
-];
-
-var ddHeBonusRarePool = [
-    { id: "irons_spellbooks:epic_ink", count: 1, name: "Epic Ink" },
-    { id: "apotheosis:epic_material", count: 1, name: "Epic Material" },
-    { id: "apotheosis:sigil_of_withdrawal", count: 1, name: "Sigil of Withdrawal" },
-    { id: "terramity:dimlite_ingot", count: 1, name: "Dimlite Ingot" },
-    { id: "minecraft:golden_apple", count: 2, name: "Golden Apple" }
-];
 
 var ddHeArtifactPool = [
     { id: "artifacts:cloud_in_a_bottle", count: 1, name: "Cloud in a Bottle" },
@@ -153,70 +121,6 @@ function ddHeSpawnParticlesAtPlayer(server, player, particleId, count) {
 
 var ddHeEvents = [
     {
-        id: "ash_blessing",
-        name: "Ân Huệ Tro Tàn",
-        run: function (server, players) {
-            ddHeAnnounce(
-                server,
-                "ÂN HUỆ TRO TÀN",
-                "gold",
-                "Ngọn lửa cổ đại bùng cháy trong huyết quản cả đội",
-                [
-                    "Toàn đội hồi đầy sinh lực & độ no, nhận buff chiến đấu 5 phút:",
-                    "Sức Mạnh I • Kháng Cự I • Đào Nhanh II • Tốc Độ I • Nhìn Đêm."
-                ],
-                "minecraft:block.beacon.activate",
-                1.0
-            );
-            for (var i = 0; i < players.length; i++) {
-                var p = players[i];
-                var n = String(p.username);
-                ddHeEffect(server, n, "minecraft:instant_health", 1, 2);
-                ddHeEffect(server, n, "minecraft:saturation", 2, 3);
-                ddHeEffect(server, n, "minecraft:strength", 300, 0);
-                ddHeEffect(server, n, "minecraft:resistance", 300, 0);
-                ddHeEffect(server, n, "minecraft:haste", 300, 1);
-                ddHeEffect(server, n, "minecraft:speed", 300, 0);
-                ddHeEffect(server, n, "minecraft:night_vision", 300, 0);
-                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 40);
-            }
-        }
-    },
-    {
-        id: "meteor_supply",
-        name: "Mưa Hòm Tiếp Tế Cổ",
-        run: function (server, players) {
-            ddHeAnnounce(
-                server,
-                "MƯA HÒM TIẾP TẾ CỔ",
-                "aqua",
-                "Những kiện cổ vật từ trời cao vừa rơi thẳng xuống túi đồ",
-                [
-                    "Mỗi chiến binh nhận 2 gói nguyên liệu hiếm đa mod ngẫu nhiên",
-                    "(có 25% cơ hội nhận thêm vật phẩm Epic / Táo Vàng!)."
-                ],
-                "minecraft:entity.player.levelup",
-                0.85
-            );
-            for (var i = 0; i < players.length; i++) {
-                var p = players[i];
-                var n = String(p.username);
-                var it1 = ddHePick(ddHeSupplyPool);
-                var it2 = ddHePick(ddHeSupplyPool);
-                ddHeGiveItem(server, n, it1.id, it1.count);
-                ddHeGiveItem(server, n, it2.id, it2.count);
-                var summary = "» Tiếp tế: " + it1.name + " x" + it1.count + ", " + it2.name + " x" + it2.count;
-                if (Math.random() < 0.25) {
-                    var bonus = ddHePick(ddHeBonusRarePool);
-                    ddHeGiveItem(server, n, bonus.id, bonus.count);
-                    summary += " + [HIẾM] " + bonus.name;
-                }
-                server.runCommandSilent("tellraw " + n + " " + JSON.stringify({ text: summary, color: "aqua" }));
-                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:fireworks_spark", 35);
-            }
-        }
-    },
-    {
         id: "blood_surge",
         name: "Huyết Nguyệt Bùng Nổ",
         run: function (server, players) {
@@ -289,35 +193,6 @@ var ddHeEvents = [
                 ddHeEffect(server, n, "minecraft:luck", 300, 2);
                 ddHeEffect(server, n, "minecraft:haste", 300, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:enchant", 55);
-            }
-        }
-    },
-    {
-        id: "merchant_gift",
-        name: "Lữ Khách Tro Tàn",
-        run: function (server, players) {
-            ddHeAnnounce(
-                server,
-                "LỮ KHÁCH TRO TÀN GHÉ THĂM",
-                "yellow",
-                "\"Cầm lấy mà tiếp bước — đại lục này vẫn chờ những kẻ dám đứng dậy!\"",
-                [
-                    "Quà tiếp tế: 8 Thịt Bò Nướng • 6 Ngọc Lục Bảo • 6 Chai XP",
-                    "kèm thêm 1 nguyên liệu hiếm ngẫu nhiên cho mỗi chiến binh."
-                ],
-                "minecraft:entity.villager.yes",
-                1.05
-            );
-            for (var i = 0; i < players.length; i++) {
-                var p = players[i];
-                var n = String(p.username);
-                var gift = ddHePick(ddHeSupplyPool);
-                ddHeGiveItem(server, n, "minecraft:cooked_beef", 8);
-                ddHeGiveItem(server, n, "minecraft:emerald", 6);
-                ddHeGiveItem(server, n, "minecraft:experience_bottle", 6);
-                ddHeGiveItem(server, n, gift.id, gift.count);
-                server.runCommandSilent("tellraw " + n + " " + JSON.stringify({ text: "» Quà kèm thêm: " + gift.name + " x" + gift.count, color: "yellow" }));
-                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:happy_villager", 30);
             }
         }
     },
@@ -509,7 +384,7 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("list")
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
-                        var lines = "Danh sách 8 sự kiện: ";
+                        var lines = "Danh sách 5 sự kiện: ";
                         for (var i = 0; i < ddHeEvents.length; i++) {
                             lines += (i > 0 ? ", " : "") + ddHeEvents[i].id;
                         }
