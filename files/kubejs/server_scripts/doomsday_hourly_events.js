@@ -250,6 +250,19 @@ function ddHeFindEventById(targetId) {
     return null;
 }
 
+global.doomsdayGetNextEventInfo = function () {
+    var now = Date.now();
+    if (!ddHeInitialized || ddHeNextAtMs <= now) {
+        ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
+        ddHeInitialized = true;
+    }
+    return {
+        enabled: Boolean(ddHeEnabled),
+        hourLabel: ddHeFormatHourVN(ddHeNextAtMs),
+        remainMs: ddHeNextAtMs - now
+    };
+};
+
 function ddHePickNextEvent() {
     var candidates = [];
     for (var i = 0; i < ddHeEvents.length; i++) {
