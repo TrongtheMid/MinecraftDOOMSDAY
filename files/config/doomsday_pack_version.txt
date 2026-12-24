@@ -1,0 +1,3 @@
+version=2026.12.25.0516
+released_at=2026-12-25 05:16:03
+note=Them kiem tra phien ban tu dong khi vao server (doomsday_version_check-1.0.0.jar) va kenh thong bao cap nhat Discord
