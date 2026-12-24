@@ -287,6 +287,11 @@ function ddHeTriggerEvent(server, evObj, isManual) {
         ddHeNextAtMs = ddHeComputeNextTopOfHour(Date.now());
     }
     try {
+        if (typeof global !== "undefined" && global && global.doomsdaySyncEventInfo) {
+            global.doomsdaySyncEventInfo(Boolean(ddHeEnabled), ddHeFormatHourVN(ddHeNextAtMs), ddHeNextAtMs);
+        }
+    } catch (syncErr) {}
+    try {
         evObj.run(server, online);
         try {
             if (typeof global !== "undefined" && global && global.doomsdayDiscordEvent) {
@@ -312,6 +317,11 @@ ServerEvents.tick(function (event) {
     if (!ddHeInitialized) {
         ddHeInitialized = true;
         ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
+        try {
+            if (typeof global !== "undefined" && global && global.doomsdaySyncEventInfo) {
+                global.doomsdaySyncEventInfo(Boolean(ddHeEnabled), ddHeFormatHourVN(ddHeNextAtMs), ddHeNextAtMs);
+            }
+        } catch (syncInitErr) {}
         console.info("[DOOMSDAY-EVENT] Real-time top-of-hour events initialized. Next at " + ddHeFormatHourVN(ddHeNextAtMs) + " (UTC+7).");
         return;
     }
@@ -383,6 +393,11 @@ ServerEvents.commandRegistry(function (event) {
                         if (ddHeEnabled) {
                             ddHeNextAtMs = ddHeComputeNextTopOfHour(Date.now());
                         }
+                        try {
+                            if (typeof global !== "undefined" && global && global.doomsdaySyncEventInfo) {
+                                global.doomsdaySyncEventInfo(Boolean(ddHeEnabled), ddHeFormatHourVN(ddHeNextAtMs), ddHeNextAtMs);
+                            }
+                        } catch (syncToggleErr) {}
                         var toggleMsg = ddHeEnabled
                             ? ("ĐÃ BẬT sự kiện (mốc kế tiếp lúc " + ddHeFormatHourVN(ddHeNextAtMs) + ").")
                             : "ĐÃ TẮT sự kiện.";
