@@ -76,7 +76,6 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
     server.runCommandSilent("tellraw @a " + JSON.stringify(payload));
     var evTitleNbt = "{bold:1, size:1.65f, wrap:1, slideup:1, slideoutdown:1, y:-16.0f, color:\"" + titleColor + "\"}";
     server.runCommandSilent("immersivemessages sendcustom @a " + evTitleNbt + " 4.5 " + titleText);
-    server.runCommandSilent("title @a actionbar " + JSON.stringify({ text: "✦ " + titleText + " — " + subText + " ✦", color: titleColor, bold: true }));
     if (soundId) {
         server.runCommandSilent("playsound " + soundId + " master @a ~ ~ ~ 0.85 " + pitch);
     }
