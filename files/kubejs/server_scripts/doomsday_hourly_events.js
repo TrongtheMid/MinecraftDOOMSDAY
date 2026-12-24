@@ -275,6 +275,11 @@ function ddHeTriggerEvent(server, evObj, isManual) {
     }
     try {
         evObj.run(server, online);
+        try {
+            if (typeof global !== "undefined" && global && global.doomsdayDiscordEvent) {
+                global.doomsdayDiscordEvent(evObj.id, evObj.name, ddHeFormatHourVN(ddHeNextAtMs), online.length);
+            }
+        } catch (dcErr) {}
         console.info("[DOOMSDAY-EVENT] Triggered '" + evObj.id + "' for " + online.length + " player(s). Next at " + ddHeFormatHourVN(ddHeNextAtMs) + " (UTC+7).");
         return true;
     } catch (evErr) {
