@@ -178,7 +178,7 @@
 	kamath_movement_speed = 0.30000001192092896
 	#Kamath's Health
 	#Range: 0.0 ~ 100000.0
-	kamath_max_health = 500.0
+	kamath_max_health = 6000.0
 	#Kamath's armor
 	#Range: 0.0 ~ 1000.0
 	kamath_armor = 20.0

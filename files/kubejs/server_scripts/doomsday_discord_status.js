@@ -7,6 +7,7 @@
 // File này chỉ chuyển tiếp thông tin sự kiện mỗi giờ sang mod (an toàn, 0 lỗi ở singleplayer).
 
 var DD_DC_BRIDGE_CLASS = "com.doomsday.discord.DoomsdayDiscordBridge";
+var DD_DC_NOTIFY_EVENTS = false; // Tắt gửi tin nhắn thông báo mỗi khi sự kiện bắt đầu (chỉ giữ bảng trạng thái & vào/ra)
 var ddDcBridgeTried = false;
 var ddDcBridgeCls = null;
 
@@ -35,6 +36,7 @@ global.doomsdaySyncEventInfo = function (enabled, nextHourLabel, nextAtMs) {
 };
 
 global.doomsdayDiscordEvent = function (evId, evName, nextHourLabel, onlineCount) {
+    if (!DD_DC_NOTIFY_EVENTS) return;
     var bridge = ddDcGetBridge();
     if (bridge == null) return;
     try {

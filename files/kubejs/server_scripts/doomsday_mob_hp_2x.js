@@ -8,6 +8,10 @@ var DD_MOB_HP_NAME = "doomsday_mob_hp_2x";
 var DD_MOB_HP_ADD_TOTAL = 1.0; // MULTIPLY_TOTAL +1.0 => máu ×2.0
 
 var ddMobHpClsTried = false;
+var ddMobHpRegTried = false;
+var ddMobHpEntityReg = null;
+var ddMobHpBirTried = false;
+var ddMobHpBirEntityType = null;
 var ddUuidCls = null;
 var ddAttrModCls = null;
 var ddAttrOpCls = null;
@@ -40,6 +44,7 @@ var DD_EXCLUDED_ENTITIES = {
     "dungeonnowloading:fairkeeper_ouros_part": true,
     // Iron's Spells & Graveyard
     "irons_spellbooks:dead_king": true,
+    "irons_spellbooks:fire_boss": true,
     "graveyard:lich": true,
     // Minecells
     "minecells:concierge": true,
@@ -76,9 +81,11 @@ var DD_EXCLUDED_ENTITIES = {
     "soulsweapons:returning_knight": true,
     "soulsweapons:accursed_lord_boss": true,
     "soulsweapons:moonknight": true,
+    "soulsweapons:moonknight_phase_2": true,
     "soulsweapons:big_chungus": true,
     "soulsweapons:day_stalker": true,
     "soulsweapons:night_prowler": true,
+    "soulsweapons:night_shade": true,
     "soulsweapons:chaos_monarch": true,
     // Macabre (Bosses + static/hazard boss entities)
     "macabre:morphegor": true,
@@ -138,6 +145,91 @@ function ddEnsureMobHpClasses() {
         console.error("[DOOMSDAY-MOBHP] Failed to load classes: " + err);
         return false;
     }
+}
+
+function ddMobHpNormalizeEntityId(raw) {
+    var s = String(raw || "");
+    if (!s) return "";
+    if (s.indexOf(":") !== -1) return s;
+    if (s.indexOf("entity.") === 0) {
+        var rest = s.substring(7);
+        var dot = rest.indexOf(".");
+        if (dot > 0) return rest.substring(0, dot) + ":" + rest.substring(dot + 1);
+    }
+    return s;
+}
+
+function ddMobHpGetEntityReg() {
+    if (ddMobHpRegTried) return ddMobHpEntityReg;
+    ddMobHpRegTried = true;
+    try {
+        var regCls = (typeof Java.tryLoadClass === "function")
+            ? Java.tryLoadClass("dev.latvian.mods.kubejs.registry.RegistryInfo")
+            : Java.loadClass("dev.latvian.mods.kubejs.registry.RegistryInfo");
+        if (regCls != null) ddMobHpEntityReg = regCls.ENTITY_TYPE;
+    } catch (e) {
+        ddMobHpEntityReg = null;
+    }
+    return ddMobHpEntityReg;
+}
+
+function ddMobHpGetBirEntityType() {
+    if (ddMobHpBirTried) return ddMobHpBirEntityType;
+    ddMobHpBirTried = true;
+    try {
+        var birCls = (typeof Java.tryLoadClass === "function")
+            ? Java.tryLoadClass("net.minecraft.core.registries.BuiltInRegistries")
+            : Java.loadClass("net.minecraft.core.registries.BuiltInRegistries");
+        if (birCls != null) ddMobHpBirEntityType = birCls.f_256780_ || birCls.ENTITY_TYPE || null;
+    } catch (e) {
+        ddMobHpBirEntityType = null;
+    }
+    return ddMobHpBirEntityType;
+}
+
+function ddMobHpGetEntityId(ent) {
+    if (!ent) return "";
+    try {
+        if (typeof ent.kjs$getType === "function") {
+            var kt = String(ent.kjs$getType() || "");
+            if (kt && kt.indexOf(":") !== -1) return kt;
+        }
+    } catch (e1) {}
+    var et = null;
+    try {
+        if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
+        else if (typeof ent.getType === "function") et = ent.getType();
+        else if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+    } catch (e2) {}
+    if (et != null) {
+        var regInfo = ddMobHpGetEntityReg();
+        if (regInfo != null) {
+            try {
+                var rl = regInfo.getId(et);
+                if (rl != null) {
+                    var rs = String(rl);
+                    if (rs && rs.indexOf(":") !== -1) return rs;
+                }
+            } catch (e3) {}
+        }
+        var bir = ddMobHpGetBirEntityType();
+        if (bir != null) {
+            try {
+                var brl = (typeof bir.m_7981_ === "function") ? bir.m_7981_(et) : bir.getKey(et);
+                if (brl != null) {
+                    var bs = String(brl);
+                    if (bs && bs.indexOf(":") !== -1) return bs;
+                }
+            } catch (e4) {}
+        }
+        var ets = ddMobHpNormalizeEntityId(et);
+        if (ets && ets.indexOf(":") !== -1) return ets;
+    }
+    try {
+        var norm = ddMobHpNormalizeEntityId(ent.type);
+        if (norm && norm.indexOf(":") !== -1) return norm;
+    } catch (e5) {}
+    return "";
 }
 
 function ddIsExcludedType(typeId) {
@@ -220,7 +312,7 @@ EntityEvents.spawned(function (event) {
         if (!entity || !entity.level || entity.level.isClientSide()) return;
         if (!entity.isLiving() || entity.isPlayer()) return;
 
-        var typeId = String(entity.type || "");
+        var typeId = ddMobHpGetEntityId(entity);
         if (ddIsExcludedType(typeId)) return;
 
         // Tránh nhân lặp khi load lại chunk
