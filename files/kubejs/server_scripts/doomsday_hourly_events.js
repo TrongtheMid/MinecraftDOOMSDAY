@@ -25,7 +25,8 @@ var ddHeGwCastOptCls = null;
 var ddHeVec3Cls = null;
 var ddHePlayerCls = null;
 var ddHeGwTried = false;
-var DD_HE_GATE_SHIELD_MS = 45 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate hoạt động (27s + dự phòng)
+var DD_HE_GATE_SHIELD_MS = 50 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate hoạt động (27s + dự phòng)
+var ddHeTempCasters = []; // Danh sách thực thể neo vô hình đang triệu hồi Silent Gate (tự dọn sau khi phép tắt)
 
 function ddHeEnsureGodWand() {
     if (ddHeGwTried) {
@@ -43,7 +44,8 @@ function ddHeEnsureGodWand() {
         if (typeof global !== "undefined" && global && global.ddHeGateDamageFilter) {
             try { ddHeGwApiCls.unregisterDamageFilter(global.ddHeGateDamageFilter); } catch (uErr) {}
         }
-        var filterFn = function (attacker, target) {
+        // Lưu ý thứ tự tham số trong GodWandApi.allowsDamage(target, caster): tham số đầu là target!
+        var filterFn = function (target, caster) {
             try {
                 if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs && Date.now() < global.ddHeGateShieldUntilMs) {
                     if (target != null && ddHePlayerCls != null && (target instanceof ddHePlayerCls)) {
@@ -304,6 +306,9 @@ var ddHeEvents = [
             var witness = pool[0];
             var gwReady = ddHeEnsureGodWand();
             var summonedOk = false;
+            var gateX = Math.round(Number(witness.x));
+            var gateY = Math.round(Number(witness.y));
+            var gateZ = Math.round(Number(witness.z));
 
             if (gwReady) {
                 if (typeof global !== "undefined" && global) {
@@ -311,31 +316,66 @@ var ddHeEvents = [
                 }
                 for (var cIdx = 0; cIdx < pool.length; cIdx++) {
                     var cand = pool[cIdx];
+                    var proxy = null;
                     try {
-                        var tx = Number(cand.x);
-                        var ty = Number(cand.y) + 1.0;
-                        var tz = Number(cand.z);
-                        var targetVec = new ddHeVec3Cls(tx, ty, tz);
+                        // Chọn tọa độ mở cổng GẦN người chơi (cách 10–16 block, cao +4 block trên không)
+                        // Dùng thực thể neo vô hình làm caster để KHÔNG khóa chuyển động và KHÔNG bắt người chơi tự niệm!
+                        var angle = Math.random() * Math.PI * 2;
+                        var dist = 10 + Math.random() * 6;
+                        var gx = Number(cand.x) + Math.cos(angle) * dist;
+                        var gy = Number(cand.y) + 4.0;
+                        var gz = Number(cand.z) + Math.sin(angle) * dist;
+
+                        proxy = cand.level.createEntity("minecraft:armor_stand");
+                        proxy.setPosition(gx, gy, gz);
+                        proxy.mergeNbt({
+                            Invisible: true,
+                            Invulnerable: true,
+                            NoGravity: true,
+                            Silent: true,
+                            Marker: true,
+                            PersistenceRequired: false,
+                            Tags: ["doomsday_gate_caster"]
+                        });
+                        proxy.spawn();
+                        var pUuid = String(proxy.uuid || "");
+                        if (pUuid) {
+                            server.runCommandSilent("data merge entity " + pUuid + " {Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,PersistenceRequired:0b}");
+                        }
+
+                        var aimVec = new ddHeVec3Cls(Number(cand.x), Number(cand.y) + 1.0, Number(cand.z));
                         var gateSkill = ddHeGwSkillCls.valueOf("SILENT_GATE");
                         var gateOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
-                        if (Boolean(ddHeGwApiCls.castAsEntity(cand, gateSkill, targetVec, gateOpts))) {
+                        if (Boolean(ddHeGwApiCls.castAsEntity(proxy, gateSkill, aimVec, gateOpts))) {
                             witness = cand;
+                            gateX = Math.round(gx);
+                            gateY = Math.round(gy);
+                            gateZ = Math.round(gz);
                             summonedOk = true;
+                            ddHeTempCasters.push({
+                                entity: proxy,
+                                uuid: pUuid,
+                                removeAtMs: Date.now() + DD_HE_GATE_SHIELD_MS
+                            });
                             break;
+                        } else {
+                            if (pUuid) server.runCommandSilent("kill " + pUuid);
                         }
                     } catch (castErr) {
-                        console.warn("[DOOMSDAY-EVENT] Silent Gate cast error for " + String(cand.username) + ": " + castErr);
+                        try {
+                            if (proxy && proxy.uuid) {
+                                server.runCommandSilent("kill " + String(proxy.uuid));
+                            }
+                        } catch (cleanErr) {}
+                        console.warn("[DOOMSDAY-EVENT] Silent Gate cast error near " + String(cand.username) + ": " + castErr);
                     }
                 }
             }
 
             var wName = String(witness.username);
-            var wx = Math.round(Number(witness.x));
-            var wy = Math.round(Number(witness.y));
-            var wz = Math.round(Number(witness.z));
             var statusLine = summonedOk
-                ? ("Cánh cổng cổ đại Silent Gate đã giáng xuống quanh " + wName + " (" + wx + ", " + wy + ", " + wz + ")!")
-                : ("Dư chấn cổ đại bừng sáng quanh " + wName + " (" + wx + ", " + wy + ", " + wz + ")!");
+                ? ("Cánh cổng cổ đại Silent Gate đã tự khai mở gần " + wName + " tại (" + gateX + ", " + gateY + ", " + gateZ + ")!")
+                : ("Dư chấn cổ đại bừng sáng gần " + wName + " tại (" + gateX + ", " + gateY + ", " + gateZ + ")!");
 
             ddHeAnnounce(
                 server,
@@ -443,6 +483,24 @@ ServerEvents.tick(function (event) {
     if (!server) return;
 
     var now = Date.now();
+    // Dọn dẹp các thực thể neo vô hình của sự kiện ancient_magic sau khi Silent Gate kết thúc
+    if (ddHeTempCasters.length > 0) {
+        var remainingCasters = [];
+        for (var tcIdx = 0; tcIdx < ddHeTempCasters.length; tcIdx++) {
+            var tc = ddHeTempCasters[tcIdx];
+            if (now >= tc.removeAtMs) {
+                try {
+                    if (tc.uuid) {
+                        server.runCommandSilent("kill " + tc.uuid);
+                    }
+                } catch (rmErr) {}
+            } else {
+                remainingCasters.push(tc);
+            }
+        }
+        ddHeTempCasters = remainingCasters;
+    }
+
     if (!ddHeInitialized) {
         ddHeInitialized = true;
         ddHeNextAtMs = ddHeComputeNextTopOfHour(now);
