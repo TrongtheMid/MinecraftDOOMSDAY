@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 6 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 7 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 6 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 7 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -25,8 +25,9 @@ var ddHeGwCastOptCls = null;
 var ddHeVec3Cls = null;
 var ddHePlayerCls = null;
 var ddHeGwTried = false;
-var DD_HE_GATE_SHIELD_MS = 50 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate hoạt động (27s + dự phòng)
-var ddHeTempCasters = []; // Danh sách thực thể neo vô hình đang triệu hồi Silent Gate (tự dọn sau khi phép tắt)
+var DD_HE_GATE_SHIELD_MS = 50 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate / Supernova hoạt động
+var DD_HE_ATOMIC_SHIELD_MS = 65 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian I Am Atomic (834 ticks ~ 42s + dự phòng)
+var ddHeTempCasters = []; // Danh sách thực thể neo vô hình đang triệu hồi phép cổ đại (tự dọn sau khi phép tắt)
 
 function ddHeIsOnOverworldSurface(player) {
     try {
@@ -66,12 +67,13 @@ function ddHeGetOverworldSurfacePlayers(players) {
 }
 
 function ddHeNeedsSurface(evId) {
-    return (evId === "ancient_magic" || evId === "shattered_sky");
+    return (evId === "ancient_magic" || evId === "shattered_sky" || evId === "i_am_atomic");
 }
 
-function ddHeExtendPlayerShield() {
+function ddHeExtendPlayerShield(durationMs) {
     if (typeof global !== "undefined" && global) {
-        var nextUntil = Date.now() + DD_HE_GATE_SHIELD_MS;
+        var dur = Number(durationMs) || DD_HE_GATE_SHIELD_MS;
+        var nextUntil = Date.now() + dur;
         var prevUntil = Number(global.ddHeGateShieldUntilMs || 0);
         global.ddHeGateShieldUntilMs = (nextUntil > prevUntil) ? nextUntil : prevUntil;
     }
@@ -108,7 +110,7 @@ function ddHeEnsureGodWand() {
         if (typeof global !== "undefined" && global) {
             global.ddHeGateDamageFilter = filterFn;
         }
-        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic Silent Gate & shattered_sky Supernova ready).");
+        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic, shattered_sky & i_am_atomic ready).");
         return true;
     } catch (e) {
         console.warn("[DOOMSDAY-EVENT] GodWand API unavailable: " + e);
@@ -595,6 +597,134 @@ var ddHeEvents = [
                     ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 45);
                 } else {
                     ddHeSpawnParticlesAtPlayer(server, p, "minecraft:flame", 35);
+                }
+            }
+        }
+    },
+    {
+        id: "i_am_atomic",
+        name: "I Am Atomic — Ánh Sáng Nguyên Tử",
+        run: function (server, players) {
+            var pool = ddHeGetOverworldSurfacePlayers(players);
+            if (pool.length === 0) {
+                console.info("[DOOMSDAY-EVENT] Skipped 'i_am_atomic': no online player is on the Overworld surface.");
+                return false;
+            }
+            for (var sIdx = pool.length - 1; sIdx > 0; sIdx--) {
+                var rIdx = Math.floor(Math.random() * (sIdx + 1));
+                var tmpP = pool[sIdx];
+                pool[sIdx] = pool[rIdx];
+                pool[rIdx] = tmpP;
+            }
+
+            var witness = pool[0];
+            var gwReady = ddHeEnsureGodWand();
+            var summonedOk = false;
+            var atomX = Math.round(Number(witness.x));
+            var atomY = Math.round(Number(witness.y));
+            var atomZ = Math.round(Number(witness.z));
+
+            if (gwReady) {
+                ddHeExtendPlayerShield(DD_HE_ATOMIC_SHIELD_MS);
+                for (var cIdx = 0; cIdx < pool.length; cIdx++) {
+                    var cand = pool[cIdx];
+                    var proxy = null;
+                    try {
+                        // Triệu hồi I Am Atomic từ thực thể neo vô hình cách người chơi 16–24 block trên mặt đất Overworld
+                        // (chạy đủ 834 ticks ~ 42s; allowTerrainDamage = false; DamageFilter chặn 100% sát thương & đẩy lùi lên Player)
+                        var cx = Number(cand.x);
+                        var cy = Number(cand.y);
+                        var cz = Number(cand.z);
+                        var angle = Math.random() * 6.283185307179586; // 2 * PI
+                        var dist = 16 + Math.random() * 8;
+                        var gx = cx + Math.cos(angle) * dist;
+                        var gy = cy + 1.0;
+                        var gz = cz + Math.sin(angle) * dist;
+                        if (!isFinite(gx) || !isFinite(gy) || !isFinite(gz)) {
+                            console.warn("[DOOMSDAY-EVENT] Invalid Atomic coords near " + String(cand.username));
+                            continue;
+                        }
+
+                        var gxS = gx.toFixed(2);
+                        var gyS = gy.toFixed(2);
+                        var gzS = gz.toFixed(2);
+
+                        proxy = cand.level.createEntity("minecraft:armor_stand");
+                        proxy.setPosition(gx, gy, gz);
+                        proxy.spawn();
+                        var pUuid = String(proxy.uuid || "");
+                        if (pUuid) {
+                            server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_atomic_caster\"]}");
+                            server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
+                        }
+
+                        var targetVec = new ddHeVec3Cls(gx, gy, gz);
+                        var atomSkill = ddHeGwSkillCls.valueOf("ATOMIC");
+                        var atomOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
+                        var castOk = Boolean(ddHeGwApiCls.castAsEntity(proxy, atomSkill, targetVec, atomOpts));
+                        console.info("[DOOMSDAY-EVENT] Atomic cast uuid=" + pUuid + " near=" + String(cand.username) + " pos=(" + gxS + "," + gyS + "," + gzS + ") ok=" + castOk);
+                        if (castOk) {
+                            witness = cand;
+                            atomX = Math.round(gx);
+                            atomY = Math.round(gy);
+                            atomZ = Math.round(gz);
+                            summonedOk = true;
+                            ddHeTempCasters.push({
+                                entity: proxy,
+                                uuid: pUuid,
+                                removeAtMs: Date.now() + DD_HE_ATOMIC_SHIELD_MS
+                            });
+                            break;
+                        } else {
+                            if (pUuid) server.runCommandSilent("kill " + pUuid);
+                        }
+                    } catch (atomErr) {
+                        try {
+                            if (proxy && proxy.uuid) {
+                                server.runCommandSilent("kill " + String(proxy.uuid));
+                            }
+                        } catch (cleanErr) {}
+                        console.warn("[DOOMSDAY-EVENT] Atomic cast error near " + String(cand.username) + ": " + atomErr);
+                    }
+                }
+            }
+
+            var wName = String(witness.username);
+            var statusLine = summonedOk
+                ? ("Cột sáng nguyên tử I Am Atomic đã giáng xuống gần " + wName + " tại (" + atomX + ", " + atomY + ", " + atomZ + ")!")
+                : ("Dư quang nguyên tử tím bừng sáng gần " + wName + " tại (" + atomX + ", " + atomY + ", " + atomZ + ")!");
+
+            ddHeAnnounce(
+                server,
+                "I AM ATOMIC — ÁNH SÁNG NGUYÊN TỬ",
+                "light_purple",
+                "Ma trận cổ đại hội tụ — cột sáng nguyên tử thanh tẩy toàn bộ quái vật!",
+                [
+                    statusLine,
+                    "Vụ nổ nguyên tử hoàn toàn vô hại với người chơi và không phá hủy địa hình.",
+                    "Toàn đội nhận buff 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Tốc Độ I • Nhìn Đêm.",
+                    "Người chứng kiến gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +200 XP!"
+                ],
+                "minecraft:entity.wither.spawn",
+                0.65
+            );
+
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                var isWitness = (n === wName);
+                ddHeEffect(server, n, "minecraft:strength", 600, isWitness ? 2 : 1);
+                ddHeEffect(server, n, "minecraft:resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
+                ddHeEffect(server, n, "minecraft:speed", 600, 0);
+                ddHeEffect(server, n, "minecraft:night_vision", 600, 0);
+                if (isWitness) {
+                    ddHeEffect(server, n, "minecraft:regeneration", 600, 0);
+                    server.runCommandSilent("xp add " + n + " 200 points");
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:reverse_portal", 80);
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 45);
+                } else {
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:reverse_portal", 35);
                 }
             }
         }
