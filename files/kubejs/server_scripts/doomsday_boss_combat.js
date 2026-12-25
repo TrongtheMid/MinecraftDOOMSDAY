@@ -20,11 +20,11 @@
 //      - Né được 5 giây -> hồi máu & hút máu trở lại 100%.
 //   5. Hấp Thụ Sinh Lực: khi Boss hạ gục 1 người chơi (kể cả chết do hiệu ứng ngay sau khi bị Boss đánh trong 10s),
 //      Boss lập tức hồi +15% máu tối đa và thông báo cho cả đội.
-//   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Sát Thương Theo % Máu:
-//      - Mọi đòn cận chiến của người chơi: tối đa 1,000 HP / đòn.
-//      - Mọi đòn / hiệu ứng đánh theo % máu (Giant Slaying, Ngọc Tyrannical, Bleed, Frost, Unequal Exchange,
+//   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Phần % Máu Cộng Thêm:
+//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 1,000 HP / đòn).
+//      - Phần sát thương CỘNG THÊM theo % máu (Giant Slaying, Ngọc Tyrannical, Bleed, Frost, Unequal Exchange,
 //        Lethality Nightfall/Gael/Grievance/Sacrifice/Vehemence/Violence, EFN BroadBlade/Blood Explosion/Yamato/HF-Blade):
-//        tối đa 1% máu tối đa của mục tiêu / đòn (sàn tối thiểu 10 HP cho quái thường, không vượt quá 1,000 HP).
+//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 1,000 HP).
 //
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
@@ -46,8 +46,8 @@ var DD_BC_DEFAULTS = {
     killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
     killCreditWindowMs: 10000, // 10 giây tính công giết nếu người chơi chết do lửa/chảy máu sau đòn Boss
     meleeDmgCap: 1000.0,    // Trần sát thương tối đa 1,000 HP / đòn cho vũ khí cận chiến của người chơi
-    pctDmgCap: 0.01,        // Trần sát thương theo % máu tối đa 1.0% maxHP / đòn (chặn cả đồ cũ & vũ khí hardcode Java)
-    pctDmgFloorHp: 10.0,    // Sàn tối thiểu 10 HP để quái thường máu thấp không bị kẹp về 0.4 HP
+    pctDmgCap: 0.01,        // Trần phần sát thương CỘNG THÊM theo % máu: tối đa 1.0% maxHP / đòn (giữ nguyên dame vũ khí)
+    pctDmgFloorHp: 2.0,     // Sàn 2 HP cho quái máu rất nhỏ để tránh kẹp lỗi về 0
     hitCooldownMs: 1000,    // Cooldown 1.0s chống multi-hit tick
     meleeDist: 5.5,
     minPreArmorForFloor: 6.0
@@ -202,6 +202,29 @@ var ddBcSunderingFx = null;
 var ddBcMobEffectInstCls = null;
 var ddBcEfnTagTried = false;
 var ddBcEfnBroadbladeTag = null;
+var ddBcAtkAttrTried = false;
+var ddBcAtkAttr = null;
+
+function ddBcGetAttackDamage(ent) {
+    if (!ent) return 10.0;
+    if (!ddBcAtkAttrTried) {
+        ddBcAtkAttrTried = true;
+        try {
+            var Attrs = Java.loadClass("net.minecraft.world.entity.ai.attributes.Attributes");
+            ddBcAtkAttr = Attrs.f_22281_ || Attrs.ATTACK_DAMAGE || null;
+        } catch (e) {
+            ddBcAtkAttr = null;
+        }
+    }
+    if (ddBcAtkAttr != null) {
+        try {
+            var v = (typeof ent.m_21133_ === "function") ? Number(ent.m_21133_(ddBcAtkAttr))
+                : ((typeof ent.getAttributeValue === "function") ? Number(ent.getAttributeValue(ddBcAtkAttr)) : NaN);
+            if (!isNaN(v) && v > 0) return v;
+        } catch (e2) {}
+    }
+    return 10.0;
+}
 
 var DD_BC_LETHALITY_PCT_WEAPONS = {
     "lethality:nightfall": true,
@@ -699,30 +722,33 @@ function ddBcResolveAttacker(source) {
     return { main: mainEnt, direct: directEnt, directId: did };
 }
 
-function ddBcGetPercentHpProcKind(victim, source, msgId, atk, isFromPlayer) {
-    // 1. Nguồn sát thương % máu trực tiếp từ ApothicAttributes / Soulslike Weaponry / EnigmaticDice / EFN
+function ddBcGetPercentHpProcInfo(victim, source, msgId, atk, isFromPlayer) {
+    // mode = "bonus_only": đòn này CHỈ là phần sát thương % máu cộng thêm (đòn đánh gốc của vũ khí chạy riêng, giữ nguyên 100%).
+    // mode = "combined_swing": mod cộng gộp % máu vào chung 1 đòn đánh với dame vũ khí -> phải cộng thêm allowance cho dame gốc vũ khí!
+
+    // 1. Nguồn % máu tách riêng (ApothicAttributes current_hp_damage, Soulslike Bleed / Frost, EnigmaticDice, EFN)
     if (msgId) {
-        if (msgId.indexOf("current_hp") !== -1) return "current_hp";
-        if (msgId.indexOf("bleed") !== -1) return "bleed";
-        if (msgId.indexOf("unequal") !== -1 || msgId.indexOf("judgement") !== -1) return "pct_skill";
-        if (msgId === "freeze") return "frost";
+        if (msgId.indexOf("current_hp") !== -1) return { kind: "current_hp", mode: "bonus_only" };
+        if (msgId.indexOf("bleed") !== -1) return { kind: "bleed", mode: "bonus_only" };
+        if (msgId.indexOf("unequal") !== -1 || msgId.indexOf("judgement") !== -1) return { kind: "pct_skill", mode: "bonus_only" };
+        if (msgId === "freeze") return { kind: "frost", mode: "bonus_only" };
     }
 
-    // 2. EFN BroadBlade (Army Breaker 2% / Revolution 5% currentHP) & HF-Blade Slash
-    if (ddBcHasEfnBroadbladeTag(source)) return "efn_broadblade";
-    if (atk.directId && atk.directId.indexOf("efn:") === 0) return "efn_skill";
+    // 2. EFN BroadBlade (Revolution 5% currentHP) & HF-Blade Slash: cộng gộp chung với dame vũ khí -> giữ nguyên dame vũ khí + kẹp phần % máu
+    if (ddBcHasEfnBroadbladeTag(source)) return { kind: "efn_broadblade", mode: "combined_swing" };
+    if (atk.directId && atk.directId.indexOf("efn:") === 0) return { kind: "efn_skill", mode: "combined_swing" };
 
-    // 3. Lethality (% máu dạng indirectMagic / magic: Nightfall 5% maxHP, Gael, Grievance, Sacrifice, Vehemence, Violence)
+    // 3. Lethality (% máu tách riêng qua indirectMagic / magic; đòn chém vật lý "player" vẫn chạy riêng giữ nguyên)
     var held = isFromPlayer ? ddBcGetHeldItemIds(atk.main) : [];
     if (isFromPlayer && (msgId === "indirectmagic" || msgId === "magic")) {
         for (var i = 0; i < held.length; i++) {
             if (DD_BC_LETHALITY_PCT_WEAPONS[held[i]] || held[i].indexOf("lethality:") === 0) {
-                return "lethality_pct";
+                return { kind: "lethality_pct", mode: "bonus_only" };
             }
         }
     }
 
-    // 4. EFN Blood Explosion (5% maxHP) & Yamato Judgement Cut End dùng DamageSources.generic()
+    // 4. EFN Blood Explosion (5% maxHP) & Yamato Judgement Cut End dùng DamageSources.generic() (tách riêng khỏi đòn đánh thường)
     if (msgId === "generic") {
         var vid = ddBcGetEntityId(victim);
         var isBossVictim = Boolean(vid && DD_BC_BOSS_ENTITIES[vid]);
@@ -730,10 +756,10 @@ function ddBcGetPercentHpProcKind(victim, source, msgId, atk, isFromPlayer) {
         for (var j = 0; j < held.length; j++) {
             if (held[j].indexOf("efn:") === 0) { holdsEfn = true; break; }
         }
-        if (isBossVictim || holdsEfn) return "efn_generic_pct";
+        if (isBossVictim || holdsEfn) return { kind: "efn_generic_pct", mode: "bonus_only" };
     }
 
-    return "";
+    return null;
 }
 
 function ddBcComputePctCap(victimMaxHp) {
@@ -756,9 +782,9 @@ function ddBcNotifyPlayerCap(player, isPctCap, capHp) {
             if (isPctCap) {
                 var pctDisp = Math.round(DD_BC_CFG.pctDmgCap * 1000) / 10;
                 player.displayClientMessage(
-                    Text.gold("⚖ Giới hạn sát thương % máu: tối đa ")
-                        .append(Text.yellow(pctDisp + "% maxHP (" + Math.round(capHp) + " HP)"))
-                        .append(Text.gray(" / đòn")),
+                    Text.gold("⚖ Dame % máu cộng thêm: tối đa ")
+                        .append(Text.yellow("+" + pctDisp + "% maxHP (" + Math.round(capHp) + " HP)"))
+                        .append(Text.gray(" | Dame gốc giữ nguyên")),
                     true
                 );
             } else {
@@ -779,35 +805,45 @@ function ddBcTryClampMeleeDamage(event, victim, source, amount) {
     var msgId = ddBcGetMsgId(source);
     var atk = ddBcResolveAttacker(source);
     var isFromPlayer = Boolean(atk.main && ddBcIsPlayer(atk.main));
+    var flatCap = Number(DD_BC_CFG.meleeDmgCap);
 
-    // Bước A: Kẹp chặt mọi đòn / hiệu ứng đánh theo % máu xuống tối đa pctDmgCap (mặc định 2% maxHP, sàn 10 HP, trần 1,000 HP)
+    // Bước A: Kẹp phần sát thương CỘNG THÊM theo % máu tối đa pctDmgCap (mặc định 1.0% maxHP), giữ nguyên dame gốc vũ khí!
     var pctCap = Number(DD_BC_CFG.pctDmgCap);
     if (!isNaN(pctCap) && pctCap > 0) {
-        var procKind = ddBcGetPercentHpProcKind(victim, source, msgId, atk, isFromPlayer);
-        if (procKind) {
-            var effPctCap = ddBcComputePctCap(ddBcGetMaxHp(victim));
-            if (effPctCap > 0 && amount > effPctCap) {
+        var proc = ddBcGetPercentHpProcInfo(victim, source, msgId, atk, isFromPlayer);
+        if (proc) {
+            var pctBonusCap = ddBcComputePctCap(ddBcGetMaxHp(victim));
+            var allowed = pctBonusCap;
+            if (proc.mode === "combined_swing" && isFromPlayer) {
+                // Giữ nguyên dame gốc của vũ khí (tính cả crit / motion multiplier x1.75) + phần % máu cộng thêm, tổng không quá 1,000 HP
+                var weaponAllowance = Math.max(20.0, ddBcGetAttackDamage(atk.main) * 1.75);
+                allowed = weaponAllowance + pctBonusCap;
+                if (!isNaN(flatCap) && flatCap > 0) allowed = Math.min(flatCap, allowed);
+            }
+            if (allowed > 0 && amount > allowed) {
                 if (typeof event.setAmount === "function") {
-                    event.setAmount(effPctCap);
+                    event.setAmount(allowed);
                 }
-                if (isFromPlayer) ddBcNotifyPlayerCap(atk.main, true, effPctCap);
+                if (isFromPlayer) {
+                    var hitFlatCap = (!isNaN(flatCap) && flatCap > 0 && allowed >= flatCap - 0.5);
+                    ddBcNotifyPlayerCap(atk.main, !hitFlatCap, hitFlatCap ? flatCap : pctBonusCap);
+                }
                 return;
             }
         }
     }
 
-    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 1,000 HP / đòn)
-    var cap = Number(DD_BC_CFG.meleeDmgCap);
-    if (isNaN(cap) || cap <= 0 || amount <= cap) return;
+    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 1,000 HP / đòn) — dame vũ khí dưới 1,000 HP giữ nguyên 100%
+    if (isNaN(flatCap) || flatCap <= 0 || amount <= flatCap) return;
 
     var isMeleeProc = Boolean(msgId && (msgId.indexOf("current_hp") !== -1 || msgId.indexOf("bleed") !== -1));
     if (!isFromPlayer && !isMeleeProc) return;
     if (isFromPlayer && ddBcIsRangedProjectile(msgId, atk)) return;
 
     if (typeof event.setAmount === "function") {
-        event.setAmount(cap);
+        event.setAmount(flatCap);
     }
-    if (isFromPlayer) ddBcNotifyPlayerCap(atk.main, false, cap);
+    if (isFromPlayer) ddBcNotifyPlayerCap(atk.main, false, flatCap);
 }
 
 function ddBcResolveBossSource(source) {
@@ -1017,7 +1053,10 @@ global.doomsdayOnBossPreAttack = function (event) {
 
         var prevHp = ddBcGetHp(victim);
         var vMaxHp = ddBcGetMaxHp(victim);
-        var cap = ddBcComputePctCap(vMaxHp);
+        var pctBonus = ddBcComputePctCap(vMaxHp);
+        var weaponAllowance = Math.max(10.0, ddBcGetAttackDamage(atk.main) * 1.75);
+        var cap = weaponAllowance + pctBonus;
+        if (DD_BC_CFG.meleeDmgCap > 0) cap = Math.min(DD_BC_CFG.meleeDmgCap, cap);
         if (prevHp <= cap || cap <= 0) return;
 
         var srv = (typeof victim.getServer === "function") ? victim.getServer()
@@ -1035,7 +1074,8 @@ global.doomsdayOnBossPreAttack = function (event) {
                 var minAllowed = Math.max(1.0, prevHp - cap);
                 if (curHp > 0 && (prevHp - curHp) > cap && curHp < minAllowed) {
                     ddBcHealBoss(victim, minAllowed - curHp, curHp, ddBcGetMaxHp(victim));
-                    ddBcNotifyPlayerCap(attackerPlayer, DD_BC_CFG.pctDmgCap > 0, cap);
+                    var hitFlatCap = (DD_BC_CFG.meleeDmgCap > 0 && cap >= DD_BC_CFG.meleeDmgCap - 0.5);
+                    ddBcNotifyPlayerCap(attackerPlayer, !hitFlatCap, hitFlatCap ? DD_BC_CFG.meleeDmgCap : pctBonus);
                 }
             } catch (ueErr) {}
         });
