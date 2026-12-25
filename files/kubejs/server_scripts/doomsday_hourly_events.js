@@ -95,6 +95,25 @@ function ddHeTrackEventCaster(uuidStr, durationMs) {
     }
 }
 
+function ddHeTrackHazardCaster(uuidStr, durationMs) {
+    if (!uuidStr) return;
+    var key = String(uuidStr).toLowerCase();
+    var exp = Date.now() + (Number(durationMs) || DD_HE_GATE_SHIELD_MS) + 30000;
+    if (typeof global !== "undefined" && global) {
+        if (!global.ddHeHazardCasterUuids) global.ddHeHazardCasterUuids = {};
+        global.ddHeHazardCasterUuids[key] = exp;
+    }
+}
+
+function ddHeIsHazardCasterObj(ent) {
+    if (!ent) return false;
+    var u = ddHeGetEntityUuidStr(ent);
+    if (u && typeof global !== "undefined" && global && global.ddHeHazardCasterUuids && global.ddHeHazardCasterUuids[u]) {
+        if (Date.now() < global.ddHeHazardCasterUuids[u]) return true;
+    }
+    return false;
+}
+
 function ddHeGetEntityUuidStr(ent) {
     if (!ent) return "";
     try {
@@ -135,28 +154,19 @@ function ddHeIsPlayerObj(ent) {
 
 function ddHeIsEventCasterObj(ent) {
     if (!ent) return false;
+    if (ddHeIsHazardCasterObj(ent)) return false;
     var u = ddHeGetEntityUuidStr(ent);
     if (u && typeof global !== "undefined" && global && global.ddHeEventCasterUuids && global.ddHeEventCasterUuids[u]) {
         if (Date.now() < global.ddHeEventCasterUuids[u]) return true;
     }
-    try {
-        if (typeof ent.getClass === "function") {
-            var cn = String(ent.getClass().getName() || "");
-            if (cn.indexOf("ArmorStand") !== -1) {
-                var shieldEnd = ddHeShieldUntilMs;
-                if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs) {
-                    shieldEnd = Math.max(shieldEnd, Number(global.ddHeGateShieldUntilMs) || 0);
-                }
-                if (Date.now() < shieldEnd) return true;
-            }
-        }
-    } catch (e1) {}
     return false;
 }
 
 function ddHeDamageFilterHandler(target, caster) {
     try {
         if (!ddHeIsPlayerObj(target)) return true;
+        // Sự kiện nguy hiểm (như Bầu Trời Vỡ Vụn — Supernova) cố tình gây sát thương lên người chơi để phải chạy thoát
+        if (ddHeIsHazardCasterObj(caster)) return true;
         var now = Date.now();
         var shieldEnd = ddHeShieldUntilMs;
         if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs) {
@@ -177,7 +187,7 @@ function ddHeDamageFilterHandler(target, caster) {
             console.warn("[DOOMSDAY-EVENT] DamageFilter error: " + fErr);
         }
         try {
-            if (target != null && String(target).indexOf("ServerPlayer") !== -1 && Date.now() < ddHeShieldUntilMs) {
+            if (target != null && !ddHeIsHazardCasterObj(caster) && String(target).indexOf("ServerPlayer") !== -1 && Date.now() < ddHeShieldUntilMs) {
                 return false;
             }
         } catch (fErr2) {}
@@ -652,18 +662,17 @@ var ddHeEvents = [
             var novaZ = Math.round(Number(witness.z));
 
             if (gwReady) {
-                ddHeExtendPlayerShield();
                 for (var cIdx = 0; cIdx < pool.length; cIdx++) {
                     var cand = pool[cIdx];
                     var proxy = null;
                     try {
-                        // Triệu hồi Supernova cách người chơi 18–26 block trên mặt đất Overworld
-                        // (lõi Supernova sẽ hình thành ở độ cao +20 block trên bầu trời, không phá địa hình, không gây hại hay kéo người chơi)
+                        // Triệu hồi Supernova cách người chơi 32–42 block trên mặt đất Overworld
+                        // CỐ TÌNH gây sát thương lên người chơi để phải chạy thoát khỏi bán kính nổ (~105 block trong ~17 giây), vẫn KHÔNG phá địa hình!
                         var cx = Number(cand.x);
                         var cy = Number(cand.y);
                         var cz = Number(cand.z);
                         var angle = Math.random() * 6.283185307179586; // 2 * PI
-                        var dist = 18 + Math.random() * 8;
+                        var dist = 32 + Math.random() * 10;
                         var gx = cx + Math.cos(angle) * dist;
                         var gy = cy;
                         var gz = cz + Math.sin(angle) * dist;
@@ -680,7 +689,7 @@ var ddHeEvents = [
                         proxy.setPosition(gx, gy, gz);
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
-                        ddHeTrackEventCaster(pUuid, DD_HE_GATE_SHIELD_MS);
+                        ddHeTrackHazardCaster(pUuid, DD_HE_GATE_SHIELD_MS);
                         if (pUuid) {
                             server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_nova_caster\"]}");
                             server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
@@ -690,7 +699,7 @@ var ddHeEvents = [
                         var novaSkill = ddHeGwSkillCls.valueOf("SUPERNOVA");
                         var novaOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
                         var castOk = Boolean(ddHeGwApiCls.castAsEntity(proxy, novaSkill, targetVec, novaOpts));
-                        console.info("[DOOMSDAY-EVENT] Supernova cast uuid=" + pUuid + " near=" + String(cand.username) + " pos=(" + gxS + "," + gyS + "," + gzS + ") ok=" + castOk);
+                        console.info("[DOOMSDAY-EVENT] Supernova (HAZARD) cast uuid=" + pUuid + " near=" + String(cand.username) + " pos=(" + gxS + "," + gyS + "," + gzS + ") ok=" + castOk);
                         if (castOk) {
                             witness = cand;
                             novaX = Math.round(gx);
@@ -726,12 +735,12 @@ var ddHeEvents = [
                 server,
                 "BẦU TRỜI VỠ VỤN",
                 "red",
-                "Khoảng không trên cao rạn nứt — siêu tân tinh cổ đại giáng thế!",
+                "NGUY HIỂM! Siêu tân tinh sắp phát nổ — MAU CHẠY KHỎI TÂM CHẤN!",
                 [
                     statusLine,
-                    "Vụ nổ tinh vân hoàn toàn vô hại với người chơi và không phá hủy địa hình.",
-                    "Toàn đội hấp thụ tinh lực 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa • Tốc Độ I.",
-                    "Người chứng kiến gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
+                    "⚠ CẢNH BÁO: Vụ nổ Supernova CÓ GÂY SÁT THƯƠNG lên người chơi! Mau chạy xa > 105 block trong ~17 giây (không phá địa hình).",
+                    "Toàn đội nhận buff chạy trốn & chiến đấu 10 phút: Tốc Độ III • Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa.",
+                    "Người ở gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
                 ],
                 "minecraft:entity.ender_dragon.growl",
                 0.75
@@ -741,11 +750,11 @@ var ddHeEvents = [
                 var p = players[i];
                 var n = String(p.username);
                 var isWitness = (n === wName);
+                ddHeEffect(server, n, "minecraft:speed", 600, 2); // Speed III để kịp chạy thoát khỏi vùng nổ!
                 ddHeEffect(server, n, "minecraft:strength", 600, isWitness ? 2 : 1);
                 ddHeEffect(server, n, "minecraft:resistance", 600, 0);
                 ddHeEffect(server, n, "minecraft:absorption", 600, 1);
                 ddHeEffect(server, n, "minecraft:fire_resistance", 600, 0);
-                ddHeEffect(server, n, "minecraft:speed", 600, 0);
                 if (isWitness) {
                     ddHeEffect(server, n, "minecraft:regeneration", 600, 0);
                     server.runCommandSilent("xp add " + n + " 180 points");
