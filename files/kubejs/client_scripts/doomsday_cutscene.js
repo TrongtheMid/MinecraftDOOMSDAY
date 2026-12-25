@@ -20,7 +20,7 @@ function easeOutCubic(t) {
 }
 
 function easeInOutSine(t) {
-    return -(Math.cos(Math.PI * t) - 1) / 2;
+    return -(Math.cos(3.141592653589793 * t) - 1) / 2;
 }
 
 NetworkEvents.dataReceived("doomsday_close_screen", event => {

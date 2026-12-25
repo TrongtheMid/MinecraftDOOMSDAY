@@ -312,8 +312,8 @@ function ddGwComputeTargetVec(player, range) {
         }
     } catch (eRay) {}
 
-    var yawRad = (Number(player.yaw) || 0) * Math.PI / 180.0;
-    var pitchRad = (Number(player.pitch) || 0) * Math.PI / 180.0;
+    var yawRad = (Number(player.yaw) || 0) * 3.141592653589793 / 180.0;
+    var pitchRad = (Number(player.pitch) || 0) * 3.141592653589793 / 180.0;
     var dx = -Math.sin(yawRad) * Math.cos(pitchRad);
     var dy = -Math.sin(pitchRad);
     var dz = Math.cos(yawRad) * Math.cos(pitchRad);

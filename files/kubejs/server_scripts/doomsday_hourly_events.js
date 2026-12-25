@@ -229,7 +229,7 @@ var ddHeEvents = [
                 var spawnCount = Math.min(3, maxTotalMobs - totalSpawned);
                 for (var m = 0; m < spawnCount; m++) {
                     var mobId = ddHePick(ddHeAmbushMobs);
-                    var angle = Math.random() * Math.PI * 2;
+                    var angle = Math.random() * 6.283185307179586; // 2 * PI (Rhino 2001.2.3 bug: Math.PI == undefined!)
                     var dist = 7 + Math.random() * 4;
                     var sx = Math.round(Number(p.x) + Math.cos(angle) * dist);
                     var sy = Math.round(Number(p.y) + 1);
@@ -364,7 +364,7 @@ var ddHeEvents = [
                         var cx = Number(cand.x);
                         var cy = Number(cand.y);
                         var cz = Number(cand.z);
-                        var angle = Math.random() * Math.PI * 2;
+                        var angle = Math.random() * 6.283185307179586; // 2 * PI (Rhino 2001.2.3 bug: Math.PI == undefined!)
                         var dist = 10 + Math.random() * 6;
                         var gx = cx + Math.cos(angle) * dist;
                         var gy = cy + 4.0;
