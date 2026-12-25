@@ -582,6 +582,12 @@ function ddBossNoPvpNotify(attacker, victim, bossId) {
 }
 
 global.doomsdayOnBossNoPvpAttack = function (event) {
+    // Chặn tuyệt đối sát thương từ phép sự kiện mỗi giờ (Silent Gate / Supernova / I Am Atomic) lên người chơi
+    try {
+        if (typeof global !== "undefined" && global && global.doomsdayOnEventSpellAttack) {
+            if (global.doomsdayOnEventSpellAttack(event)) return;
+        }
+    } catch (evSpellErr) {}
     // Kiểm tra khóa boss công trình chưa đến nhiệm vụ trước (từ doomsday_boss_lock.js)
     try {
         if (typeof global !== "undefined" && global && global.doomsdayOnBossLockAttack) {

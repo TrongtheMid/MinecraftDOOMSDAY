@@ -25,8 +25,11 @@ var ddHeGwCastOptCls = null;
 var ddHeVec3Cls = null;
 var ddHePlayerCls = null;
 var ddHeGwTried = false;
-var DD_HE_GATE_SHIELD_MS = 50 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate / Supernova hoạt động
-var DD_HE_ATOMIC_SHIELD_MS = 65 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian I Am Atomic (834 ticks ~ 42s + dự phòng)
+var DD_HE_GATE_SHIELD_MS = 90 * 1000; // Bảo vệ người chơi suốt thời gian phép cổ đại (kể cả khi TPS thấp)
+var DD_HE_ATOMIC_SHIELD_MS = 90 * 1000;
+var ddHeShieldUntilMs = 0; // Bản sao cục bộ (dự phòng bên cạnh global.ddHeGateShieldUntilMs)
+var ddHeLastBlockLogMs = 0;
+var ddHeLastFilterErrMs = 0;
 var ddHeTempCasters = []; // Danh sách thực thể neo vô hình đang triệu hồi phép cổ đại (tự dọn sau khi phép tắt)
 
 function ddHeIsOnOverworldSurface(player) {
@@ -71,16 +74,167 @@ function ddHeNeedsSurface(evId) {
 }
 
 function ddHeExtendPlayerShield(durationMs) {
+    var dur = Number(durationMs) || DD_HE_GATE_SHIELD_MS;
+    var nextUntil = Date.now() + dur;
+    if (nextUntil > ddHeShieldUntilMs) {
+        ddHeShieldUntilMs = nextUntil;
+    }
     if (typeof global !== "undefined" && global) {
-        var dur = Number(durationMs) || DD_HE_GATE_SHIELD_MS;
-        var nextUntil = Date.now() + dur;
         var prevUntil = Number(global.ddHeGateShieldUntilMs || 0);
         global.ddHeGateShieldUntilMs = (nextUntil > prevUntil) ? nextUntil : prevUntil;
     }
 }
 
+function ddHeTrackEventCaster(uuidStr, durationMs) {
+    if (!uuidStr) return;
+    var key = String(uuidStr).toLowerCase();
+    var exp = Date.now() + (Number(durationMs) || DD_HE_GATE_SHIELD_MS) + 30000;
+    if (typeof global !== "undefined" && global) {
+        if (!global.ddHeEventCasterUuids) global.ddHeEventCasterUuids = {};
+        global.ddHeEventCasterUuids[key] = exp;
+    }
+}
+
+function ddHeGetEntityUuidStr(ent) {
+    if (!ent) return "";
+    try {
+        if (typeof ent.m_20148_ === "function") return String(ent.m_20148_() || "").toLowerCase();
+    } catch (e0) {}
+    try {
+        if (typeof ent.getUUID === "function") return String(ent.getUUID() || "").toLowerCase();
+    } catch (e1) {}
+    try {
+        if (ent.uuid) return String(ent.uuid || "").toLowerCase();
+    } catch (e2) {}
+    return "";
+}
+
+function ddHeIsPlayerObj(ent) {
+    if (!ent) return false;
+    try {
+        if (typeof ent.kjs$isPlayer === "function" && Boolean(ent.kjs$isPlayer())) return true;
+    } catch (e0) {}
+    try {
+        if (typeof ent.isPlayer === "function" && Boolean(ent.isPlayer())) return true;
+    } catch (e1) {}
+    try {
+        if (typeof ent.getClass === "function") {
+            var clsName = String(ent.getClass().getName() || "");
+            if (clsName.indexOf("Player") !== -1) return true;
+        }
+    } catch (e2) {}
+    try {
+        if (ddHePlayerCls != null && (ent instanceof ddHePlayerCls)) return true;
+    } catch (e3) {}
+    try {
+        var s = String(ent || "");
+        if (s.indexOf("ServerPlayer") !== -1) return true;
+    } catch (e4) {}
+    return false;
+}
+
+function ddHeIsEventCasterObj(ent) {
+    if (!ent) return false;
+    var u = ddHeGetEntityUuidStr(ent);
+    if (u && typeof global !== "undefined" && global && global.ddHeEventCasterUuids && global.ddHeEventCasterUuids[u]) {
+        if (Date.now() < global.ddHeEventCasterUuids[u]) return true;
+    }
+    try {
+        if (typeof ent.getClass === "function") {
+            var cn = String(ent.getClass().getName() || "");
+            if (cn.indexOf("ArmorStand") !== -1) {
+                var shieldEnd = ddHeShieldUntilMs;
+                if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs) {
+                    shieldEnd = Math.max(shieldEnd, Number(global.ddHeGateShieldUntilMs) || 0);
+                }
+                if (Date.now() < shieldEnd) return true;
+            }
+        }
+    } catch (e1) {}
+    return false;
+}
+
+function ddHeDamageFilterHandler(target, caster) {
+    try {
+        if (!ddHeIsPlayerObj(target)) return true;
+        var now = Date.now();
+        var shieldEnd = ddHeShieldUntilMs;
+        if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs) {
+            var gEnd = Number(global.ddHeGateShieldUntilMs) || 0;
+            if (gEnd > shieldEnd) shieldEnd = gEnd;
+        }
+        if (ddHeIsEventCasterObj(caster) || now < shieldEnd) {
+            if (now - ddHeLastBlockLogMs >= 3000) {
+                ddHeLastBlockLogMs = now;
+                console.info("[DOOMSDAY-EVENT] Blocked GodWand spell damage/pull on player via DamageFilter.");
+            }
+            return false;
+        }
+    } catch (fErr) {
+        var nowErr = Date.now();
+        if (nowErr - ddHeLastFilterErrMs >= 5000) {
+            ddHeLastFilterErrMs = nowErr;
+            console.warn("[DOOMSDAY-EVENT] DamageFilter error: " + fErr);
+        }
+        try {
+            if (target != null && String(target).indexOf("ServerPlayer") !== -1 && Date.now() < ddHeShieldUntilMs) {
+                return false;
+            }
+        } catch (fErr2) {}
+    }
+    return true;
+}
+
+// Tầng bảo vệ 2 (Forge LivingAttackEvent — gọi từ doomsday_boss_no_pvp.js):
+// Chặn tuyệt đối mọi sát thương từ thực thể neo sự kiện (Supernova / Silent Gate / Atomic) lên Player.
+global.doomsdayOnEventSpellAttack = function (event) {
+    if (!event) return false;
+    try {
+        var victim = (typeof event.getEntity === "function") ? event.getEntity() : event.entity;
+        if (!victim || !ddHeIsPlayerObj(victim)) return false;
+
+        var source = (typeof event.getSource === "function") ? event.getSource() : event.source;
+        if (!source) return false;
+
+        var attacker = null;
+        try { if (typeof source.getEntity === "function") attacker = source.getEntity(); } catch (e0) {}
+        if (!attacker) {
+            try { if (typeof source.m_7639_ === "function") attacker = source.m_7639_(); } catch (e1) {}
+        }
+        if (!attacker) {
+            try { if (typeof source.getDirectEntity === "function") attacker = source.getDirectEntity(); } catch (e2) {}
+        }
+        if (!attacker) {
+            try { if (typeof source.m_7640_ === "function") attacker = source.m_7640_(); } catch (e3) {}
+        }
+        if (!attacker) {
+            try { attacker = source.actual || source.immediate || null; } catch (e4) {}
+        }
+
+        if (ddHeIsEventCasterObj(attacker)) {
+            if (typeof event.setCanceled === "function") {
+                event.setCanceled(true);
+            } else if (typeof event.cancel === "function") {
+                event.cancel();
+            }
+            var now = Date.now();
+            if (now - ddHeLastBlockLogMs >= 3000) {
+                ddHeLastBlockLogMs = now;
+                console.info("[DOOMSDAY-EVENT] Blocked GodWand event spell damage on player via LivingAttackEvent backup.");
+            }
+            return true;
+        }
+    } catch (atkErr) {
+        console.warn("[DOOMSDAY-EVENT] LivingAttackEvent shield error: " + atkErr);
+    }
+    return false;
+};
+
 function ddHeEnsureGodWand() {
     if (ddHeGwTried) {
+        if (typeof global !== "undefined" && global) {
+            global.ddHeDamageFilterImpl = ddHeDamageFilterHandler;
+        }
         return (ddHeGwApiCls != null && ddHeGwSkillCls != null && ddHeGwCastOptCls != null && ddHeVec3Cls != null);
     }
     ddHeGwTried = true;
@@ -91,26 +245,26 @@ function ddHeEnsureGodWand() {
         ddHeVec3Cls = Java.loadClass("net.minecraft.world.phys.Vec3");
         ddHePlayerCls = Java.loadClass("net.minecraft.world.entity.player.Player");
 
-        // Gỡ filter cũ (nếu reload script) trước khi đăng ký filter bảo vệ người chơi
-        if (typeof global !== "undefined" && global && global.ddHeGateDamageFilter) {
-            try { ddHeGwApiCls.unregisterDamageFilter(global.ddHeGateDamageFilter); } catch (uErr) {}
-        }
-        // Lưu ý thứ tự tham số trong GodWandApi.allowsDamage(target, caster): tham số đầu là target!
-        var filterFn = function (target, caster) {
-            try {
-                if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs && Date.now() < global.ddHeGateShieldUntilMs) {
-                    if (target != null && ddHePlayerCls != null && (target instanceof ddHePlayerCls)) {
-                        return false;
-                    }
-                }
-            } catch (fErr) {}
-            return true;
-        };
-        ddHeGwApiCls.registerDamageFilter(filterFn);
+        // Đăng ký đúng 1 proxy DamageFilter duy nhất (tồn tại qua /kubejs reload) và trỏ tới handler mới nhất
         if (typeof global !== "undefined" && global) {
-            global.ddHeGateDamageFilter = filterFn;
+            global.ddHeDamageFilterImpl = ddHeDamageFilterHandler;
+            if (!global.ddHeDamageFilterRegistered) {
+                ddHeGwApiCls.registerDamageFilter(function (target, caster) {
+                    try {
+                        if (typeof global !== "undefined" && global && global.ddHeDamageFilterImpl) {
+                            return Boolean(global.ddHeDamageFilterImpl(target, caster));
+                        }
+                    } catch (cbErr) {
+                        console.warn("[DOOMSDAY-EVENT] DamageFilter bridge error: " + cbErr);
+                    }
+                    return true;
+                });
+                global.ddHeDamageFilterRegistered = true;
+            }
+        } else {
+            ddHeGwApiCls.registerDamageFilter(ddHeDamageFilterHandler);
         }
-        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic, shattered_sky & i_am_atomic ready).");
+        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic, shattered_sky & i_am_atomic ready; dual player shield active).");
         return true;
     } catch (e) {
         console.warn("[DOOMSDAY-EVENT] GodWand API unavailable: " + e);
@@ -394,6 +548,7 @@ var ddHeEvents = [
                         proxy.setPosition(gx, gy, gz);
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
+                        ddHeTrackEventCaster(pUuid, DD_HE_GATE_SHIELD_MS);
                         if (pUuid) {
                             server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_gate_caster\"]}");
                             server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
@@ -525,6 +680,7 @@ var ddHeEvents = [
                         proxy.setPosition(gx, gy, gz);
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
+                        ddHeTrackEventCaster(pUuid, DD_HE_GATE_SHIELD_MS);
                         if (pUuid) {
                             server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_nova_caster\"]}");
                             server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
@@ -653,6 +809,7 @@ var ddHeEvents = [
                         proxy.setPosition(gx, gy, gz);
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
+                        ddHeTrackEventCaster(pUuid, DD_HE_ATOMIC_SHIELD_MS);
                         if (pUuid) {
                             server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_atomic_caster\"]}");
                             server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
