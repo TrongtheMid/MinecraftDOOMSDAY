@@ -333,7 +333,16 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
         { text: "✦ " + titleText + " ✦\n", color: titleColor, bold: true }
     ];
     for (var i = 0; i < lines.length; i++) {
-        payload.push({ text: "  " + lines[i] + "\n", color: "gray" });
+        var ln = lines[i];
+        if (ln && typeof ln === "object") {
+            payload.push({
+                text: "  " + String(ln.text || "") + "\n",
+                color: ln.color || "gray",
+                bold: Boolean(ln.bold)
+            });
+        } else {
+            payload.push({ text: "  " + String(ln) + "\n", color: "gray" });
+        }
     }
     payload.push({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" });
 
@@ -728,19 +737,19 @@ var ddHeEvents = [
 
             var wName = String(witness.username);
             var statusLine = summonedOk
-                ? ("Siêu tân tinh Supernova đã xé toạc bầu trời gần " + wName + " tại (" + novaX + ", " + novaY + ", " + novaZ + ")!")
-                : ("Ánh tinh tú vỡ vụn bừng sáng trên bầu trời gần " + wName + " tại (" + novaX + ", " + novaY + ", " + novaZ + ")!");
+                ? ("Siêu tân tinh đang tụ nổ ngay gần " + wName + " (" + novaX + ", " + novaY + ", " + novaZ + ")!")
+                : ("Ánh tinh tú vỡ vụn bừng sáng gần " + wName + " (" + novaX + ", " + novaY + ", " + novaZ + ")!");
 
             ddHeAnnounce(
                 server,
-                "BẦU TRỜI VỠ VỤN",
+                "BẦU TRỜI VỠ VỤN — CHẠY NGAY!",
                 "red",
-                "NGUY HIỂM! Siêu tân tinh sắp phát nổ — MAU CHẠY KHỎI TÂM CHẤN!",
+                "CHẠY NGAY!",
                 [
+                    { text: "⚠ CHẠY NGAY! Bầu trời sắp đổ sập — ở lại là chết!", color: "red", bold: true },
                     statusLine,
-                    "⚠ CẢNH BÁO: Vụ nổ Supernova CÓ GÂY SÁT THƯƠNG lên người chơi! Mau chạy xa > 105 block trong ~17 giây (không phá địa hình).",
-                    "Toàn đội nhận buff chạy trốn & chiến đấu 10 phút: Tốc Độ III • Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa.",
-                    "Người ở gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
+                    "Toàn đội nhận Tốc Độ III • Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa (10 phút).",
+                    "Người gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
                 ],
                 "minecraft:entity.ender_dragon.growl",
                 0.75
