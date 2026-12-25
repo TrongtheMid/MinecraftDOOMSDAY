@@ -28,6 +28,43 @@ var ddHeGwTried = false;
 var DD_HE_GATE_SHIELD_MS = 50 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate hoạt động (27s + dự phòng)
 var ddHeTempCasters = []; // Danh sách thực thể neo vô hình đang triệu hồi Silent Gate (tự dọn sau khi phép tắt)
 
+function ddHeIsOnOverworldSurface(player) {
+    try {
+        if (!player || !player.level) return false;
+        var dim = String(player.level.dimension || "").toLowerCase();
+        if (dim !== "minecraft:overworld") return false;
+
+        var bx = Math.floor(Number(player.x));
+        var by = Math.floor(Number(player.y));
+        var bz = Math.floor(Number(player.z));
+        if (!isFinite(bx) || !isFinite(by) || !isFinite(bz)) return false;
+        // Quá sâu dưới lòng đất (hang động / dungeon ngầm) -> không tính là mặt đất
+        if (by < 50) return false;
+
+        // Cho phép đứng ngoài trời hoặc dưới tán cây / mái nhà cao <= 12 block
+        for (var dy = 2; dy <= 14; dy++) {
+            var blk = player.level.getBlock(bx, by + dy, bz);
+            if (blk && Boolean(blk.getCanSeeSky())) {
+                return true;
+            }
+        }
+        return false;
+    } catch (e) {
+        console.warn("[DOOMSDAY-EVENT] Surface check error: " + e);
+        return false;
+    }
+}
+
+function ddHeGetOverworldSurfacePlayers(players) {
+    var out = [];
+    for (var i = 0; i < players.length; i++) {
+        if (ddHeIsOnOverworldSurface(players[i])) {
+            out.push(players[i]);
+        }
+    }
+    return out;
+}
+
 function ddHeEnsureGodWand() {
     if (ddHeGwTried) {
         return (ddHeGwApiCls != null && ddHeGwSkillCls != null && ddHeGwCastOptCls != null && ddHeVec3Cls != null);
@@ -294,8 +331,12 @@ var ddHeEvents = [
         id: "ancient_magic",
         name: "Chứng Kiến Phép Thuật Cổ Đại",
         run: function (server, players) {
-            var pool = players.slice();
-            // Xáo trộn để chọn ngẫu nhiên 1 người đang online (dự phòng sang người khác nếu người đầu đang bận niệm chiêu)
+            var pool = ddHeGetOverworldSurfacePlayers(players);
+            if (pool.length === 0) {
+                console.info("[DOOMSDAY-EVENT] Skipped 'ancient_magic': no online player is on the Overworld surface.");
+                return false;
+            }
+            // Xáo trộn để chọn ngẫu nhiên 1 người đang ở trên mặt đất Overworld
             for (var sIdx = pool.length - 1; sIdx > 0; sIdx--) {
                 var rIdx = Math.floor(Math.random() * (sIdx + 1));
                 var tmpP = pool[sIdx];
@@ -442,11 +483,26 @@ global.doomsdayGetNextEventInfo = function () {
     };
 };
 
-function ddHePickNextEvent() {
+function ddHePickNextEvent(onlinePlayers) {
+    var hasSurfacePlayer = false;
+    if (onlinePlayers && onlinePlayers.length > 0) {
+        hasSurfacePlayer = (ddHeGetOverworldSurfacePlayers(onlinePlayers).length > 0);
+    } else {
+        hasSurfacePlayer = true;
+    }
+
     var candidates = [];
     for (var i = 0; i < ddHeEvents.length; i++) {
-        if (ddHeEvents[i].id !== ddHeLastEventId) {
-            candidates.push(ddHeEvents[i]);
+        var ev = ddHeEvents[i];
+        if (ev.id === ddHeLastEventId) continue;
+        if (ev.id === "ancient_magic" && !hasSurfacePlayer) continue;
+        candidates.push(ev);
+    }
+    if (candidates.length === 0) {
+        for (var j = 0; j < ddHeEvents.length; j++) {
+            if (ddHeEvents[j].id !== "ancient_magic" || hasSurfacePlayer) {
+                candidates.push(ddHeEvents[j]);
+            }
         }
     }
     if (candidates.length === 0) return ddHeEvents[0];
@@ -461,6 +517,17 @@ function ddHeTriggerEvent(server, evObj, isManual) {
     });
     if (online.length === 0) return false;
 
+    if (evObj.id === "ancient_magic" && ddHeGetOverworldSurfacePlayers(online).length === 0) {
+        if (isManual) {
+            console.info("[DOOMSDAY-EVENT] Manual 'ancient_magic' rejected: no player on Overworld surface.");
+            return false;
+        }
+        evObj = ddHePickNextEvent(online);
+        if (!evObj || (evObj.id === "ancient_magic" && ddHeGetOverworldSurfacePlayers(online).length === 0)) {
+            return false;
+        }
+    }
+
     ddHeLastEventId = evObj.id;
     if (!isManual) {
         ddHeNextAtMs = ddHeComputeNextTopOfHour(Date.now());
@@ -471,7 +538,8 @@ function ddHeTriggerEvent(server, evObj, isManual) {
         }
     } catch (syncErr) {}
     try {
-        evObj.run(server, online);
+        var evResult = evObj.run(server, online);
+        if (evResult === false) return false;
         try {
             if (typeof global !== "undefined" && global && global.doomsdayDiscordEvent) {
                 global.doomsdayDiscordEvent(evObj.id, evObj.name, ddHeFormatHourVN(ddHeNextAtMs), online.length);
@@ -535,7 +603,11 @@ ServerEvents.tick(function (event) {
     }
 
     if (now >= ddHeNextAtMs) {
-        var nextEv = ddHePickNextEvent();
+        var onlineNow = [];
+        server.players.forEach(function (pl) {
+            if (pl && pl.isAlive()) onlineNow.push(pl);
+        });
+        var nextEv = ddHePickNextEvent(onlineNow);
         ddHeTriggerEvent(server, nextEv, false);
     }
 });
@@ -577,7 +649,11 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("now")
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
-                        var ev = ddHePickNextEvent();
+                        var onlineNow = [];
+                        ctx.source.server.players.forEach(function (pl) {
+                            if (pl && pl.isAlive()) onlineNow.push(pl);
+                        });
+                        var ev = ddHePickNextEvent(onlineNow);
                         var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
                         return ok ? 1 : 0;
                     })
@@ -615,6 +691,9 @@ ServerEvents.commandRegistry(function (event) {
                                     return 0;
                                 }
                                 var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
+                                if (!ok && ev.id === "ancient_magic") {
+                                    ctx.source.sendFailure(Text.red("Không có người chơi nào đang ở trên mặt đất Overworld để triệu hồi ancient_magic!"));
+                                }
                                 return ok ? 1 : 0;
                             })
                     )
