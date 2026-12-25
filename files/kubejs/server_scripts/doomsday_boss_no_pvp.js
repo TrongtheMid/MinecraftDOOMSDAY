@@ -595,6 +595,12 @@ global.doomsdayOnBossNoPvpAttack = function (event) {
         }
     } catch (lockErr) {}
     if (!DD_BOSS_NO_PVP_ENABLED || !event) return;
+    // Kích hoạt Maid phản công sớm ở tầng LivingAttackEvent khi Maid bị người chơi khác đánh
+    try {
+        if (typeof global !== "undefined" && global && global.doomsdayOnMaidDirectAttack) {
+            global.doomsdayOnMaidDirectAttack(event);
+        }
+    } catch (maidAtkErr) {}
     try {
         var victim = (typeof event.getEntity === "function") ? event.getEntity() : event.entity;
         if (!victim || !ddBossNoPvpIsPlayer(victim)) return;
@@ -651,6 +657,12 @@ global.doomsdayOnBossNoPvpAttack = function (event) {
             }
             ddBossNoPvpNotify(attacker, victim, bossId);
         } else {
+            // PvP hợp lệ (không tắt PvP & không gần Boss): gọi Maid của cả 2 bên vào bảo vệ/hỗ trợ chủ
+            try {
+                if (typeof global !== "undefined" && global && global.doomsdayOnPlayerPvpForMaids) {
+                    global.doomsdayOnPlayerPvpForMaids(attacker, victim, level, srv);
+                }
+            } catch (maidPvpErr) {}
             var dbgKey = aUuid || ddBossNoPvpGetPlayerName(attacker);
             var dbgNow = Date.now();
             if (!ddBossNoPvpLastDbg[dbgKey] || (dbgNow - ddBossNoPvpLastDbg[dbgKey]) >= 5000) {
