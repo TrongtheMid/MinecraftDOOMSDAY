@@ -257,17 +257,31 @@ function ddGwCreateScrollItem(scrollId, count) {
         JSON.stringify({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━", color: "dark_gray", italic: false })
     ];
 
+    var cmdVal = 7700 + Math.max(0, DD_GW_SCROLL_IDS.indexOf(scrollId));
     var nbt = {
         doomsday_scroll: scrollId,
+        Recipes: [],
         HideFlags: 127,
-        CustomModelData: 7700 + Math.max(0, DD_GW_SCROLL_IDS.indexOf(scrollId)),
+        CustomModelData: cmdVal,
         Enchantments: [{ id: "minecraft:unbreaking", lvl: 1 }],
         display: {
             Name: titleJson,
             Lore: loreList
         }
     };
-    return Item.of(DD_GW_BASE_ITEM, amt, nbt);
+    var stack = Item.of(DD_GW_BASE_ITEM, amt, nbt);
+    // Chuyển số từ double (Rhino) sang đúng kiểu int/short chuẩn NBT để sạch log & tương thích mọi mod
+    try {
+        if (stack && stack.nbt) {
+            stack.nbt.putInt("HideFlags", 127);
+            stack.nbt.putInt("CustomModelData", cmdVal);
+            var enchList = stack.nbt.getList("Enchantments", 10);
+            if (enchList && enchList.size() > 0) {
+                enchList.getCompound(0).putShort("lvl", 1);
+            }
+        }
+    } catch (nbtErr) {}
+    return stack;
 }
 
 function ddGwComputeTargetVec(player, range) {
@@ -315,56 +329,67 @@ ItemEvents.rightClicked(DD_GW_BASE_ITEM, function (event) {
     var scrollId = ddGwReadScrollId(stack);
     if (!scrollId) return;
 
-    // Luôn chặn hành vi mặc định của Knowledge Book (tránh mở khóa công thức / biến mất oan)
-    event.cancel();
-
-    var def = DD_GW_SCROLLS[scrollId];
-    var player = event.player;
-    var server = event.server;
-    if (!def || !player || !server) return;
-
-    var pName = String(player.username);
-    var now = Date.now();
-    if (ddGwLastCastMs[pName] && (now - ddGwLastCastMs[pName]) < DD_GW_DEBOUNCE_MS) {
-        return;
-    }
-    ddGwLastCastMs[pName] = now;
-
-    if (!ddGwEnsureClasses()) {
-        ddGwActionbar(server, pName, "✗ Chưa nạp được API God Wand!", "red");
-        return;
-    }
-
-    var ok = false;
+    // QUAN TRỌNG: Trong KubeJS, event.cancel() ném EventExit và cắt ngang hàm ngay lập tức!
+    // Vì vậy PHẢI đặt event.cancel() trong finally để luôn thi triển phép trước rồi mới chặn hành vi gốc của Knowledge Book.
     try {
-        var skillEnum = ddGwSkillCls.valueOf(def.skill);
-        var opts = new ddGwCastOptCls(def.charge, false, false, def.sub);
-        var targetVec = ddGwComputeTargetVec(player, def.range);
-        ok = Boolean(ddGwApiCls.castAsEntity(player, skillEnum, targetVec, opts));
-    } catch (castErr) {
-        console.error("[DOOMSDAY-SCROLL] Cast error '" + scrollId + "': " + castErr);
-        ok = false;
-    }
+        var def = DD_GW_SCROLLS[scrollId];
+        var player = event.player;
+        var server = event.server;
+        if (!def || !player || !server) return;
+        if (player.level && player.level.isClientSide && player.level.isClientSide()) return;
 
-    if (!ok) {
-        ddGwActionbar(server, pName, "✗ Chưa thể kích hoạt " + def.name + " (đang thi triển chiêu khác hoặc bị khóa)", "red");
-        return;
-    }
+        var pName = String(player.username);
+        var now = Date.now();
+        if (ddGwLastCastMs[pName] && (now - ddGwLastCastMs[pName]) < DD_GW_DEBOUNCE_MS) {
+            return;
+        }
+        ddGwLastCastMs[pName] = now;
 
-    // Tiêu hao đúng 1 cuốn sách phép sau khi kích hoạt thành công
-    try {
-        stack.shrink(1);
-    } catch (shErr) {
-        try { stack.count = stack.count - 1; } catch (shErr2) {}
-    }
+        if (!ddGwEnsureClasses()) {
+            ddGwActionbar(server, pName, "✗ Chưa nạp được API God Wand!", "red");
+            return;
+        }
 
-    var px = Number(player.x).toFixed(1);
-    var py = (Number(player.y) + 1.1).toFixed(1);
-    var pz = Number(player.z).toFixed(1);
-    server.runCommandSilent("particle " + def.burst + " " + px + " " + py + " " + pz + " 0.7 0.7 0.7 0.08 24 force @a");
-    server.runCommandSilent("playsound minecraft:entity.illusioner.cast_spell master @a " + px + " " + py + " " + pz + " 0.9 1.0");
-    server.runCommandSilent("playsound minecraft:block.enchantment_table.use master @a " + px + " " + py + " " + pz + " 0.8 1.25");
-    ddGwActionbar(server, pName, def.symbol + " Đã kích hoạt: " + def.name + " (cuộn phép đã tan biến)", def.color);
+        var ok = false;
+        try {
+            var skillEnum = ddGwSkillCls.valueOf(def.skill);
+            var opts = new ddGwCastOptCls(def.charge, false, false, def.sub);
+            var targetVec = ddGwComputeTargetVec(player, def.range);
+            ok = Boolean(ddGwApiCls.castAsEntity(player, skillEnum, targetVec, opts));
+        } catch (castErr) {
+            console.error("[DOOMSDAY-SCROLL] Cast error '" + scrollId + "': " + castErr);
+            ok = false;
+        }
+        console.info("[DOOMSDAY-SCROLL] Cast '" + scrollId + "' by " + pName + " -> ok=" + ok);
+
+        if (!ok) {
+            ddGwActionbar(server, pName, "✗ Chưa thể kích hoạt " + def.name + " (đang thi triển chiêu khác hoặc bị khóa)", "red");
+            return;
+        }
+
+        // Vung tay như cầm gậy phép God Wand rồi tiêu hao đúng 1 cuốn sách phép
+        try {
+            if (typeof player.swing === "function") {
+                player.swing();
+            }
+        } catch (swErr) {}
+
+        try {
+            stack.shrink(1);
+        } catch (shErr) {
+            try { stack.count = stack.count - 1; } catch (shErr2) {}
+        }
+
+        var px = Number(player.x).toFixed(1);
+        var py = (Number(player.y) + 1.1).toFixed(1);
+        var pz = Number(player.z).toFixed(1);
+        server.runCommandSilent("particle " + def.burst + " " + px + " " + py + " " + pz + " 0.7 0.7 0.7 0.08 24 force @a");
+        server.runCommandSilent("playsound minecraft:entity.illusioner.cast_spell master @a " + px + " " + py + " " + pz + " 0.9 1.0");
+        server.runCommandSilent("playsound minecraft:block.enchantment_table.use master @a " + px + " " + py + " " + pz + " 0.8 1.25");
+        ddGwActionbar(server, pName, def.symbol + " Đã kích hoạt: " + def.name + " (cuộn phép đã tan biến)", def.color);
+    } finally {
+        event.cancel();
+    }
 });
 
 // Vòng hạt hào quang nhận diện riêng khi cầm sách phép trên tay (khác hẳn Enchanted Book!)
