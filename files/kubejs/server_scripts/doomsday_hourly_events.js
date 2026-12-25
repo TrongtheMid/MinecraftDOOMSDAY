@@ -328,25 +328,18 @@ var ddHeEvents = [
 
                         proxy = cand.level.createEntity("minecraft:armor_stand");
                         proxy.setPosition(gx, gy, gz);
-                        proxy.mergeNbt({
-                            Invisible: true,
-                            Invulnerable: true,
-                            NoGravity: true,
-                            Silent: true,
-                            Marker: true,
-                            PersistenceRequired: false,
-                            Tags: ["doomsday_gate_caster"]
-                        });
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
                         if (pUuid) {
-                            server.runCommandSilent("data merge entity " + pUuid + " {Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,PersistenceRequired:0b}");
+                            server.runCommandSilent("data merge entity " + pUuid + " {Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_gate_caster\"]}");
                         }
 
                         var aimVec = new ddHeVec3Cls(Number(cand.x), Number(cand.y) + 1.0, Number(cand.z));
                         var gateSkill = ddHeGwSkillCls.valueOf("SILENT_GATE");
                         var gateOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
-                        if (Boolean(ddHeGwApiCls.castAsEntity(proxy, gateSkill, aimVec, gateOpts))) {
+                        var castOk = Boolean(ddHeGwApiCls.castAsEntity(proxy, gateSkill, aimVec, gateOpts));
+                        console.info("[DOOMSDAY-EVENT] Silent Gate proxy=" + pUuid + " near=" + String(cand.username) + " pos=(" + Math.round(gx) + "," + Math.round(gy) + "," + Math.round(gz) + ") ok=" + castOk);
+                        if (castOk) {
                             witness = cand;
                             gateX = Math.round(gx);
                             gateY = Math.round(gy);
