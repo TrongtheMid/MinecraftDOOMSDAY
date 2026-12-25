@@ -338,7 +338,8 @@ function ddHeAnnounce(server, titleText, titleColor, subText, lines, soundId, pi
             payload.push({
                 text: "  " + String(ln.text || "") + "\n",
                 color: ln.color || "gray",
-                bold: Boolean(ln.bold)
+                bold: Boolean(ln.bold),
+                italic: Boolean(ln.italic)
             });
         } else {
             payload.push({ text: "  " + String(ln) + "\n", color: "gray" });
@@ -618,10 +619,11 @@ var ddHeEvents = [
                 server,
                 "CHỨNG KIẾN PHÉP THUẬT CỔ ĐẠI",
                 "aqua",
-                "Bầu trời mở ra một cánh cổng cổ xưa — tuyệt đối vô hại với con người!",
+                "Cổng Lặng của kỷ nguyên Tro Tàn vừa mở ra trên bầu trời!",
                 [
+                    { text: "Từ thời trước khi Ấn Tín Bình Minh sụp đổ, Cổng Lặng của các Đại Pháp Sư Cổ bỗng thức giấc giữa tầng mây.", color: "aqua", italic: true },
+                    { text: "Trăm vòng ấn ánh sáng xoay chuyển trên không — chỉ giáng phán xét xuống lũ dị quái, tuyệt đối che chở cho con người.", color: "white", italic: true },
                     statusLine,
-                    "Phép thuật không gây sát thương lên người chơi — chỉ trừng phạt quái vật.",
                     "Toàn đội nhận buff 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa.",
                     "Người chứng kiến trực tiếp (" + wName + ") nhận thêm Sức Mạnh III & +150 XP!"
                 ],
@@ -747,6 +749,7 @@ var ddHeEvents = [
                 "CHẠY NGAY!",
                 [
                     { text: "⚠ CHẠY NGAY! Bầu trời sắp đổ sập — ở lại là chết!", color: "red", bold: true },
+                    { text: "Vết rạn từ ngày Ấn Tín vỡ vụn vừa toác rộng — một mảnh sao chết bị phong ấn ngàn năm đang giáng xuống nhân gian!", color: "gold", italic: true },
                     statusLine,
                     "Toàn đội nhận Tốc Độ III • Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa (10 phút).",
                     "Người gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
@@ -873,10 +876,11 @@ var ddHeEvents = [
                 server,
                 "I AM ATOMIC — ÁNH SÁNG NGUYÊN TỬ",
                 "light_purple",
-                "Ma trận cổ đại hội tụ — cột sáng nguyên tử thanh tẩy toàn bộ quái vật!",
+                "Ma trận cấm thuật của Đế Chế Cổ đang thức tỉnh!",
                 [
+                    { text: "Giữa màn tro tàn, ma trận cấm thuật cuối cùng của Đế Chế Cổ tự khắc lên mặt đất — vang vọng lời thì thầm thanh tẩy bóng đêm.", color: "light_purple", italic: true },
+                    { text: "Cột sáng tím xuyên thấu vòm trời, đốt rụi mọi tà vật nhưng chừa lại sinh mệnh cho các chiến binh Tro Tàn.", color: "white", italic: true },
                     statusLine,
-                    "Vụ nổ nguyên tử hoàn toàn vô hại với người chơi và không phá hủy địa hình.",
                     "Toàn đội nhận buff 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Tốc Độ I • Nhìn Đêm.",
                     "Người chứng kiến gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +200 XP!"
                 ],
