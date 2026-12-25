@@ -1,7 +1,7 @@
 # MODDOOMSDAY — Biên Niên Sử Tro Tàn (Auto-Update Repo)
 
-- **Phiên bản hiện tại:** `2026.12.25.0657` (2026-12-25 06:57:30)
-- **Ghi chú:** Them God Wand (khoa che tao tu do + tat pha dia hinh), cap nhat nhac nen (xoa Whispers of the Veil, them Zoltraak & The Curvent Path), giam nhe suong mu shader Photon v1.4
-- **Tổng file theo dõi:** `3368` (`3035` file đồng bộ trực tiếp qua GitHub)
+- **Phiên bản hiện tại:** `2026.12.25.0803` (2026-12-25 08:03:39)
+- **Ghi chú:** Sua loi vang server sau 60s (doomsday_version_check gui phan hoi truc tiep qua ket noi Netty thay vi sendToServer); kem 24 sach phep God Wand va su kien Co Dai
+- **Tổng file theo dõi:** `3369` (`3036` file đồng bộ trực tiếp qua GitHub)
 
 Mở **`MODDOOMSDAY-Updater.exe`** để tự động đồng bộ chỉ những file thay đổi!
