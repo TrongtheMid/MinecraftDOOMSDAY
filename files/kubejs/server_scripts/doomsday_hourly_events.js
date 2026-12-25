@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 5 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 6 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 5 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 6 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -65,6 +65,18 @@ function ddHeGetOverworldSurfacePlayers(players) {
     return out;
 }
 
+function ddHeNeedsSurface(evId) {
+    return (evId === "ancient_magic" || evId === "shattered_sky");
+}
+
+function ddHeExtendPlayerShield() {
+    if (typeof global !== "undefined" && global) {
+        var nextUntil = Date.now() + DD_HE_GATE_SHIELD_MS;
+        var prevUntil = Number(global.ddHeGateShieldUntilMs || 0);
+        global.ddHeGateShieldUntilMs = (nextUntil > prevUntil) ? nextUntil : prevUntil;
+    }
+}
+
 function ddHeEnsureGodWand() {
     if (ddHeGwTried) {
         return (ddHeGwApiCls != null && ddHeGwSkillCls != null && ddHeGwCastOptCls != null && ddHeVec3Cls != null);
@@ -96,7 +108,7 @@ function ddHeEnsureGodWand() {
         if (typeof global !== "undefined" && global) {
             global.ddHeGateDamageFilter = filterFn;
         }
-        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic Silent Gate ready).");
+        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic Silent Gate & shattered_sky Supernova ready).");
         return true;
     } catch (e) {
         console.warn("[DOOMSDAY-EVENT] GodWand API unavailable: " + e);
@@ -352,9 +364,7 @@ var ddHeEvents = [
             var gateZ = Math.round(Number(witness.z));
 
             if (gwReady) {
-                if (typeof global !== "undefined" && global) {
-                    global.ddHeGateShieldUntilMs = Date.now() + DD_HE_GATE_SHIELD_MS;
-                }
+                ddHeExtendPlayerShield();
                 for (var cIdx = 0; cIdx < pool.length; cIdx++) {
                     var cand = pool[cIdx];
                     var proxy = null;
@@ -460,6 +470,134 @@ var ddHeEvents = [
                 }
             }
         }
+    },
+    {
+        id: "shattered_sky",
+        name: "Bầu Trời Vỡ Vụn",
+        run: function (server, players) {
+            var pool = ddHeGetOverworldSurfacePlayers(players);
+            if (pool.length === 0) {
+                console.info("[DOOMSDAY-EVENT] Skipped 'shattered_sky': no online player is on the Overworld surface.");
+                return false;
+            }
+            for (var sIdx = pool.length - 1; sIdx > 0; sIdx--) {
+                var rIdx = Math.floor(Math.random() * (sIdx + 1));
+                var tmpP = pool[sIdx];
+                pool[sIdx] = pool[rIdx];
+                pool[rIdx] = tmpP;
+            }
+
+            var witness = pool[0];
+            var gwReady = ddHeEnsureGodWand();
+            var summonedOk = false;
+            var novaX = Math.round(Number(witness.x));
+            var novaY = Math.round(Number(witness.y));
+            var novaZ = Math.round(Number(witness.z));
+
+            if (gwReady) {
+                ddHeExtendPlayerShield();
+                for (var cIdx = 0; cIdx < pool.length; cIdx++) {
+                    var cand = pool[cIdx];
+                    var proxy = null;
+                    try {
+                        // Triệu hồi Supernova cách người chơi 18–26 block trên mặt đất Overworld
+                        // (lõi Supernova sẽ hình thành ở độ cao +20 block trên bầu trời, không phá địa hình, không gây hại hay kéo người chơi)
+                        var cx = Number(cand.x);
+                        var cy = Number(cand.y);
+                        var cz = Number(cand.z);
+                        var angle = Math.random() * 6.283185307179586; // 2 * PI
+                        var dist = 18 + Math.random() * 8;
+                        var gx = cx + Math.cos(angle) * dist;
+                        var gy = cy;
+                        var gz = cz + Math.sin(angle) * dist;
+                        if (!isFinite(gx) || !isFinite(gy) || !isFinite(gz)) {
+                            console.warn("[DOOMSDAY-EVENT] Invalid Supernova coords near " + String(cand.username));
+                            continue;
+                        }
+
+                        var gxS = gx.toFixed(2);
+                        var gyS = gy.toFixed(2);
+                        var gzS = gz.toFixed(2);
+
+                        proxy = cand.level.createEntity("minecraft:armor_stand");
+                        proxy.setPosition(gx, gy, gz);
+                        proxy.spawn();
+                        var pUuid = String(proxy.uuid || "");
+                        if (pUuid) {
+                            server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_nova_caster\"]}");
+                            server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
+                        }
+
+                        var targetVec = new ddHeVec3Cls(gx, gy, gz);
+                        var novaSkill = ddHeGwSkillCls.valueOf("SUPERNOVA");
+                        var novaOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
+                        var castOk = Boolean(ddHeGwApiCls.castAsEntity(proxy, novaSkill, targetVec, novaOpts));
+                        console.info("[DOOMSDAY-EVENT] Supernova cast uuid=" + pUuid + " near=" + String(cand.username) + " pos=(" + gxS + "," + gyS + "," + gzS + ") ok=" + castOk);
+                        if (castOk) {
+                            witness = cand;
+                            novaX = Math.round(gx);
+                            novaY = Math.round(gy + 20);
+                            novaZ = Math.round(gz);
+                            summonedOk = true;
+                            ddHeTempCasters.push({
+                                entity: proxy,
+                                uuid: pUuid,
+                                removeAtMs: Date.now() + DD_HE_GATE_SHIELD_MS
+                            });
+                            break;
+                        } else {
+                            if (pUuid) server.runCommandSilent("kill " + pUuid);
+                        }
+                    } catch (novaErr) {
+                        try {
+                            if (proxy && proxy.uuid) {
+                                server.runCommandSilent("kill " + String(proxy.uuid));
+                            }
+                        } catch (cleanErr) {}
+                        console.warn("[DOOMSDAY-EVENT] Supernova cast error near " + String(cand.username) + ": " + novaErr);
+                    }
+                }
+            }
+
+            var wName = String(witness.username);
+            var statusLine = summonedOk
+                ? ("Siêu tân tinh Supernova đã xé toạc bầu trời gần " + wName + " tại (" + novaX + ", " + novaY + ", " + novaZ + ")!")
+                : ("Ánh tinh tú vỡ vụn bừng sáng trên bầu trời gần " + wName + " tại (" + novaX + ", " + novaY + ", " + novaZ + ")!");
+
+            ddHeAnnounce(
+                server,
+                "BẦU TRỜI VỠ VỤN",
+                "red",
+                "Khoảng không trên cao rạn nứt — siêu tân tinh cổ đại giáng thế!",
+                [
+                    statusLine,
+                    "Vụ nổ tinh vân hoàn toàn vô hại với người chơi và không phá hủy địa hình.",
+                    "Toàn đội hấp thụ tinh lực 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa • Tốc Độ I.",
+                    "Người chứng kiến gần tâm chấn (" + wName + ") nhận thêm Sức Mạnh III, Hồi Máu I & +180 XP!"
+                ],
+                "minecraft:entity.ender_dragon.growl",
+                0.75
+            );
+
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                var isWitness = (n === wName);
+                ddHeEffect(server, n, "minecraft:strength", 600, isWitness ? 2 : 1);
+                ddHeEffect(server, n, "minecraft:resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
+                ddHeEffect(server, n, "minecraft:fire_resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:speed", 600, 0);
+                if (isWitness) {
+                    ddHeEffect(server, n, "minecraft:regeneration", 600, 0);
+                    server.runCommandSilent("xp add " + n + " 180 points");
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:flame", 80);
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 45);
+                } else {
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:flame", 35);
+                }
+            }
+        }
     }
 ];
 
@@ -495,12 +633,12 @@ function ddHePickNextEvent(onlinePlayers) {
     for (var i = 0; i < ddHeEvents.length; i++) {
         var ev = ddHeEvents[i];
         if (ev.id === ddHeLastEventId) continue;
-        if (ev.id === "ancient_magic" && !hasSurfacePlayer) continue;
+        if (ddHeNeedsSurface(ev.id) && !hasSurfacePlayer) continue;
         candidates.push(ev);
     }
     if (candidates.length === 0) {
         for (var j = 0; j < ddHeEvents.length; j++) {
-            if (ddHeEvents[j].id !== "ancient_magic" || hasSurfacePlayer) {
+            if (!ddHeNeedsSurface(ddHeEvents[j].id) || hasSurfacePlayer) {
                 candidates.push(ddHeEvents[j]);
             }
         }
@@ -517,13 +655,13 @@ function ddHeTriggerEvent(server, evObj, isManual) {
     });
     if (online.length === 0) return false;
 
-    if (evObj.id === "ancient_magic" && ddHeGetOverworldSurfacePlayers(online).length === 0) {
+    if (ddHeNeedsSurface(evObj.id) && ddHeGetOverworldSurfacePlayers(online).length === 0) {
         if (isManual) {
-            console.info("[DOOMSDAY-EVENT] Manual 'ancient_magic' rejected: no player on Overworld surface.");
+            console.info("[DOOMSDAY-EVENT] Manual '" + evObj.id + "' rejected: no player on Overworld surface.");
             return false;
         }
         evObj = ddHePickNextEvent(online);
-        if (!evObj || (evObj.id === "ancient_magic" && ddHeGetOverworldSurfacePlayers(online).length === 0)) {
+        if (!evObj || (ddHeNeedsSurface(evObj.id) && ddHeGetOverworldSurfacePlayers(online).length === 0)) {
             return false;
         }
     }
@@ -637,7 +775,7 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("list")
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
-                        var lines = "Danh sách 5 sự kiện: ";
+                        var lines = "Danh sách " + ddHeEvents.length + " sự kiện: ";
                         for (var i = 0; i < ddHeEvents.length; i++) {
                             lines += (i > 0 ? ", " : "") + ddHeEvents[i].id;
                         }
@@ -691,8 +829,8 @@ ServerEvents.commandRegistry(function (event) {
                                     return 0;
                                 }
                                 var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
-                                if (!ok && ev.id === "ancient_magic") {
-                                    ctx.source.sendFailure(Text.red("Không có người chơi nào đang ở trên mặt đất Overworld để triệu hồi ancient_magic!"));
+                                if (!ok && ddHeNeedsSurface(ev.id)) {
+                                    ctx.source.sendFailure(Text.red("Không có người chơi nào đang ở trên mặt đất Overworld để triệu hồi " + ev.id + "!"));
                                 }
                                 return ok ? 1 : 0;
                             })
