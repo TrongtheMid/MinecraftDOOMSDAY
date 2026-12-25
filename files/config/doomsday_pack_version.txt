@@ -1,3 +1,3 @@
-version=2026.12.25.1023
-released_at=2026-12-25 10:23:02
-note=Cap nhat nhac nen: thay nhac Menu bang Alicia (2:50), xoa The Shadow's Omen, them Alicia vao xoay tua Overworld & /nhac; kem 3 su kien phep co dai (Co Dai / Supernova / I Am Atomic)
+version=2026.12.25.2057
+released_at=2026-12-25 20:57:33
+note=Them 2 mod Hau Gai (BetterGap & Maidsoul Kitchen), Viet hoa day du 11 mod moi/con thieu (BetterGap, Maidsoul Kitchen, TLM Spell, God Wand, Passive Skill Tree, YIGD, FTB Ultimine, IPN + libIPN, Shoulder Surfing, Fancy Toasts) va ra soat sua hon 170 loi ma mau, placeholder & mo ta cu
