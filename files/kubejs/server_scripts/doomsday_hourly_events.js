@@ -320,25 +320,42 @@ var ddHeEvents = [
                     try {
                         // Chọn tọa độ mở cổng GẦN người chơi (cách 10–16 block, cao +4 block trên không)
                         // Dùng thực thể neo vô hình làm caster để KHÔNG khóa chuyển động và KHÔNG bắt người chơi tự niệm!
+                        var cx = Number(cand.x);
+                        var cy = Number(cand.y);
+                        var cz = Number(cand.z);
                         var angle = Math.random() * Math.PI * 2;
                         var dist = 10 + Math.random() * 6;
-                        var gx = Number(cand.x) + Math.cos(angle) * dist;
-                        var gy = Number(cand.y) + 4.0;
-                        var gz = Number(cand.z) + Math.sin(angle) * dist;
+                        var gx = cx + Math.cos(angle) * dist;
+                        var gy = cy + 4.0;
+                        var gz = cz + Math.sin(angle) * dist;
+                        if (!isFinite(gx) || !isFinite(gy) || !isFinite(gz)) {
+                            console.warn("[DOOMSDAY-EVENT] Invalid computed coords near " + String(cand.username) + ": cand=(" + cx + "," + cy + "," + cz + ") g=(" + gx + "," + gy + "," + gz + ")");
+                            continue;
+                        }
+
+                        var gxS = gx.toFixed(2);
+                        var gyS = gy.toFixed(2);
+                        var gzS = gz.toFixed(2);
 
                         proxy = cand.level.createEntity("minecraft:armor_stand");
                         proxy.setPosition(gx, gy, gz);
                         proxy.spawn();
                         var pUuid = String(proxy.uuid || "");
                         if (pUuid) {
-                            server.runCommandSilent("data merge entity " + pUuid + " {Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_gate_caster\"]}");
+                            server.runCommandSilent("data merge entity " + pUuid + " {Pos:[" + gxS + "d," + gyS + "d," + gzS + "d],Invisible:1b,Invulnerable:1b,NoGravity:1b,Silent:1b,Marker:1b,Tags:[\"doomsday_gate_caster\"]}");
+                            server.runCommandSilent("tp " + pUuid + " " + gxS + " " + gyS + " " + gzS);
                         }
 
-                        var aimVec = new ddHeVec3Cls(Number(cand.x), Number(cand.y) + 1.0, Number(cand.z));
+                        var ax = Number(proxy.x);
+                        var ay = Number(proxy.y);
+                        var az = Number(proxy.z);
+                        console.info("[DOOMSDAY-EVENT] Silent Gate pre-cast uuid=" + pUuid + " cand=(" + cx.toFixed(1) + "," + cy.toFixed(1) + "," + cz.toFixed(1) + ") target=(" + gxS + "," + gyS + "," + gzS + ") actual=(" + ax + "," + ay + "," + az + ")");
+
+                        var aimVec = new ddHeVec3Cls(cx, cy + 1.0, cz);
                         var gateSkill = ddHeGwSkillCls.valueOf("SILENT_GATE");
                         var gateOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
                         var castOk = Boolean(ddHeGwApiCls.castAsEntity(proxy, gateSkill, aimVec, gateOpts));
-                        console.info("[DOOMSDAY-EVENT] Silent Gate proxy=" + pUuid + " near=" + String(cand.username) + " pos=(" + Math.round(gx) + "," + Math.round(gy) + "," + Math.round(gz) + ") ok=" + castOk);
+                        console.info("[DOOMSDAY-EVENT] Silent Gate cast result uuid=" + pUuid + " ok=" + castOk);
                         if (castOk) {
                             witness = cand;
                             gateX = Math.round(gx);
