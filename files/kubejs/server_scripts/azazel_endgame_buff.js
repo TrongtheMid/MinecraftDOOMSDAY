@@ -15,11 +15,56 @@ const AZAZEL_ENDGAME_STATS = {
     "netherman:welcomer":        { hp:   600.0, armor:  8.0 }
 };
 
+function ddAzazelNormalizeId(raw) {
+    const s = String(raw || "");
+    if (!s) return "";
+    if (s.indexOf(":") !== -1) return s;
+    if (s.indexOf("entity.") === 0) {
+        const rest = s.substring(7);
+        const dot = rest.indexOf(".");
+        if (dot > 0) return rest.substring(0, dot) + ":" + rest.substring(dot + 1);
+    }
+    return s;
+}
+
+function ddAzazelGetEntityId(ent) {
+    if (!ent) return "";
+    try {
+        if (typeof ent.kjs$getType === "function") {
+            const kt = String(ent.kjs$getType() || "");
+            if (kt && kt.indexOf(":") !== -1) return kt;
+        }
+    } catch (e1) {}
+    try {
+        const et = (typeof ent.m_6095_ === "function") ? ent.m_6095_() : (typeof ent.getType === "function" ? ent.getType() : null);
+        if (et != null) {
+            const bir = Java.tryLoadClass("net.minecraft.core.registries.BuiltInRegistries");
+            if (bir != null) {
+                const reg = bir.f_256780_ || bir.ENTITY_TYPE;
+                if (reg != null) {
+                    const rl = (typeof reg.m_7981_ === "function") ? reg.m_7981_(et) : reg.getKey(et);
+                    if (rl != null) {
+                        const rs = String(rl);
+                        if (rs && rs.indexOf(":") !== -1) return rs;
+                    }
+                }
+            }
+            const ets = ddAzazelNormalizeId(et);
+            if (ets && ets.indexOf(":") !== -1) return ets;
+        }
+    } catch (e2) {}
+    try {
+        const norm = ddAzazelNormalizeId(ent.type);
+        if (norm && norm.indexOf(":") !== -1) return norm;
+    } catch (e3) {}
+    return "";
+}
+
 EntityEvents.spawned(event => {
     try {
         const entity = event.entity;
         if (!entity || !entity.isLiving()) return;
-        const typeId = String(entity.type);
+        const typeId = ddAzazelGetEntityId(entity);
         const cfg = AZAZEL_ENDGAME_STATS[typeId];
         if (!cfg) return;
 
