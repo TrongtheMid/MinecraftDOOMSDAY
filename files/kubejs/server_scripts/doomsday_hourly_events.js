@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 4 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 5 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 4 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 5 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -18,6 +18,53 @@ var ddHeEnabled = true;
 var ddHeLastEventId = "";
 var ddHeNextAtMs = 0;
 var ddHeInitialized = false;
+
+var ddHeGwApiCls = null;
+var ddHeGwSkillCls = null;
+var ddHeGwCastOptCls = null;
+var ddHeVec3Cls = null;
+var ddHePlayerCls = null;
+var ddHeGwTried = false;
+var DD_HE_GATE_SHIELD_MS = 45 * 1000; // Bảo vệ toàn bộ người chơi suốt thời gian Silent Gate hoạt động (27s + dự phòng)
+
+function ddHeEnsureGodWand() {
+    if (ddHeGwTried) {
+        return (ddHeGwApiCls != null && ddHeGwSkillCls != null && ddHeGwCastOptCls != null && ddHeVec3Cls != null);
+    }
+    ddHeGwTried = true;
+    try {
+        ddHeGwApiCls = Java.loadClass("net.godwand.api.GodWandApi");
+        ddHeGwSkillCls = Java.loadClass("net.godwand.api.GodWandSkill");
+        ddHeGwCastOptCls = Java.loadClass("net.godwand.api.CastOptions");
+        ddHeVec3Cls = Java.loadClass("net.minecraft.world.phys.Vec3");
+        ddHePlayerCls = Java.loadClass("net.minecraft.world.entity.player.Player");
+
+        // Gỡ filter cũ (nếu reload script) trước khi đăng ký filter bảo vệ người chơi
+        if (typeof global !== "undefined" && global && global.ddHeGateDamageFilter) {
+            try { ddHeGwApiCls.unregisterDamageFilter(global.ddHeGateDamageFilter); } catch (uErr) {}
+        }
+        var filterFn = function (attacker, target) {
+            try {
+                if (typeof global !== "undefined" && global && global.ddHeGateShieldUntilMs && Date.now() < global.ddHeGateShieldUntilMs) {
+                    if (target != null && ddHePlayerCls != null && (target instanceof ddHePlayerCls)) {
+                        return false;
+                    }
+                }
+            } catch (fErr) {}
+            return true;
+        };
+        ddHeGwApiCls.registerDamageFilter(filterFn);
+        if (typeof global !== "undefined" && global) {
+            global.ddHeGateDamageFilter = filterFn;
+        }
+        console.info("[DOOMSDAY-EVENT] GodWand API hook OK (ancient_magic Silent Gate ready).");
+        return true;
+    } catch (e) {
+        console.warn("[DOOMSDAY-EVENT] GodWand API unavailable: " + e);
+        ddHeGwApiCls = null;
+        return false;
+    }
+}
 
 function ddHeComputeNextTopOfHour(nowMs) {
     var shifted = nowMs + DD_HE_TZ_OFFSET_MS;
@@ -240,6 +287,88 @@ var ddHeEvents = [
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:portal", 45);
             }
         }
+    },
+    {
+        id: "ancient_magic",
+        name: "Chứng Kiến Phép Thuật Cổ Đại",
+        run: function (server, players) {
+            var pool = players.slice();
+            // Xáo trộn để chọn ngẫu nhiên 1 người đang online (dự phòng sang người khác nếu người đầu đang bận niệm chiêu)
+            for (var sIdx = pool.length - 1; sIdx > 0; sIdx--) {
+                var rIdx = Math.floor(Math.random() * (sIdx + 1));
+                var tmpP = pool[sIdx];
+                pool[sIdx] = pool[rIdx];
+                pool[rIdx] = tmpP;
+            }
+
+            var witness = pool[0];
+            var gwReady = ddHeEnsureGodWand();
+            var summonedOk = false;
+
+            if (gwReady) {
+                if (typeof global !== "undefined" && global) {
+                    global.ddHeGateShieldUntilMs = Date.now() + DD_HE_GATE_SHIELD_MS;
+                }
+                for (var cIdx = 0; cIdx < pool.length; cIdx++) {
+                    var cand = pool[cIdx];
+                    try {
+                        var tx = Number(cand.x);
+                        var ty = Number(cand.y) + 1.0;
+                        var tz = Number(cand.z);
+                        var targetVec = new ddHeVec3Cls(tx, ty, tz);
+                        var gateSkill = ddHeGwSkillCls.valueOf("SILENT_GATE");
+                        var gateOpts = new ddHeGwCastOptCls(1, false, false, 0); // allowTerrainDamage = false
+                        if (Boolean(ddHeGwApiCls.castAsEntity(cand, gateSkill, targetVec, gateOpts))) {
+                            witness = cand;
+                            summonedOk = true;
+                            break;
+                        }
+                    } catch (castErr) {
+                        console.warn("[DOOMSDAY-EVENT] Silent Gate cast error for " + String(cand.username) + ": " + castErr);
+                    }
+                }
+            }
+
+            var wName = String(witness.username);
+            var wx = Math.round(Number(witness.x));
+            var wy = Math.round(Number(witness.y));
+            var wz = Math.round(Number(witness.z));
+            var statusLine = summonedOk
+                ? ("Cánh cổng cổ đại Silent Gate đã giáng xuống quanh " + wName + " (" + wx + ", " + wy + ", " + wz + ")!")
+                : ("Dư chấn cổ đại bừng sáng quanh " + wName + " (" + wx + ", " + wy + ", " + wz + ")!");
+
+            ddHeAnnounce(
+                server,
+                "CHỨNG KIẾN PHÉP THUẬT CỔ ĐẠI",
+                "aqua",
+                "Bầu trời mở ra một cánh cổng cổ xưa — tuyệt đối vô hại với con người!",
+                [
+                    statusLine,
+                    "Phép thuật không gây sát thương lên người chơi — chỉ trừng phạt quái vật.",
+                    "Toàn đội nhận buff 10 phút: Sức Mạnh II • Kháng Sát Thương I • Hấp Thụ II • Kháng Lửa.",
+                    "Người chứng kiến trực tiếp (" + wName + ") nhận thêm Sức Mạnh III & +150 XP!"
+                ],
+                "minecraft:block.beacon.activate",
+                0.85
+            );
+
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                var isWitness = (n === wName);
+                ddHeEffect(server, n, "minecraft:strength", 600, isWitness ? 2 : 1);
+                ddHeEffect(server, n, "minecraft:resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:absorption", 600, 1);
+                ddHeEffect(server, n, "minecraft:fire_resistance", 600, 0);
+                ddHeEffect(server, n, "minecraft:night_vision", 600, 0);
+                if (isWitness) {
+                    server.runCommandSilent("xp add " + n + " 150 points");
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 80);
+                } else {
+                    ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 35);
+                }
+            }
+        }
     }
 ];
 
@@ -368,7 +497,7 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("list")
                     .requires(function (src) { return src.hasPermission(2); })
                     .executes(function (ctx) {
-                        var lines = "Danh sách 4 sự kiện: ";
+                        var lines = "Danh sách 5 sự kiện: ";
                         for (var i = 0; i < ddHeEvents.length; i++) {
                             lines += (i > 0 ? ", " : "") + ddHeEvents[i].id;
                         }
