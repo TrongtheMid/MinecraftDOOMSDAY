@@ -107,7 +107,7 @@
 	bossHealthBonus = 600.0
 	#Multiplier on boss health, after the bonus (2.0 = a fight twice as long).
 	#Range: 0.1 ~ 50.0
-	bossHealthMultiplier = 6.0
+	bossHealthMultiplier = 12.0
 	#Multiplier on damage bosses and their minions/projectiles deal to players.
 	#Range: 0.0 ~ 1000.0
 	bossDamageMultiplier = 3.5

@@ -65,6 +65,9 @@
   "aether_redux": {
     "logicator": true
   },
+  "maid_storage_manager": {
+    "virtual_frame": true
+  },
   "touhou_little_maid": {
     "maid": true,
     "shrine_lamp": true
@@ -84,9 +87,6 @@
   },
   "waystones": {
     "waystone": true
-  },
-  "corpse": {
-    "corpse": true
   },
   "balm": {
     "jade": true

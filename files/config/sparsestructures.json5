@@ -6,7 +6,7 @@
   //        a spread factor of 1 means all structure's placement are not modified (useful if you want to use only custom spread factors)
   //        a spread factor above 1 means all structures are rarer
   //        a spread factor below 1 means all structure are more common
-  "spreadFactor": 0.75,
+  "spreadFactor": 1.0,
 
   // this is a list of custom spread factors
   "customSpreadFactors": [
@@ -15,16 +15,29 @@
       "structure": "minecraft:mansion",
       "factor": 2
     },
-    // add the structures you want to modify in the format:
-    // {
-    //     "structure": "namespace:structure_name",
-    //     "factor": number
-    // },
-    // where "structure" is a structure_set or the name of a structure
-    // /!\ if you put the name of a structure, all structures in its set will be modified
-    // (example : "minecraft:village_plains" will modify all structures in the "villages" set)
-    // see https://minecraft.wiki/w/Tutorials/Custom_structures#Structure_Set for more info
-    //
-    // tip : the same spread factors rules apply here
+    // Giữ nguyên tỉ lệ sinh chuẩn (1.0) cho các công trình Boss cốt truyện vốn đã hiếm
+    // để La Bàn Cổ luôn tìm được nhanh, không bị đẩy ra quá xa
+    { "structure": "graveyard:lich_prison_structure", "factor": 1.0 },
+    { "structure": "irons_spellbooks:catacombs", "factor": 1.0 },
+    { "structure": "dungeonnowloading:labyrinth", "factor": 1.0 },
+    { "structure": "dungeonnowloading:temple_of_duality", "factor": 1.0 },
+    { "structure": "betterstrongholds:stronghold", "factor": 1.0 },
+    { "structure": "terramity:trial_spire", "factor": 1.0 },
+    { "structure": "terramity:overgrown_facility", "factor": 1.0 },
+    { "structure": "soulsweapons:overworld_structures", "factor": 1.0 },
+    { "structure": "soulsweapons:nether_structures", "factor": 1.0 },
+    { "structure": "dungeons_and_combat:the_ruins_of_kamath", "factor": 1.0 },
+    { "structure": "dungeons_and_combat:the_pantheon_of_sunleia", "factor": 1.0 },
+    { "structure": "dungeons_and_combat:blazing_fortress", "factor": 1.0 },
+    { "structure": "dungeons_and_combat:the_church", "factor": 1.0 },
+    { "structure": "legendary_monsters:collapsed_kingdom", "factor": 1.0 },
+    { "structure": "legendary_monsters:space_station", "factor": 1.0 },
+    { "structure": "legendary_monsters:cloudy_temple", "factor": 1.0 },
+    { "structure": "legendary_monsters:shulker_tower", "factor": 1.0 },
+    { "structure": "legendary_monsters:ancient_tower_remains", "factor": 1.0 },
+    { "structure": "aether_dragon:dragon_overworld", "factor": 1.0 },
+    { "structure": "aether_dragon:dragon_aether", "factor": 1.0 },
+    { "structure": "netherman:maze", "factor": 1.0 },
+    { "structure": "netherman:head_altar", "factor": 1.0 }
   ]
 }

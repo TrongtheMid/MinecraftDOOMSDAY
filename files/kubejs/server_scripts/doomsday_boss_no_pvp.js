@@ -8,6 +8,7 @@
 var DD_BOSS_NO_PVP_ENABLED = true;
 var DD_BOSS_NO_PVP_RADIUS = 64; // Cùng bán kính với Ash Of Sin-Soul Like Boss Battle
 var DD_BOSS_NO_PVP_NOTIFY_MS = 2500; // Chống spam actionbar (2.5 giây / người)
+var DD_BOSS_NO_PVP_DEBUG = false; // Tắt spam log debug PvP ngoài trận boss (dùng /bosspvp status để chẩn đoán)
 
 var DD_BOSS_NO_PVP_ENTITIES = {
     // Vanilla
@@ -26,7 +27,14 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "dungeonnowloading:fairkeeper_ouros_part": true,
     // Iron's Spells & Graveyard
     "irons_spellbooks:dead_king": true,
+    "irons_spellbooks:fire_boss": true,
+    "irons_spellbooks:citadel_keeper": true,
     "graveyard:lich": true,
+    // Illage & Spillage (Raid Bosses)
+    "illageandspillage:magispeller": true,
+    "illageandspillage:spiritcaller": true,
+    "illageandspillage:freakager": true,
+    "illageandspillage:ragno": true,
     // Minecells
     "minecells:concierge": true,
     "minecells:conjunctivius": true,
@@ -34,6 +42,7 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "terramity:gob": true,
     "terramity:super_sniffer": true,
     "terramity:trial_guardian": true,
+    "terramity:tg_hand": true,
     "terramity:enchanter_merlin": true,
     "terramity:sorceress_circe": true,
     "terramity:gundalf": true,
@@ -51,6 +60,7 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "lost_aether_content:aerwhale_king": true,
     "ancient_aether:mutated_aechor_plant": true,
     "deep_aether:eots_controller": true,
+    "deep_aether:eots_segment": true,
     "aether_dragon:aetherdragon": true,
     // Dungeons & Combat
     "dungeons_and_combat:pyro_knight": true,
@@ -62,9 +72,11 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "soulsweapons:returning_knight": true,
     "soulsweapons:accursed_lord_boss": true,
     "soulsweapons:moonknight": true,
+    "soulsweapons:moonknight_phase_2": true,
     "soulsweapons:big_chungus": true,
     "soulsweapons:day_stalker": true,
     "soulsweapons:night_prowler": true,
+    "soulsweapons:night_shade": true,
     "soulsweapons:chaos_monarch": true,
     // Macabre
     "macabre:morphegor": true,
@@ -76,6 +88,7 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "macabre:gargamaw": true,
     "macabre:dead_god": true,
     "macabre:dead_god_projection": true,
+    "macabre:the_hollow_man": true,
     // Legendary Monsters
     "legendary_monsters:overgrown_colossus": true,
     "legendary_monsters:frostbitten_golem": true,
@@ -84,6 +97,7 @@ var DD_BOSS_NO_PVP_ENTITIES = {
     "legendary_monsters:posessed_paladin": true,
     "legendary_monsters:ancient_guardian": true,
     "legendary_monsters:cloud_golem": true,
+    "legendary_monsters:dark_cloud_golem": true,
     "legendary_monsters:lava_eater": true,
     "legendary_monsters:withered_abomination": true,
     "legendary_monsters:warped_fungussus": true,
@@ -166,28 +180,53 @@ function ddBossNoPvpNormalizeEntityId(raw) {
 
 function ddBossNoPvpGetEntityId(ent) {
     if (!ent) return "";
-    // 1. KubeJS EntityKJS.kjs$getType() -> String "namespace:path"
+    // 1. KubeJS EntityKJS.kjs$getType() (remapped to getType() / .type) -> String "namespace:path"
+    try {
+        if (typeof ent.getType === "function") {
+            var gt = ent.getType();
+            if (gt != null) {
+                var gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
     try {
         if (typeof ent.kjs$getType === "function") {
             var kt = String(ent.kjs$getType() || "");
-            if (kt && kt.indexOf(":") !== -1) return kt;
+            if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
         }
     } catch (e1) {}
-    // 2. Lấy EntityType gốc (m_6095_ / getType / getEntityType) rồi tra registry ID
+    try {
+        if (ent.type != null) {
+            var ts = String(ent.type);
+            if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
+        }
+    } catch (e1b) {}
+    // 2. Vanilla Entity.getEncodeId() (SRG m_20078_) -> exact "namespace:path"
+    try {
+        var enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
+            : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
+        if (enc != null) {
+            var es = String(enc);
+            if (es.indexOf(":") !== -1) return es;
+        }
+    } catch (e1c) {}
+    // 3. Lấy EntityType thật (getEntityType / m_6095_) rồi tra registry ID (không truyền String vào Registry -> tránh fallback "minecraft:pig")
     var et = null;
     try {
-        if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
-        else if (typeof ent.getType === "function") et = ent.getType();
-        else if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        else if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
+        else if (ent.entityType != null) et = ent.entityType;
     } catch (e2) {}
-    if (et != null) {
+    if (et != null && typeof et !== "string") {
+        var rawEt = String(et);
         var regInfo = ddBossNoPvpGetEntityReg();
         if (regInfo != null) {
             try {
                 var rl = regInfo.getId(et);
                 if (rl != null) {
                     var rs = String(rl);
-                    if (rs && rs.indexOf(":") !== -1) return rs;
+                    if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
                 }
             } catch (e3) {}
         }
@@ -197,14 +236,13 @@ function ddBossNoPvpGetEntityId(ent) {
                 var brl = (typeof bir.m_7981_ === "function") ? bir.m_7981_(et) : bir.getKey(et);
                 if (brl != null) {
                     var bs = String(brl);
-                    if (bs && bs.indexOf(":") !== -1) return bs;
+                    if (bs && bs.indexOf(":") !== -1 && (bs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return bs;
                 }
             } catch (e4) {}
         }
-        var ets = ddBossNoPvpNormalizeEntityId(et);
+        var ets = ddBossNoPvpNormalizeEntityId(rawEt);
         if (ets && ets.indexOf(":") !== -1) return ets;
     }
-    // 3. Fallback: ent.type (trong Forge event của KubeJS thường là EntityType "entity.ns.path")
     try {
         var norm = ddBossNoPvpNormalizeEntityId(ent.type);
         if (norm && norm.indexOf(":") !== -1) return norm;
@@ -663,18 +701,20 @@ global.doomsdayOnBossNoPvpAttack = function (event) {
                     global.doomsdayOnPlayerPvpForMaids(attacker, victim, level, srv);
                 }
             } catch (maidPvpErr) {}
-            var dbgKey = aUuid || ddBossNoPvpGetPlayerName(attacker);
-            var dbgNow = Date.now();
-            if (!ddBossNoPvpLastDbg[dbgKey] || (dbgNow - ddBossNoPvpLastDbg[dbgKey]) >= 5000) {
-                ddBossNoPvpLastDbg[dbgKey] = dbgNow;
-                var fullDbg = ddBossNoPvpScanNear(level, victim, true);
-                console.info("[DOOMSDAY-BOSSPVP-DBG] Allow PvP: " + ddBossNoPvpGetPlayerName(attacker) + " -> " + ddBossNoPvpGetPlayerName(victim)
-                    + " pos=(" + fullDbg.cx + "," + fullDbg.cy + "," + fullDbg.cz + ")"
-                    + " dim=" + ddBossNoPvpGetDim(level)
-                    + " method=" + (fullDbg.method || "NONE")
-                    + " scanned=" + fullDbg.count
-                    + " bosses=[" + fullDbg.bosses.join(", ") + "]"
-                    + " sample=[" + fullDbg.samples.join(", ") + "]");
+            if (DD_BOSS_NO_PVP_DEBUG) {
+                var dbgKey = aUuid || ddBossNoPvpGetPlayerName(attacker);
+                var dbgNow = Date.now();
+                if (!ddBossNoPvpLastDbg[dbgKey] || (dbgNow - ddBossNoPvpLastDbg[dbgKey]) >= 5000) {
+                    ddBossNoPvpLastDbg[dbgKey] = dbgNow;
+                    var fullDbg = ddBossNoPvpScanNear(level, victim, true);
+                    console.info("[DOOMSDAY-BOSSPVP-DBG] Allow PvP: " + ddBossNoPvpGetPlayerName(attacker) + " -> " + ddBossNoPvpGetPlayerName(victim)
+                        + " pos=(" + fullDbg.cx + "," + fullDbg.cy + "," + fullDbg.cz + ")"
+                        + " dim=" + ddBossNoPvpGetDim(level)
+                        + " method=" + (fullDbg.method || "NONE")
+                        + " scanned=" + fullDbg.count
+                        + " bosses=[" + fullDbg.bosses.join(", ") + "]"
+                        + " sample=[" + fullDbg.samples.join(", ") + "]");
+                }
             }
         }
     } catch (err) {

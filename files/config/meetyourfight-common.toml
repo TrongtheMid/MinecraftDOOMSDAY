@@ -11,7 +11,7 @@
 		#Will not apply to already spawned bosses
 		#Default: 1.0
 		#Range: 0.1 ~ 1000.0
-		health = 4.0
+		health = 20.0
 		#Damage multiplier for Swampjaw's charge
 		#eg 2 means x2 damage
 		#Values above ~170 require AttributeFix mod
@@ -33,7 +33,7 @@
 		#Will not apply to already spawned bosses
 		#Default: 1.0
 		#Range: 0.1 ~ 1000.0
-		health = 4.0
+		health = 8.0
 		#Damage multiplier for Bellringer's projectiles
 		#eg 2 means x2 damage
 		#Default: 1.0
@@ -48,12 +48,12 @@
 		#Will not apply to already spawned bosses
 		#Default: 1.0
 		#Range: 0.1 ~ 1000.0
-		health = 4.0
+		health = 16.0
 		#Damage multiplier for Dame Fortuna's projectiles
 		#eg 2 means x2 damage
 		#Default: 1.0
 		#Range: 0.1 ~ 1000.0
-		damage = 1.0
+		damage = 1.5
 
 	#Rosalyne
 	[stats.rosalyne]
@@ -63,7 +63,7 @@
 		#Will not apply to already spawned bosses
 		#Default: 1.0
 		#Range: 0.1 ~ 1000.0
-		health = 4.0
+		health = 12.0
 		#Damage multiplier for Rosalyne's melee swings
 		#eg 2 means x2 damage
 		#Values above ~85 require AttributeFix mod

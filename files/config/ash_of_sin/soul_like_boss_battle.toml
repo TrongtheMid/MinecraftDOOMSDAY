@@ -1,9 +1,9 @@
 #Soul Like Boss Battle On
 #Enable Soul Like Boss Battle
-"Soul Like Boss Battle On" = true
+"Soul Like Boss Battle On" = false
 #Soul Like Boss Battle Entity
 #Soul Like Boss Battle Entity id.
-"Soul Like Boss Battle Entity" = ["minecraft:wither", "minecraft:ender_dragon", "meetyourfight:bellringer", "meetyourfight:swampjaw", "meetyourfight:dame_fortuna", "meetyourfight:rosalyne", "dungeonnowloading:chaos_spawner", "dungeonnowloading:fairkeeper_boros", "dungeonnowloading:fairkeeper_ouros", "irons_spellbooks:dead_king", "graveyard:lich", "minecells:concierge", "minecells:conjunctivius", "terramity:gob", "terramity:super_sniffer", "terramity:trial_guardian", "terramity:enchanter_merlin", "terramity:sorceress_circe", "terramity:gundalf", "terramity:virtue", "terramity:ultra_sniffer", "stalwart_dungeons:awful_ghast", "stalwart_dungeons:nether_keeper", "stalwart_dungeons:shelterer", "aether:slider", "aether:valkyrie_queen", "aether:sun_spirit", "lost_aether_content:aerwhale_king", "ancient_aether:mutated_aechor_plant", "deep_aether:eots_controller", "aether_dragon:aetherdragon", "dungeons_and_combat:pyro_knight", "dungeons_and_combat:high_priest", "dungeons_and_combat:sunleia", "dungeons_and_combat:kamath", "soulsweapons:draugr_boss", "soulsweapons:returning_knight", "soulsweapons:accursed_lord_boss", "soulsweapons:moonknight", "soulsweapons:big_chungus", "soulsweapons:day_stalker", "soulsweapons:night_prowler", "soulsweapons:chaos_monarch", "macabre:morphegor_split", "macabre:valamon", "macabre:gomoria", "macabre:baal", "macabre:gargamaw", "macabre:dead_god", "legendary_monsters:overgrown_colossus", "legendary_monsters:frostbitten_golem", "legendary_monsters:skeletosaurus", "legendary_monsters:dune_sentinel", "legendary_monsters:posessed_paladin", "legendary_monsters:ancient_guardian", "legendary_monsters:cloud_golem", "legendary_monsters:lava_eater", "legendary_monsters:withered_abomination", "legendary_monsters:warped_fungussus", "legendary_monsters:endersent", "legendary_monsters:shulker_mimic", "legendary_monsters:the_obliterator", "netherman:bell_guardian", "netherman:azazel", "netherman:azazel_human"]
+"Soul Like Boss Battle Entity" = ["minecraft:wither", "minecraft:ender_dragon", "meetyourfight:bellringer", "meetyourfight:swampjaw", "meetyourfight:dame_fortuna", "meetyourfight:rosalyne", "dungeonnowloading:chaos_spawner", "dungeonnowloading:fairkeeper_boros", "dungeonnowloading:fairkeeper_ouros", "irons_spellbooks:dead_king", "graveyard:lich", "minecells:concierge", "minecells:conjunctivius", "terramity:gob", "terramity:super_sniffer", "terramity:trial_guardian", "terramity:enchanter_merlin", "terramity:sorceress_circe", "terramity:gundalf", "terramity:virtue", "terramity:ultra_sniffer", "stalwart_dungeons:awful_ghast", "stalwart_dungeons:nether_keeper", "stalwart_dungeons:shelterer", "aether:slider", "aether:valkyrie_queen", "aether:sun_spirit", "lost_aether_content:aerwhale_king", "ancient_aether:mutated_aechor_plant", "deep_aether:eots_controller", "aether_dragon:aetherdragon", "dungeons_and_combat:pyro_knight", "dungeons_and_combat:high_priest", "dungeons_and_combat:sunleia", "dungeons_and_combat:kamath", "soulsweapons:draugr_boss", "soulsweapons:returning_knight", "soulsweapons:accursed_lord_boss", "soulsweapons:moonknight", "soulsweapons:big_chungus", "soulsweapons:day_stalker", "soulsweapons:night_prowler", "soulsweapons:chaos_monarch", "macabre:morphegor_split", "macabre:valamon", "macabre:gomoria", "macabre:baal", "macabre:gargamaw", "macabre:dead_god", "legendary_monsters:overgrown_colossus", "legendary_monsters:frostbitten_golem", "legendary_monsters:skeletosaurus", "legendary_monsters:dune_sentinel", "legendary_monsters:ancient_guardian", "legendary_monsters:lava_eater", "legendary_monsters:withered_abomination", "legendary_monsters:warped_fungussus", "legendary_monsters:endersent", "legendary_monsters:shulker_mimic", "netherman:bell_guardian", "netherman:azazel", "netherman:azazel_human"]
 #Soul Like Boss Battle Distance
 #Radius of Soul Like Boss Battle. Minimum is 1, maximum is 128.(Default is 64 blocks)
 #Range: 1 ~ 128
@@ -13,15 +13,15 @@
 "Iron Golem Entity" = ["minecraft:iron_golem"]
 #Anti-Iron Golem
 #Not allow Iron Golem hurt BOSS.
-"Anti-Iron Golem" = true
+"Anti-Iron Golem" = false
 #Soul Like Boss Battle Check Player Gamemode
 #Soul Like Boss Battle Valid Player's Gamemode: [survival, adventure, creative, spectator]
 Gamemode = ["survival", "adventure"]
 #Enable scaling boss health and damage based on number of nearby players.
-MultiplierPerPlayerOn = true
+MultiplierPerPlayerOn = false
 #Soul Like Boss Battle Remove Boss Effects
 #Enable Soul Like Boss Battle Remove Effects
-"Remove Effect" = true
+"Remove Effect" = false
 #Multiplier per additional player for boss health. When two or more players are near, each extra player increases boss health by this percentage (e.g., 0.25 = +25% per player).
 #Range: 0.0 ~ 10.0
 "HP Multiplier" = 0.3

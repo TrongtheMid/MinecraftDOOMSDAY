@@ -1398,14 +1398,14 @@
       }
     },
     "attributeslib:current_hp_damage": {
-      "enabled": false,
+      "enabled": true,
       "min": {
         "default": 0,
         "value": 0
       },
       "max": {
         "default": 1,
-        "value": 1
+        "value": 0.01
       }
     },
     "minecraft:generic.movement_speed": {

@@ -110,19 +110,30 @@ EntityEvents.death(function (event) {
 });
 
 // 2. Hủy rơi ngọc XP khi người chơi chết để tránh nhân đôi XP
-try {
-    ForgeEvents.onEvent("net.minecraftforge.event.entity.living.LivingExperienceDropEvent", function (event) {
+// (Hook LivingExperienceDropEvent được đăng ký trong startup_scripts/doomsday_boss_combat_hook.js)
+global.doomsdayOnKeepXpDrop = function (event) {
+    try {
+        if (!event) return;
+        var kxDropEnt = (typeof event.getEntity === "function") ? event.getEntity() : event.entity;
+        if (!kxDropEnt) return;
+        var kxIsPl = false;
         try {
-            var kxDropEnt = event.getEntity();
-            if (kxDropEnt && kxDropEnt.isPlayer && kxDropEnt.isPlayer()) {
-                event.setDroppedExperience(0);
-                event.setCanceled(true);
-            }
-        } catch (kxDropErr) {}
-    });
-} catch (kxHookErr) {
-    console.warn("[DOOMSDAY-XP] LivingExperienceDropEvent hook unavailable: " + kxHookErr);
-}
+            if (typeof kxDropEnt.kjs$isPlayer === "function") kxIsPl = Boolean(kxDropEnt.kjs$isPlayer());
+            else if (typeof kxDropEnt.isPlayer === "function") kxIsPl = Boolean(kxDropEnt.isPlayer());
+        } catch (kxPlErr) {}
+        if (!kxIsPl) {
+            try {
+                var kxRawT = String(kxDropEnt.type || "");
+                kxIsPl = (kxRawT === "minecraft:player" || kxRawT === "entity.minecraft.player");
+            } catch (kxT2Err) {}
+        }
+        if (kxIsPl) {
+            if (typeof event.setDroppedExperience === "function") event.setDroppedExperience(0);
+            if (typeof event.setCanceled === "function") event.setCanceled(true);
+            else if (typeof event.cancel === "function") event.cancel();
+        }
+    } catch (kxDropErr) {}
+};
 
 // 3. Khôi phục lại đúng level & XP sau khi hồi sinh
 PlayerEvents.respawned(function (event) {

@@ -104,7 +104,7 @@
 	#This is a SERVER-SIDE setting
 	#Default: 0.4 (40%)
 	#Range: 0.01 ~ 1.0
-	judgementCutEndCutRate = 0.4
+	judgementCutEndCutRate = 0.1
 	#Damage multiplier against Cataclysm bosses
 	#This multiplies the damage when attacking Cataclysm bosses
 	#This is a SERVER-SIDE setting
@@ -116,7 +116,7 @@
 	#This is a SERVER-SIDE setting
 	#Default: 0.4 (40%)
 	#Range: 0.01 ~ 1.0
-	judgementCutEndHealthPercentage = 0.4
+	judgementCutEndHealthPercentage = 0.1
 
 [animation_yamato]
 	#Entities that won't play Yamato's stun animations (format: modid:entity_id)

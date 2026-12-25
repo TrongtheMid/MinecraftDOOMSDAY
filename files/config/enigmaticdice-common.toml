@@ -51,7 +51,7 @@ biomeVerticalStep = 128
 #Percentage of target's max health reduced per hit by Unequal Exchange sword.
 #Example: 0.10 = 10% of target's max health.
 #Range: 0.0 ~ 1.0
-unequalExchangeTargetHealthReduction = 0.1
+unequalExchangeTargetHealthReduction = 0.01
 #Percentage of player's max health reduced per hit by Unequal Exchange sword.
 #Example: 0.20 = 20% of player's max health.
 #Range: 0.0 ~ 1.0

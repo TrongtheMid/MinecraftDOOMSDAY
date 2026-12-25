@@ -70,6 +70,7 @@ var DD_EXCLUDED_ENTITIES = {
     "lost_aether_content:aerwhale_king": true,
     "ancient_aether:mutated_aechor_plant": true,
     "deep_aether:eots_controller": true,
+    "deep_aether:eots_segment": true,
     "aether_dragon:aetherdragon": true,
     // Dungeons & Combat
     "dungeons_and_combat:pyro_knight": true,
@@ -114,6 +115,7 @@ var DD_EXCLUDED_ENTITIES = {
     "legendary_monsters:posessed_paladin": true,
     "legendary_monsters:ancient_guardian": true,
     "legendary_monsters:cloud_golem": true,
+    "legendary_monsters:dark_cloud_golem": true,
     "legendary_monsters:lava_eater": true,
     "legendary_monsters:withered_abomination": true,
     "legendary_monsters:warped_fungussus": true,
@@ -190,25 +192,49 @@ function ddMobHpGetBirEntityType() {
 function ddMobHpGetEntityId(ent) {
     if (!ent) return "";
     try {
+        if (typeof ent.getType === "function") {
+            var gt = ent.getType();
+            if (gt != null) {
+                var gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
+    try {
         if (typeof ent.kjs$getType === "function") {
             var kt = String(ent.kjs$getType() || "");
-            if (kt && kt.indexOf(":") !== -1) return kt;
+            if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
         }
     } catch (e1) {}
+    try {
+        if (ent.type != null) {
+            var ts = String(ent.type);
+            if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
+        }
+    } catch (e1b) {}
+    try {
+        var enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
+            : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
+        if (enc != null) {
+            var es = String(enc);
+            if (es.indexOf(":") !== -1) return es;
+        }
+    } catch (e1c) {}
     var et = null;
     try {
-        if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
-        else if (typeof ent.getType === "function") et = ent.getType();
-        else if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        else if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
+        else if (ent.entityType != null) et = ent.entityType;
     } catch (e2) {}
-    if (et != null) {
+    if (et != null && typeof et !== "string") {
+        var rawEt = String(et);
         var regInfo = ddMobHpGetEntityReg();
         if (regInfo != null) {
             try {
                 var rl = regInfo.getId(et);
                 if (rl != null) {
                     var rs = String(rl);
-                    if (rs && rs.indexOf(":") !== -1) return rs;
+                    if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
                 }
             } catch (e3) {}
         }
@@ -218,11 +244,11 @@ function ddMobHpGetEntityId(ent) {
                 var brl = (typeof bir.m_7981_ === "function") ? bir.m_7981_(et) : bir.getKey(et);
                 if (brl != null) {
                     var bs = String(brl);
-                    if (bs && bs.indexOf(":") !== -1) return bs;
+                    if (bs && bs.indexOf(":") !== -1 && (bs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return bs;
                 }
             } catch (e4) {}
         }
-        var ets = ddMobHpNormalizeEntityId(et);
+        var ets = ddMobHpNormalizeEntityId(rawEt);
         if (ets && ets.indexOf(":") !== -1) return ets;
     }
     try {
@@ -235,6 +261,10 @@ function ddMobHpGetEntityId(ent) {
 function ddIsExcludedType(typeId) {
     if (!typeId) return true;
     if (DD_EXCLUDED_ENTITIES[typeId]) return true;
+    // Macabre (đã có mobHealthMultiplier 2x / bigMob 3x + timeScaling tối đa 3x trong macabre-common.toml)
+    if (typeId.indexOf("macabre:") === 0) return true;
+    // Cult of Azazel (boss và toàn bộ quân lính đã được azazel_endgame_buff.js nâng riêng lên 500-25,000 HP)
+    if (typeId.indexOf("netherman:") === 0) return true;
     if (typeId.indexOf("touhou_little_maid:") === 0) return true;
     if (typeId.indexOf("dummmmmmy:") === 0) return true;
     if (typeId.indexOf("spawner") !== -1) return true;
@@ -266,9 +296,10 @@ function ddIsHostileMob(entity) {
     try {
         if (ddMobCatCls != null) {
             var et = null;
-            if (typeof entity.getType === "function") et = entity.getType();
+            if (typeof entity.getEntityType === "function") et = entity.getEntityType();
             else if (typeof entity.m_6095_ === "function") et = entity.m_6095_();
-            if (et != null) {
+            else if (entity.entityType != null) et = entity.entityType;
+            if (et != null && typeof et !== "string") {
                 var cat = null;
                 if (typeof et.getCategory === "function") cat = et.getCategory();
                 else if (typeof et.m_20674_ === "function") cat = et.m_20674_();

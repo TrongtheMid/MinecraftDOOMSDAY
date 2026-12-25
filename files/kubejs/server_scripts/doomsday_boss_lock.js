@@ -61,25 +61,49 @@ function ddBlGetBirEntityType() {
 function ddBlGetEntityId(ent) {
     if (!ent) return "";
     try {
+        if (typeof ent.getType === "function") {
+            var gt = ent.getType();
+            if (gt != null) {
+                var gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
+    try {
         if (typeof ent.kjs$getType === "function") {
             var kt = String(ent.kjs$getType() || "");
-            if (kt && kt.indexOf(":") !== -1) return kt;
+            if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
         }
     } catch (e1) {}
+    try {
+        if (ent.type != null) {
+            var ts = String(ent.type);
+            if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
+        }
+    } catch (e1b) {}
+    try {
+        var enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
+            : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
+        if (enc != null) {
+            var es = String(enc);
+            if (es.indexOf(":") !== -1) return es;
+        }
+    } catch (e1c) {}
     var et = null;
     try {
-        if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
-        else if (typeof ent.getType === "function") et = ent.getType();
-        else if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        else if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
+        else if (ent.entityType != null) et = ent.entityType;
     } catch (e2) {}
-    if (et != null) {
+    if (et != null && typeof et !== "string") {
+        var rawEt = String(et);
         var regInfo = ddBlGetEntityReg();
         if (regInfo != null) {
             try {
                 var rl = regInfo.getId(et);
                 if (rl != null) {
                     var rs = String(rl);
-                    if (rs && rs.indexOf(":") !== -1) return rs;
+                    if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
                 }
             } catch (e3) {}
         }
@@ -89,11 +113,11 @@ function ddBlGetEntityId(ent) {
                 var brl = (typeof bir.m_7981_ === "function") ? bir.m_7981_(et) : bir.getKey(et);
                 if (brl != null) {
                     var bs = String(brl);
-                    if (bs && bs.indexOf(":") !== -1) return bs;
+                    if (bs && bs.indexOf(":") !== -1 && (bs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return bs;
                 }
             } catch (e4) {}
         }
-        var ets = ddBlNormalizeEntityId(et);
+        var ets = ddBlNormalizeEntityId(rawEt);
         if (ets && ets.indexOf(":") !== -1) return ets;
     }
     try {

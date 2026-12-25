@@ -1,0 +1,74 @@
+
+#隙间容器绑定与距离 (container binding and distance)
+[binding]
+	#可绑定容器的最大距离（方块数，1-128）。仅对同维度生效。
+	#Range: 1 ~ 128
+	max_bind_distance = 32
+	#无限距离模式：无视距离上限，还可以跨维度绑定和访问容器。
+	infinite_range = false
+	#一个隙间最多可同时绑定的容器数量。
+	#Range: 1 ~ 8
+	max_bound_containers = 4
+	#允许绑定流体储罐并抽取液体（每次点击取 1 桶 = 1000 mB）。
+	allow_fluid_tanks = true
+	#可绑定容器的模组白名单。留空 = 允许所有模组。例如: ["sophisticatedstorage", "mekanism"]
+	mod_whitelist = []
+
+#取物与自动补货 (pickup and auto refill)
+[logistics]
+	#预设拿取数量列表，终端界面里点击按钮循环切换。
+	pickup_presets = [1, 8, 16, 32, 64]
+	#自动补货模式的总开关（玩家端仍需在界面里单独开启）。
+	auto_refill_enabled = true
+	#背包物品数量低于或等于这个值时，视为“快耗尽”，自动从绑定容器补充。
+	#Range: 1 ~ 64
+	auto_refill_threshold = 8
+	#自动补货扫描间隔（游戏刻，20 tick = 1 秒）。
+	#Range: 10 ~ 600
+	auto_refill_interval_ticks = 40
+
+#视觉与音效反馈（沿用原版隙间的传送风格）
+[feedback]
+	#绑定 / 解绑 / 取物时播放原版音效。
+	sounds = true
+	#绑定 / 解绑 / 取物时显示原版传送粒子。
+	particles = true
+
+#增强目标：把原模组的隙间物品也变成增强终端
+[compat]
+	#直接增强车万女仆原版隙间 (touhou_little_maid:wireless_io)：
+	#用本模组的增强逻辑替换原版饰品逻辑（多容器绑定、可调距离、跨维度、传送反馈），
+	#原版 GUI 与 NBT 数据完全兼容。关掉则原版隙间保持原样。
+	enhance_original_gap = true
+	#女仆戴着隙间自动搬运的间隔（游戏刻，20 tick = 1 秒；原版是 100）。
+	#Range: 20 ~ 600
+	maid_io_interval_ticks = 100
+	#把女仆身上「精妙背包」里的物品也算进自动搬运（需要同时装「女仆精妙」maid_sophisticated
+	#和「精妙背包」sophisticatedbackpacks，缺任何一个就自动跳过，不会报错）。
+	#开启后：女仆->箱子 会把背包里的东西也送进容器；
+	#箱子->女仆 会先塞满女仆自己的背包，塞不下的才溢出进精妙背包。
+	#注意：槽位锁定只管女仆自己的 38 格，不约束精妙背包的内容物；
+	#想让女仆完全停搬，关掉总开关或把搬运方向切走。
+	sophisticated_backpacks = true
+	#这些物品 ID 也会被当作“隙间”：可进女仆饰品栏、潜行+右键绑定、按 G 打开增强终端。
+	#默认包含车万女仆原版隙间。例如: ["touhou_little_maid:wireless_io", "some_maid_mod:maid_gap"]
+	#（旧版本的键名是 extra_gap_items；升级时会自动改名迁移，不用手动搬。）
+	enhanced_gap_items = ["touhou_little_maid:wireless_io"]
+
+#类别匹配（按物品标签归类）
+[tag_match]
+	#哪些命名空间的物品标签参与类别匹配。留空 = 全部参与。
+	#默认只认原版与通用约定标签，避免别的模组的私有标签造成意外归类；
+	#需要时往里加即可，例如 ["minecraft", "forge", "c", "some_furniture_mod"]。
+	tag_match_namespaces = ["minecraft", "forge", "c"]
+	#不参与类别匹配的标签 ID。默认排除"行为用途"标签
+	#（它们把不相干的物品凑在一起，比如"能破坏装饰罐的物品"= 斧头+锻造模板）。
+	tag_match_blacklist = ["minecraft:completes_find_tree_tutorial", "minecraft:cluster_max_harvestables", "minecraft:breaks_decorated_pots", "minecraft:beacon_payment_items", "minecraft:smelts_to_glass", "minecraft:dampens_vibrations", "minecraft:axolotl_tempt_items", "minecraft:fox_food", "minecraft:piglin_food", "minecraft:piglin_loved", "minecraft:piglin_repellents", "minecraft:ignored_by_piglin_babies", "minecraft:sniffer_food", "minecraft:villager_plantable_seeds", "minecraft:freeze_immune_wearables", "minecraft:creeper_igniters", "minecraft:creeper_drop_music_discs", "minecraft:tradeable", "minecraft:enchantable/armor", "minecraft:enchantable/crossbow", "minecraft:enchantable/durability", "minecraft:enchantable/equippable", "minecraft:enchantable/fishing", "minecraft:enchantable/weapon", "forge:spawn_egg"]
+
+#隙间终端 (gap terminal)
+[terminal]
+	#一个隙间终端最多能链接多少只女仆（终端界面左侧列表的上限）。
+	#女仆多了就调大这个值；界面里最多一屏显示 16 只，多出来的用滚轮上下翻。
+	#Range: 1 ~ 64
+	terminal_maid_limit = 16
+

@@ -631,6 +631,76 @@ function togglePlayerHud(player, server) {
     }
 }
 
+function ddHudNormalizeEntityId(raw) {
+    const s = String(raw || "");
+    if (!s) return "";
+    if (s.indexOf(":") !== -1) return s;
+    if (s.indexOf("entity.") === 0) {
+        const rest = s.substring(7);
+        const dot = rest.indexOf(".");
+        if (dot > 0) return rest.substring(0, dot) + ":" + rest.substring(dot + 1);
+    }
+    return s;
+}
+
+function ddHudGetEntityId(ent) {
+    if (!ent) return "";
+    try {
+        if (typeof ent.getType === "function") {
+            const gt = ent.getType();
+            if (gt != null) {
+                const gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
+    try {
+        if (typeof ent.kjs$getType === "function") {
+            const kt = String(ent.kjs$getType() || "");
+            if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
+        }
+    } catch (e1) {}
+    try {
+        if (ent.type != null) {
+            const ts = String(ent.type);
+            if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
+        }
+    } catch (e1b) {}
+    try {
+        const enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
+            : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
+        if (enc != null) {
+            const es = String(enc);
+            if (es.indexOf(":") !== -1) return es;
+        }
+    } catch (e1c) {}
+    try {
+        const et = (typeof ent.getEntityType === "function") ? ent.getEntityType()
+            : ((typeof ent.m_6095_ === "function") ? ent.m_6095_() : ent.entityType);
+        if (et != null && typeof et !== "string") {
+            const rawEt = String(et);
+            try {
+                const regCls = (typeof Java.tryLoadClass === "function")
+                    ? Java.tryLoadClass("dev.latvian.mods.kubejs.registry.RegistryInfo")
+                    : Java.loadClass("dev.latvian.mods.kubejs.registry.RegistryInfo");
+                if (regCls && regCls.ENTITY_TYPE) {
+                    const rl = regCls.ENTITY_TYPE.getId(et);
+                    if (rl != null) {
+                        const rs = String(rl);
+                        if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
+                    }
+                }
+            } catch (e2) {}
+            const normEt = ddHudNormalizeEntityId(rawEt);
+            if (normEt && normEt.indexOf(":") !== -1) return normEt;
+        }
+    } catch (e3) {}
+    try {
+        return ddHudNormalizeEntityId(ent.type);
+    } catch (e4) {}
+    return "";
+}
+
 // ==============================================================================
 // SỰ KIỆN: TỰ ĐỘNG CẬP NHẬT HUD KHI GIẾT BOSS, VÀO GAME, HOẶC NHẤN F8
 // ==============================================================================
@@ -638,7 +708,7 @@ EntityEvents.death(event => {
     try {
         const entity = event.entity;
         if (!entity || !event.server) return;
-        const typeId = String(entity.type);
+        const typeId = ddHudGetEntityId(entity);
         const key = BOSS_ENTITY_TO_KEY[typeId];
         if (key) {
             markProgressKey(event.server, key);

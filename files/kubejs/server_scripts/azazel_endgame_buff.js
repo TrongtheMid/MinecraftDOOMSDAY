@@ -2,9 +2,9 @@
 // Chỉ tăng máu & giáp cho Azazel cùng đội quân Cult of Azazel lên tầm End-Game (ngang Baal ~25.000 HP), giữ nguyên sát thương gốc.
 
 const AZAZEL_ENDGAME_STATS = {
-    "netherman:azazel":          { hp: 25000.0, armor: 22.0 },
-    "netherman:azazel_human":    { hp: 25000.0, armor: 24.0 },
-    "netherman:bell_guardian":   { hp: 15000.0, armor: 18.0 },
+    "netherman:azazel":          { hp: 50000.0, armor: 22.0 },
+    "netherman:azazel_human":    { hp: 50000.0, armor: 24.0 },
+    "netherman:bell_guardian":   { hp: 30000.0, armor: 18.0 },
     "netherman:gilded_golem":    { hp:  2500.0, armor: 16.0 },
     "netherman:guardian":        { hp:  2000.0, armor: 14.0 },
     "netherman:manipulator":     { hp:  1500.0, armor: 12.0 },
@@ -30,14 +30,39 @@ function ddAzazelNormalizeId(raw) {
 function ddAzazelGetEntityId(ent) {
     if (!ent) return "";
     try {
+        if (typeof ent.getType === "function") {
+            const gt = ent.getType();
+            if (gt != null) {
+                const gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
+    try {
         if (typeof ent.kjs$getType === "function") {
             const kt = String(ent.kjs$getType() || "");
-            if (kt && kt.indexOf(":") !== -1) return kt;
+            if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
         }
     } catch (e1) {}
     try {
-        const et = (typeof ent.m_6095_ === "function") ? ent.m_6095_() : (typeof ent.getType === "function" ? ent.getType() : null);
-        if (et != null) {
+        if (ent.type != null) {
+            const ts = String(ent.type);
+            if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
+        }
+    } catch (e1b) {}
+    try {
+        const enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
+            : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
+        if (enc != null) {
+            const es = String(enc);
+            if (es.indexOf(":") !== -1) return es;
+        }
+    } catch (e1c) {}
+    try {
+        const et = (typeof ent.getEntityType === "function") ? ent.getEntityType()
+            : ((typeof ent.m_6095_ === "function") ? ent.m_6095_() : ent.entityType);
+        if (et != null && typeof et !== "string") {
+            const rawEt = String(et);
             const bir = Java.tryLoadClass("net.minecraft.core.registries.BuiltInRegistries");
             if (bir != null) {
                 const reg = bir.f_256780_ || bir.ENTITY_TYPE;
@@ -45,11 +70,11 @@ function ddAzazelGetEntityId(ent) {
                     const rl = (typeof reg.m_7981_ === "function") ? reg.m_7981_(et) : reg.getKey(et);
                     if (rl != null) {
                         const rs = String(rl);
-                        if (rs && rs.indexOf(":") !== -1) return rs;
+                        if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
                     }
                 }
             }
-            const ets = ddAzazelNormalizeId(et);
+            const ets = ddAzazelNormalizeId(rawEt);
             if (ets && ets.indexOf(":") !== -1) return ets;
         }
     } catch (e2) {}
