@@ -949,13 +949,13 @@ ServerEvents.commandRegistry(event => {
 
     // Lệnh /nhac — Nghe thử nhanh 7 bản nhạc nền chính thức (full bài) ngay trong game
     const OST_LIST = [
-        ["omen", "the_shadows_omen", "Menu & Boss / Nether / Macabre: The Shadow's Omen (3:44)"],
-        ["oldpath", "whispers_of_the_old_path", "Overworld #1 & Aether: Whispers of the Old Path (3:26)"],
-        ["voyage", "luminous_voyage", "Overworld #2 & Aether: Luminous Voyage (3:47)"],
-        ["windborne", "windborne_journey", "Overworld #3 & Aether: Windborne Journey (3:10)"],
-        ["minstrel", "wandering_minstrel", "Overworld #4: Wandering Minstrel (3:00)"],
-        ["zoltraak", "zoltraak", "Overworld #5 & The End / Aether: Zoltraak (2:21)"],
-        ["curvent", "the_curvent_path", "Overworld #6 & Aether: The Curvent Path (3:00)"]
+        ["alicia", "alicia", "Menu & Overworld #1: Alicia (2:50)"],
+        ["oldpath", "whispers_of_the_old_path", "Overworld #2 & Aether: Whispers of the Old Path (3:26)"],
+        ["voyage", "luminous_voyage", "Overworld #3 & Aether: Luminous Voyage (3:47)"],
+        ["windborne", "windborne_journey", "Overworld #4 & Aether: Windborne Journey (3:10)"],
+        ["minstrel", "wandering_minstrel", "Overworld #5: Wandering Minstrel (3:00)"],
+        ["zoltraak", "zoltraak", "Overworld #6 & Boss / Nether / End / Macabre: Zoltraak (2:21)"],
+        ["curvent", "the_curvent_path", "Overworld #7 & Aether: The Curvent Path (3:00)"]
     ];
 
     function showMusicMenu(server, pName) {

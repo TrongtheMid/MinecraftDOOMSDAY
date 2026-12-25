@@ -3,6 +3,7 @@
 // Gửi gói dữ liệu trực tiếp sang Client (SimpleSoundInstance.forMusic) để phát full stereo, không giảm âm theo tọa độ!
 
 var DD_OVERWORLD_PLAYLIST = [
+    { id: "alicia", label: "Alicia" },
     { id: "whispers_of_the_old_path", label: "Whispers of the Old Path" },
     { id: "luminous_voyage", label: "Luminous Voyage" },
     { id: "windborne_journey", label: "Windborne Journey" },
