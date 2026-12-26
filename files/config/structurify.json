@@ -173,7 +173,7 @@
     },
     {
       "name": "minecraft:buried_treasures",
-      "salt": 1,
+      "salt": 910421001,
       "frequency": 0.01,
       "override_global_spacing_and_separation_modifier": false,
       "spacing": 1,
@@ -181,7 +181,7 @@
     },
     {
       "name": "minecraft:mineshafts",
-      "salt": 1,
+      "salt": 910421002,
       "frequency": 0.004,
       "override_global_spacing_and_separation_modifier": false,
       "spacing": 1,
@@ -202,6 +202,126 @@
       "override_global_spacing_and_separation_modifier": false,
       "spacing": 84,
       "separation": 54
+    },
+    {
+      "name": "ancient_aether:sentry_laboratories",
+      "salt": 910421011,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 20,
+      "separation": 8
+    },
+    {
+      "name": "betteroceanmonuments:ocean_monument",
+      "salt": 910421012,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 50,
+      "separation": 20
+    },
+    {
+      "name": "dungeoncrawl:dungeons",
+      "salt": 910421013,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 32,
+      "separation": 12
+    },
+    {
+      "name": "graveyard:small_graveyard_structure",
+      "salt": 910421014,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 20,
+      "separation": 18
+    },
+    {
+      "name": "legendary_monsters:ancient_stronghold",
+      "salt": 910421015,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 40,
+      "separation": 30
+    },
+    {
+      "name": "netherman:head_altar",
+      "salt": 910421016,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 80,
+      "separation": 30
+    },
+    {
+      "name": "netherman:mansion_nether",
+      "salt": 910421017,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 45,
+      "separation": 16
+    },
+    {
+      "name": "netherman:nether_geyser",
+      "salt": 910421018,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 40,
+      "separation": 20
+    },
+    {
+      "name": "nova_structures:badlands_miner_outpost",
+      "salt": 910421019,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 90,
+      "separation": 12
+    },
+    {
+      "name": "nova_structures:jungle_ruins",
+      "salt": 910421020,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 80,
+      "separation": 12
+    },
+    {
+      "name": "nova_structures:nether_camps",
+      "salt": 910421021,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 20,
+      "separation": 10
+    },
+    {
+      "name": "nova_structures:villages_jungle",
+      "salt": 910421022,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 34,
+      "separation": 8
+    },
+    {
+      "name": "nova_structures:villages_swamp",
+      "salt": 910421023,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 34,
+      "separation": 8
+    },
+    {
+      "name": "soulsweapons:overworld_structures",
+      "salt": 910421024,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 60,
+      "separation": 30
+    },
+    {
+      "name": "terramity:sword_shrine",
+      "salt": 910421025,
+      "frequency": 1.0,
+      "override_global_spacing_and_separation_modifier": false,
+      "spacing": 25,
+      "separation": 16
     }
   ]
 }
