@@ -3,9 +3,9 @@
 // Hook từ kubejs/startup_scripts/doomsday_boss_combat_hook.js (100% server-side).
 //
 // 4 cơ chế kết hợp (đã cân chỉnh theo công thức giáp ApothicAttributes & đồ thực tế của team):
-//   1. Nhân x1.6 sát thương thực tế của Boss Chặng 1-5 & Phụ 1-5 (gồm cận chiến, đạn, phép, skill).
-//      Ngoại lệ giữ x1.0 cho Macabre (Chặng 6, đã có sẵn bossDamageMultiplier = 3.5 -> 168-350+ dame)
-//      và Corrupted Lich (graveyard:lich, đã có sẵn 30/70 dame trong config), vẫn hưởng đủ 4 cơ chế bên dưới.
+//   1. Nhân x2.4 sát thương thực tế của Boss Chặng 1-5 & Phụ 1-5 (gồm cận chiến, đạn, phép, skill — tăng x1.5 từ x1.6).
+//      Ngoại lệ: Corrupted Lich (graveyard:lich, 30/70 dame gốc) nhân riêng x1.5 -> 45/105 dame;
+//      Macabre (Chặng 6, đã có sẵn bossDamageMultiplier = 3.5 -> 168-350+ dame) giữ x1.0 để tránh one-shot khi lên Master.
 //   2. Xuyên Giáp Tối Thiểu (LivingDamageEvent, sau khi trừ giáp & Protection):
 //      - Né (dodge) hoặc đỡ (guard/parry/khiên) thành công -> 0 sát thương, không dính hiệu ứng.
 //      - Ăn đòn cận chiến (<= 5.5 block hoặc đánh trực tiếp): tối thiểu 12% máu tối đa / đòn.
@@ -29,12 +29,13 @@
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 5;
+var DD_BC_CFG_VER = 6;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
-    bossMult: 1.6,          // Hệ số nhân dame cho boss (kết hợp ApothicAttributes -> ~2.0-2.3x sau giáp)
-    macabreMult: 1.0,       // Hệ số riêng cho Macabre (vốn đã có x3.5) & Corrupted Lich (vốn đã 30/70)
+    bossMult: 2.4,          // Hệ số nhân dame cho boss Chặng 1-5 & Phụ (tăng x1.5 từ x1.6)
+    macabreMult: 1.0,       // Giữ x1.0 cho Macabre (vốn đã có bossDamageMultiplier = 3.5 -> 168-350+ dame)
+    lichMult: 1.5,          // Corrupted Lich (30/70 gốc) x1.5 -> 45/105 dame
     meleeFloorPct: 0.12,    // Tối thiểu 12% maxHP sau giáp khi ăn đòn cận chiến (<= 5.5m)
     rangedFloorPct: 0.07,   // Tối thiểu 7% maxHP sau giáp khi ăn đòn tầm xa (> 5.5m)
     stackBonusPct: 0.15,    // +15% sát thương sau giáp mỗi tầng Phá Thủ (từ tầng 2)
@@ -888,7 +889,7 @@ function ddBcLoadConfig(srv) {
             var kh = Number(tag.getDouble("killHealPct"));
             if (!isNaN(kh) && kh >= 0.0 && kh <= 1.0) DD_BC_CFG.killHealPct = kh;
         }
-        // Tự động di trú lên cfgVer mới để áp dụng đúng trần cận chiến 491 HP & trần % máu 1% (tránh kẹt số cũ trong persistentData)
+        // Tự động di trú lên cfgVer mới để áp dụng đúng thông số cân bằng (tránh kẹt số cũ trong persistentData)
         if (savedVer >= DD_BC_CFG_VER) {
             if (tag.contains("meleeDmgCap")) {
                 var mc = Number(tag.getDouble("meleeDmgCap"));
@@ -899,6 +900,8 @@ function ddBcLoadConfig(srv) {
                 if (!isNaN(pc) && pc >= 0.0 && pc <= 1.0) DD_BC_CFG.pctDmgCap = pc;
             }
         } else {
+            DD_BC_CFG.bossMult = DD_BC_DEFAULTS.bossMult;
+            DD_BC_CFG.macabreMult = DD_BC_DEFAULTS.macabreMult;
             DD_BC_CFG.meleeDmgCap = DD_BC_DEFAULTS.meleeDmgCap;
             DD_BC_CFG.pctDmgCap = DD_BC_DEFAULTS.pctDmgCap;
             ddBcSaveConfig(srv);
@@ -1078,8 +1081,9 @@ global.doomsdayOnBossHurt = function (event) {
         var resolved = ddBcResolveBossSource(source);
         if (!resolved) return;
 
-        var isExempt = (resolved.bossId.indexOf("macabre:") === 0) || Boolean(DD_BC_EXEMPT_MULT_BOSSES[resolved.bossId]);
-        var mult = isExempt ? DD_BC_CFG.macabreMult : DD_BC_CFG.bossMult;
+        var isMacabre = (resolved.bossId.indexOf("macabre:") === 0);
+        var isLich = Boolean(DD_BC_EXEMPT_MULT_BOSSES[resolved.bossId]);
+        var mult = isMacabre ? DD_BC_CFG.macabreMult : (isLich ? DD_BC_DEFAULTS.lichMult : DD_BC_CFG.bossMult);
         var newAmount = amount * mult;
         if (mult !== 1.0 && typeof event.setAmount === "function") {
             event.setAmount(newAmount);
@@ -1287,7 +1291,8 @@ ServerEvents.commandRegistry(function (event) {
             : "TẮT";
         var msg = (DD_BC_CFG.enabled ? "ĐANG BẬT" : "ĐANG TẮT")
             + " | Boss Chặng 1-5 & Phụ: x" + DD_BC_CFG.bossMult
-            + " | Macabre & Lich: x" + DD_BC_CFG.macabreMult
+            + " | Lich: x" + DD_BC_DEFAULTS.lichMult
+            + " | Macabre: x" + DD_BC_CFG.macabreMult
             + " | Hồi khi giết người: +" + Math.round(DD_BC_CFG.killHealPct * 100) + "%"
             + " | Trần dame cận chiến: " + capStr
             + " | Trần dame % máu: " + pctStr
