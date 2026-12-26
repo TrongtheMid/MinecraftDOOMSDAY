@@ -1,7 +1,7 @@
 # MODDOOMSDAY — Biên Niên Sử Tro Tàn (Auto-Update Repo)
 
-- **Phiên bản hiện tại:** `2026.12.26.1453` (2026-12-26 14:53:24)
-- **Ghi chú:** Toi uu toan dien Client & Server (ModernFix dynamic_resources, Embeddium, EntityCulling, SodiumExtras, ServerCore), chinh shader Photon v1.4 tone Tro Tan (CLOUDS_SCALE=5.0, suong xam khoi, ton anh than hong), mo tran mau AttributeFix 1 ty & can bang Boss (Vet Thuong Sau 3s, tran can chien 1111 HP)
-- **Tổng file theo dõi:** `3384` (`3051` file đồng bộ trực tiếp qua GitHub)
+- **Phiên bản hiện tại:** `2026.12.27.0624` (2026-12-27 06:24:20)
+- **Ghi chú:** Them 12 mod thoi hon fantasy (Easy NPC x3, Supplementaries, Ribbits, Mythic Mounts, Etched, AmbientSounds 6, Presence Footsteps, Sound Physics Remastered, Subtle Effects, Falling Leaves), nang KotlinForForge 4.12.0 -> 4.13.0, Viet hoa day du 10 mod moi (249 ns / 47.344 dong, 0 'toi/ban')
+- **Tổng file theo dõi:** `3396` (`3064` file đồng bộ trực tiếp qua GitHub)
 
 Mở **`MODDOOMSDAY-Updater.exe`** để tự động đồng bộ chỉ những file thay đổi!
