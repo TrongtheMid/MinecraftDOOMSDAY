@@ -455,9 +455,9 @@
 		{
 			dependencies: ["64ED1F00D57C6684"]
 			description: [
-				"Từ đây sức mạnh bắt đầu bùng nổ vì cả ba bộ giáp bậc này đều vượt trội hơn Netherite. Bạn cần giáp Netherite cùng khuôn nâng cấp đặc biệt trên bàn rèn để chế tạo chúng."
+				"Từ đây sức mạnh bắt đầu bùng nổ vì cả ba bộ giáp bậc này đều vượt trội hơn Netherite. Cần giáp Netherite cùng khuôn nâng cấp đặc biệt trên bàn rèn để chế tạo chúng."
 				""
-				"Bạn sẽ cần các thỏi kim loại đặc biệt được ghép từ nguyên liệu gốc và quặng hiếm rải rác ở nhiều vùng đất."
+				"Sẽ cần các thỏi kim loại đặc biệt được ghép từ nguyên liệu gốc và quặng hiếm rải rác ở nhiều vùng đất."
 				""
 				"Tất cả các loại quặng này đều yêu cầu cúp &7Netherite&f trở lên mới khai thác được."
 				"{@pagebreak}"
@@ -467,7 +467,7 @@
 				""
 				"&5Stellar Remnants&f khi đào ra &5Cosmic Scraps&f nằm ở mặt dưới các đảo The End, dùng để luyện thỏi Cosmilite."
 				"{@pagebreak}"
-				"Để nhận khuôn nâng cấp rèn ba bộ giáp này, trước tiên bạn phải đánh bại một trong hai con trùm đầu tiên:"
+				"Để nhận khuôn nâng cấp rèn ba bộ giáp này, trước tiên phải đánh bại một trong hai con trùm đầu tiên:"
 				"- &7Gob — Vua Của Tộc Gnome"
 				"hoặc"
 				"- Máy đánh hơi siêu hạng &b."
@@ -659,7 +659,7 @@
 			description: [
 				"Netherite được dùng trong rất nhiều công thức như linh kiện vũ khí nâng cao và mọi thỏi kim loại bậc 1."
 				""
-				"Bạn có thể tìm thêm Netherite trong rương tại Trial Spire và Chthonic Dungeon."
+				"Có thể tìm thêm Netherite trong rương tại Trial Spire và Chthonic Dungeon."
 			]
 			icon: "minecraft:netherite_ingot"
 			id: "4500DA650E70DC0A"
@@ -1211,9 +1211,9 @@
 		}
 		{
 			description: [
-				"Terramity sở hữu hệ thống nâng cấp theo bậc gồm 13 bộ giáp, vũ khí và công cụ mới với hiệu ứng riêng biệt chờ bạn khám phá."
+				"Terramity sở hữu hệ thống nâng cấp theo bậc gồm 13 bộ giáp, vũ khí và công cụ mới với hiệu ứng riêng biệt chờ chiến binh khám phá."
 				""
-				"Hướng phát triển của bạn sẽ gắn liền với các khuôn giáp và nguyên liệu rơi từ những con trùm mạnh mẽ."
+				"Hướng phát triển sẽ gắn liền với các khuôn giáp và nguyên liệu rơi từ những con trùm mạnh mẽ."
 				""
 				"Hãy bắt đầu từ những nền tảng cơ bản nhất..."
 				"{@pagebreak}"

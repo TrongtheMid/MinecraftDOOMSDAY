@@ -512,7 +512,7 @@
 			y: 7.5d
 		}
 		{
-			description: ["Tuyệt đối đừng mở ngay trong căn cứ của bạn."]
+			description: ["Tuyệt đối đừng mở ngay trong căn cứ."]
 			icon: "kubejs:infinity_golem_summoner"
 			id: "040B2B5E4DB1AF60"
 			rewards: [{

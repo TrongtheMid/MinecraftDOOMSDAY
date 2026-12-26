@@ -38,7 +38,7 @@
 					elevate_perms: true
 					id: "6239427495435EB5"
 					silent: true
-					title: "Đặt lại Origin của bạn"
+					title: "Đặt lại Origin"
 					type: "command"
 				}
 				{
@@ -121,8 +121,8 @@
 				""
 				"Yêu cầu nộp 3 cánh cửa sắt làm bước xác nhận an toàn."
 				"&7Tránh việc bấm nhầm ngoài ý muốn.&r"
-				"Bước này giúp đảm bảo bạn đã đọc kỹ cảnh báo trước khi đổi nghề."
-				"&7Sau khi xác nhận bạn sẽ được hoàn lại toàn bộ nguyên liệu.&r"
+				"Bước này giúp đảm bảo đã đọc kỹ cảnh báo trước khi đổi nghề."
+				"&7Sau khi xác nhận sẽ được hoàn lại toàn bộ nguyên liệu.&r"
 			]
 			icon: "minecraft:iron_door"
 			id: "15F2FBEE0239591E"

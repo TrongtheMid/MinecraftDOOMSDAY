@@ -43,7 +43,7 @@ const STORY_SCENES = {
         "lines": [
             "Thân hình khổng lồ của Swampjaw trượt dài rồi chìm nghỉm xuống lớp bùn sâu, để lại những vòng sóng đục ngầu tan dần vào bóng tối.",
             "Con quái thú ngủ quên suốt nhiều thế kỷ dưới đáy đầm lầy cuối cùng đã ngừng săn mồi, giải thoát cả vùng đất ngập nước khỏi nỗi kinh hoàng âm ỉ.",
-            "Từ những vết thương và trận đánh liên tiếp, chúng tôi dần nhận ra sự hỗn loạn trên mặt đất không phải ngẫu nhiên — mọi thứ đều có nguồn gốc.",
+            "Từ những vết thương và trận đánh liên tiếp, chúng ta dần nhận ra sự hỗn loạn trên mặt đất không phải ngẫu nhiên — mọi thứ đều có nguồn gốc.",
             "Chiếc la bàn cổ chợt quay mạnh về phía cánh rừng già, nơi một mê cung dưới lòng đất vẫn đang không ngừng bơm quái vật tràn ra khắp đại lục."
         ],
         "actionbar": "» Tiếp theo: Tìm dungeonnowloading:labyrinth phá hủy Chaos Spawner «"
@@ -119,7 +119,7 @@ const STORY_SCENES = {
             "Lớp giáp băng vĩnh cửu vỡ vụn thành cơn mưa tinh thể, chấm dứt chuỗi ngày canh giữ cô độc của Frostbitten Golem giữa ngôi đền tuyết hoang.",
             "Hơi lạnh thấu xương từng đóng băng cả không khí trong hành lang dần dịu lại, để lộ những bức phù điêu cổ bị tuyết chôn vùi suốt nhiều thế hệ.",
             "Cũng như những người gác đền thời tiền sử khác, nó chưa từng rời vị trí — ngay cả khi nền văn minh mà nó bảo vệ đã biến mất từ rất lâu.",
-            "Khi bão tuyết bên ngoài lắng xuống, chúng tôi rời khỏi ngôi đền băng, tiếp tục lần theo dấu vết của những sinh vật huyền thoại còn sót lại."
+            "Khi bão tuyết bên ngoài lắng xuống, chúng ta rời khỏi ngôi đền băng, tiếp tục lần theo dấu vết của những sinh vật huyền thoại còn sót lại."
         ],
         "actionbar": ""
     },
@@ -238,7 +238,7 @@ const STORY_SCENES = {
             "Tiếng rít chói tai trong Insufferable Crypt đột ngột tắt ngấm; con mắt khổng lồ bị xiềng xích vỡ tan, kéo theo toàn bộ xúc tu đen đặc hóa thành khói bụi.",
             "Giữa đống tro lạnh rơi ra viên Boss Stem Cell vẫn khẽ đập nhịp như một trái tim sống còn vương hơi ấm dị giới.",
             "Ở một nơi rất xa, tiếng ổ khóa cổ đại vỡ bung vọng qua không gian — phong ấn ngăn chặn cánh cổng Địa Ngục Nether cuối cùng đã bị gỡ bỏ!",
-            "Nhưng trước khi dựng khung Hắc Diện Thạch bước xuống biển lửa, lời đồn về thánh địa Court of Gnomes và vị vua nổi loạn Gob buộc chúng tôi phải quay lại mặt đất một lần nữa."
+            "Nhưng trước khi dựng khung Hắc Diện Thạch bước xuống biển lửa, lời đồn về thánh địa Court of Gnomes và vị vua nổi loạn Gob buộc chúng ta phải quay lại mặt đất một lần nữa."
         ],
         "actionbar": "» Cổng Nether đã mở! Tiếp theo: Tìm terramity:court_of_gnomes gọi Gob «"
     },
@@ -252,7 +252,7 @@ const STORY_SCENES = {
         "lines": [
             "Vua của loài Gnome đổ sập xuống sảnh đá vàng giữa những tàn lửa cuối cùng, kết thúc cơn thịnh nộ bùng lên từ bức tượng cổ.",
             "Thế nhưng bầu trời bên ngoài không hề sáng lên — trái lại, một hồi chuông vô hình trầm đục bất ngờ vang dội khắp đại lục.",
-            "Gió bỗng đổi chiều lạnh buốt, những đám mây tro kéo về dày đặc hơn như thể cả thế giới vừa thực sự nhận ra sự tồn tại của chúng tôi."
+            "Gió bỗng đổi chiều lạnh buốt, những đám mây tro kéo về dày đặc hơn như thể cả thế giới vừa thực sự nhận ra sự tồn tại của chúng ta."
         ],
         "actionbar": "» Giai Đoạn 1 kích hoạt! Tiếp theo: Gọi sét gần Sniffer triệu hồi Super Sniffer «"
     },
@@ -292,7 +292,7 @@ const STORY_SCENES = {
         "lines": [
             "Tiếng nổ cuối cùng rung chuyển căn hầm đá dưới lòng Nether, đánh tan thực thể ba đầu mang hơi thở khô héo rút cạn mọi sự sống.",
             "Giữa làn khói đen đặc chỉ còn lại viên Nether Star trắng muốt lơ lửng, tỏa ra thứ ánh sáng lạnh lẽo đủ sức phá vỡ phong ấn cánh cổng The End.",
-            "Trước khi liều lĩnh đối mặt Con Rồng Hư Không, chúng tôi cần vượt qua khung cổng ánh sáng bước lên Thiên Giới The Aether để rèn luyện sức mạnh mới."
+            "Trước khi liều lĩnh đối mặt Con Rồng Hư Không, chúng ta cần vượt qua khung cổng ánh sáng bước lên Thiên Giới The Aether để rèn luyện sức mạnh mới."
         ],
         "actionbar": "» Cổng The End mở! Tiếp theo: The Aether và Trial Guardian «"
     },
@@ -484,7 +484,7 @@ const STORY_SCENES = {
         "lines": [
             "Đôi cánh pha lê rực sáng ánh cực quang của Aether Dragon vỡ thành hàng vạn mảnh ánh sáng, chậm rãi trôi dạt khắp biển mây trắng xóa.",
             "Không còn tiếng gầm vang trời, không còn cơn bão cuồng nộ — khúc bi ca dài đằng đẵng của Thiên Giới The Aether cuối cùng đã khép lại trọn vẹn.",
-            "Đứng trên hòn đảo cao nhất giữa bầu trời xanh trong vắt, tôi hiểu rõ vì sao thế giới bên dưới từng được truyền tụng đẹp đến nhường nào.",
+            "Đứng trên hòn đảo cao nhất giữa bầu trời xanh trong vắt, ta hiểu rõ vì sao thế giới bên dưới từng được truyền tụng đẹp đến nhường nào.",
             "Và chính hình ảnh ấy càng củng cố quyết tâm giành lại bầu trời xanh cho mặt đất đang chìm trong tro bụi phía dưới."
         ],
         "actionbar": "★ Đã chinh phục trọn vẹn Thiên Giới The Aether! ★"
@@ -497,8 +497,8 @@ const STORY_SCENES = {
         "sound": "minecraft:item.book.page_turn",
         "pitch": 0.9,
         "lines": [
-            "Từ biển lửa Nether đến chín tầng mây trắng The Aether, chúng tôi đã đi qua ranh giới giữa sự sống và cái chết.",
-            "Cánh hoa Aether Lyra ép vào trang sổ của tôi vẫn còn tỏa sáng — như một lời hẹn cho ngày bình yên."
+            "Từ biển lửa Nether đến chín tầng mây trắng The Aether, chúng ta đã đi qua ranh giới giữa sự sống và cái chết.",
+            "Cánh hoa Aether Lyra ép vào trang sổ của ta vẫn còn tỏa sáng — như một lời hẹn cho ngày bình yên."
         ],
         "actionbar": "» Đã đọc xong Chương III! Chặng 4: Bước vào The End đánh Ender Dragon «"
     },
@@ -513,7 +513,7 @@ const STORY_SCENES = {
             "Giữa bầu trời không một ánh sao, cơ thể Ender Dragon — kẻ bị ba tầng bóng tối cường hóa đến mức kinh hoàng — vỡ tung thành muôn vàn tia sáng tím.",
             "Cả hòn đảo đá vàng bừng sáng trong vài giây rồi rơi vào sự tĩnh lặng rợn người, như thể hành trình sinh tử cuối cùng đã đi đến hồi kết.",
             "Thế nhưng ngay sau lưng ánh sáng ấy, ba vết nứt đỏ thẫm bất ngờ xé toạc nền trời đen của Hư Không.",
-            "Ender Dragon chưa bao giờ là trùm cuối: nó chỉ là ổ khóa cuối cùng giữ Tam Đại Chiến Dịch không tràn ra ngoài — và chúng tôi vừa tự tay mở khóa nó."
+            "Ender Dragon chưa bao giờ là trùm cuối: nó chỉ là ổ khóa cuối cùng giữ Tam Đại Chiến Dịch không tràn ra ngoài — và chúng ta vừa tự tay mở khóa nó."
         ],
         "actionbar": "» Đã mở Chương IV Tiểu Thuyết! Chặng 5: Tam Đại Chiến Dịch «"
     },
@@ -571,7 +571,7 @@ const STORY_SCENES = {
         "pitch": 0.9,
         "lines": [
             "Con rồng của Hư Không đã ngã xuống, nhưng bầu trời lại nứt toác những vết đỏ thẫm đáng sợ.",
-            "Hồi kết giả dối vỡ tan — nhưng sáu người chúng tôi vẫn không ai chịu buông kiếm."
+            "Hồi kết giả dối vỡ tan — nhưng sáu người chúng ta vẫn không ai chịu buông kiếm."
         ],
         "actionbar": "» Đã đọc xong Chương IV! Chặng 5: Bắt đầu Tam Đại Chiến Dịch «"
     },
@@ -644,7 +644,7 @@ const STORY_SCENES = {
         "pitch": 0.9,
         "lines": [
             "Những lá bài ma thuật cuối cùng của Dame Fortuna bốc cháy thành tro tím rồi bay tán loạn theo cơn gió đêm.",
-            "Nụ cười giễu cợt sau chiếc mặt nạ quý tộc tan biến — trên bàn cược đổi bằng chính mạng sống này, vận may cuối cùng đã nghiêng về phía chúng tôi.",
+            "Nụ cười giễu cợt sau chiếc mặt nạ quý tộc tan biến — trên bàn cược đổi bằng chính mạng sống này, vận may cuối cùng đã nghiêng về phía chúng ta.",
             "Hàng loạt cái bẫy và phép đổi vận của nữ thần cờ bạc chấm dứt hoàn toàn giữa khoảng đất trống tan hoang.",
             "Và khi chiếc Dusk Key lạnh buốt khẽ rung lên, một giai điệu u buồn khác lại báo hiệu cuộc chạm trán cuối cùng giữa đêm khuya."
         ],
@@ -661,7 +661,7 @@ const STORY_SCENES = {
             "Vũ điệu kiếm sắc lạnh của Rosalyne dừng hẳn dưới ánh trăng mờ, nhát chém cuối cùng tan thành làn sương bạc lặng lẽ rơi xuống cỏ.",
             "Khúc bi ca vang vọng suốt đêm sâu khép lại, để lại cảm giác lắng đọng nhiều hơn là niềm hân hoan chiến thắng.",
             "Không còn những lời mời gọi kỳ bí từ bóng tối nữa — toàn bộ các thực thể dị thường của Meet Your Fight đã yên giấc.",
-            "Đêm trở lại vẻ tĩnh mịch vốn có trước khi chúng tôi quay về với chiến trường khốc liệt của Tam Đại Chiến Dịch."
+            "Đêm trở lại vẻ tĩnh mịch vốn có trước khi chúng ta quay về với chiến trường khốc liệt của Tam Đại Chiến Dịch."
         ],
         "actionbar": ""
     },
@@ -675,7 +675,7 @@ const STORY_SCENES = {
         "lines": [
             "Đôi tay xương trắng từng nắm chặt chuôi kiếm suốt hàng trăm năm rốt cuộc cũng buông lỏng trên nền phần mộ cổ.",
             "Từng là chiến binh bất bại của một kỷ nguyên đã mất, ông ta không mang dã tâm hủy diệt — chỉ bị lời nguyền ép cầm kiếm mãi không dừng.",
-            "Chiến thắng trước Old Champion không mang lại sự nhẹ nhõm, mà chỉ khiến chúng tôi thấm thía nỗi cô độc của những anh hùng bị thời gian bỏ quên.",
+            "Chiến thắng trước Old Champion không mang lại sự nhẹ nhõm, mà chỉ khiến chúng ta thấm thía nỗi cô độc của những anh hùng bị thời gian bỏ quên.",
             "Con đường của Bát Đại Cô Vương mới chỉ bắt đầu; phía trước là Thánh Đường Phục Sinh của vị hiệp sĩ không thể chết."
         ],
         "actionbar": ""
@@ -721,7 +721,7 @@ const STORY_SCENES = {
             "Fallen Icon vỡ thành hàng ngàn đốm sáng bạc trôi lững lờ quanh Old Moon Altar rồi tan biến vào bầu trời đêm.",
             "Từng là biểu tượng ánh trăng được muôn người tôn kính, nay lớp vỏ trống rỗng đầy đau đớn ấy cuối cùng đã được giải thoát.",
             "Tế đàn cổ trở nên yên ắng lạ thường, ánh bạc nhạt dần cho tới khi chỉ còn lại màu tro quen thuộc của thế giới.",
-            "Từ nơi đây, dấu vết kỳ dị của huyền thoại thứ năm lại dẫn chúng tôi hướng về tán rừng sồi tối."
+            "Từ nơi đây, dấu vết kỳ dị của huyền thoại thứ năm lại dẫn chúng ta hướng về tán rừng sồi tối."
         ],
         "actionbar": ""
     },
@@ -851,8 +851,8 @@ const STORY_SCENES = {
         "sound": "minecraft:item.book.page_turn",
         "pitch": 0.9,
         "lines": [
-            "Ba chiến dịch đẫm máu đã khép lại, và con dao tế lễ Sacrificial Dirk đã thành hình trong tay chúng tôi.",
-            "Đêm cuối cùng bên ánh than hồng, tôi và Lyra đã đặt ra một lời hẹn giản dị cho ngày sau trận chiến cuối."
+            "Ba chiến dịch đẫm máu đã khép lại, và con dao tế lễ Sacrificial Dirk đã thành hình trong tay chúng ta.",
+            "Đêm cuối cùng bên ánh than hồng, ta và Lyra đã đặt ra một lời hẹn giản dị cho ngày sau trận chiến cuối."
         ],
         "actionbar": "» Đã đọc xong Chương V! Mở cổng Macabre bước vào Chặng Cuối «"
     },

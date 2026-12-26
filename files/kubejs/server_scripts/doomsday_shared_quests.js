@@ -193,7 +193,7 @@ ServerEvents.commandRegistry(function (event) {
 
                 // Người chơi thường -> tự đồng bộ bản thân vào đội chung
                 if (ddSyncPlayerToSharedTeam(stSrv, stCaller, true)) {
-                    stCaller.tell("§6» Bạn đã ở trong Tiến Trình Nhiệm Vụ Chung của toàn server!");
+                    stCaller.tell("§6» Đã ở trong Tiến Trình Nhiệm Vụ Chung của toàn server!");
                     return 1;
                 }
                 return 0;

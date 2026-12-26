@@ -494,7 +494,7 @@
 		}
 		{
 			description: [
-				"Bạn có thể mở khóa kỹ năng trực tiếp trong bảng kỹ năng bằng phím N"
+				"Có thể mở khóa kỹ năng trực tiếp trong bảng kỹ năng bằng phím N"
 				"hoặc nhặt sách kỹ năng rơi ra từ quái vật và rương kho báu."
 			]
 			id: "1BB80EFAF92EF995"

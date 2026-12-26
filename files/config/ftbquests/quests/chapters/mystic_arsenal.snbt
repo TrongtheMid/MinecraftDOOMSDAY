@@ -243,7 +243,7 @@
 		}
 		{
 			description: [
-				"          &l&0Cơn cuồng nộ sâu trong lòng bạn&r"
+				"          &l&0Cơn cuồng nộ sâu trong lòng ngươi&r"
 				"              &l&4Hãy để nó chiếm lấy tất cả&r"
 			]
 			id: "20C4940EFCCD85C3"
@@ -382,10 +382,10 @@
 			shape: "square"
 			tasks: [{
 				id: "2278395CA9222A7C"
-				title: "Tôi đã vứt nó đi rồi"
+				title: "Ta đã vứt nó đi rồi"
 				type: "checkmark"
 			}]
-			title: "Bạn đã lỡ vứt mất rồi sao?"
+			title: "Ngươi đã lỡ vứt mất rồi sao?"
 			x: 0.0d
 			y: -2.0d
 		}
@@ -426,9 +426,9 @@
 		}
 		{
 			description: [
-				"&l&cLưỡi kiếm của bạn thấu hiểu&r"
+				"&l&cLưỡi kiếm của ngươi thấu hiểu&r"
 				"                  &0&lSự thật&r"
-				"            &4&lVề con đường bạn đã chọn.&r"
+				"            &4&lVề con đường ngươi đã chọn.&r"
 			]
 			id: "0A9E9CAC1B7E46F7"
 			rewards: [{

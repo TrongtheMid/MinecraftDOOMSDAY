@@ -194,9 +194,9 @@
 		{
 			dependencies: ["2932C7DEBC10B9D3"]
 			description: [
-				"Nếu đã đi tới chặng này, bạn đã mạnh lên rất nhiều, nhưng thử thách phía trước sẽ còn khốc liệt hơn nữa."
+				"Nếu đã đi tới chặng này, chiến binh đã mạnh lên rất nhiều, nhưng thử thách phía trước sẽ còn khốc liệt hơn nữa."
 				""
-				"Để rèn các bộ giáp này, bạn cần Black Matter cùng khuôn rèn rơi từ &6Trial Guardian&r hoặc &7Ultra Sniffer&r. Nên farm khuôn từ &6Trial Guardian&r vì dễ hơn nhiều."
+				"Để rèn các bộ giáp này, cần Black Matter cùng khuôn rèn rơi từ &6Trial Guardian&r hoặc &7Ultra Sniffer&r. Nên farm khuôn từ &6Trial Guardian&r vì dễ hơn nhiều."
 				"{@pagebreak}"
 				"Tìm thấy ở lớp trần Bedrock trên đỉnh Nether."
 				""
@@ -229,7 +229,7 @@
 				"6BE05A6F132665B8"
 			]
 			description: [
-				"Khi đã trang bị đầy đủ vũ khí, giáp và trang sức mạnh nhất, bạn mới nên khiêu chiến Ultra Sniffer."
+				"Chỉ khi đã trang bị đầy đủ vũ khí, giáp và trang sức mạnh nhất mới nên khiêu chiến Ultra Sniffer."
 				""
 				"Ultra Sniffer rơi nguyên liệu quan trọng của hầu hết các trùm cùng nhiều trang sức cực phẩm."
 				""
@@ -262,7 +262,7 @@
 				"1A7701358F28775C"
 			]
 			description: [
-				"Sau khi gom đủ Black Matter, bạn cần thêm nguyên liệu để luyện thỏi bậc 2:"
+				"Sau khi gom đủ Black Matter, cần thêm nguyên liệu để luyện thỏi bậc 2:"
 				""
 				"4 &dIridium Ingot&f, 1 Dark Matter và 4 nguyên liệu tương ứng:"
 				""
@@ -300,7 +300,7 @@
 		{
 			dependencies: ["499A45A175DD95EC"]
 			description: [
-				"Khi sở hữu cúp bậc 2, bạn có thể khai thác Profanum Ore."
+				"Khi sở hữu cúp bậc 2, có thể khai thác Profanum Ore."
 				""
 				"&6Profanum&f là nguyên liệu nền của mọi thỏi bậc 3 và các thiết bị tối thượng như Moondrill Cannon."
 				""
@@ -330,25 +330,25 @@
 				"5D9252B669B888FE"
 			]
 			description: [
-				"Chúc mừng bạn đã đi đến đỉnh cao này!"
+				"Chúc mừng đã đi đến đỉnh cao này!"
 				""
-				"Bạn đang đứng ở đỉnh cao nhất của Terramity, hãy chuẩn bị cả trang bị lẫn tinh thần cho những trận chiến khắc nghiệt nhất."
+				"Chiến binh đang đứng ở đỉnh cao nhất của Terramity, hãy chuẩn bị cả trang bị lẫn tinh thần cho những trận chiến khắc nghiệt nhất."
 				""
 				"Đầu tiên,"
 				"ba bộ giáp bậc 3 này không cần khuôn nâng cấp."
 				""
-				"Thay vào đó, bạn cần Antiprism rơi từ Archmage Gundalf."
+				"Thay vào đó, cần Antiprism rơi từ Archmage Gundalf."
 				""
-				"Bạn không cần đánh Gundalf quá nhiều lần vì Antiprism có thể nhân bản bằng Prismatic Jewel."
+				"Không cần đánh Gundalf quá nhiều lần vì Antiprism có thể nhân bản bằng Prismatic Jewel."
 				"{@pagebreak}"
 				"Cách kiếm các thỏi kim loại bậc 3 cho ba bộ giáp tối thượng:"
 				""
-				"Với &9Nyxium&f, bạn cần Opaline Moonstone."
+				"Với &9Nyxium&f, cần Opaline Moonstone."
 				"Thu được bằng cách dùng Moondrill Cannon bắn thẳng lên mặt trăng vào đêm trăng tròn."
 				""
-				"Với &eReverium&f, bạn cần lông vũ rơi từ trùm phụ Virtue."
+				"Với &eReverium&f, cần lông vũ rơi từ trùm phụ Virtue."
 				""
-				"Với &5Exodium&f, bạn cần Cracked Ectoprism."
+				"Với &5Exodium&f, cần Cracked Ectoprism."
 				"Tạo ra bằng cách thả Empty Essence vào hố đen Blackhole."
 			]
 			id: "3699BCBBF3B6FD50"
@@ -784,7 +784,7 @@
 			description: [
 				"Triệu hồi bằng cách đặt Occult Fabric lên Offering Pedestal tại Chthonic Cathedral trong Nether."
 				""
-				"Trận chiến gồm hai giai đoạn: đầu tiên bạn phải đối đầu cùng lúc &6Enchanter Merlin&f và &6Sorceress Circe&f."
+				"Trận chiến gồm hai giai đoạn: đầu tiên phải đối đầu cùng lúc &6Enchanter Merlin&f và &6Sorceress Circe&f."
 				""
 				"Khi hạ cả hai ở gần nhau, xác họ sẽ hợp nhất để triệu hồi &6Archmage Gundalf&f."
 			]
@@ -1034,7 +1034,7 @@
 		{
 			dependencies: ["05D0AF91008E3155"]
 			description: [
-				"Để mở khóa chặng tiếp theo, bạn cần hoàn thành:"
+				"Để mở khóa chặng tiếp theo, cần hoàn thành:"
 				"Chương &l&6Dungeons-and-Combat&r"
 				"Chương &l&6Marium's-Bosses&r"
 			]

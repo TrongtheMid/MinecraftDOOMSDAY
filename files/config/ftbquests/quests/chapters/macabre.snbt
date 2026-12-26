@@ -32572,8 +32572,8 @@
 				"0C6E4598BCC5102C"
 			]
 			description: [
-				"Chúc mừng bạn đã đi tới chặng cuối cùng."
-				"Giờ bạn đã có thể mở lối vào cõi ác mộng Macabre."
+				"Chúc mừng ngươi đã đi tới chặng cuối cùng."
+				"Giờ ngươi đã có thể mở lối vào cõi ác mộng Macabre."
 				"&l&4Chiều không gian này mang phong cách kinh dị đen tối, hãy chuẩn bị tinh thần trước khi bước vào.&r"
 			]
 			hide_until_deps_complete: true
@@ -32674,7 +32674,7 @@
 		{
 			dependencies: ["4807DF76B710A9A7"]
 			description: [
-				"Có tỷ lệ ban thưởng mỗi lần sử dụng và hỗ trợ bạn đánh trùm khác, miễn là bạn không tấn công kẻ đã lập giao ước. Nếu phản bội, &4&lcái giá phải trả sẽ rất đắt."
+				"Có tỷ lệ ban thưởng mỗi lần sử dụng và hỗ trợ ngươi đánh trùm khác, miễn là ngươi không tấn công kẻ đã lập giao ước. Nếu phản bội, &4&lcái giá phải trả sẽ rất đắt."
 				""
 				"&8Chỉ có thể sử dụng mỗi ngày một lần."
 			]

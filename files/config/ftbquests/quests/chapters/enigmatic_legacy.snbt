@@ -2292,11 +2292,11 @@
 				""
 				"Mọi người chơi đều nhận sẵn chiếc nhẫn này trong túi đồ khi mới bắt đầu."
 				""
-				"Một khi đã đeo lên tay, bạn sẽ không thể tháo nó ra nữa."
+				"Một khi đã đeo lên tay, ngươi sẽ không thể tháo nó ra nữa."
 				""
 				"Đeo nó sẽ thay đổi vĩnh viễn lối chơi và đẩy độ khó lên mức cực kỳ khắc nghiệt."
 				""
-				"Đổi lại, bạn có thể chế tạo và sử dụng những thánh vật độc nhất vô nhị."
+				"Đổi lại, ngươi có thể chế tạo và sử dụng những thánh vật độc nhất vô nhị."
 				"{@pagebreak}"
 				"Vật phẩm rơi đặc biệt từ một số sinh vật:"
 				""
@@ -2348,7 +2348,7 @@
 				""
 				"Quặng dùng để luyện thỏi Etherium chỉ có thể tìm thấy tại các End City."
 				""
-				"Thu thập đủ Etherium Ore là một thử thách lớn nếu bạn muốn rèn trọn bộ giáp và công cụ."
+				"Thu thập đủ Etherium Ore là một thử thách lớn nếu muốn rèn trọn bộ giáp và công cụ."
 				""
 				"Công cụ cần ít thỏi hơn giáp, nhưng bù lại đòi hỏi thêm Ender Rod chế từ Astral Dust."
 			]
@@ -2480,7 +2480,7 @@
 		{
 			dependencies: ["133154C8444D452C"]
 			description: [
-				"Spellstones hoàn toàn khác biệt so với phần lớn trang sức bạn từng tìm thấy."
+				"Spellstones hoàn toàn khác biệt so với phần lớn trang sức ngươi từng tìm thấy."
 				""
 				"Chúng là khởi nguồn và vật chứa phép thuật nguyên tố hùng mạnh, ban cho người đeo sức mạnh vượt xa giới hạn phàm nhân."
 				""
@@ -2489,7 +2489,7 @@
 				"{@pagebreak}"
 				"&5&oVa chạm, giằng xé và nuốt chửng lẫn nhau, tạo nên hỗn mang tuyệt đối."
 				"&5&oTừ giữa hỗn mang ấy, chúng ra đời và gói gọn sức mạnh đủ bền bỉ qua hàng vạn kỷ nguyên."
-				"&5&oQua vô vàn kỷ nguyên, cho tới ngày bạn xuất hiện..."
+				"&5&oQua vô vàn kỷ nguyên, cho tới ngày ngươi xuất hiện..."
 				""
 				"Giờ đây gần như không thể bắt gặp chúng xuất hiện tự nhiên nữa."
 				""
@@ -2550,9 +2550,9 @@
 			description: [
 				"Hơn 90% thông tin về Enigmatic Legacy &l&n&4CHỈ CÓ TRONG CUỐN SÁCH NÀY&r. Toàn bộ hướng dẫn chi tiết đều được tích hợp sẵn trong game."
 				""
-				"Chương này chỉ điểm qua các mốc chính, bạn hãy mở sách để tra cứu sâu hơn khi cần."
+				"Chương này chỉ điểm qua các mốc chính; hãy mở sách để tra cứu sâu hơn khi cần."
 				""
-				"&6Cần nộp một thỏi sắt để xác nhận bạn đã đọc kỹ hướng dẫn."
+				"&6Cần nộp một thỏi sắt để xác nhận đã đọc kỹ hướng dẫn."
 			]
 			icon: "enigmaticlegacy:the_acknowledgment"
 			id: "133154C8444D452C"
@@ -2946,7 +2946,7 @@
 		}
 		{
 			dependencies: ["38D6971551A08950"]
-			description: ["Rơi ra khi hạ gục Ender Dragon trong khi bạn đã đeo nhẫn hơn 99.5% tổng thời gian chơi."]
+			description: ["Rơi ra khi hạ gục Ender Dragon trong khi đã đeo nhẫn hơn 99.5% tổng thời gian chơi."]
 			id: "07608E514D30A827"
 			subtitle: "Xem trực tiếp mô tả vật phẩm"
 			tasks: [{
@@ -2959,7 +2959,7 @@
 		}
 		{
 			dependencies: ["38D6971551A08950"]
-			description: ["Xuất hiện trong chiếc rương End City đầu tiên bạn mở."]
+			description: ["Xuất hiện trong chiếc rương End City đầu tiên ngươi mở."]
 			id: "1C307E515AE26E6D"
 			subtitle: "Xem trực tiếp mô tả vật phẩm"
 			tasks: [{
@@ -2973,12 +2973,12 @@
 		{
 			dependencies: ["38D6971551A08950"]
 			description: [
-				"Phòng trường hợp bạn không xem được chú giải kỹ năng của Epic Fight:"
+				"Phòng trường hợp không xem được chú giải kỹ năng của Epic Fight:"
 				""
 				"&6+150% &dsát thương lên cư dân The End"
 				"&6+600% &dlực đẩy lùi lên cư dân The End"
 				""
-				"&9Vật phẩm này còn sở hữu thêm nhiều năng lực ẩn chờ bạn tự khám phá.&f"
+				"&9Vật phẩm này còn sở hữu thêm nhiều năng lực ẩn chờ ngươi tự khám phá.&f"
 			]
 			icon: {
 				Count: 1

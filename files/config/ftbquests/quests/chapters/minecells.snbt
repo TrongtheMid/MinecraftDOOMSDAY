@@ -5147,7 +5147,7 @@
 		}
 		{
 			dependencies: ["099D709CA7B89E21"]
-			description: ["Đứng chờ sẵn ngay khi bạn đặt chân lên cầu Black Bridge trong Minecells."]
+			description: ["Đứng chờ sẵn ngay khi đặt chân lên cầu Black Bridge trong Minecells."]
 			id: "53A754CF19DB4F62"
 			rewards: [{
 				id: "5FB1907FA51B64B4"
@@ -5190,7 +5190,7 @@
 		}
 		{
 			description: [
-				"Bạn có thể tìm thấy cánh cổng vào Minecells rải rác trên Overworld."
+				"Có thể tìm thấy cánh cổng vào Minecells rải rác trên Overworld."
 				"&l&4Nếu cánh cổng nằm ngay tọa độ 0, 0&r"
 				"&l&4thì đó là cổng lỗi, TUYỆT ĐỐI KHÔNG bước vào!&r"
 			]

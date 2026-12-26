@@ -813,7 +813,7 @@
 		}
 		{
 			dependency_requirement: "one_completed"
-			description: ["Giờ bạn có thể chế tạo trực tiếp ngay trong ba lô."]
+			description: ["Giờ đã có thể chế tạo trực tiếp ngay trong ba lô."]
 			id: "30C5B843605EBDB1"
 			tasks: [{
 				id: "49797415E02F08BA"
@@ -836,7 +836,7 @@
 			y: 0.0d
 		}
 		{
-			description: ["Giờ bạn có thể nấu nướng trực tiếp ngay trong ba lô!"]
+			description: ["Giờ đã có thể nấu nướng trực tiếp ngay trong ba lô!"]
 			id: "3B1F41D2F7D5BB1F"
 			tasks: [{
 				id: "215B2062AD0DFA9E"
@@ -860,7 +860,7 @@
 			description: [
 				"Vũ khí cận chiến kiêm dụng cụ nấu ăn lợi hại."
 				""
-				"Bạn chỉ nhận được 3 hình nộm tập đánh, hãy giữ cẩn thận kẻo mất."
+				"Chỉ nhận được 3 hình nộm tập đánh, hãy giữ cẩn thận kẻo mất."
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
