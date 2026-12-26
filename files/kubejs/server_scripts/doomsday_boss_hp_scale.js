@@ -1,8 +1,8 @@
 // priority: 5
 // MODDOOMSDAY — Cơ chế tăng máu Boss theo số người chơi ONLINE trong server (tăng một chiều, KHÔNG BAO GIỜ giảm)
 // - Chạy 100% phía Server (KubeJS ES5 + fallback SRG Forge 1.20.1) -> bạn bè KHÔNG cần cập nhật client.
-// - Công thức mặc định: +30% máu tối đa cho mỗi người chơi online thêm (từ người thứ 2 trở đi):
-//     1 người = x1.0 | 2 người = x1.3 | 3 người = x1.6 | 4 người = x1.9 | 5 người = x2.2 | 6 người = x2.5
+// - Công thức mặc định: +15% máu tối đa cho mỗi người chơi online thêm (từ người thứ 2 trở đi):
+//     1 người = x1.0 | 2 người = x1.15 | 3 người = x1.30 | 4 người = x1.45 | 5 người = x1.60 | 6 người = x1.75
 // - Cơ chế "đỉnh một chiều" (high-water mark):
 //     + Khi số người online TĂNG lên vượt đỉnh cũ của Boss -> tăng max_health & giữ nguyên % máu hiện tại.
 //     + Khi người chơi THOÁT server -> KHÔNG BAO GIỜ giảm máu của Boss nữa.
@@ -16,7 +16,7 @@ var DD_BHS_MOD_NAME = "doomsday_boss_player_scale";
 
 var DD_BHS_CFG = {
     enabled: true,
-    bonusPerPlayer: 0.30 // +30% máu tối đa cho mỗi người chơi thêm (trên 1 người)
+    bonusPerPlayer: 0.15 // +15% máu tối đa cho mỗi người chơi thêm (trên 1 người)
 };
 
 var DD_BHS_BOSSES = {
@@ -482,9 +482,9 @@ ServerEvents.commandRegistry(function (event) {
             )
             .then(Commands.literal("reset").executes(function (ctx) {
                 DD_BHS_CFG.enabled = true;
-                DD_BHS_CFG.bonusPerPlayer = 0.30;
+                DD_BHS_CFG.bonusPerPlayer = 0.15;
                 ddBhsSaveConfig(ctx.source.server);
-                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, +30%/người online thêm (chỉ tăng, không giảm)."), false);
+                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, +15%/người online thêm (chỉ tăng, không giảm)."), false);
                 return 1;
             }))
     );
