@@ -41,8 +41,8 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(36, () => {
         const titleNbt = `{bold:1, size:2.5f, wrap:1, slideup:1, slideoutdown:1, y:-24.0f, color:"gold"}`;
         const subNbt = `{italic:1, size:1.35f, wrap:1, slideup:1, slideoutdown:1, y:10.0f, color:"gray"}`;
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 BIÊN NIÊN SỬ TRO TÀN`);
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Ngày Ấn Tín Bình Minh Vỡ Tan`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 ASHFALL`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Biên Niên Sử Tro Tàn • by Noirius`);
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
@@ -87,8 +87,8 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(hintTick + 120, () => {
         let introHeaderJson = JSON.stringify([
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-            { text: "✦ BIÊN NIÊN SỬ TRO TÀN ✦", color: "gold", bold: true },
-            { text: "\n  Ngày Ấn Tín Bình Minh Vỡ Tan", color: "gray", italic: true }
+            { text: "✦ ASHFALL — BIÊN NIÊN SỬ TRO TÀN ✦", color: "gold", bold: true },
+            { text: "\n  Ngày Ấn Tín Bình Minh Vỡ Tan • by Noirius", color: "gray", italic: true }
         ]);
         server.runCommandSilent(`tellraw ${name} ${introHeaderJson}`);
         introLines.forEach(line => {

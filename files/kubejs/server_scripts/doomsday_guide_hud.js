@@ -375,7 +375,7 @@ function computeCurrentObjective(server) {
 
     return {
         accent: "#FFFFD700",
-        stage: "★ BIÊN NIÊN SỬ TRO TÀN ★",
+        stage: "★ ASHFALL • BIÊN NIÊN SỬ TRO TÀN ★",
         title: "Bình Minh Sau Ngày Tận Thế",
         line1: "• Đã hoàn tất toàn bộ 6 chặng chính!",
         line2: "• Nhấn ] đọc Chương VI và Lời Kết",
@@ -852,7 +852,7 @@ function sendGuidePage(server, playerName, pageNum) {
 
     const header = JSON.stringify([
         { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-        { text: "✦ HƯỚNG DẪN PHÍM TẮT MODDOOMSDAY ✦\n", color: "gold", bold: true },
+        { text: "✦ HƯỚNG DẪN PHÍM TẮT ASHFALL ✦\n", color: "gold", bold: true },
         { text: "  " + page.title, color: "yellow", bold: true }
     ]);
     server.runCommandSilent(`tellraw ${playerName} ${header}`);

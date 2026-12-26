@@ -1,3 +1,3 @@
-version=2026.12.26.0247
-released_at=2026-12-26 02:47:59
-note=Giam toan bo sat thuong theo % mau xuong 0.5%-1.0% maxHP, tran can chien 1000 HP, can bang Boss HP x2 / Boss Combat / dan kien truc & sua loi KubeJS
+version=2026.12.26.1114
+released_at=2026-12-26 11:14:22
+note=Bat hien thi mau Boss & Mob dang so (Jade), tang mat do cong trinh ~1.9x + chong de (minDist 80 & sua 17 cap trung salt), co che tang mau Boss theo nguoi online (+15%/nguoi, chi tang khong giam), dong bo ban moi nhat doomsday_version_check & HUD
