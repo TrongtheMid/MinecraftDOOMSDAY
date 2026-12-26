@@ -21,15 +21,15 @@
 //   5. Hấp Thụ Sinh Lực: khi Boss hạ gục 1 người chơi (kể cả chết do hiệu ứng ngay sau khi bị Boss đánh trong 10s),
 //      Boss lập tức hồi +15% máu tối đa và thông báo cho cả đội.
 //   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Phần % Máu Cộng Thêm:
-//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 1,000 HP / đòn).
+//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 500 HP / đòn).
 //      - Phần sát thương CỘNG THÊM theo % máu (Giant Slaying, Ngọc Tyrannical, Bleed, Frost, Unequal Exchange,
 //        Lethality Nightfall/Gael/Grievance/Sacrifice/Vehemence/Violence, EFN BroadBlade/Blood Explosion/Yamato/HF-Blade):
-//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 1,000 HP).
+//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 500 HP).
 //
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 3;
+var DD_BC_CFG_VER = 4;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
@@ -45,7 +45,7 @@ var DD_BC_DEFAULTS = {
     antiHealKeep2: 0.20,    // Tầng 2+: còn 20% hồi máu (giảm 80%)
     killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
     killCreditWindowMs: 10000, // 10 giây tính công giết nếu người chơi chết do lửa/chảy máu sau đòn Boss
-    meleeDmgCap: 1000.0,    // Trần sát thương tối đa 1,000 HP / đòn cho vũ khí cận chiến của người chơi
+    meleeDmgCap: 500.0,     // Trần sát thương tối đa 500 HP / đòn cho vũ khí cận chiến của người chơi
     pctDmgCap: 0.01,        // Trần phần sát thương CỘNG THÊM theo % máu: tối đa 1.0% maxHP / đòn (giữ nguyên dame vũ khí)
     pctDmgFloorHp: 2.0,     // Sàn 2 HP cho quái máu rất nhỏ để tránh kẹp lỗi về 0
     hitCooldownMs: 1000,    // Cooldown 1.0s chống multi-hit tick
