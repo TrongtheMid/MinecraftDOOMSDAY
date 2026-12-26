@@ -10,13 +10,19 @@
 // - Lệnh OP (lưu vĩnh viễn): /bosshp status | on | off | bonus <%> | reset
 
 var DD_BHS_DATA_KEY = "doomsday_boss_hp_scale";
+var DD_BHS_CFG_VER = 2; // v2: mặc định +15%/người online thêm (tự nâng từ save cũ v1 +30%)
 var DD_BHS_PEAK_TAG = "dd_bhs_peak_players";
 var DD_BHS_UUID_STR = "c7e5a2b4-1d8f-4e6a-9b30-2f8d4c6e7a11";
 var DD_BHS_MOD_NAME = "doomsday_boss_player_scale";
 
-var DD_BHS_CFG = {
+var DD_BHS_DEFAULTS = {
     enabled: true,
     bonusPerPlayer: 0.15 // +15% máu tối đa cho mỗi người chơi thêm (trên 1 người)
+};
+
+var DD_BHS_CFG = {
+    enabled: DD_BHS_DEFAULTS.enabled,
+    bonusPerPlayer: DD_BHS_DEFAULTS.bonusPerPlayer
 };
 
 var DD_BHS_BOSSES = {
@@ -116,6 +122,10 @@ var DD_BHS_BOSSES = {
 };
 
 var ddBhsClsTried = false;
+var ddBhsRegTried = false;
+var ddBhsEntityReg = null;
+var ddBhsBirTried = false;
+var ddBhsBirEntityType = null;
 var ddBhsUuidObj = null;
 var ddBhsAttrModCls = null;
 var ddBhsAttrOpCls = null;
@@ -142,14 +152,65 @@ function ddBhsEnsureClasses() {
     }
 }
 
+function ddBhsNormalizeEntityId(raw) {
+    var s = String(raw || "");
+    if (!s) return "";
+    if (s.indexOf(":") !== -1) return s;
+    if (s.indexOf("entity.") === 0) {
+        var rest = s.substring(7);
+        var dot = rest.indexOf(".");
+        if (dot > 0) return rest.substring(0, dot) + ":" + rest.substring(dot + 1);
+    }
+    return s;
+}
+
+function ddBhsGetEntityReg() {
+    if (ddBhsRegTried) return ddBhsEntityReg;
+    ddBhsRegTried = true;
+    try {
+        var regCls = (typeof Java.tryLoadClass === "function")
+            ? Java.tryLoadClass("dev.latvian.mods.kubejs.registry.RegistryInfo")
+            : Java.loadClass("dev.latvian.mods.kubejs.registry.RegistryInfo");
+        if (regCls != null) ddBhsEntityReg = regCls.ENTITY_TYPE;
+    } catch (e) {
+        ddBhsEntityReg = null;
+    }
+    return ddBhsEntityReg;
+}
+
+function ddBhsGetBirEntityType() {
+    if (ddBhsBirTried) return ddBhsBirEntityType;
+    ddBhsBirTried = true;
+    try {
+        var birCls = (typeof Java.tryLoadClass === "function")
+            ? Java.tryLoadClass("net.minecraft.core.registries.BuiltInRegistries")
+            : Java.loadClass("net.minecraft.core.registries.BuiltInRegistries");
+        if (birCls != null) ddBhsBirEntityType = birCls.f_256780_ || birCls.ENTITY_TYPE || null;
+    } catch (e) {
+        ddBhsBirEntityType = null;
+    }
+    return ddBhsBirEntityType;
+}
+
 function ddBhsLoadConfig(server) {
     if (!server || !server.persistentData) return;
     try {
-        if (!server.persistentData.contains(DD_BHS_DATA_KEY)) return;
+        if (!server.persistentData.contains(DD_BHS_DATA_KEY)) {
+            ddBhsSaveConfig(server);
+            return;
+        }
         var tag = server.persistentData.getCompound(DD_BHS_DATA_KEY);
         if (!tag) return;
         if (tag.contains("enabled")) {
             DD_BHS_CFG.enabled = Boolean(tag.getBoolean("enabled"));
+        }
+        var savedVer = tag.contains("cfgVer") ? Number(tag.getInt("cfgVer")) : 1;
+        if (savedVer < DD_BHS_CFG_VER) {
+            // Tự nâng save cũ (bản +30%) sang mặc định mới +15%, vẫn giữ trạng thái enabled
+            DD_BHS_CFG.bonusPerPlayer = DD_BHS_DEFAULTS.bonusPerPlayer;
+            ddBhsSaveConfig(server);
+            console.info("[DOOMSDAY-BOSSHP] Migrated config cfgVer " + savedVer + " -> " + DD_BHS_CFG_VER + " (bonusPerPlayer=" + Math.round(DD_BHS_CFG.bonusPerPlayer * 100) + "%).");
+            return;
         }
         if (tag.contains("bonusPerPlayer")) {
             var b = Number(tag.getDouble("bonusPerPlayer"));
@@ -164,6 +225,7 @@ function ddBhsSaveConfig(server) {
     if (!server || !server.persistentData) return;
     try {
         var tag = server.persistentData.getCompound(DD_BHS_DATA_KEY);
+        tag.putInt("cfgVer", DD_BHS_CFG_VER);
         tag.putBoolean("enabled", Boolean(DD_BHS_CFG.enabled));
         tag.putDouble("bonusPerPlayer", Number(DD_BHS_CFG.bonusPerPlayer));
         server.persistentData.put(DD_BHS_DATA_KEY, tag);
@@ -172,18 +234,31 @@ function ddBhsSaveConfig(server) {
 
 function ddBhsGetEntityId(ent) {
     if (!ent) return "";
+    // 1. KubeJS Entity.getType() chuẩn nhất trên 1.20.1
+    try {
+        if (typeof ent.getType === "function") {
+            var gt = ent.getType();
+            if (gt != null) {
+                var gts = String(gt);
+                if (gts.indexOf(":") !== -1 && gts.indexOf(" ") === -1) return gts;
+            }
+        }
+    } catch (e0) {}
+    // 2. KubeJS kjs$getType()
     try {
         if (typeof ent.kjs$getType === "function") {
             var kt = String(ent.kjs$getType() || "");
             if (kt && kt.indexOf(":") !== -1 && kt.indexOf(" ") === -1) return kt;
         }
-    } catch (e0) {}
+    } catch (e1) {}
+    // 3. Thuộc tính type
     try {
         if (ent.type != null) {
             var ts = String(ent.type);
             if (ts.indexOf(":") !== -1 && ts.indexOf(" ") === -1) return ts;
         }
-    } catch (e1) {}
+    } catch (e1b) {}
+    // 4. getEncodeId / m_20078_
     try {
         var enc = (typeof ent.getEncodeId === "function") ? ent.getEncodeId()
             : ((typeof ent.m_20078_ === "function") ? ent.m_20078_() : null);
@@ -192,6 +267,42 @@ function ddBhsGetEntityId(ent) {
             if (es.indexOf(":") !== -1) return es;
         }
     } catch (e2) {}
+    // 5. Fallback tra trực tiếp EntityType trong RegistryInfo / BuiltInRegistries (cho entity Java thuần từ getAllEntities)
+    var et = null;
+    try {
+        if (typeof ent.getEntityType === "function") et = ent.getEntityType();
+        else if (typeof ent.m_6095_ === "function") et = ent.m_6095_();
+        else if (ent.entityType != null) et = ent.entityType;
+    } catch (e3) {}
+    if (et != null && typeof et !== "string") {
+        var rawEt = String(et);
+        var regInfo = ddBhsGetEntityReg();
+        if (regInfo != null) {
+            try {
+                var rl = regInfo.getId(et);
+                if (rl != null) {
+                    var rs = String(rl);
+                    if (rs && rs.indexOf(":") !== -1 && (rs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return rs;
+                }
+            } catch (e4) {}
+        }
+        var bir = ddBhsGetBirEntityType();
+        if (bir != null) {
+            try {
+                var brl = (typeof bir.m_7981_ === "function") ? bir.m_7981_(et) : bir.getKey(et);
+                if (brl != null) {
+                    var bs = String(brl);
+                    if (bs && bs.indexOf(":") !== -1 && (bs !== "minecraft:pig" || rawEt === "entity.minecraft.pig" || rawEt === "minecraft:pig")) return bs;
+                }
+            } catch (e5) {}
+        }
+        var ets = ddBhsNormalizeEntityId(rawEt);
+        if (ets && ets.indexOf(":") !== -1) return ets;
+    }
+    try {
+        var norm = ddBhsNormalizeEntityId(ent.type);
+        if (norm && norm.indexOf(":") !== -1) return norm;
+    } catch (e6) {}
     return "";
 }
 
@@ -333,11 +444,37 @@ function ddBhsScaleBossUp(ent, playerCount, reason) {
     } catch (e2) {}
 
     if (newMax > 0 && !isNaN(newMax)) {
-        var newHp = (ratio >= 0.999) ? newMax : Math.max(1.0, newMax * ratio);
-        try {
-            if (typeof ent.setHealth === "function") ent.setHealth(newHp);
-            else if (typeof ent.m_21153_ === "function") ent.m_21153_(newHp);
-        } catch (e3) {}
+        if (ratio >= 0.999) {
+            // Boss vừa spawn / đang đầy máu -> đặt đầy theo máu tối đa mới
+            try {
+                if (typeof ent.setHealth === "function") ent.setHealth(newMax);
+                else if (typeof ent.m_21153_ === "function") ent.m_21153_(newMax);
+            } catch (e3) {}
+        } else if (bossId.indexOf("legendary_monsters:") === 0) {
+            // Boss Legendary Monsters tự quản lý HP theo (maxHP - tổng dame đã nhận) -> không ép setHealth giữa trận để tránh giật máu
+        } else {
+            // Boss đang mất máu giữa trận -> cộng phần máu tăng thêm bằng heal(delta) cho mượt, tránh ghi đè setHealth thô
+            var targetHp = Math.max(1.0, newMax * ratio);
+            var deltaHp = targetHp - oldHp;
+            if (deltaHp > 0.01) {
+                var healed = false;
+                try {
+                    if (typeof ent.heal === "function") {
+                        ent.heal(deltaHp);
+                        healed = true;
+                    } else if (typeof ent.m_5634_ === "function") {
+                        ent.m_5634_(deltaHp);
+                        healed = true;
+                    }
+                } catch (e3a) {}
+                if (!healed) {
+                    try {
+                        if (typeof ent.setHealth === "function") ent.setHealth(targetHp);
+                        else if (typeof ent.m_21153_ === "function") ent.m_21153_(targetHp);
+                    } catch (e3b) {}
+                }
+            }
+        }
     }
 
     try {
