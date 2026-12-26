@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:mage_40",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "gtbcs_spell_lib:spell_crit_damage",
+      "id": "32c70445-f534-5a6e-adce-98137e5d8be5",
+      "name": "Skill",
+      "amount": 0.035,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:mage_38"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/potion_yellow_big.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -105.0678,
+  "positionY": -174.8621,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "8EC5FF"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "skilltree:soldier_41",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:life_steal",
+      "id": "8157f60e-6f10-5490-b83f-ee03d2910703",
+      "name": "Skill",
+      "amount": 0.06,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:damage",
+      "amount": 0.05,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:melee"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:soldier_39",
+    "skilltree:soldier_40"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "skilltree:textures/icons/heart_black.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "positionX": -166.8772,
+  "positionY": -166.8772,
+  "buttonSize": 24,
+  "isStartingPoint": false,
+  "titleColor": "FFD27F"
+}

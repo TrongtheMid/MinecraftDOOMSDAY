@@ -1,0 +1,49 @@
+{
+  "id": "skilltree:soldier_31",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "id": "7e07bbad-f75f-50cb-8f94-0e63bd096efe",
+      "name": "Skill",
+      "amount": 0.05,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:armor_shred",
+      "id": "1f659393-3b80-55b9-b375-5f64f260a64d",
+      "name": "Skill",
+      "amount": 0.06,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:soldier_29",
+    "skilltree:soldier_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "skilltree:textures/icons/glove_gold.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "positionX": -166.8772,
+  "positionY": 166.8772,
+  "buttonSize": 24,
+  "isStartingPoint": false,
+  "titleColor": "FFD27F"
+}

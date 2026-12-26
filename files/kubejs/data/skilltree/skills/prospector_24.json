@@ -1,0 +1,26 @@
+{
+  "id": "skilltree:prospector_24",
+  "bonuses": [
+    {
+      "type": "skilltree:loot_duplication",
+      "chance": 0.02,
+      "multiplier": 1.0,
+      "loot_type": "mobs"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:prospector_23"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/skull.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -47.215,
+  "positionY": 92.6647,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "FFE168"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "skilltree:guardian_24",
+  "bonuses": [
+    {
+      "type": "skilltree:damage_taken",
+      "amount": -0.008,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "attacker_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:none"
+      },
+      "attacker_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:guardian_23"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/glove_steel.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -47.215,
+  "positionY": 92.6647,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "7CE6A2"
+}

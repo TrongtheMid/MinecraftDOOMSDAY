@@ -1,0 +1,35 @@
+{
+  "id": "skilltree:mage_8",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:spell_power",
+      "id": "518a1054-9c41-577e-a812-2e74a9a3ffd7",
+      "name": "Skill",
+      "amount": 0.05,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:mage_6",
+    "skilltree:mage_7"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/potion_pink_big.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "positionX": 121.6224,
+  "positionY": -121.6224,
+  "buttonSize": 20,
+  "isStartingPoint": false,
+  "titleColor": "8EC5FF"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "skilltree:mage_10",
+  "bonuses": [
+    {
+      "type": "skilltree:damage",
+      "amount": 0.025,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "enemy_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:magic"
+      },
+      "target_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:mage_8"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/potion_red_big.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": 174.8621,
+  "positionY": -105.0678,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "8EC5FF"
+}

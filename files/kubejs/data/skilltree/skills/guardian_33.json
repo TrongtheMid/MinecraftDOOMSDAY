@@ -1,0 +1,24 @@
+{
+  "id": "skilltree:guardian_33",
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.025
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:guardian_32"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/cross_green.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -50.9117,
+  "positionY": -50.9117,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "7CE6A2"
+}

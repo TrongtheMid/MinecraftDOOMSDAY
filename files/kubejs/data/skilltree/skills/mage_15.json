@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:mage_15",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "irons_spellbooks:max_mana",
+      "id": "30dce967-c246-5a1e-8268-909730676332",
+      "name": "Skill",
+      "amount": 12.0,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:mage_13"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/potion_cyan_big.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": 47.215,
+  "positionY": 92.6647,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "8EC5FF"
+}

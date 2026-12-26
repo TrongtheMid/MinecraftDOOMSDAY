@@ -1400,8 +1400,8 @@
 			id: "59A03E51100C7445"
 			rewards: [{
 				id: "4A53CF521801AEB3"
-				type: "xp_levels"
-				xp_levels: 1
+				type: "xp"
+				xp: 50
 			}]
 			shape: "rsquare"
 			size: 1.15d
@@ -1496,8 +1496,8 @@
 				}
 				{
 					id: "2BD15FC397F0A2A7"
-					type: "xp_levels"
-					xp_levels: 4
+					type: "xp"
+					xp: 200
 				}
 				{
 					auto: "enabled"
@@ -1549,8 +1549,8 @@
 				}
 				{
 					id: "48AF5043BC91E604"
-					type: "xp_levels"
-					xp_levels: 5
+					type: "xp"
+					xp: 250
 				}
 				{
 					auto: "enabled"
@@ -1602,8 +1602,8 @@
 				}
 				{
 					id: "35E4818C2B27C7D1"
-					type: "xp_levels"
-					xp_levels: 7
+					type: "xp"
+					xp: 350
 				}
 				{
 					auto: "enabled"
@@ -1656,8 +1656,8 @@
 				}
 				{
 					id: "67D6692CBEF48391"
-					type: "xp_levels"
-					xp_levels: 8
+					type: "xp"
+					xp: 400
 				}
 				{
 					auto: "enabled"
@@ -1709,8 +1709,8 @@
 				}
 				{
 					id: "082D07C23EAC1783"
-					type: "xp_levels"
-					xp_levels: 10
+					type: "xp"
+					xp: 500
 				}
 				{
 					auto: "enabled"
@@ -1755,8 +1755,8 @@
 				}
 				{
 					id: "38B148286C58D324"
-					type: "xp_levels"
-					xp_levels: 6
+					type: "xp"
+					xp: 300
 				}
 				{
 					auto: "enabled"
@@ -1801,8 +1801,8 @@
 				}
 				{
 					id: "25BA67F0B0221BFB"
-					type: "xp_levels"
-					xp_levels: 6
+					type: "xp"
+					xp: 300
 				}
 				{
 					auto: "enabled"
@@ -1847,8 +1847,8 @@
 				}
 				{
 					id: "2414557264E8FAD7"
-					type: "xp_levels"
-					xp_levels: 7
+					type: "xp"
+					xp: 350
 				}
 				{
 					auto: "enabled"
@@ -1893,8 +1893,8 @@
 				}
 				{
 					id: "739552D359508C15"
-					type: "xp_levels"
-					xp_levels: 7
+					type: "xp"
+					xp: 350
 				}
 				{
 					auto: "enabled"
@@ -1950,8 +1950,8 @@
 				}
 				{
 					id: "14E49E954D27D5B9"
-					type: "xp_levels"
-					xp_levels: 9
+					type: "xp"
+					xp: 450
 				}
 				{
 					auto: "enabled"
@@ -2003,8 +2003,8 @@
 				}
 				{
 					id: "754A39C4CE004E41"
-					type: "xp_levels"
-					xp_levels: 8
+					type: "xp"
+					xp: 400
 				}
 				{
 					auto: "enabled"
@@ -2054,8 +2054,8 @@
 				}
 				{
 					id: "2DA411F2818C5FB8"
-					type: "xp_levels"
-					xp_levels: 10
+					type: "xp"
+					xp: 500
 				}
 				{
 					auto: "enabled"
@@ -2185,8 +2185,8 @@
 				}
 				{
 					id: "5AF01F287EABD043"
-					type: "xp_levels"
-					xp_levels: 2
+					type: "xp"
+					xp: 100
 				}
 				{
 					auto: "enabled"
@@ -2237,8 +2237,8 @@
 				}
 				{
 					id: "7AFD19AD2CF086CD"
-					type: "xp_levels"
-					xp_levels: 8
+					type: "xp"
+					xp: 400
 				}
 				{
 					auto: "enabled"
@@ -2291,8 +2291,8 @@
 				}
 				{
 					id: "1CC8DF1EE85DD91C"
-					type: "xp_levels"
-					xp_levels: 10
+					type: "xp"
+					xp: 500
 				}
 				{
 					auto: "enabled"
@@ -2350,8 +2350,8 @@
 				}
 				{
 					id: "5D716E44DDF95B3D"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -2409,8 +2409,8 @@
 				}
 				{
 					id: "06B5B6AF46A7B59B"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -2532,8 +2532,8 @@
 				}
 				{
 					id: "3BDC9A1F0351C927"
-					type: "xp_levels"
-					xp_levels: 3
+					type: "xp"
+					xp: 150
 				}
 				{
 					auto: "enabled"
@@ -2589,8 +2589,8 @@
 				}
 				{
 					id: "49C97071831518A0"
-					type: "xp_levels"
-					xp_levels: 15
+					type: "xp"
+					xp: 750
 				}
 				{
 					auto: "enabled"
@@ -2655,8 +2655,8 @@
 				}
 				{
 					id: "321F678911455ADE"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -2708,8 +2708,8 @@
 				}
 				{
 					id: "1755EAC755EA60C5"
-					type: "xp_levels"
-					xp_levels: 10
+					type: "xp"
+					xp: 500
 				}
 				{
 					auto: "enabled"
@@ -2755,8 +2755,8 @@
 				}
 				{
 					id: "4A1DC4D4DCA435D5"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -2801,8 +2801,8 @@
 				}
 				{
 					id: "1A26AC25BAC1AB14"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -2847,8 +2847,8 @@
 				}
 				{
 					id: "317B24420A9B6D09"
-					type: "xp_levels"
-					xp_levels: 13
+					type: "xp"
+					xp: 650
 				}
 				{
 					auto: "enabled"
@@ -2892,8 +2892,8 @@
 				}
 				{
 					id: "2C4060D2345F3EC8"
-					type: "xp_levels"
-					xp_levels: 14
+					type: "xp"
+					xp: 700
 				}
 				{
 					auto: "enabled"
@@ -2944,8 +2944,8 @@
 				}
 				{
 					id: "37CAE55A1D14989C"
-					type: "xp_levels"
-					xp_levels: 8
+					type: "xp"
+					xp: 400
 				}
 				{
 					auto: "enabled"
@@ -2996,8 +2996,8 @@
 				}
 				{
 					id: "6A55239DDB0EF11A"
-					type: "xp_levels"
-					xp_levels: 10
+					type: "xp"
+					xp: 500
 				}
 				{
 					auto: "enabled"
@@ -3043,8 +3043,8 @@
 				}
 				{
 					id: "294F9E7B34804C08"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -3095,8 +3095,8 @@
 				}
 				{
 					id: "59CFB6504C69657E"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -3147,8 +3147,8 @@
 				}
 				{
 					id: "1CA0DDF374300CAB"
-					type: "xp_levels"
-					xp_levels: 12
+					type: "xp"
+					xp: 600
 				}
 				{
 					auto: "enabled"
@@ -3199,8 +3199,8 @@
 				}
 				{
 					id: "7D71502D08CDF5B9"
-					type: "xp_levels"
-					xp_levels: 15
+					type: "xp"
+					xp: 750
 				}
 				{
 					auto: "enabled"
@@ -3257,8 +3257,8 @@
 				}
 				{
 					id: "45F1B5A7796576ED"
-					type: "xp_levels"
-					xp_levels: 22
+					type: "xp"
+					xp: 1100
 				}
 				{
 					auto: "enabled"
@@ -3382,8 +3382,8 @@
 				}
 				{
 					id: "64CE7482AB520B94"
-					type: "xp_levels"
-					xp_levels: 4
+					type: "xp"
+					xp: 200
 				}
 				{
 					auto: "enabled"
@@ -3437,8 +3437,8 @@
 				}
 				{
 					id: "0DD777FB6525D962"
-					type: "xp_levels"
-					xp_levels: 25
+					type: "xp"
+					xp: 1250
 				}
 				{
 					auto: "enabled"
@@ -3489,8 +3489,8 @@
 				}
 				{
 					id: "3552808B41E2BB22"
-					type: "xp_levels"
-					xp_levels: 16
+					type: "xp"
+					xp: 800
 				}
 				{
 					auto: "enabled"
@@ -3534,8 +3534,8 @@
 				}
 				{
 					id: "3578BEDF1B244FCF"
-					type: "xp_levels"
-					xp_levels: 16
+					type: "xp"
+					xp: 800
 				}
 				{
 					auto: "enabled"
@@ -3586,8 +3586,8 @@
 				}
 				{
 					id: "2696CC5586542A66"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -3707,8 +3707,8 @@
 				}
 				{
 					id: "230F89C284E79352"
-					type: "xp_levels"
-					xp_levels: 5
+					type: "xp"
+					xp: 250
 				}
 				{
 					auto: "enabled"
@@ -3750,8 +3750,8 @@
 				}
 				{
 					id: "1EB28824DEEE8F5D"
-					type: "xp_levels"
-					xp_levels: 16
+					type: "xp"
+					xp: 800
 				}
 				{
 					auto: "enabled"
@@ -3796,8 +3796,8 @@
 				}
 				{
 					id: "07914DC4942C61A4"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -3844,8 +3844,8 @@
 				}
 				{
 					id: "4EF2202A317AA5CD"
-					type: "xp_levels"
-					xp_levels: 20
+					type: "xp"
+					xp: 1000
 				}
 				{
 					auto: "enabled"
@@ -3903,8 +3903,8 @@
 				}
 				{
 					id: "1E224364BC2EE72F"
-					type: "xp_levels"
-					xp_levels: 25
+					type: "xp"
+					xp: 1250
 				}
 				{
 					auto: "enabled"
@@ -3955,8 +3955,8 @@
 				}
 				{
 					id: "4F92DC68069B8B55"
-					type: "xp_levels"
-					xp_levels: 14
+					type: "xp"
+					xp: 700
 				}
 				{
 					auto: "enabled"
@@ -4001,8 +4001,8 @@
 				}
 				{
 					id: "1580998ACA0754FF"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -4047,8 +4047,8 @@
 				}
 				{
 					id: "4230EEDA751F0676"
-					type: "xp_levels"
-					xp_levels: 16
+					type: "xp"
+					xp: 800
 				}
 				{
 					auto: "enabled"
@@ -4100,8 +4100,8 @@
 				}
 				{
 					id: "002956DB42414B80"
-					type: "xp_levels"
-					xp_levels: 16
+					type: "xp"
+					xp: 800
 				}
 				{
 					auto: "enabled"
@@ -4153,8 +4153,8 @@
 				}
 				{
 					id: "3C496C10163A7145"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -4206,8 +4206,8 @@
 				}
 				{
 					id: "0EBEF9DB414C55AE"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -4259,8 +4259,8 @@
 				}
 				{
 					id: "2F762B646814483F"
-					type: "xp_levels"
-					xp_levels: 15
+					type: "xp"
+					xp: 750
 				}
 				{
 					auto: "enabled"
@@ -4306,8 +4306,8 @@
 				}
 				{
 					id: "057C82A975441FC7"
-					type: "xp_levels"
-					xp_levels: 22
+					type: "xp"
+					xp: 1100
 				}
 				{
 					auto: "enabled"
@@ -4352,8 +4352,8 @@
 				}
 				{
 					id: "6CC97631CDC92406"
-					type: "xp_levels"
-					xp_levels: 22
+					type: "xp"
+					xp: 1100
 				}
 				{
 					auto: "enabled"
@@ -4404,8 +4404,8 @@
 				}
 				{
 					id: "46939C3446361E8C"
-					type: "xp_levels"
-					xp_levels: 28
+					type: "xp"
+					xp: 1400
 				}
 				{
 					auto: "enabled"
@@ -4451,8 +4451,8 @@
 				}
 				{
 					id: "289BDE8F93283DDE"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -4497,8 +4497,8 @@
 				}
 				{
 					id: "4E3EE82DF4702E9A"
-					type: "xp_levels"
-					xp_levels: 18
+					type: "xp"
+					xp: 900
 				}
 				{
 					auto: "enabled"
@@ -4550,8 +4550,8 @@
 				}
 				{
 					id: "449D279C17401D39"
-					type: "xp_levels"
-					xp_levels: 24
+					type: "xp"
+					xp: 1200
 				}
 				{
 					auto: "enabled"
@@ -4603,8 +4603,8 @@
 				}
 				{
 					id: "1ABCD8B79E59E95E"
-					type: "xp_levels"
-					xp_levels: 30
+					type: "xp"
+					xp: 1500
 				}
 				{
 					auto: "enabled"
@@ -4732,8 +4732,8 @@
 				}
 				{
 					id: "4B917294755024EF"
-					type: "xp_levels"
-					xp_levels: 5
+					type: "xp"
+					xp: 250
 				}
 				{
 					auto: "enabled"
@@ -4782,8 +4782,8 @@
 				}
 				{
 					id: "1371A0B2E2113E1C"
-					type: "xp_levels"
-					xp_levels: 22
+					type: "xp"
+					xp: 1100
 				}
 				{
 					auto: "enabled"
@@ -4830,8 +4830,8 @@
 				}
 				{
 					id: "2CF55FF63E095658"
-					type: "xp_levels"
-					xp_levels: 24
+					type: "xp"
+					xp: 1200
 				}
 				{
 					auto: "enabled"
@@ -4877,8 +4877,8 @@
 				}
 				{
 					id: "797880FB7DEA8A29"
-					type: "xp_levels"
-					xp_levels: 26
+					type: "xp"
+					xp: 1300
 				}
 				{
 					auto: "enabled"
@@ -4929,8 +4929,8 @@
 				}
 				{
 					id: "4D98C70AA8BACF6D"
-					type: "xp_levels"
-					xp_levels: 32
+					type: "xp"
+					xp: 1600
 				}
 				{
 					auto: "enabled"
@@ -4982,8 +4982,8 @@
 				}
 				{
 					id: "68A6CD760452BA47"
-					type: "xp_levels"
-					xp_levels: 35
+					type: "xp"
+					xp: 1750
 				}
 				{
 					auto: "enabled"
@@ -5029,8 +5029,8 @@
 				}
 				{
 					id: "0B305FEF591445D6"
-					type: "xp_levels"
-					xp_levels: 24
+					type: "xp"
+					xp: 1200
 				}
 				{
 					auto: "enabled"
@@ -5081,8 +5081,8 @@
 				}
 				{
 					id: "5295AB6CC6EB6FE8"
-					type: "xp_levels"
-					xp_levels: 30
+					type: "xp"
+					xp: 1500
 				}
 				{
 					auto: "enabled"
@@ -5133,8 +5133,8 @@
 				}
 				{
 					id: "5D3491EBFE316641"
-					type: "xp_levels"
-					xp_levels: 32
+					type: "xp"
+					xp: 1600
 				}
 				{
 					auto: "enabled"
@@ -5198,8 +5198,8 @@
 				}
 				{
 					id: "5C8151FC554FB475"
-					type: "xp_levels"
-					xp_levels: 50
+					type: "xp"
+					xp: 2500
 				}
 				{
 					auto: "enabled"
@@ -5352,8 +5352,8 @@
 				}
 				{
 					id: "29973058987EFC0B"
-					type: "xp_levels"
-					xp_levels: 20
+					type: "xp"
+					xp: 1000
 				}
 				{
 					auto: "enabled"

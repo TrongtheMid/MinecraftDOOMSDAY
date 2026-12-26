@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:prospector_36",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:mining_speed",
+      "id": "40ce9627-9455-560c-a326-0cb4ee832d41",
+      "name": "Skill",
+      "amount": 0.025,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:prospector_34"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/glove_diamond.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -122.9589,
+  "positionY": -62.6507,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "FFE168"
+}

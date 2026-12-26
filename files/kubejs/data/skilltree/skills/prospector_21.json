@@ -1,0 +1,43 @@
+{
+  "id": "skilltree:prospector_21",
+  "bonuses": [
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.12,
+      "experience_source": "mobs",
+      "player_multiplier": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "id": "a94738e5-2988-5491-b4b7-18566c2ddbad",
+      "name": "Skill",
+      "amount": 0.025,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:prospector_19",
+    "skilltree:prospector_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "skilltree:textures/icons/potion_green_big.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "positionX": 166.8772,
+  "positionY": 166.8772,
+  "buttonSize": 24,
+  "isStartingPoint": false,
+  "titleColor": "FFE168"
+}

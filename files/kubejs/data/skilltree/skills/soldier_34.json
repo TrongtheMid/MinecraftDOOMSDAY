@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:soldier_34",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:life_steal",
+      "id": "805f2483-c486-503c-86f3-1812a05462af",
+      "name": "Skill",
+      "amount": 0.015,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:soldier_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/heart_black.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": -92.6647,
+  "positionY": -47.215,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "FFD27F"
+}

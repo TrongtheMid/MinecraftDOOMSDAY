@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:soldier_13",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:crit_chance",
+      "id": "76b43dbf-2daf-565e-ae96-e450656f1e5f",
+      "name": "Skill",
+      "amount": 0.01,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:soldier_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/cross_red.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": 50.9117,
+  "positionY": 50.9117,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "FFD27F"
+}

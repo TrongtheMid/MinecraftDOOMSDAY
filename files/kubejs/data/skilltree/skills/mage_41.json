@@ -1,0 +1,49 @@
+{
+  "id": "skilltree:mage_41",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "gtbcs_spell_lib:spell_crit_chance",
+      "id": "eaa997cd-3460-57ef-bbbd-1474988e599e",
+      "name": "Skill",
+      "amount": 0.04,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "gtbcs_spell_lib:spell_crit_damage",
+      "id": "19732c98-0335-5718-880a-88a7b49f2f37",
+      "name": "Skill",
+      "amount": 0.12,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:mage_39",
+    "skilltree:mage_40"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "skilltree:textures/icons/potion_pink_big.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "positionX": -166.8772,
+  "positionY": -166.8772,
+  "buttonSize": 24,
+  "isStartingPoint": false,
+  "titleColor": "8EC5FF"
+}

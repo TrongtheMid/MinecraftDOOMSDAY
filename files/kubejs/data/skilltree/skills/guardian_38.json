@@ -1,0 +1,31 @@
+{
+  "id": "skilltree:guardian_38",
+  "bonuses": [
+    {
+      "type": "skilltree:healing",
+      "chance": 1.0,
+      "amount": 0.01,
+      "percentage_healing": true,
+      "event_listener": {
+        "cooldown": 80,
+        "type": "skilltree:ticking"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:guardian_36",
+    "skilltree:guardian_37"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/heart_green.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "positionX": -121.6224,
+  "positionY": -121.6224,
+  "buttonSize": 20,
+  "isStartingPoint": false,
+  "titleColor": "7CE6A2"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "skilltree:soldier_28",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "attributeslib:armor_shred",
+      "id": "57bb40a7-eb82-53b5-b1b3-b5a4d1eda738",
+      "name": "Skill",
+      "amount": 0.04,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:soldier_26",
+    "skilltree:soldier_27"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/arrow_steel.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "positionX": -121.6224,
+  "positionY": 121.6224,
+  "buttonSize": 20,
+  "isStartingPoint": false,
+  "titleColor": "FFD27F"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "skilltree:prospector_4",
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "id": "862d2c5f-7eef-5dc1-bd1b-41fbbec3dc89",
+      "name": "Skill",
+      "amount": 0.25,
+      "operation": 0,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skilltree:prospector_3"
+  ],
+  "longConnections": [],
+  "oneWayConnections": [],
+  "tags": [],
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/apple_green.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "positionX": 47.215,
+  "positionY": -92.6647,
+  "buttonSize": 16,
+  "isStartingPoint": false,
+  "titleColor": "FFE168"
+}

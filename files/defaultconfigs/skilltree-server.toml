@@ -1,0 +1,20 @@
+["Skill Points"]
+	#Range: 1 ~ 2147483647
+	"Maximum skill points" = 100
+	#Range: 0 ~ 2147483647
+	"First skill point cost" = 30
+	#Range: 0 ~ 2147483647
+	"Last skill point cost" = 2800
+	#You can set cost for each skill point instead
+	"Use skill points costs array" = false
+	"Show chat messages" = true
+	"Enable exprerience exchange for skill points" = true
+
+["Amnesia Scroll"]
+	#Range: 0.0 ~ 1.0
+	"Amnesia scroll penalty" = 0.2
+	"Drop amnesia scrolls from the Ender Dragon" = true
+
+[Experience]
+	#Range: 0.0 ~ 100.0
+	"Grindstone experience multiplier" = 0.1

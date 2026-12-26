@@ -439,7 +439,7 @@ var ddHeEvents = [
                 "green",
                 "Dòng tri thức thất truyền tràn ngập khắp thế giới",
                 [
-                    "Toàn bộ chiến binh nhận ngay +220 XP & +10 cấp kinh nghiệm",
+                    "Toàn bộ chiến binh nhận ngay +500 XP",
                     "và hiệu ứng May Mắn III + Đào Nhanh II trong 10 phút!"
                 ],
                 "minecraft:entity.experience_orb.pickup",
@@ -448,8 +448,7 @@ var ddHeEvents = [
             for (var i = 0; i < players.length; i++) {
                 var p = players[i];
                 var n = String(p.username);
-                server.runCommandSilent("xp add " + n + " 220 points");
-                server.runCommandSilent("xp add " + n + " 10 levels");
+                server.runCommandSilent("xp add " + n + " 500 points");
                 ddHeEffect(server, n, "minecraft:luck", 600, 2);
                 ddHeEffect(server, n, "minecraft:haste", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:enchant", 55);
