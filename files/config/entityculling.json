@@ -10,7 +10,7 @@
     "drg_flares:drg_flares",
     "quark:soul_bead"
   ],
-  "tracingDistance": 96,
+  "tracingDistance": 64,
   "debugMode": false,
   "sleepDelay": 10,
   "hitboxLimit": 50,
