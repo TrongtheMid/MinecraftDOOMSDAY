@@ -21,16 +21,16 @@
 //   5. Hấp Thụ Sinh Lực: khi Boss hạ gục 1 người chơi (kể cả chết do hiệu ứng ngay sau khi bị Boss đánh trong 10s),
 //      Boss lập tức hồi +15% máu tối đa và thông báo cho cả đội.
 //   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Phần % Máu Cộng Thêm:
-//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 491 HP / đòn).
+//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 1,111 HP / đòn).
 //      - Phần sát thương CỘNG THÊM theo % máu (Giant Slaying, Ngọc Tyrannical, Bleed, Frost, Unequal Exchange,
 //        Lethality Nightfall/Gael/Grievance/Sacrifice/Vehemence/Violence, EFN BroadBlade/Blood Explosion/Yamato/HF-Blade):
-//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 491 HP).
+//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 1,111 HP).
 //      - Âm thầm kẹp sát thương, không gửi thông báo cho người chơi khi chạm trần.
 //
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 6;
+var DD_BC_CFG_VER = 7;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
@@ -47,7 +47,7 @@ var DD_BC_DEFAULTS = {
     antiHealKeep2: 0.10,    // Tầng 2+: còn 10% hồi máu (giảm 90%)
     killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
     killCreditWindowMs: 10000, // 10 giây tính công giết nếu người chơi chết do lửa/chảy máu sau đòn Boss
-    meleeDmgCap: 491.0,     // Trần sát thương tối đa 491 HP / đòn cho vũ khí cận chiến của người chơi
+    meleeDmgCap: 1111.0,    // Trần sát thương tối đa 1,111 HP / đòn cho vũ khí cận chiến của người chơi
     pctDmgCap: 0.01,        // Trần phần sát thương CỘNG THÊM theo % máu: tối đa 1.0% maxHP / đòn (giữ nguyên dame vũ khí)
     pctDmgFloorHp: 2.0,     // Sàn 2 HP cho quái máu rất nhỏ để tránh kẹp lỗi về 0
     hitCooldownMs: 1000,    // Cooldown 1.0s chống multi-hit tick
@@ -807,7 +807,7 @@ function ddBcTryClampMeleeDamage(event, victim, source, amount) {
         }
     }
 
-    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 491 HP / đòn) — dame vũ khí dưới 491 HP giữ nguyên 100%
+    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 1,111 HP / đòn) — dame vũ khí dưới 1,111 HP giữ nguyên 100%
     if (isNaN(flatCap) || flatCap <= 0 || amount <= flatCap) return;
 
     var isMeleeProc = Boolean(msgId && (msgId.indexOf("current_hp") !== -1 || msgId.indexOf("bleed") !== -1));
@@ -1057,7 +1057,7 @@ global.doomsdayOnBossPreAttack = function (event) {
 
 // 1. LivingHurtEvent (trước giáp):
 //    - Nếu nạn nhân là Player & nguồn là Boss: nhân sát thương thực tế của boss (x1.6, Macabre/Lich x1.0).
-//    - Nếu nạn nhân là Boss/Quái: khóa trần sát thương cận chiến <= meleeDmgCap (mặc định 491 HP).
+//    - Nếu nạn nhân là Boss/Quái: khóa trần sát thương cận chiến <= meleeDmgCap (mặc định 1,111 HP).
 global.doomsdayOnBossHurt = function (event) {
     if (!DD_BC_CFG.enabled || !event) return;
     try {
