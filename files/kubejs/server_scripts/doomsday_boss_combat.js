@@ -14,10 +14,10 @@
 //   3. Phá Thủ — Áp lực cận chiến khi đứng lì ăn đòn liên tiếp (duy trì 6 giây, tối đa 4 tầng):
 //      - Tầng 1: x1.0 | Tầng 2: x1.15 | Tầng 3: x1.30 | Tầng 4: x1.45 sát thương sau giáp.
 //      - Biết né/đỡ/lùi ra 6 giây -> tự xóa stack về 0.
-//   4. Vết Thương Sâu — Khắc chế hút máu & hồi máu trong 5 giây sau khi trúng đòn Boss:
+//   4. Vết Thương Sâu — Khắc chế hút máu & hồi máu trong 3 giây sau khi trúng đòn Boss:
 //      - Tầng 1: giảm 70% hồi máu & hút máu (còn 30% hiệu lực).
 //      - Tầng 2+: giảm 90% hồi máu & hút máu (còn 10% hiệu lực).
-//      - Né được 5 giây -> hồi máu & hút máu trở lại 100%.
+//      - Né được 3 giây -> hồi máu & hút máu trở lại 100%.
 //   5. Hấp Thụ Sinh Lực: khi Boss hạ gục 1 người chơi (kể cả chết do hiệu ứng ngay sau khi bị Boss đánh trong 10s),
 //      Boss lập tức hồi +15% máu tối đa và thông báo cho cả đội.
 //   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Phần % Máu Cộng Thêm:
@@ -42,7 +42,7 @@ var DD_BC_DEFAULTS = {
     stackBonusPct: 0.15,    // +15% sát thương sau giáp mỗi tầng Phá Thủ (từ tầng 2)
     maxStacks: 4,           // Tối đa 4 tầng (+45% ở tầng 4)
     stackWindowMs: 6000,    // 6 giây không dính đòn -> xóa stack
-    antiHealDurationMs: 5000, // 5 giây giảm hồi/hút máu
+    antiHealDurationMs: 3000, // 3 giây giảm hồi/hút máu
     antiHealKeep1: 0.30,    // Tầng 1: còn 30% hồi máu (giảm 70%)
     antiHealKeep2: 0.10,    // Tầng 2+: còn 10% hồi máu (giảm 90%)
     killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
@@ -1168,7 +1168,7 @@ global.doomsdayOnBossDamage = function (event) {
             if (afterArmor >= 1.0) {
                 st.antiHealUntil = Math.max(st.antiHealUntil, now + DD_BC_DEFAULTS.antiHealDurationMs);
                 var cdGrievAmp = (st.stacks >= 2) ? 1 : 0;
-                if (ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 100, cdGrievAmp)) {
+                if (ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, cdGrievAmp)) {
                     st.nativeGrievous = true;
                 }
             }
@@ -1205,7 +1205,7 @@ global.doomsdayOnBossDamage = function (event) {
         //       + Tầng 2+: Grievous Wounds II (amp=1, -80% gốc = còn 20%) + script nhân 0.50 -> đúng -90% (còn 10%)
         //   - Phá Thủ: Sundering I (tầng 2, +20%) / II (tầng 3, +40%) / III (tầng 4, +60%) trong 6 giây
         var grievAmp = (st.stacks >= 2) ? 1 : 0;
-        var grievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 100, grievAmp);
+        var grievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, grievAmp);
         st.nativeGrievous = grievOk;
         st.antiHealUntil = now + DD_BC_DEFAULTS.antiHealDurationMs;
         if (grievOk) {
@@ -1241,7 +1241,7 @@ global.doomsdayOnBossDamage = function (event) {
                 ? Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep2) * 100)
                 : Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep1) * 100);
             var sunderRoman = sunderLevel === 1 ? "I (+20%)" : (sunderLevel === 2 ? "II (+40%)" : (sunderLevel >= 3 ? "III (+60%)" : "1/4"));
-            var bar = Text.red("☠ Vết Thương Sâu " + (grievAmp === 1 ? "II" : "I") + " (5s, -" + totalCutPct + "% hồi máu)")
+            var bar = Text.red("☠ Vết Thương Sâu " + (grievAmp === 1 ? "II" : "I") + " (3s, -" + totalCutPct + "% hồi máu)")
                 .append(Text.darkGray(" | "))
                 .append(st.stacks >= 3
                     ? Text.darkRed("Phá Thủ " + sunderRoman)
@@ -1305,7 +1305,7 @@ ServerEvents.commandRegistry(function (event) {
             + " | Trần dame % máu: " + pctStr
             + " | Sàn xuyên giáp: " + Math.round(DD_BC_DEFAULTS.meleeFloorPct * 100) + "% (cận chiến) / " + Math.round(DD_BC_DEFAULTS.rangedFloorPct * 100) + "% (tầm xa)"
             + " | Phá Thủ: +" + Math.round(DD_BC_DEFAULTS.stackBonusPct * 100) + "%/tầng (max 4)"
-            + " | Giảm hút/hồi máu: " + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep1) * 100) + "%-" + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep2) * 100) + "% (5s)";
+            + " | Giảm hút/hồi máu: " + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep1) * 100) + "%-" + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep2) * 100) + "% (3s)";
         ctx.source.sendSuccess(Text.gold("⚔ Boss Combat: ").append(Text.white(msg)), false);
         return 1;
     }
