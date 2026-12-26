@@ -21,15 +21,16 @@
 //   5. Hấp Thụ Sinh Lực: khi Boss hạ gục 1 người chơi (kể cả chết do hiệu ứng ngay sau khi bị Boss đánh trong 10s),
 //      Boss lập tức hồi +15% máu tối đa và thông báo cho cả đội.
 //   6. Trần Sát Thương Vũ Khí Cận Chiến & Khóa Phần % Máu Cộng Thêm:
-//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 500 HP / đòn).
+//      - Sát thương gốc của vũ khí cận chiến gây ra bao nhiêu giữ nguyên (trần tổng cận chiến 491 HP / đòn).
 //      - Phần sát thương CỘNG THÊM theo % máu (Giant Slaying, Ngọc Tyrannical, Bleed, Frost, Unequal Exchange,
 //        Lethality Nightfall/Gael/Grievance/Sacrifice/Vehemence/Violence, EFN BroadBlade/Blood Explosion/Yamato/HF-Blade):
-//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 500 HP).
+//        chỉ cộng thêm tối đa 0.5%-1.0% máu tối đa của mục tiêu (không cắt vào dame gốc của vũ khí, tổng không vượt quá 491 HP).
+//      - Âm thầm kẹp sát thương, không gửi thông báo cho người chơi khi chạm trần.
 //
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 4;
+var DD_BC_CFG_VER = 5;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
@@ -45,7 +46,7 @@ var DD_BC_DEFAULTS = {
     antiHealKeep2: 0.20,    // Tầng 2+: còn 20% hồi máu (giảm 80%)
     killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
     killCreditWindowMs: 10000, // 10 giây tính công giết nếu người chơi chết do lửa/chảy máu sau đòn Boss
-    meleeDmgCap: 500.0,     // Trần sát thương tối đa 500 HP / đòn cho vũ khí cận chiến của người chơi
+    meleeDmgCap: 491.0,     // Trần sát thương tối đa 491 HP / đòn cho vũ khí cận chiến của người chơi
     pctDmgCap: 0.01,        // Trần phần sát thương CỘNG THÊM theo % máu: tối đa 1.0% maxHP / đòn (giữ nguyên dame vũ khí)
     pctDmgFloorHp: 2.0,     // Sàn 2 HP cho quái máu rất nhỏ để tránh kẹp lỗi về 0
     hitCooldownMs: 1000,    // Cooldown 1.0s chống multi-hit tick
@@ -772,31 +773,7 @@ function ddBcComputePctCap(victimMaxHp) {
 }
 
 function ddBcNotifyPlayerCap(player, isPctCap, capHp) {
-    if (!player) return;
-    var puuid = ddBcGetUuid(player);
-    var now = Date.now();
-    if (!puuid || (ddBcCapNotify[puuid] && (now - ddBcCapNotify[puuid]) < 2500)) return;
-    ddBcCapNotify[puuid] = now;
-    try {
-        if (typeof player.displayClientMessage === "function") {
-            if (isPctCap) {
-                var pctDisp = Math.round(DD_BC_CFG.pctDmgCap * 1000) / 10;
-                player.displayClientMessage(
-                    Text.gold("⚖ Dame % máu cộng thêm: tối đa ")
-                        .append(Text.yellow("+" + pctDisp + "% maxHP (" + Math.round(capHp) + " HP)"))
-                        .append(Text.gray(" | Dame gốc giữ nguyên")),
-                    true
-                );
-            } else {
-                player.displayClientMessage(
-                    Text.gold("⚖ Trần sát thương cận chiến: tối đa ")
-                        .append(Text.yellow(Math.round(capHp) + " HP"))
-                        .append(Text.gray(" / đòn")),
-                    true
-                );
-            }
-        }
-    } catch (nErr) {}
+    // Tắt thông báo khi chạm trần sát thương theo yêu cầu
 }
 
 function ddBcTryClampMeleeDamage(event, victim, source, amount) {
@@ -815,7 +792,7 @@ function ddBcTryClampMeleeDamage(event, victim, source, amount) {
             var pctBonusCap = ddBcComputePctCap(ddBcGetMaxHp(victim));
             var allowed = pctBonusCap;
             if (proc.mode === "combined_swing" && isFromPlayer) {
-                // Giữ nguyên dame gốc của vũ khí (tính cả crit / motion multiplier x1.75) + phần % máu cộng thêm, tổng không quá 1,000 HP
+                // Giữ nguyên dame gốc của vũ khí (tính cả crit / motion multiplier x1.75) + phần % máu cộng thêm, tổng không quá meleeDmgCap
                 var weaponAllowance = Math.max(20.0, ddBcGetAttackDamage(atk.main) * 1.75);
                 allowed = weaponAllowance + pctBonusCap;
                 if (!isNaN(flatCap) && flatCap > 0) allowed = Math.min(flatCap, allowed);
@@ -824,16 +801,12 @@ function ddBcTryClampMeleeDamage(event, victim, source, amount) {
                 if (typeof event.setAmount === "function") {
                     event.setAmount(allowed);
                 }
-                if (isFromPlayer) {
-                    var hitFlatCap = (!isNaN(flatCap) && flatCap > 0 && allowed >= flatCap - 0.5);
-                    ddBcNotifyPlayerCap(atk.main, !hitFlatCap, hitFlatCap ? flatCap : pctBonusCap);
-                }
                 return;
             }
         }
     }
 
-    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 1,000 HP / đòn) — dame vũ khí dưới 1,000 HP giữ nguyên 100%
+    // Bước B: Kẹp trần sát thương cận chiến chung <= meleeDmgCap (mặc định 491 HP / đòn) — dame vũ khí dưới 491 HP giữ nguyên 100%
     if (isNaN(flatCap) || flatCap <= 0 || amount <= flatCap) return;
 
     var isMeleeProc = Boolean(msgId && (msgId.indexOf("current_hp") !== -1 || msgId.indexOf("bleed") !== -1));
@@ -843,7 +816,6 @@ function ddBcTryClampMeleeDamage(event, victim, source, amount) {
     if (typeof event.setAmount === "function") {
         event.setAmount(flatCap);
     }
-    if (isFromPlayer) ddBcNotifyPlayerCap(atk.main, false, flatCap);
 }
 
 function ddBcResolveBossSource(source) {
@@ -917,7 +889,7 @@ function ddBcLoadConfig(srv) {
             var kh = Number(tag.getDouble("killHealPct"));
             if (!isNaN(kh) && kh >= 0.0 && kh <= 1.0) DD_BC_CFG.killHealPct = kh;
         }
-        // Tự động di trú lên cfgVer=2 để áp dụng đúng trần cận chiến 1,000 HP & trần % máu 2% (tránh kẹt số 10,000 cũ trong persistentData)
+        // Tự động di trú lên cfgVer mới để áp dụng đúng trần cận chiến 491 HP & trần % máu 1% (tránh kẹt số cũ trong persistentData)
         if (savedVer >= DD_BC_CFG_VER) {
             if (tag.contains("meleeDmgCap")) {
                 var mc = Number(tag.getDouble("meleeDmgCap"));
@@ -1074,8 +1046,6 @@ global.doomsdayOnBossPreAttack = function (event) {
                 var minAllowed = Math.max(1.0, prevHp - cap);
                 if (curHp > 0 && (prevHp - curHp) > cap && curHp < minAllowed) {
                     ddBcHealBoss(victim, minAllowed - curHp, curHp, ddBcGetMaxHp(victim));
-                    var hitFlatCap = (DD_BC_CFG.meleeDmgCap > 0 && cap >= DD_BC_CFG.meleeDmgCap - 0.5);
-                    ddBcNotifyPlayerCap(attackerPlayer, !hitFlatCap, hitFlatCap ? DD_BC_CFG.meleeDmgCap : pctBonus);
                 }
             } catch (ueErr) {}
         });
@@ -1084,7 +1054,7 @@ global.doomsdayOnBossPreAttack = function (event) {
 
 // 1. LivingHurtEvent (trước giáp):
 //    - Nếu nạn nhân là Player & nguồn là Boss: nhân sát thương thực tế của boss (x1.6, Macabre/Lich x1.0).
-//    - Nếu nạn nhân là Boss/Quái: khóa trần sát thương cận chiến <= meleeDmgCap (mặc định 10,000 HP).
+//    - Nếu nạn nhân là Boss/Quái: khóa trần sát thương cận chiến <= meleeDmgCap (mặc định 491 HP).
 global.doomsdayOnBossHurt = function (event) {
     if (!DD_BC_CFG.enabled || !event) return;
     try {
