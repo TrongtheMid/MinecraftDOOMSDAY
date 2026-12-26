@@ -690,7 +690,7 @@
       },
       "max": {
         "default": 1024,
-        "value": 1000000
+        "value": 1000000000
       }
     },
     "irons_spellbooks:mana_regen": {
