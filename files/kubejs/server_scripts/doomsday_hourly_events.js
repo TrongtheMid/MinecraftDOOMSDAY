@@ -1,10 +1,10 @@
 // priority: 0
 // Biên Niên Sử Tro Tàn — Hệ thống Sự Kiện Ngẫu Nhiên Đúng Giờ Tròn (14:00, 15:00, 16:00... giờ Việt Nam UTC+7)
 // An toàn cho server PikaMC (không tạo lag, không phá công trình, không rớt vật phẩm khóa cốt truyện).
-// Tự xoay vòng 7 sự kiện không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
+// Tự xoay vòng 12 sự kiện (7 sự kiện chính + 5 sự kiện vui nhộn) không lặp liên tiếp; bám thẳng đồng hồ thực tế Date.now() nên không bao giờ trôi giờ.
 // Lệnh:
 //   /doomsday_event status       (mọi người chơi xem thời gian còn lại tới sự kiện kế tiếp)
-//   /doomsday_event list         (OP xem danh sách 7 sự kiện)
+//   /doomsday_event list         (OP xem danh sách 12 sự kiện)
 //   /doomsday_event now          (OP kích hoạt ngay 1 sự kiện ngẫu nhiên)
 //   /doomsday_event start <id>   (OP chạy thử đúng 1 sự kiện)
 //   /doomsday_event toggle       (OP bật / tắt tự động mỗi giờ)
@@ -373,6 +373,24 @@ function ddHeSpawnParticlesAtPlayer(server, player, particleId, count) {
     } catch (e) {}
 }
 
+var ddHeFunChickenNames = [
+    "{\"text\":\"Gà Chiến Thần\",\"color\":\"gold\",\"bold\":true}",
+    "{\"text\":\"Đại Ca Lông Trắng\",\"color\":\"yellow\"}",
+    "{\"text\":\"Đặc Vụ Cụp Cạc\",\"color\":\"aqua\"}",
+    "{\"text\":\"Chúa Tể Ổ Trứng\",\"color\":\"light_purple\"}",
+    "{\"text\":\"Gà Hư Vô\",\"color\":\"green\"}",
+    "{\"text\":\"Trùm Bún Gà\",\"color\":\"red\"}"
+];
+
+var ddHePartyTreats = [
+    { id: "minecraft:cake", count: 1 },
+    { id: "minecraft:cookie", count: 8 },
+    { id: "minecraft:golden_carrot", count: 6 },
+    { id: "minecraft:pumpkin_pie", count: 3 },
+    { id: "minecraft:honey_bottle", count: 2 },
+    { id: "minecraft:glow_berries", count: 6 }
+];
+
 var ddHeEvents = [
     {
         id: "blood_surge",
@@ -439,7 +457,7 @@ var ddHeEvents = [
                 "green",
                 "Dòng tri thức thất truyền tràn ngập khắp thế giới",
                 [
-                    "Toàn bộ chiến binh nhận ngay +220 XP & +10 cấp kinh nghiệm",
+                    "Toàn bộ chiến binh nhận ngay +500 XP",
                     "và hiệu ứng May Mắn III + Đào Nhanh II trong 10 phút!"
                 ],
                 "minecraft:entity.experience_orb.pickup",
@@ -448,8 +466,7 @@ var ddHeEvents = [
             for (var i = 0; i < players.length; i++) {
                 var p = players[i];
                 var n = String(p.username);
-                server.runCommandSilent("xp add " + n + " 220 points");
-                server.runCommandSilent("xp add " + n + " 10 levels");
+                server.runCommandSilent("xp add " + n + " 500 points");
                 ddHeEffect(server, n, "minecraft:luck", 600, 2);
                 ddHeEffect(server, n, "minecraft:haste", 600, 1);
                 ddHeSpawnParticlesAtPlayer(server, p, "minecraft:enchant", 55);
@@ -904,6 +921,245 @@ var ddHeEvents = [
                     ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 45);
                 } else {
                     ddHeSpawnParticlesAtPlayer(server, p, "minecraft:reverse_portal", 35);
+                }
+            }
+        }
+    },
+    {
+        id: "cake_rain",
+        name: "Mưa Bánh Ngọt Của Hầu Gái",
+        run: function (server, players) {
+            ddHeAnnounce(
+                server,
+                "MƯA BÁNH NGỌT CỦA HẦU GÁI",
+                "light_purple",
+                "Căn bếp trên không vừa làm rớt cả xe bánh!",
+                [
+                    { text: "Giữa khói lửa u ám, một cô hầu gái hậu đậu trượt tay làm rách khe nứt ngay trên kho bánh ngọt...", color: "light_purple", italic: true },
+                    "Cả đội được phát bánh ngọt, đồ ăn xịn ngẫu nhiên (có tỉ lệ rớt cả Cake để thuần hóa hầu gái mới!).",
+                    "Nhận thêm buff vui vẻ 2 phút: Nhảy Cao II • Tốc Độ II • No Đủ • Hồi Máu I & +80 XP!"
+                ],
+                "minecraft:entity.player.levelup",
+                1.25
+            );
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                var treat1 = ddHePick(ddHePartyTreats);
+                var treat2 = ddHePick(ddHePartyTreats);
+                ddHeGiveItem(server, n, treat1.id, treat1.count);
+                ddHeGiveItem(server, n, treat2.id, treat2.count);
+                if (Math.random() < 0.45) {
+                    ddHeGiveItem(server, n, "minecraft:cake", 1);
+                }
+                server.runCommandSilent("xp add " + n + " 80 points");
+                ddHeEffect(server, n, "minecraft:jump_boost", 120, 1);
+                ddHeEffect(server, n, "minecraft:speed", 120, 1);
+                ddHeEffect(server, n, "minecraft:saturation", 10, 1);
+                ddHeEffect(server, n, "minecraft:regeneration", 120, 0);
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:heart", 35);
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:happy_villager", 40);
+            }
+        }
+    },
+    {
+        id: "low_gravity_chaos",
+        name: "Trọng Lực Đảo Lộn",
+        run: function (server, players) {
+            ddHeAnnounce(
+                server,
+                "TRỌNG LỰC ĐẢO LỘN",
+                "aqua",
+                "Cổ tự bầu trời vừa trượt chân!",
+                [
+                    { text: "Một viên cổ tự giữ mặt đất bỗng lệch nhịp — cả thế giới nhẹ tênh như đang dạo bước trên mây Aether.", color: "aqua", italic: true },
+                    "Nhận Nhảy Cao V • Rơi Chậm • Tốc Độ II trong 90 giây (bật nhảy qua núi không sợ mất máu!).",
+                    "Kèm một cú bay bổng bất ngờ 4 giây, May Mắn II (5 phút) & +100 XP!"
+                ],
+                "minecraft:block.beacon.power_select",
+                1.4
+            );
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                ddHeEffect(server, n, "minecraft:jump_boost", 90, 4);
+                ddHeEffect(server, n, "minecraft:slow_falling", 95, 0);
+                ddHeEffect(server, n, "minecraft:speed", 90, 1);
+                ddHeEffect(server, n, "minecraft:levitation", 4, 0);
+                ddHeEffect(server, n, "minecraft:luck", 300, 1);
+                server.runCommandSilent("xp add " + n + " 100 points");
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:end_rod", 55);
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:cloud", 40);
+            }
+        }
+    },
+    {
+        id: "chicken_stampede",
+        name: "Binh Đoàn Gà Nổi Loạn",
+        run: function (server, players) {
+            ddHeAnnounce(
+                server,
+                "BINH ĐOÀN GÀ NỔI LOẠN",
+                "yellow",
+                "Chúng đến đòi nợ những đùi gà rán!",
+                [
+                    { text: "Người ta đồn rằng tiếng cục tác đêm nay nghe không hề bình thường...", color: "yellow", italic: true },
+                    "Một đàn gà phát sáng siêu bựa đồng loạt đổ bộ quanh các chiến binh (hoàn toàn vô hại, chỉ làm loạn đội hình!).",
+                    "Phần thưởng hòa giải: 1 Táo Vàng, 8 Trứng, Tốc Độ I • Kháng I (3 phút) & +60 XP!"
+                ],
+                "minecraft:entity.chicken.hurt",
+                0.9
+            );
+            var totalSpawned = 0;
+            var maxChickens = 18;
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                ddHeGiveItem(server, n, "minecraft:golden_apple", 1);
+                ddHeGiveItem(server, n, "minecraft:egg", 8);
+                ddHeEffect(server, n, "minecraft:speed", 180, 0);
+                ddHeEffect(server, n, "minecraft:resistance", 180, 0);
+                server.runCommandSilent("xp add " + n + " 60 points");
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:poof", 35);
+
+                var dim = "";
+                try { dim = String(p.level.dimension || "").toLowerCase(); } catch (dErr) { dim = ""; }
+                if (dim !== "minecraft:overworld" || totalSpawned >= maxChickens) continue;
+
+                var cnt = Math.min(4, maxChickens - totalSpawned);
+                for (var c = 0; c < cnt; c++) {
+                    var angle = Math.random() * 6.283185307179586; // 2 * PI
+                    var dist = 2.5 + Math.random() * 3.5;
+                    var sx = Math.round(Number(p.x) + Math.cos(angle) * dist);
+                    var sy = Math.round(Number(p.y) + 1);
+                    var sz = Math.round(Number(p.z) + Math.sin(angle) * dist);
+                    var cname = ddHePick(ddHeFunChickenNames);
+                    var isBaby = (Math.random() < 0.35) ? ",Age:-24000" : "";
+                    var nbt = "{Glowing:1b,PersistenceRequired:0b" + isBaby + ",CustomNameVisible:1b,CustomName:'" + cname + "'}";
+                    server.runCommandSilent("execute in minecraft:overworld run summon minecraft:chicken " + sx + " " + sy + " " + sz + " " + nbt);
+                    totalSpawned = totalSpawned + 1;
+                }
+            }
+        }
+    },
+    {
+        id: "mystery_swap",
+        name: "Vòng Xoay Định Mệnh",
+        run: function (server, players) {
+            // Gom các người chơi theo cùng dimension để hoán đổi an toàn (tránh đổi sang chiều khác)
+            var byDim = {};
+            for (var i = 0; i < players.length; i++) {
+                var pl = players[i];
+                var dim = "minecraft:overworld";
+                try { dim = String(pl.level.dimension || "minecraft:overworld").toLowerCase(); } catch (e) {}
+                if (!byDim[dim]) byDim[dim] = [];
+                byDim[dim].push(pl);
+            }
+
+            var swappedPairs = [];
+            var dimKeys = Object.keys(byDim);
+            for (var dk = 0; dk < dimKeys.length; dk++) {
+                var grp = byDim[dimKeys[dk]];
+                if (grp.length < 2) continue;
+
+                // Xáo trộn bằng Fisher-Yates (đảm bảo mọi người đều đổi chỗ cho nhau)
+                var posList = [];
+                for (var g = 0; g < grp.length; g++) {
+                    posList.push({
+                        name: String(grp[g].username),
+                        x: Number(grp[g].x).toFixed(2),
+                        y: (Number(grp[g].y) + 0.5).toFixed(2),
+                        z: Number(grp[g].z).toFixed(2)
+                    });
+                }
+                for (var idx = 0; idx < grp.length; idx++) {
+                    var targetPos = posList[(idx + 1) % grp.length];
+                    var mover = grp[idx];
+                    var mName = String(mover.username);
+                    server.runCommandSilent("tp " + mName + " " + targetPos.x + " " + targetPos.y + " " + targetPos.z);
+                    ddHeSpawnParticlesAtPlayer(server, mover, "minecraft:portal", 60);
+                    swappedPairs.push(mName + " → vị trí của " + targetPos.name);
+                }
+            }
+
+            var lines = [
+                { text: "Dame Fortuna cười khẩy giữa không trung — bàn cờ vận mệnh vừa bị xáo tung!", color: "gold", italic: true }
+            ];
+            if (swappedPairs.length > 0) {
+                lines.push("Hoán đổi vị trí: " + swappedPairs.join(" • "));
+                lines.push("Cả đội nhận bảo hộ 10 giây (Kháng IV • Chống Lửa • Rơi Chậm) & Hấp Thụ II (2 phút)!");
+            } else {
+                lines.push("Chưa có đủ đồng đội cùng chiều không gian để đổi chỗ — nhận ngay Vũ Điệu Vận May!");
+                lines.push("Phần thưởng: +150 XP, 1 Ngọc Bảo ngẫu nhiên, Tốc Độ III & Nhảy Cao III (1 phút)!");
+            }
+
+            ddHeAnnounce(
+                server,
+                "VÒNG XOAY ĐỊNH MỆNH",
+                "gold",
+                swappedPairs.length > 0 ? "Khoan đã... đây là đâu?!" : "Vận may mỉm cười giữa màn tro tàn!",
+                lines,
+                "minecraft:entity.enderman.teleport",
+                1.1
+            );
+
+            for (var pIdx = 0; pIdx < players.length; pIdx++) {
+                var p = players[pIdx];
+                var n = String(p.username);
+                ddHeEffect(server, n, "minecraft:resistance", 10, 3);
+                ddHeEffect(server, n, "minecraft:fire_resistance", 10, 0);
+                ddHeEffect(server, n, "minecraft:slow_falling", 10, 0);
+                ddHeEffect(server, n, "minecraft:absorption", 120, 1);
+                if (swappedPairs.length === 0) {
+                    var gift = ddHePick(ddHeMiningPool);
+                    ddHeGiveItem(server, n, gift.id, gift.count);
+                    server.runCommandSilent("xp add " + n + " 150 points");
+                    ddHeEffect(server, n, "minecraft:speed", 60, 2);
+                    ddHeEffect(server, n, "minecraft:jump_boost", 60, 2);
+                }
+            }
+        }
+    },
+    {
+        id: "disco_apocalypse",
+        name: "Dạ Hội Tro Tàn",
+        run: function (server, players) {
+            ddHeAnnounce(
+                server,
+                "DẠ HỘI TRO TÀN",
+                "light_purple",
+                "Quẩy lên đi các chiến binh!",
+                [
+                    { text: "Ai bảo tận thế thì không được mở tiệc? Pháo hoa rực sáng cả bầu trời tro xám!", color: "light_purple", italic: true },
+                    "Mọi người phát sáng 30 giây + pháo hoa nổ tung trên đỉnh đầu (không gây sát thương!).",
+                    "Nhận Tốc Độ II • Đào Nhanh II • Nhìn Đêm • May Mắn III (5 phút), 8 Pháo Hoa & +120 XP!"
+                ],
+                "minecraft:entity.firework_rocket.launch",
+                1.15
+            );
+            var fwColors = ["16711680", "16766720", "65280", "65535", "16711935", "16744448"];
+            for (var i = 0; i < players.length; i++) {
+                var p = players[i];
+                var n = String(p.username);
+                ddHeEffect(server, n, "minecraft:glowing", 30, 0);
+                ddHeEffect(server, n, "minecraft:speed", 300, 1);
+                ddHeEffect(server, n, "minecraft:haste", 300, 1);
+                ddHeEffect(server, n, "minecraft:night_vision", 300, 0);
+                ddHeEffect(server, n, "minecraft:luck", 300, 2);
+                ddHeGiveItem(server, n, "minecraft:firework_rocket", 8);
+                server.runCommandSilent("xp add " + n + " 120 points");
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:note", 45);
+                ddHeSpawnParticlesAtPlayer(server, p, "minecraft:firework", 45);
+
+                // Bắn 3 quả pháo hoa cao trên đầu (+10 đến +14 block) -> an toàn 100%, không gây sát thương nổ
+                for (var f = 0; f < 3; f++) {
+                    var fx = (Number(p.x) + (Math.random() * 10 - 5)).toFixed(1);
+                    var fy = (Number(p.y) + 10 + f * 2).toFixed(1);
+                    var fz = (Number(p.z) + (Math.random() * 10 - 5)).toFixed(1);
+                    var col = ddHePick(fwColors);
+                    var col2 = ddHePick(fwColors);
+                    var fNbt = "{LifeTime:18,FireworksItem:{id:\"minecraft:firework_rocket\",Count:1b,tag:{Fireworks:{Flight:1b,Explosions:[{Type:1b,Flicker:1b,Trail:1b,Colors:[I;" + col + "," + col2 + "]}]}}}}";
+                    server.runCommandSilent("execute at " + n + " run summon minecraft:firework_rocket " + fx + " " + fy + " " + fz + " " + fNbt);
                 }
             }
         }
