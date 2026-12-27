@@ -1029,35 +1029,117 @@ ServerEvents.commandRegistry(event => {
     ];
 
     function showMusicMenu(server, pName) {
+        var curPref = (typeof global.ddGetMusicPref === "function") ? global.ddGetMusicPref(pName) : { mode: "auto", trackId: "", label: "" };
+        var statusText = "Tự động xoay tua mỗi 20 phút";
+        var statusColor = "green";
+        if (curPref.mode === "loop" && curPref.label) {
+            statusText = "Đang lặp liên tục: " + curPref.label;
+            statusColor = "light_purple";
+        } else if (curPref.mode === "off") {
+            statusText = "Đã tắt nhạc nền";
+            statusColor = "red";
+        }
         const parts = [
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
             { text: "♫ NHẠC NỀN BIÊN NIÊN SỬ TRO TÀN ♫\n", color: "gold", bold: true },
-            { text: "  (Bấm trực tiếp vào tên bản nhạc để nghe thử)\n", color: "gray", italic: true }
+            { text: "  Trạng thái: ", color: "gray" },
+            { text: statusText + "\n", color: statusColor, bold: true }
         ];
         OST_LIST.forEach(item => {
+            var isLoopingThis = (curPref.mode === "loop" && curPref.trackId === item[1]);
             parts.push({
-                text: `  ▶ [${item[2]}]\n`,
-                color: "aqua",
+                text: `  ▶ [${item[2]}] `,
+                color: isLoopingThis ? "light_purple" : "aqua",
                 clickEvent: { action: "run_command", value: `/nhac ${item[0]}` },
-                hoverEvent: { action: "show_text", value: `Phát bản nhạc: ${item[2]}` }
+                hoverEvent: { action: "show_text", value: `Phát 1 lần: ${item[2]}` }
+            });
+            parts.push({
+                text: isLoopingThis ? "[Đang lặp]\n" : "[↻ Lặp]\n",
+                color: isLoopingThis ? "green" : "yellow",
+                bold: isLoopingThis,
+                clickEvent: { action: "run_command", value: `/nhac loop ${item[0]}` },
+                hoverEvent: { action: "show_text", value: `Lặp vô tận: ${item[2]}` }
             });
         });
         parts.push({
-            text: "  ✦ [Phát ngẫu nhiên 1 bài]\n",
+            text: "  ✦ [Phát ngẫu nhiên]  ",
             color: "yellow",
             bold: true,
             clickEvent: { action: "run_command", value: "/nhac random" },
-            hoverEvent: { action: "show_text", value: "Chọn ngẫu nhiên 1 bản nhạc bất kỳ" }
+            hoverEvent: { action: "show_text", value: "Chọn ngẫu nhiên 1 bài và bật lại xoay tua" }
         });
         parts.push({
-            text: "  ■ [Dừng nhạc đang phát]\n",
+            text: "↻ [Tự động]\n",
+            color: "green",
+            bold: true,
+            clickEvent: { action: "run_command", value: "/nhac auto" },
+            hoverEvent: { action: "show_text", value: "Bật lại xoay tua ngẫu nhiên mỗi 20 phút" }
+        });
+        parts.push({
+            text: "  ■ [Tắt nhạc đang phát]\n",
             color: "red",
             bold: true,
             clickEvent: { action: "run_command", value: "/nhac stop" },
-            hoverEvent: { action: "show_text", value: "Dừng toàn bộ nhạc nền hiện tại" }
+            hoverEvent: { action: "show_text", value: "Dừng nhạc và tắt tự động phát cho tới khi bật lại" }
         });
         parts.push({ text: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" });
         server.runCommandSilent(`tellraw ${pName} ${JSON.stringify(parts)}`);
+    }
+
+    function playOstForPlayer(ostSrv, player, trackTuple, wantLoop) {
+        if (typeof global.ddSetMusicPref === "function") {
+            global.ddSetMusicPref(player.username, wantLoop ? "loop" : "auto", trackTuple[1], trackTuple[2]);
+        }
+        player.sendData("doomsday_play_music", { track: trackTuple[1], label: trackTuple[2], loop: wantLoop ? true : false });
+        if (wantLoop) {
+            sendActionbar(ostSrv, player.username, `↻ Lặp liên tục: ${trackTuple[2]}`, "light_purple");
+        } else {
+            sendActionbar(ostSrv, player.username, `♫ Đang phát: ${trackTuple[2]}`, "gold");
+        }
+    }
+
+    function handleMusicCmd(ostSrv, p, arg1Raw, arg2Raw) {
+        var a1 = String(arg1Raw || "").toLowerCase();
+        var a2 = String(arg2Raw || "").toLowerCase();
+
+        if (a1 === "stop" || a1 === "tat" || a1 === "off") {
+            if (typeof global.ddSetMusicPref === "function") {
+                global.ddSetMusicPref(p.username, "off", "", "");
+            }
+            p.sendData("doomsday_stop_music", {});
+            sendActionbar(ostSrv, p.username, "■ Đã tắt nhạc nền (gõ /nhac auto để bật lại)", "gray");
+            return 1;
+        }
+        if (a1 === "auto" || a1 === "bat" || a1 === "on") {
+            var autoIdx = Math.floor(Math.random() * OST_LIST.length);
+            var autoTrack = OST_LIST[autoIdx];
+            playOstForPlayer(ostSrv, p, autoTrack, false);
+            sendActionbar(ostSrv, p.username, `↻ Đã bật xoay tua tự động — ${autoTrack[2]}`, "green");
+            return 1;
+        }
+        if (a1 === "random" || a1 === "ngaunhien") {
+            var ostRandIdx = Math.floor(Math.random() * OST_LIST.length);
+            var ostRand = OST_LIST[ostRandIdx];
+            playOstForPlayer(ostSrv, p, ostRand, false);
+            return 1;
+        }
+        if ((a1 === "loop" || a1 === "lap") && a2) {
+            var foundLoop = OST_LIST.find(function (it) { return it[0] === a2; });
+            if (!foundLoop) {
+                showMusicMenu(ostSrv, p.username);
+                return 1;
+            }
+            playOstForPlayer(ostSrv, p, foundLoop, true);
+            return 1;
+        }
+        var foundMain = OST_LIST.find(function (it) { return it[0] === a1; });
+        if (!foundMain) {
+            showMusicMenu(ostSrv, p.username);
+            return 1;
+        }
+        var isLoopArg = (a2 === "loop" || a2 === "lap");
+        playOstForPlayer(ostSrv, p, foundMain, isLoopArg);
+        return 1;
     }
 
     event.register(
@@ -1073,29 +1155,21 @@ ServerEvents.commandRegistry(event => {
                     .executes(ctx => {
                         const p = ctx.source.player;
                         if (!p) return 0;
-                        var ostSrv = ctx.source.server;
-                        var ostArg = String(Arguments.STRING.getResult(ctx, "bai")).toLowerCase();
-                        if (ostArg === "stop" || ostArg === "tat") {
-                            p.sendData("doomsday_stop_music", {});
-                            sendActionbar(ostSrv, p.username, "■ Đã dừng nhạc nền hiện tại", "gray");
-                            return 1;
-                        }
-                        if (ostArg === "random" || ostArg === "ngaunhien") {
-                            var ostRandIdx = Math.floor(Math.random() * OST_LIST.length);
-                            var ostRand = OST_LIST[ostRandIdx];
-                            p.sendData("doomsday_play_music", { track: ostRand[1], label: ostRand[2] });
-                            sendActionbar(ostSrv, p.username, `♫ Ngẫu nhiên: ${ostRand[2]}`, "gold");
-                            return 1;
-                        }
-                        var ostFound = OST_LIST.find(function (it) { return it[0] === ostArg; });
-                        if (!ostFound) {
-                            showMusicMenu(ostSrv, p.username);
-                            return 1;
-                        }
-                        p.sendData("doomsday_play_music", { track: ostFound[1], label: ostFound[2] });
-                        sendActionbar(ostSrv, p.username, `♫ Đang phát: ${ostFound[2]}`, "gold");
-                        return 1;
+                        return handleMusicCmd(ctx.source.server, p, Arguments.STRING.getResult(ctx, "bai"), "");
                     })
+                    .then(
+                        Commands.argument("chedo", Arguments.STRING.create(event))
+                            .executes(ctx => {
+                                const p = ctx.source.player;
+                                if (!p) return 0;
+                                return handleMusicCmd(
+                                    ctx.source.server,
+                                    p,
+                                    Arguments.STRING.getResult(ctx, "bai"),
+                                    Arguments.STRING.getResult(ctx, "chedo")
+                                );
+                            })
+                    )
             )
     );
 });

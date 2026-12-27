@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Hệ thống xoay tua nhạc Overworld mỗi 10 phút (12.000 ticks)
+// Biên Niên Sử Tro Tàn — Hệ thống xoay tua nhạc Overworld mỗi 20 phút (24.000 ticks)
 // Gửi gói dữ liệu trực tiếp sang Client (SimpleSoundInstance.forMusic) để phát full stereo, không giảm âm theo tọa độ!
 
 var DD_OVERWORLD_PLAYLIST = [
@@ -12,11 +12,50 @@ var DD_OVERWORLD_PLAYLIST = [
     { id: "the_curvent_path", label: "The Curvent Path" }
 ];
 
-var DD_ROTATION_TICKS = 12000; // Đúng 10 phút (600 giây * 20 ticks)
+var DD_ROTATION_TICKS = 24000; // Đúng 20 phút (1200 giây * 20 ticks)
 var DD_INITIAL_TICKS = 60;     // 3 giây sau khi vào Overworld phát ngay bài đầu tiên
 
 var ddDjTicks = 0;
 var ddMusicState = {};
+
+if (typeof global.ddMusicPrefs === "undefined" || !global.ddMusicPrefs) {
+    global.ddMusicPrefs = {};
+}
+
+global.ddGetMusicPref = function (pName) {
+    var key = String(pName || "");
+    var pref = global.ddMusicPrefs[key];
+    if (!pref) {
+        pref = { mode: "auto", trackId: "", label: "" };
+        global.ddMusicPrefs[key] = pref;
+    }
+    return pref;
+};
+
+global.ddSetMusicPref = function (pName, mode, trackId, label) {
+    var key = String(pName || "");
+    global.ddMusicPrefs[key] = {
+        mode: String(mode || "auto"),
+        trackId: String(trackId || ""),
+        label: String(label || "")
+    };
+    var st = ddMusicState[key];
+    if (!st) {
+        st = { lastIndex: -1, nextTick: ddDjTicks + DD_ROTATION_TICKS };
+        ddMusicState[key] = st;
+    } else {
+        st.nextTick = ddDjTicks + DD_ROTATION_TICKS;
+    }
+    if (trackId) {
+        for (var idx = 0; idx < DD_OVERWORLD_PLAYLIST.length; idx++) {
+            if (DD_OVERWORLD_PLAYLIST[idx].id === String(trackId)) {
+                st.lastIndex = idx;
+                break;
+            }
+        }
+    }
+    return global.ddMusicPrefs[key];
+};
 
 function ddPickRandomTrackIndex(ddLastIdx, ddTotal) {
     if (ddTotal <= 1) return 0;
@@ -42,6 +81,11 @@ ServerEvents.tick(function (event) {
         try {
             var djP = djPlayers[djI];
             var djName = String(djP.username);
+            var djPref = global.ddGetMusicPref(djName);
+            if (djPref.mode === "off" || djPref.mode === "loop") {
+                continue;
+            }
+
             var djDim = String(djP.level.dimension).toLowerCase();
             if (djDim.indexOf("overworld") === -1) {
                 continue;
@@ -63,15 +107,32 @@ ServerEvents.tick(function (event) {
                 djSt.lastIndex = djNextIdx;
                 djSt.nextTick = ddDjTicks + DD_ROTATION_TICKS;
 
-                djP.sendData("doomsday_play_music", { track: djTrack.id, label: djTrack.label });
+                djP.sendData("doomsday_play_music", { track: djTrack.id, label: djTrack.label, loop: false });
                 var djBar = JSON.stringify({ text: "♫ " + djTrack.label, color: "gray", italic: true });
                 djServer.runCommandSilent("title " + djName + " actionbar " + djBar);
-                console.info("[DOOMSDAY-MUSIC] Randomly sent " + djTrack.id + " to " + djName + " (next in 10 min)");
+                console.info("[DOOMSDAY-MUSIC] Randomly sent " + djTrack.id + " to " + djName + " (next in 20 min)");
             }
         } catch (djErr) {
             console.error("[DOOMSDAY-MUSIC] Error: " + djErr);
         }
     }
+});
+
+PlayerEvents.loggedIn(function (event) {
+    try {
+        var inName = String(event.player.username);
+        var inPref = global.ddGetMusicPref(inName);
+        if (inPref.mode === "loop" && inPref.trackId) {
+            event.server.scheduleInTicks(60, function () {
+                try {
+                    var target = event.server.getPlayer(inName);
+                    if (target && global.ddGetMusicPref(inName).mode === "loop") {
+                        target.sendData("doomsday_play_music", { track: inPref.trackId, label: inPref.label, loop: true });
+                    }
+                } catch (reErr) {}
+            });
+        }
+    } catch (loginErr) {}
 });
 
 PlayerEvents.loggedOut(function (event) {

@@ -1,3 +1,3 @@
-version=2026.12.27.0637
-released_at=2026-12-27 06:37:44 +07:00
-note=Sua loi lech mod vao server (MCA Reborn + ic_air): go han MCA Reborn khoi mods/ & TLauncherAdditional.json, dong bo Immersive Aircraft + Sky Villages len server/client, them Traveler's Titles (client), cap nhat Viet hoa immersive_aircraft (128/128 khoa, 0 'toi/ban')
+version=2026.12.27.0750
+released_at=2026-12-27 07:50:19 +07:00
+note=Giam am thanh cac mod am thanh moi xuong 50%, nang cap /nhac (lap vo tan tung bai, tat han khong tu phat, xoay tua 20 phut), them tro tan bay ngoai troi (doomsday_ash_client.js), gioi han mia Apotheosis = 5 block, va cap nhat preset shader BSL (kieu Photon) + MakeUp-UltraFast (tong Tro Tan)
