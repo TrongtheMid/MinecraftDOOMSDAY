@@ -913,7 +913,7 @@ const STORY_SCENES = {
             "Mọi thế lực tà ác còn sót lại trên khắp các chiều không gian đều điên cuồng trỗi dậy như cảm nhận được ngày tàn đang đến gần.",
             "Giờ đây chỉ còn duy nhất Gargamaw — chúa tể hung bạo nhất Macabre — đứng chắn trước cánh cửa dẫn tới trận chiến cuối cùng."
         ],
-        "actionbar": "» Tiếp theo: Đánh thức Gargamaw — chúa tể cuối cùng trước Dead Soul «"
+        "actionbar": "» Tiếp theo: Đánh thức Gargamaw — chúa tể cuối cùng trước Dead God «"
     },
     "q63_gargamaw": {
         "title": "NĂM CHÚA TỂ ĐÃ NGÃ",
@@ -924,10 +924,10 @@ const STORY_SCENES = {
         "pitch": 0.6,
         "lines": [
             "Tiếng gào rung chuyển cả chiều không gian của Gargamaw tắt ngấm, khép lại triều đại của toàn bộ năm chúa tể cai quản cõi Ác Mộng.",
-            "Thế nhưng từ tro tàn của cả năm kẻ vừa ngã xuống, nỗi thống khổ và quyền năng của họ đang hòa quyện thành một thực thể tối thượng duy nhất: Dead Soul.",
+            "Thế nhưng từ tro tàn của cả năm kẻ vừa ngã xuống, nỗi thống khổ và quyền năng của họ đang hòa quyện thành một thực thể tối thượng duy nhất: Dead God.",
             "Mọi con đường đều đã dẫn về khoảnh khắc này — hãy chế tạo Perturbation và chuẩn bị cho trận chiến sinh tử cuối cùng."
         ],
-        "actionbar": "» TRẬN CHIẾN CUỐI: Chế Perturbation triệu hồi Dead Soul! «"
+        "actionbar": "» TRẬN CHIẾN CUỐI: Chế Perturbation triệu hồi Dead God! «"
     },
     "q64_bellemoth": {
         "title": "CHUÔNG TÀ GIÁO PHÁI VỠ NÁT",
@@ -982,7 +982,7 @@ const STORY_SCENES = {
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.75,
         "lines": [
-            "Đòn kết liễu tối thượng chém xuyên trái tim Dead Soul — thực thể hợp nhất của năm chúa tể vỡ tan thành hàng triệu hạt tro sáng bay lên trời!",
+            "Đòn kết liễu tối thượng chém xuyên trái tim Dead God — thực thể hợp nhất của năm chúa tể vỡ tan thành hàng triệu hạt tro sáng bay lên trời!",
             "Bóng tối đè nặng nhân gian suốt bao kỷ nguyên cuối cùng đã bị xé toạc; ánh bình minh rực rỡ lần đầu tiên chiếu rọi trở lại.",
             "Sáu chiến binh Tro Tàn đứng sừng sững giữa chiến trường đổ nát — những kẻ phàm trần đã đánh gục cả thần linh bóng tối!",
             "Tên tuổi của chúng ta sẽ được khắc vĩnh viễn vào Biên Niên Sử như những người đã giành lại bầu trời cho nhân loại."

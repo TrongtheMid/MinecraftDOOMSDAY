@@ -266,7 +266,7 @@ var ddBsDialogues = {
     },
     "macabre:dead_god": {
         group: "dead_god",
-        boss: "Dead Soul",
+        boss: "Dead God",
         color: "dark_red",
         line: "Năm chúa tể ngã xuống chỉ để đánh thức ta... đêm nay trời sẽ không sáng!",
         sound: "minecraft:entity.wither.spawn",

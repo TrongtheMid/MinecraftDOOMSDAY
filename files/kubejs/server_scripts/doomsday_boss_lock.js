@@ -198,7 +198,7 @@ var DD_BL_KEY_NAMES = {
     "q61_gomoria": "Gomoria",
     "q62_baal": "Baal",
     "q63_gargamaw": "Gargamaw",
-    "q67_dead_god": "Dead Soul"
+    "q67_dead_god": "Dead God"
 };
 
 // Danh sách luật khóa đúng theo dependencies của doomsday_storyline.snbt
@@ -252,7 +252,7 @@ var DD_BL_RULES = {
     "macabre:gomoria":                    { name: "Gomoria",          mode: "spawn",  req: ["q60_valamon"] },
     "macabre:baal":                       { name: "Baal",             mode: "spawn",  req: ["q61_gomoria"] },
     "macabre:gargamaw":                   { name: "Gargamaw",         mode: "spawn",  req: ["q62_baal"] },
-    "macabre:dead_god":                   { name: "Dead Soul",        mode: "spawn",  req: ["q63_gargamaw"] }
+    "macabre:dead_god":                   { name: "Dead God",        mode: "spawn",  req: ["q63_gargamaw"] }
 };
 
 // Chặn bấm vật phẩm triệu hồi trước để tránh mất đồ oan
@@ -263,7 +263,7 @@ var DD_BL_ITEM_LOCKS = {
     "soulsweapons:essence_of_eventide":   { name: "Fallen Icon",      req: ["q48_decaying_king"] },
     "soulsweapons:chaos_orb":             { name: "Song Thần Ngày Đêm", req: ["q50_big_chungus"] },
     "macabre:sacrificial_dirk":           { name: "Macabre (Morphegor)", req: ["q43_kamath", "q53_chaos_monarch", "q57_ultra_sniffer"] },
-    "macabre:perturbation":               { name: "Dead Soul",        req: ["q63_gargamaw"] }
+    "macabre:perturbation":               { name: "Dead God",        req: ["q63_gargamaw"] }
 };
 
 // Chặn bấm khối triệu hồi / bàn tế trước để tránh mất vật phẩm hoặc kích hoạt sớm

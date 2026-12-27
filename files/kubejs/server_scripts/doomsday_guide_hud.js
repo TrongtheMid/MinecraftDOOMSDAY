@@ -366,7 +366,7 @@ function computeCurrentObjective(server) {
         return {
             accent: "#FFFF2222",
             stage: "CHẶNG 6 • TRẬN CHIẾN CUỐI (6/6)",
-            title: "Hạ Dead Soul — Trùm Cuối Ác Mộng",
+            title: "Hạ Dead God — Trùm Cuối Ác Mộng",
             line1: "• Ghép Perturbation từ 5 trái tim boss",
             line2: "• Giữ đội hình không để cả nhóm gục!",
             line3: "• Đánh bại để giành lại bầu trời xanh"

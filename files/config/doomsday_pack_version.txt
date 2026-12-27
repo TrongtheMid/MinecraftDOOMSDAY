@@ -1,3 +1,3 @@
-version=2026.12.27.0750
-released_at=2026-12-27 07:50:19 +07:00
-note=Giam am thanh cac mod am thanh moi xuong 50%, nang cap /nhac (lap vo tan tung bai, tat han khong tu phat, xoay tua 20 phut), them tro tan bay ngoai troi (doomsday_ash_client.js), gioi han mia Apotheosis = 5 block, va cap nhat preset shader BSL (kieu Photon) + MakeUp-UltraFast (tong Tro Tan)
+version=2026.12.28.0623
+released_at=2026-12-28 06:23:36 +07:00
+note=Doi ten Boss cuoi tu Dead Soul -> Dead God (KubeJS + FTB Quests), tam vo hieu hoa 3 su kien phep co dai, doi ten app thanh Updater AshFall v3.0

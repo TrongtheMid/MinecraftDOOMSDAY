@@ -775,7 +775,7 @@
 			height: 0.78d
 			hover: [
 				"&4&lCHẶNG 6: TẾ ĐÀN ÁC MỘNG MACABRE"
-				"&7Năm chúa tể vây quanh Trùm Cuối Dead Soul ở chính tâm"
+				"&7Năm chúa tể vây quanh Trùm Cuối Dead God ở chính tâm"
 			]
 			image: "minecraft:block/nether_wart_block"
 			order: -2
@@ -4961,7 +4961,7 @@
 		{
 			dependencies: ["749A190AD2A83AFC"]
 			description: [
-				"&7Kẻ đứng đầu về sức mạnh trong năm chúa tể Macabre. Đánh bại Gargamaw là lời tuyên chiến cuối cùng gửi tới thực thể tối thượng Dead Soul.&r"
+				"&7Kẻ đứng đầu về sức mạnh trong năm chúa tể Macabre. Đánh bại Gargamaw là lời tuyên chiến cuối cùng gửi tới thực thể tối thượng Dead God.&r"
 				""
 				"&b&lĐịa điểm:&r Dùng Nature's Compass trong Macabre tìm biome &4macabre:mountain_maw&r để gặp tượng &eFalse Idol Gargamaw&r."
 				"&6&lCách gọi:&r Bấm chuột phải &4Root of Infestation&r lên tượng Gargamaw."
@@ -5167,7 +5167,7 @@
 			description: [
 				"&7Nỗi thống khổ của cả năm chúa tể Macabre hòa làm một. Đây là trận chiến cuối cùng để xé tan màn tro bụi ngàn năm và giành lại bầu trời xanh.&r"
 				""
-				"&6&lCách triệu hồi:&r Ghép &6Perturbation&r từ 5 trái tim của 5 chúa tể Macabre rồi bấm chuột phải để gọi Dead Soul."
+				"&6&lCách triệu hồi:&r Ghép &6Perturbation&r từ 5 trái tim của 5 chúa tể Macabre rồi bấm chuột phải để gọi Dead God."
 				"&c&lLưu ý tổ đội:&r Giữ đội hình không để cả nhóm gục cùng lúc — bằng mọi giá phải sống sót đến đòn cuối cùng!"
 			]
 			icon: "minecraft:beacon"
@@ -5219,11 +5219,11 @@
 				entity: "macabre:dead_god"
 				icon: "minecraft:beacon"
 				id: "5A826A66E99DB698"
-				title: "Tiêu diệt Dead Soul"
+				title: "Tiêu diệt Dead God"
 				type: "kill"
 				value: 1L
 			}]
-			title: "&4&lDead Soul — Trùm Cuối Ác Mộng"
+			title: "&4&lDead God — Trùm Cuối Ác Mộng"
 			x: 0.0d
 			y: 14.4d
 		}
@@ -5259,7 +5259,7 @@
 				""
 				"Giờ chỉ còn lại duy nhất một thực thể nữa."
 				""
-				"Giữa quảng trường xương trắng lạnh lẽo ở tận cùng Macabre, ta giơ cao vật phẩm tế lễ cuối cùng: &6Perturbation&r. Bầu trời đột ngột tối đen như mực. Từng dòng hắc khí từ năm phương đổ dồn về chính giữa, hội tụ thành một bóng hình khổng lồ mang trọn vẹn sức mạnh và nỗi thống khổ của cả năm chúa tể: &4&lDead Soul&r."
+				"Giữa quảng trường xương trắng lạnh lẽo ở tận cùng Macabre, ta giơ cao vật phẩm tế lễ cuối cùng: &6Perturbation&r. Bầu trời đột ngột tối đen như mực. Từng dòng hắc khí từ năm phương đổ dồn về chính giữa, hội tụ thành một bóng hình khổng lồ mang trọn vẹn sức mạnh và nỗi thống khổ của cả năm chúa tể: &4&lDead God&r."
 				""
 				"Không có tiếng gầm mở màn. Chỉ có một áp lực khủng khiếp đè xuống khiến không khí như đông cứng lại. Trong giây lát, ta chợt hiểu — đây chính là thứ đã làm vỡ nát Ấn Tín Bình Minh từ hàng thế kỷ trước."
 				"{@pagebreak}"
@@ -5267,15 +5267,15 @@
 				""
 				"Trận chiến cuối cùng bùng nổ dữ dội hơn tất cả những gì chúng ta từng trải qua cộng lại."
 				""
-				"Dead Soul liên tục chuyển đổi giữa những đòn hủy diệt của Morphegor, Valamon, Gomoria, Baal và Gargamaw. Mặt đất nứt toác thành từng mảng lớn, ánh chớp đỏ thẫm xé ngang bầu trời đen. Kaelen xông lên trước, thanh đại kiếm rực sáng chém tan từng đợt sóng hắc ám. Torin gầm lên như mãnh sư, đôi vai rộng hứng trọn cú giáng long trời để bảo vệ tuyến sau."
+				"Dead God liên tục chuyển đổi giữa những đòn hủy diệt của Morphegor, Valamon, Gomoria, Baal và Gargamaw. Mặt đất nứt toác thành từng mảng lớn, ánh chớp đỏ thẫm xé ngang bầu trời đen. Kaelen xông lên trước, thanh đại kiếm rực sáng chém tan từng đợt sóng hắc ám. Torin gầm lên như mãnh sư, đôi vai rộng hứng trọn cú giáng long trời để bảo vệ tuyến sau."
 				""
 				"Ren và Sera di chuyển nhanh đến mức chỉ còn lại hai vệt sáng trắng bạc đan xen giữa màn sương đen, liên tục chặt đứt từng đòn kết liễu của con quái vật."
 				"{@pagebreak}"
 				"&7Trang 6 / 12&r"
 				""
-				"Thế nhưng sức mạnh của Dead Soul vẫn quá áp đảo. Khi lượng máu của nó tụt xuống một phần ba cuối cùng, cả đấu trường bùng lên một cơn bão hắc ám khổng lồ. Sóng xung kích đánh bật cả Kaelen lẫn Torin ra xa, làm nứt vỡ tấm khiên phép mà Lyra đang dốc toàn bộ ma lực cuối cùng để duy trì."
+				"Thế nhưng sức mạnh của Dead God vẫn quá áp đảo. Khi lượng máu của nó tụt xuống một phần ba cuối cùng, cả đấu trường bùng lên một cơn bão hắc ám khổng lồ. Sóng xung kích đánh bật cả Kaelen lẫn Torin ra xa, làm nứt vỡ tấm khiên phép mà Lyra đang dốc toàn bộ ma lực cuối cùng để duy trì."
 				""
-				"Ánh sáng tím quanh người Lyra tắt phụt. Cô khuỵu một gối xuống nền đá, hơi thở đứt quãng khi một cột năng lượng đen đặc từ Dead Soul bắt đầu ngưng tụ ngay trên đỉnh đầu."
+				"Ánh sáng tím quanh người Lyra tắt phụt. Cô khuỵu một gối xuống nền đá, hơi thở đứt quãng khi một cột năng lượng đen đặc từ Dead God bắt đầu ngưng tụ ngay trên đỉnh đầu."
 				""
 				"&e'Lyra!!'&r ta hét lên khản đặc, lao băng qua màn khói đen đang cuộn xoáy."
 				"{@pagebreak}"
@@ -5293,7 +5293,7 @@
 				""
 				"Ngay giây phút đó, phía trước chúng ta, Kaelen cắm đại kiếm xuống đất chống người đứng lên, Sera lập tức bước tới sát vai anh. Torin bật cười khàn khàn vác chiến búa lên vai, còn Ren tung một cú xoay song đao đầy kiêu hãnh."
 				""
-				"Không ai gục ngã. Khi Dead Soul gầm lên tiếng cuối cùng định nhấn chìm cả thực tại, cả sáu ngọn lửa phàm trần cùng lao lên một lượt! Đại kiếm, chiến búa, song đao, đoản kiếm, luồng ma pháp huyết nguyệt của Lyra và nhát kiếm dồn hết sinh lực của ta đồng thời xuyên thẳng qua trái tim đen tối của cơn ác mộng!"
+				"Không ai gục ngã. Khi Dead God gầm lên tiếng cuối cùng định nhấn chìm cả thực tại, cả sáu ngọn lửa phàm trần cùng lao lên một lượt! Đại kiếm, chiến búa, song đao, đoản kiếm, luồng ma pháp huyết nguyệt của Lyra và nhát kiếm dồn hết sinh lực của ta đồng thời xuyên thẳng qua trái tim đen tối của cơn ác mộng!"
 				"{@pagebreak}"
 				"&7Trang 9 / 12&r"
 				""

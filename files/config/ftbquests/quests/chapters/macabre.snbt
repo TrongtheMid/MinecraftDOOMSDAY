@@ -32619,7 +32619,7 @@
 				entity: "macabre:dead_god"
 				icon: "macabre:dead_god_egg"
 				id: "59A92A0F80033CC5"
-				title: "Tiêu diệt &5Dead Soul"
+				title: "Tiêu diệt &5Dead God"
 				type: "kill"
 				value: 1L
 			}]
@@ -32628,7 +32628,7 @@
 		}
 		{
 			dependencies: ["2ED4CCC81D105809"]
-			description: ["Sau khi hạ &5Dead Soul&r lần nữa, chờ 3 ngày để quả trứng nứt ra rồi tiến vào cõi Limbo."]
+			description: ["Sau khi hạ &5Dead God&r lần nữa, chờ 3 ngày để quả trứng nứt ra rồi tiến vào cõi Limbo."]
 			id: "0C58199A9A8B4D54"
 			tasks: [{
 				biome: "macabre:voidfield"

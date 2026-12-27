@@ -13,6 +13,17 @@ var DD_HE_INTERVAL_MS = 60 * 60 * 1000; // 60 phút (đúng mốc giờ tròn)
 var DD_HE_TZ_OFFSET_MS = 7 * 60 * 60 * 1000; // Múi giờ Việt Nam (UTC+7)
 var DD_HE_CHECK_TICKS = 20;             // Kiểm tra mỗi 1 giây
 
+// Các sự kiện tạm thời vô hiệu hóa (đổi thành false để bật lại)
+var DD_HE_DISABLED_EVENTS = {
+    ancient_magic: true,
+    shattered_sky: true,
+    i_am_atomic: true
+};
+
+function ddHeIsDisabled(evId) {
+    return Boolean(evId && DD_HE_DISABLED_EVENTS[String(evId)]);
+}
+
 var ddHeTickCounter = 0;
 var ddHeEnabled = true;
 var ddHeLastEventId = "";
@@ -940,23 +951,31 @@ function ddHePickNextEvent(onlinePlayers) {
     var candidates = [];
     for (var i = 0; i < ddHeEvents.length; i++) {
         var ev = ddHeEvents[i];
+        if (ddHeIsDisabled(ev.id)) continue;
         if (ev.id === ddHeLastEventId) continue;
         if (ddHeNeedsSurface(ev.id) && !hasSurfacePlayer) continue;
         candidates.push(ev);
     }
     if (candidates.length === 0) {
         for (var j = 0; j < ddHeEvents.length; j++) {
+            if (ddHeIsDisabled(ddHeEvents[j].id)) continue;
             if (!ddHeNeedsSurface(ddHeEvents[j].id) || hasSurfacePlayer) {
                 candidates.push(ddHeEvents[j]);
             }
         }
     }
-    if (candidates.length === 0) return ddHeEvents[0];
+    if (candidates.length === 0) return null;
     return ddHePick(candidates);
 }
 
 function ddHeTriggerEvent(server, evObj, isManual) {
     if (!server || !evObj) return false;
+    if (ddHeIsDisabled(evObj.id)) {
+        if (isManual) {
+            console.info("[DOOMSDAY-EVENT] Manual '" + evObj.id + "' rejected: temporarily disabled.");
+        }
+        return false;
+    }
     var online = [];
     server.players.forEach(function (pl) {
         if (pl && pl.isAlive()) online.push(pl);
@@ -1085,7 +1104,8 @@ ServerEvents.commandRegistry(function (event) {
                     .executes(function (ctx) {
                         var lines = "Danh sách " + ddHeEvents.length + " sự kiện: ";
                         for (var i = 0; i < ddHeEvents.length; i++) {
-                            lines += (i > 0 ? ", " : "") + ddHeEvents[i].id;
+                            var listId = ddHeEvents[i].id;
+                            lines += (i > 0 ? ", " : "") + listId + (ddHeIsDisabled(listId) ? " [TẮT]" : "");
                         }
                         ctx.source.sendSuccess(Text.aqua(lines), false);
                         return 1;
@@ -1137,7 +1157,9 @@ ServerEvents.commandRegistry(function (event) {
                                     return 0;
                                 }
                                 var ok = ddHeTriggerEvent(ctx.source.server, ev, true);
-                                if (!ok && ddHeNeedsSurface(ev.id)) {
+                                if (!ok && ddHeIsDisabled(ev.id)) {
+                                    ctx.source.sendFailure(Text.red("Sự kiện " + ev.id + " hiện đang tạm thời bị vô hiệu hóa!"));
+                                } else if (!ok && ddHeNeedsSurface(ev.id)) {
                                     ctx.source.sendFailure(Text.red("Không có người chơi nào đang ở trên mặt đất Overworld để triệu hồi " + ev.id + "!"));
                                 }
                                 return ok ? 1 : 0;
