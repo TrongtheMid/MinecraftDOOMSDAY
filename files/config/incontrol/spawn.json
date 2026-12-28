@@ -1015,7 +1015,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 100,
-    "damagemultiply": 1.4,
+    "damagemultiply": 0.95,
     "armormultiply": 1.5,
     "firstjoin": true
   },
@@ -1036,7 +1036,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 150,
-    "damagemultiply": 1.5,
+    "damagemultiply": 1.0,
     "armormultiply": 1.5,
     "firstjoin": true
   },
@@ -1184,8 +1184,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 95,
-    "damagemultiply": 1.9,
+    "healthmultiply": 75,
+    "damagemultiply": 1.4,
     "armormultiply": 2.0,
     "firstjoin": true
   },
@@ -1305,7 +1305,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 1.0,
-    "damagemultiply": 0.7,
+    "damagemultiply": 0.45,
     "firstjoin": true
   },
   {
@@ -1314,7 +1314,7 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 75,
+    "healthmultiply": 50,
     "damagemultiply": 1.8,
     "armormultiply": 1.5,
     "firstjoin": true
@@ -1328,5 +1328,35 @@
     "healthmultiply": 12,
     "damagemultiply": 1.4,
     "firstjoin": true
+  },
+  {
+    "mob": [
+      "terramity:enchanter_merlin"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 0.7
+  },
+  {
+    "mob": [
+      "terramity:sorceress_circe"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 0.7
+  },
+  {
+    "mob": [
+      "terramity:gundalf"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 0.75
   }
 ]

@@ -1137,7 +1137,7 @@
 			hover: [
 				"&c&lBOSS PHỤ THE NETHER (3 BOSS • TỰ DO)"
 				"&7• Stalwart Dungeons: Awful Ghast, Nether Keeper"
-				"&4• Cult of Azazel (Siêu Boss Endgame): Azazel (150k HP/phase!)"
+				"&4• Cult of Azazel (Siêu Boss Endgame): Azazel (110k HP/phase!)"
 			]
 			image: "minecraft:item/blaze_rod"
 			order: -1
@@ -1315,7 +1315,7 @@
 			height: 0.84d
 			hover: [
 				"&c&lKHU VỰC III — THE NETHER: BIỂN LỬA ĐỊA NGỤC"
-				"&7Giai đoạn: Giữa Game (45k – 72k HP Expert)"
+				"&7Giai đoạn: Giữa Game (40k – 60k HP Expert)"
 				"&fMở sau Conjunctivius: Wither → Tyros → Decaying King → Merlin & Circe → Archmage Gundalf"
 			]
 			image: "minecraft:block/netherrack"
@@ -1994,7 +1994,7 @@
 				"&6&lBOSS PHỤ HẬU CHIẾN (3 BOSS • TỰ DO)"
 				"&7• Terramity: Virtue"
 				"&7• Soulslike: Frenzied Shade (Phase 2 Old Champ)"
-				"&c• Dark Doppelganger (Siêu Boss 3 Phase • 126k HP Master)"
+				"&c• Dark Doppelganger (Siêu Boss 3 Phase • 84k HP/pha Master)"
 			]
 			image: "minecraft:item/golden_apple"
 			order: -1
@@ -2454,9 +2454,9 @@
 			height: 0.84d
 			hover: [
 				"&4&lKHU VỰC VII — MACABRE: CÕI THỊT ÁC MỘNG"
-				"&7Giai đoạn: Ác Mộng Cuối Cùng (227k – 2.42M HP Master)"
+				"&7Giai đoạn: Ác Mộng Cuối Cùng (227k – 1.21M HP Master)"
 				"&fMở sau đủ 3 Ổ Khóa: Morphegor → Valamon → Gomoria → Baal → Gargamaw"
-				"&c☠ TRÙM CUỐI: DEAD GOD (2.42M HP Master) ☠"
+				"&c☠ TRÙM CUỐI: DEAD GOD (1.21M HP Master) ☠"
 			]
 			image: "minecraft:item/wither_rose"
 			order: -1
@@ -3330,7 +3330,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Ghép &eDusk Key &7(Amethyst Shard + Diamond + Allium + Blackstone)."
 				"&7  2. Cầm &eDusk Key &7bấm &fChuột Phải &7để mở trận đấu."
-				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Nên trang bị giáp Kim Cương trở lên + kỹ năng né."
+				"&c▶ Lưu ý: &f~28,000 HP (Expert) — Nên trang bị giáp Kim Cương trở lên + kỹ năng né."
 			]
 			icon: "meetyourfight:dusk_key"
 			id: "24501A86738220DA"
@@ -3364,7 +3364,7 @@
 			]
 			shape: "diamond"
 			size: 0.78d
-			subtitle: "Phụ Overworld • Meet Your Fight (~40k HP)"
+			subtitle: "Phụ Overworld • Meet Your Fight (~28k HP)"
 			tasks: [{
 				entity: "meetyourfight:rosalyne"
 				icon: "meetyourfight:dusk_key"
@@ -3946,7 +3946,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Hạ quái &eConjurling &7hoặc &eGatmancer &7trong Chthonic Cathedral để nhặt &eOccult Fabric&7."
 				"&7  2. Cầm &eOccult Fabric &fChuột Phải &7lên &eOffering Pedestal &7giữa thánh đường → triệu hồi &fcả Merlin và Circe cùng lúc&7!"
-				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Hạ cả Merlin lẫn Circe sẽ hợp thể ngay thành Archmage Gundalf!"
+				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Hạ cả Merlin lẫn Circe sẽ hợp thể ngay thành Archmage Gundalf!"
 			]
 			icon: "terramity:chthonic_crystal"
 			id: "18E0911E83D55DE5"
@@ -3980,7 +3980,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • The Nether | Terramity (~56k HP)"
+			subtitle: "Chính • The Nether | Terramity (~40k HP)"
 			tasks: [{
 				entity: "terramity:enchanter_merlin"
 				icon: "terramity:chthonic_crystal"
@@ -4003,7 +4003,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Hạ &eConjurling &7/ &eGatmancer &7trong thánh đường lấy &eOccult Fabric&7."
 				"&7  2. Đặt &eOccult Fabric &7lên &eOffering Pedestal &7để gọi đồng thời &eEnchanter Merlin &7và &eSorceress Circe&7."
-				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Né vòng bùa chú tím và chuẩn bị máu cho pha hợp thể Gundalf!"
+				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Né vòng bùa chú tím và chuẩn bị máu cho pha hợp thể Gundalf!"
 			]
 			icon: "terramity:spectral_soul"
 			id: "220C6580887D3085"
@@ -4037,7 +4037,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • The Nether | Terramity (~56k HP)"
+			subtitle: "Chính • The Nether | Terramity (~40k HP)"
 			tasks: [{
 				entity: "terramity:sorceress_circe"
 				icon: "terramity:spectral_soul"
@@ -4063,7 +4063,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Dùng &eOccult Fabric &7trên &eOffering Pedestal &7để gọi Merlin & Circe."
 				"&7  2. Tiêu diệt &fcả hai người trong cùng trận chiến &7→ họ tự động hợp nhất triệu hồi &6Archmage Gundalf&7!"
-				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Hạ xong hoàn tất The Nether, mở đường lên &bThe Aether&f!"
+				"&c▶ Lưu ý: &f~60,000 HP (Expert) — Hạ xong hoàn tất The Nether, mở đường lên &bThe Aether&f!"
 			]
 			icon: "terramity:fortunes_favor"
 			id: "7F7E26A71B11117E"
@@ -4097,7 +4097,7 @@
 			]
 			shape: "hexagon"
 			size: 1.42d
-			subtitle: "Trùm Khu Vực III • The Nether | Terramity (~72k HP)"
+			subtitle: "Trùm Khu Vực III • The Nether | Terramity (~60k HP)"
 			tasks: [{
 				entity: "terramity:gundalf"
 				icon: "terramity:fortunes_favor"
@@ -4284,7 +4284,7 @@
 				"&7  1. Ghép &eBlackstone Socle &7(4 Blackstone Column + 2 Nether Wart Block + 1 Blaze Powder + 1 Respawn Anchor)."
 				"&7  2. Xếp mặt phẳng 3×3 tại Nether: &e4 góc = Ancient Debris&7, &e4 cạnh = Block of Gold&7."
 				"&7  3. Đặt &eBlackstone Socle &7vào &fô chính giữa &7→ Azazel giáng lâm ngay lập tức!"
-				"&c▶ Cảnh báo: &f2 giai đoạn liên tiếp (&c150,000 HP/phase trên Expert&f) — chỉ nên đánh khi đã full đồ cuối game!"
+				"&c▶ Cảnh báo: &f2 giai đoạn liên tiếp (&c110,000 HP/phase trên Expert&f) — chỉ nên đánh khi đã full đồ cuối game!"
 			]
 			icon: "netherman:azazel_trophy"
 			id: "55A1C7FA75888C0C"
@@ -4318,7 +4318,7 @@
 			]
 			shape: "hexagon"
 			size: 0.98d
-			subtitle: "SIÊU BOSS PHỤ NETHER • Cult of Azazel (150k HP/phase!)"
+			subtitle: "SIÊU BOSS PHỤ NETHER • Cult of Azazel (110k HP/phase!)"
 			tasks: [{
 				entity: "netherman:azazel"
 				icon: "netherman:azazel_trophy"
@@ -5055,7 +5055,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tiến vào Trạm Không Gian, hạ quái &eAnnihilation Pursuer &7để nhặt &eEye Crystal&7."
 				"&7  2. Vào phòng trung tâm, cầm &eEye Crystal &fChuột Phải &7gắn vào máy &eTeleport Machine&7!"
-				"&c▶ Lưu ý: &f~104,500 HP (Expert • 3 Phase) — Né tia laser quét và hố đen hút người!"
+				"&c▶ Lưu ý: &f~82,500 HP (Expert • 3 Phase) — Né tia laser quét và hố đen hút người!"
 			]
 			icon: "legendary_monsters:music_disc_obliterator"
 			id: "6251DD69940F5D14"
@@ -5089,7 +5089,7 @@
 			]
 			shape: "hexagon"
 			size: 0.96d
-			subtitle: "SIÊU BOSS PHỤ THE END • Legendary Monsters (~104.5k HP)"
+			subtitle: "SIÊU BOSS PHỤ THE END • Legendary Monsters (~82.5k HP)"
 			tasks: [{
 				entity: "legendary_monsters:the_obliterator"
 				icon: "legendary_monsters:music_disc_obliterator"
@@ -5792,12 +5792,12 @@
 				"&c&l[SIÊU BOSS PHỤ HẬU CHIẾN • DARK DOPPELGANGER]"
 				"&7Bản thể hắc ám phản chiếu sức mạnh người chơi qua 3 giai đoạn phép thuật khốc liệt."
 				""
-				"&b▶ Vị trí: &fBãi đất rộng trên &aOverworld&f."
+				"&b▶ Vị trí: &fBãi đất rộng tại chiều không gian &5The End &7(altar_end_only = true)."
 				"&e▶ Cách triệu hồi:"
-				"&7  1. Ghép &eShadow Altar &7(Obsidian + Crying Obsidian + Eye of Ender + Lodestone) và đặt xuống đất."
+				"&7  1. Ghép &eShadow Altar &7(Obsidian + Crying Obsidian + Eye of Ender + Lodestone) và đặt tại &5The End&7."
 				"&7  2. Ghép &eShadow Orb &7(Echo Shard + Nether Star + Dragon's Breath + Ghast Tear + Blackstone)."
 				"&7  3. Cầm &eShadow Orb &fChuột Phải &7vào &eShadow Altar &7để khai chiến!"
-				"&c▶ Lưu ý: &f~90,000 HP (Expert • 3 Phase) — Né các vòng phép diện rộng và dồn sát thương theo tổ đội!"
+				"&c▶ Lưu ý: &f~60,000 HP/thanh (Expert • 3 Phase ~144k hiệu dụng) — Né vòng phép diện rộng!"
 			]
 			icon: "darkdoppelganger:shadow_orb"
 			id: "5E007DB31AC95BD2"
@@ -5831,7 +5831,7 @@
 			]
 			shape: "hexagon"
 			size: 0.98d
-			subtitle: "SIÊU BOSS PHỤ • Dark Doppelganger (~90k HP • 3 Phase)"
+			subtitle: "SIÊU BOSS PHỤ • Dark Doppelganger (~60k HP/pha • The End)"
 			tasks: [{
 				entity: "darkdoppelganger:dark_doppelganger"
 				icon: "darkdoppelganger:shadow_orb"
@@ -6146,7 +6146,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Thu thập đủ &e5 Trái Tim Sứ Giả &7(Morphegor, Valamon, Gomoria, Baal, Gargamaw) + &e4× Abhorrent&7."
 				"&7  2. Ghép thành &4Perturbation &7→ tập hợp cả tổ đội rồi bấm &fChuột Phải Perturbation&7!"
-				"&c▶ Cảnh báo: &f~1.73M HP (Expert) / ~2.42M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
+				"&c▶ Cảnh báo: &f~864k HP (Expert) / ~1.21M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
 			]
 			icon: "macabre:perturbation"
 			id: "6BA06806046946E0"
@@ -6181,7 +6181,7 @@
 			]
 			shape: "rsquare"
 			size: 1.85d
-			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~2.42M HP Master)"
+			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~1.21M HP Master)"
 			tasks: [{
 				entity: "macabre:dead_god"
 				icon: "macabre:perturbation"

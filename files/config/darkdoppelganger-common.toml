@@ -43,12 +43,12 @@
 	bow_damage_multiplier = 2.0
 	#Extra health per additional player within 48 blocks when the boss is summoned, as a fraction of base health. 0.5 = +50% per extra player. 0 disables scaling.
 	#Range: 0.0 ~ 10.0
-	health_per_extra_player = 0.5
+	health_per_extra_player = 0.0
 	#Optional cap on each spell power attribute the boss copies from the summoner (before doppelgangerSpellPowerMultiplier).
 	#Global and school spell power multiply together, so 1.3 allows up to about 1.7x spell damage.
 	#0 = no cap: the boss casts with your full spell power. Set a cap if high spell power builds find it too punishing.
 	#Range: 0.0 ~ 100.0
-	max_copied_spell_power = 0.0
+	max_copied_spell_power = 1.5
 	#Default weapon item ID used when the boss should not copy the player's main hand item.
 	default_mainhand = "minecraft:netherite_sword"
 	#Default helmet item ID used when the boss should not copy the player's helmet.
@@ -64,7 +64,7 @@
 	#Scales all Iron's Spellbooks spell power attributes copied from the summoner. 1.0 = exactly your spell power,
 	#1.25 = a quarter stronger than you.
 	#Range: 0.0 ~ 100.0
-	doppelgangerSpellPowerMultiplier = 1.25
+	doppelgangerSpellPowerMultiplier = 0.75
 
 	[dark_doppelganger.phase1]
 		spells_a = ["irons_spellbooks:magic_missile", "irons_spellbooks:magic_missile", "irons_spellbooks:firebolt", "irons_spellbooks:icicle", "irons_spellbooks:blood_slash", "irons_spellbooks:fang_strike"]

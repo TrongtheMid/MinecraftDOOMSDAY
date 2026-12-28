@@ -2,8 +2,8 @@
 // Chỉ tăng máu & giáp cho Azazel cùng đội quân Cult of Azazel lên tầm End-Game (ngang Baal ~25.000 HP), giữ nguyên sát thương gốc.
 
 const AZAZEL_ENDGAME_STATS = {
-    "netherman:azazel":          { hp:  75000.0, armor: 22.0 },
-    "netherman:azazel_human":    { hp:  75000.0, armor: 24.0 },
+    "netherman:azazel":          { hp:  55000.0, armor: 22.0 },
+    "netherman:azazel_human":    { hp:  55000.0, armor: 24.0 },
     "netherman:bell_guardian":   { hp:  3000.0, armor: 16.0 },
     "netherman:gilded_golem":    { hp:  2500.0, armor: 16.0 },
     "netherman:guardian":        { hp:  2000.0, armor: 14.0 },

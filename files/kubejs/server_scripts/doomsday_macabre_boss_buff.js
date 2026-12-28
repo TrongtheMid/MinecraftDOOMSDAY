@@ -1,7 +1,7 @@
 // priority: 8
 // ASHFALL — Tăng máu riêng cho 6 Boss Chính Khu Vực VII (Macabre)
 // - 5 Sứ Giả Chính (Morphegor, Valamon, Gomoria, Baal, Gargamaw): ×2.0 HP (MULTIPLY_TOTAL +1.0)
-// - Trùm Cuối Dead God: ×8.0 HP (MULTIPLY_TOTAL +7.0)
+// - Trùm Cuối Dead God: ×4.0 HP (MULTIPLY_TOTAL +3.0 — đã cân bằng cho tổ đội 4 người)
 // - Không đụng vào 4 Boss Phụ Macabre (Kusozu Fetus, The Hollow Man, Tantrum, Meshuggeneh).
 // - Dùng AttributeModifier vĩnh viễn theo UUID cố định -> chỉ áp 1 lần duy nhất, KHÔNG bao giờ nhân lặp khi reload chunk/restart!
 
@@ -15,7 +15,7 @@ var DD_MAC_BOSS_MULT = {
     "macabre:gomoria":         1.0, // MULTIPLY_TOTAL +1.0 => ×2.0 HP
     "macabre:baal":            1.0, // MULTIPLY_TOTAL +1.0 => ×2.0 HP
     "macabre:gargamaw":        1.0, // MULTIPLY_TOTAL +1.0 => ×2.0 HP
-    "macabre:dead_god":        7.0  // MULTIPLY_TOTAL +7.0 => ×8.0 HP
+    "macabre:dead_god":        3.0  // MULTIPLY_TOTAL +3.0 => ×4.0 HP
 };
 
 var ddMacClsTried = false;
@@ -38,7 +38,7 @@ function ddMacEnsureClasses() {
         } catch (e1) {
             ddMacMaxHpAttr = null;
         }
-        console.info("[ASHFALL-MACABRE-HP] Loaded OK (5 Prophets x2, Dead God x8).");
+        console.info("[ASHFALL-MACABRE-HP] Loaded OK (5 Prophets x2, Dead God x4).");
         return true;
     } catch (e) {
         console.error("[ASHFALL-MACABRE-HP] Failed to load classes: " + e);

@@ -42,16 +42,16 @@ function playIntroCutscene(server, player) {
         const titleNbt = `{bold:1, size:2.5f, wrap:1, slideup:1, slideoutdown:1, y:-24.0f, color:"gold"}`;
         const subNbt = `{italic:1, size:1.35f, wrap:1, slideup:1, slideoutdown:1, y:10.0f, color:"gray"}`;
         server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 ASHFALL`);
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Biên Niên Sử Tro Tàn • by Noirius`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Biên Niên Sử Lục Giới • by Noirius`);
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
     // 5. Các dòng độc thoại thức tỉnh hào hùng, gửi sang client vẽ bằng KubeJS Painter lệch trái rõ nét
     const introLines = [
-        "Ấn Tín Bình Minh đã vỡ, tro tàn phủ kín nhân gian, còn các vị thần thì quay lưng bỏ mặc thế giới.",
-        "Nhưng lửa chiến chưa từng tắt — sáu chiến binh Tro Tàn đứng dậy giữa đổ nát, không cúi đầu trước số phận.",
-        "Một thanh thép lạnh trong tay, chiếc la bàn cổ chỉ lối, và những người đồng đội kề vai sát cánh.",
-        "Từ hôm nay, mọi chúa tể bóng tối trên đại lục này sẽ phải biết đến tên của chúng ta!"
+        "Ngày Ấn Tín Bình Minh nứt vỡ, mưa tro phủ kín bảy cõi — còn các vị thần thì ngoảnh mặt bỏ mặc thế gian.",
+        "Những kẻ sống sót chỉ biết nép bên đống lửa tàn nơi sảnh cũ, truyền lại vài lời dặn dò ngắn ngủi cho kẻ dám rời đi.",
+        "Một thanh thép lạnh, chiếc la bàn cổ chỉ lối, và con đường đơn độc xuyên qua sáu mươi hai cơn ác mộng.",
+        "Từ mặt đất đến đáy vực Macabre, từng chúa tể rồi sẽ ngã xuống dưới một dấu chân không chịu dừng lại!"
     ];
 
     // Chờ tiêu đề + phụ đề giữa màn hình (t=36, 4.2s + hiệu ứng tắt) biến mất hẳn rồi mới hiện thoại bên trái
@@ -76,7 +76,7 @@ function playIntroCutscene(server, player) {
 
     // 6. Sau khi hiển thị hết tất cả các dòng trên màn hình mới hiện gợi ý cuối
     const hintTick = cursorTick + 16;
-    const hint = "» Nhấn phím ] mở Sách Nhiệm Vụ để đọc Chương I và bắt đầu hành trình «";
+    const hint = "» Nhấn phím ] mở Sách Nhiệm Vụ (Biên Niên Sử Lục Giới) để bắt đầu Khu Vực I «";
     server.scheduleInTicks(hintTick, () => {
         const barJson = JSON.stringify({ text: hint, color: "gold", bold: true });
         server.runCommandSilent(`title ${name} actionbar ${barJson}`);

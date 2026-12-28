@@ -1,3 +1,3 @@
-version=2026.12.28.2125
-released_at=2026-12-28 21:25:46
-note=Sửa nền đen Sách Nhiệm Vụ & icon thiếu; bố cục 3 cột: Boss Phụ (trái, nhỏ) | Boss Chính (giữa, to) | Cốt Truyện Chương I-VII (phải)
+version=2026.12.28.2140
+released_at=2026-12-28 21:40:32
+note=Sửa 3 lỗi nhân chồng MP/config (Terramity, Dark Doppelganger, Aether Dragon) và cân bằng Boss cho tổ đội 4 người
