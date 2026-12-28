@@ -8,205 +8,273 @@
 	id: "684569DA9D19C128"
 	images: [
 		{
-			color: 592141
-			height: 260.0d
-			image: "minecraft:block/black_concrete"
-			order: -10
+			alpha: 215
+			color: 16766720
+			height: 0.16d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
 			rotation: 0.0d
-			width: 260.0d
-			x: -2.3d
-			y: 6.0d
+			width: 44.4d
+			x: -0.2d
+			y: -25.6d
 		}
 		{
 			alpha: 215
 			color: 16766720
-			height: 0.18d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.16d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 41.0d
-			x: -2.3d
-			y: -25.8d
-		}
-		{
-			alpha: 215
-			color: 16766720
-			height: 0.18d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 41.0d
-			x: -2.3d
+			width: 44.4d
+			x: -0.2d
 			y: 35.6d
 		}
 		{
-			alpha: 185
+			alpha: 190
 			color: 16766720
-			height: 61.4d
-			image: "minecraft:block/white_stained_glass"
+			height: 61.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.18d
-			x: -22.8d
-			y: 4.9d
+			width: 0.16d
+			x: -22.4d
+			y: 5.0d
 		}
 		{
-			alpha: 185
+			alpha: 190
 			color: 16766720
-			height: 61.4d
-			image: "minecraft:block/white_stained_glass"
+			height: 61.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.18d
-			x: 18.2d
-			y: 4.9d
+			width: 0.16d
+			x: 22.0d
+			y: 5.0d
 		}
 		{
-			alpha: 215
-			color: 16766720
-			height: 1.35d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 245
+			color: 1712172
+			height: 1.25d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.35d
-			x: -22.8d
-			y: -25.8d
+			rotation: 0.0d
+			width: 1.25d
+			x: -22.4d
+			y: -25.6d
 		}
 		{
 			alpha: 240
-			color: 592141
-			height: 0.92d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 0.92d
-			x: -22.8d
-			y: -25.8d
-		}
-		{
-			alpha: 215
 			color: 16766720
-			height: 1.35d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.35d
-			x: -22.8d
-			y: 35.6d
-		}
-		{
-			alpha: 240
-			color: 592141
-			height: 0.92d
-			image: "minecraft:block/black_concrete"
+			height: 1.38d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 0.92d
-			x: -22.8d
-			y: 35.6d
+			rotation: 0.0d
+			width: 1.38d
+			x: -22.4d
+			y: -25.6d
 		}
 		{
-			alpha: 215
+			alpha: 230
 			color: 16766720
-			height: 1.35d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.35d
-			x: 18.2d
-			y: -25.8d
+			height: 0.42d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.42d
+			x: -22.4d
+			y: -25.6d
 		}
 		{
-			alpha: 240
-			color: 592141
-			height: 0.92d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 0.92d
-			x: 18.2d
-			y: -25.8d
-		}
-		{
-			alpha: 215
-			color: 16766720
-			height: 1.35d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 245
+			color: 1712172
+			height: 1.25d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.35d
-			x: 18.2d
+			rotation: 0.0d
+			width: 1.25d
+			x: -22.4d
 			y: 35.6d
 		}
 		{
 			alpha: 240
-			color: 592141
-			height: 0.92d
-			image: "minecraft:block/black_concrete"
+			color: 16766720
+			height: 1.38d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 0.92d
-			x: 18.2d
+			rotation: 0.0d
+			width: 1.38d
+			x: -22.4d
 			y: 35.6d
 		}
 		{
-			alpha: 130
+			alpha: 230
 			color: 16766720
-			height: 56.0d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.42d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.42d
+			x: -22.4d
+			y: 35.6d
+		}
+		{
+			alpha: 245
+			color: 1712172
+			height: 1.25d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.25d
+			x: 22.0d
+			y: -25.6d
+		}
+		{
+			alpha: 240
+			color: 16766720
+			height: 1.38d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.38d
+			x: 22.0d
+			y: -25.6d
+		}
+		{
+			alpha: 230
+			color: 16766720
+			height: 0.42d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.42d
+			x: 22.0d
+			y: -25.6d
+		}
+		{
+			alpha: 245
+			color: 1712172
+			height: 1.25d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.25d
+			x: 22.0d
+			y: 35.6d
+		}
+		{
+			alpha: 240
+			color: 16766720
+			height: 1.38d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.38d
+			x: 22.0d
+			y: 35.6d
+		}
+		{
+			alpha: 230
+			color: 16766720
+			height: 0.42d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -1
+			rotation: 0.0d
+			width: 0.42d
+			x: 22.0d
+			y: 35.6d
+		}
+		{
+			alpha: 110
+			color: 16766720
+			height: 57.0d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 0.11d
-			x: -6.5d
-			y: 6.2d
+			width: 0.08d
+			x: -9.4d
+			y: 5.6d
 		}
 		{
-			alpha: 180
+			alpha: 110
+			color: 16766720
+			height: 57.0d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 0.08d
+			x: 14.4d
+			y: 5.6d
+		}
+		{
+			alpha: 38
+			color: 16755200
 			height: 2.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -23.0d
 		}
 		{
-			alpha: 220
-			color: 1446930
-			height: 1.9d
-			image: "minecraft:block/black_concrete"
+			alpha: 155
+			color: 1448740
+			height: 1.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.4d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: -23.0d
 		}
 		{
-			alpha: 220
+			alpha: 235
 			color: 16755200
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -24.1d
 		}
 		{
-			alpha: 220
+			alpha: 235
 			color: 16755200
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -21.9d
 		}
 		{
-			height: 0.95d
+			alpha: 150
+			color: 16755200
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: -20.8d
+			y: -23.0d
+		}
+		{
+			alpha: 150
+			color: 16755200
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: -10.2d
+			y: -23.0d
+		}
+		{
+			height: 0.88d
 			hover: [
-				"&6&l⚔ CỘT TRÁI: BOSS PHỤ THEO TỪNG THẾ GIỚI (26 BOSS)"
+				"&6&l⚔ CỘT TRÁI: BOSS PHỤ (26 BOSS • NHỎ)"
 				"&7Mỗi Boss Phụ nằm ngang hàng đúng Thế Giới nơi nó xuất hiện!"
 				"&a• KHÔNG bị khóa cốt truyện — tự do săn bất cứ lúc nào"
 				"&e• 100% đều có thanh máu Boss & hướng dẫn tìm + triệu hồi chuẩn"
@@ -215,189 +283,293 @@
 			image: "minecraft:item/nether_star"
 			order: -1
 			rotation: 0.0d
-			width: 0.95d
-			x: -14.1d
+			width: 0.88d
+			x: -15.5d
 			y: -23.0d
 		}
 		{
-			alpha: 180
+			alpha: 54
+			color: 16766720
 			height: 2.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
-			y: -23.0d
-		}
-		{
-			alpha: 225
-			color: 1578514
-			height: 1.9d
-			image: "minecraft:block/black_concrete"
-			order: -6
-			rotation: 0.0d
-			width: 21.8d
-			x: 5.3d
-			y: -23.0d
-		}
-		{
-			alpha: 230
-			color: 16766720
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.2d
-			x: 5.3d
-			y: -24.1d
-		}
-		{
-			alpha: 230
-			color: 16766720
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 22.2d
-			x: 5.3d
-			y: -21.9d
-		}
-		{
-			color: 16766720
-			height: 2.8d
-			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
-			order: -3
-			rotation: 0.0d
-			width: 2.8d
-			x: -2.4d
-			y: -23.0d
-		}
-		{
-			color: 16755200
-			height: 2.8d
-			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
-			order: -3
-			rotation: 45.0d
-			width: 2.8d
-			x: -2.4d
-			y: -23.0d
-		}
-		{
-			color: 16766720
-			height: 3.6d
-			image: "terramity:textures/entities/shadowflame_ring.png"
-			order: -4
-			rotation: 22.5d
-			width: 3.6d
-			x: -2.4d
-			y: -23.0d
-		}
-		{
-			height: 0.9d
-			hover: [
-				"&6&l✦ CỘT PHẢI: CỐT TRUYỆN CHÍNH LỤC GIỚI (36 BOSS • CÓ KHÓA) ✦"
-				"&c🔒 BẮT BUỘC đi đúng theo mũi tên nối để mở khóa Boss tiếp theo!"
-				"&7(Chưa hạ Boss trước sẽ bị khóa không thể triệu hồi / gây sát thương)"
-				"&aI. Overworld &7→ &2II. Mine Cells &7→ &cIII. The Nether"
-				"&7→ &bIV. The Aether &7→ &5V. The End &7→ &6VI. 3 Ổ Khóa &7→ &4VII. Macabre"
-				"&e⬡ Bát/Lục Giác: Boss Chính &7| &b◆ Kim Cương (Trái): Boss Phụ &7| &6⬟ Ngũ Giác: Tiểu Thuyết"
-			]
-			image: "minecraft:item/filled_map"
-			order: -1
-			rotation: 0.0d
-			width: 0.9d
-			x: 7.2d
+			x: 2.5d
 			y: -23.0d
 		}
 		{
 			alpha: 165
-			height: 7.4d
-			image: "minecraft:block/black_concrete"
-			order: -7
-			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
-			y: -15.6d
-		}
-		{
-			alpha: 210
-			color: 1315864
-			height: 7.08d
-			image: "minecraft:block/black_concrete"
+			color: 1448740
+			height: 1.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 21.9d
+			x: 2.5d
+			y: -23.0d
+		}
+		{
+			alpha: 235
+			color: 16766720
+			height: 0.13d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 2.5d
+			y: -24.1d
+		}
+		{
+			alpha: 235
+			color: 16766720
+			height: 0.13d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 2.5d
+			y: -21.9d
+		}
+		{
+			alpha: 190
+			color: 16766720
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -8.6d
+			y: -23.0d
+		}
+		{
+			alpha: 190
+			color: 16766720
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 13.6d
+			y: -23.0d
+		}
+		{
+			color: 16766720
+			height: 2.05d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 0.0d
+			width: 2.05d
+			x: -4.2d
+			y: -23.0d
+		}
+		{
+			color: 16755200
+			height: 2.05d
+			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
+			order: -3
+			rotation: 45.0d
+			width: 2.05d
+			x: -4.2d
+			y: -23.0d
+		}
+		{
+			color: 16766720
+			height: 2.45d
+			image: "terramity:textures/entities/shadowflame_ring.png"
+			order: -4
+			rotation: 22.5d
+			width: 2.45d
+			x: -4.2d
+			y: -23.0d
+		}
+		{
+			height: 0.88d
+			hover: [
+				"&6&l✦ CỘT GIỮA: CỐT TRUYỆN CHÍNH LỤC GIỚI (36 BOSS • CÓ KHÓA) ✦"
+				"&c🔒 BẮT BUỘC đi đúng theo mũi tên nối để mở khóa Boss tiếp theo!"
+				"&7(Chưa hạ Boss trước sẽ bị khóa không thể triệu hồi / gây sát thương)"
+				"&aI. Overworld &7→ &2II. Mine Cells &7→ &cIII. The Nether"
+				"&7→ &bIV. The Aether &7→ &5V. The End &7→ &6VI. 3 Ổ Khóa &7→ &4VII. Macabre"
+				"&e⬡ Bát/Lục Giác (To): Boss Chính &7| &b◆ Kim Cương (Nhỏ, Trái): Boss Phụ"
+			]
+			image: "minecraft:item/filled_map"
+			order: -1
+			rotation: 0.0d
+			width: 0.88d
+			x: 7.8d
+			y: -23.0d
+		}
+		{
+			alpha: 42
+			color: 16766720
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -23.0d
+		}
+		{
+			alpha: 155
+			color: 1448740
+			height: 1.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
+			y: -23.0d
+		}
+		{
+			alpha: 235
+			color: 16766720
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -24.1d
+		}
+		{
+			alpha: 235
+			color: 16766720
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -21.9d
+		}
+		{
+			alpha: 150
+			color: 16766720
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
+			y: -23.0d
+		}
+		{
+			alpha: 150
+			color: 16766720
+			height: 2.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: -23.0d
+		}
+		{
+			height: 0.88d
+			hover: [
+				"&6&l📖 CỘT PHẢI: CỐT TRUYỆN (7 CHƯƠNG TIỂU THUYẾT)"
+				"&7Mỗi chương mở khóa ngay sau khi hạ Trùm của Thế Giới tương ứng."
+				"&eChương I → VII ghi lại toàn bộ Biên Niên Sử Lục Giới!"
+			]
+			image: "minecraft:item/writable_book"
+			order: -1
+			rotation: 0.0d
+			width: 0.88d
+			x: 17.8d
+			y: -23.0d
+		}
+		{
+			alpha: 28
+			color: 5635925
+			height: 7.4d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 10.6d
+			x: -15.5d
 			y: -15.6d
 		}
 		{
-			alpha: 210
+			alpha: 145
+			color: 1448740
+			height: 7.12d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 10.3d
+			x: -15.5d
+			y: -15.6d
+		}
+		{
+			alpha: 235
 			color: 5635925
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -19.3d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 5635925
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -11.9d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 5635925
 			height: 7.4d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: -15.6d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 5635925
 			height: 7.4d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: -15.6d
 		}
 		{
-			alpha: 175
-			color: 5635925
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: -15.6d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 5635925
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: -15.6d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&a&lBOSS PHỤ OVERWORLD (10 BOSS • TỰ DO)"
 				"&7• Illage & Spillage (4 Raid Boss)"
@@ -407,99 +579,177 @@
 			image: "minecraft:item/emerald"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: -15.6d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 5635925
 			height: 7.4d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -15.6d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 7.08d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 7.12d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: -15.6d
 		}
 		{
 			alpha: 235
 			color: 5635925
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -19.3d
 		}
 		{
 			alpha: 235
 			color: 5635925
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -11.9d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 5635925
 			height: 7.4d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: -15.6d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 5635925
 			height: 7.4d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: -15.6d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 5635925
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 7.4d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -15.6d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 7.12d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: -15.6d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 5635925
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -19.3d
+		}
+		{
+			alpha: 235
+			color: 5635925
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -11.9d
+		}
+		{
+			alpha: 140
+			color: 5635925
+			height: 7.4d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: -15.6d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 5635925
+			height: 7.4d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: -15.6d
+		}
+		{
+			alpha: 185
+			color: 5635925
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: -15.6d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: -15.6d
+		}
+		{
+			alpha: 245
+			color: 5635925
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: -15.6d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&a&lKHU VỰC I — OVERWORLD: ĐẠI LỤC ĐỔ NÁT"
 				"&7Giai đoạn: Đầu Game (9.6k – 38k HP Expert)"
@@ -508,99 +758,100 @@
 			image: "minecraft:block/grass_block_side"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: -15.6d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -8.6d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 2.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 2.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: -8.6d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 1096065
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -10.2d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 1096065
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -7.0d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: -8.6d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: -8.6d
 		}
 		{
-			alpha: 175
-			color: 1096065
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: -8.6d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 1096065
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: -8.6d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&2&lHƯỚNG DẪN VÀO MINE CELLS"
 				"&7Dùng La Bàn Cổ tìm: &eminecells:overworld_portal"
@@ -609,99 +860,177 @@
 			image: "minecraft:item/ender_eye"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: -8.6d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -8.6d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 2.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 2.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: -8.6d
 		}
 		{
 			alpha: 235
 			color: 1096065
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -10.2d
 		}
 		{
 			alpha: 235
 			color: 1096065
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -7.0d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: -8.6d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 1096065
 			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: -8.6d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 1096065
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 3.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -8.6d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 2.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: -8.6d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 1096065
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -10.2d
+		}
+		{
+			alpha: 235
+			color: 1096065
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -7.0d
+		}
+		{
+			alpha: 140
+			color: 1096065
+			height: 3.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: -8.6d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 1096065
+			height: 3.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: -8.6d
+		}
+		{
+			alpha: 185
+			color: 1096065
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: -8.6d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: -8.6d
+		}
+		{
+			alpha: 245
+			color: 1096065
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: -8.6d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&2&lKHU VỰC II — MINE CELLS: NHÀ TÙ DỊ GIỚI"
 				"&7Giai đoạn: Chuyển Giao (32k – 40k HP Expert)"
@@ -711,99 +1040,100 @@
 			image: "minecraft:block/mossy_stone_bricks"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: -8.6d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -1.4d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 6.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 6.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: -1.4d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 16347926
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: -5.0d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 16347926
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 2.2d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: -1.4d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: -1.4d
 		}
 		{
-			alpha: 175
-			color: 16347926
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: -1.4d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 16347926
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: -1.4d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&c&lBOSS PHỤ THE NETHER (3 BOSS • TỰ DO)"
 				"&7• Stalwart Dungeons: Awful Ghast, Nether Keeper"
@@ -812,99 +1142,177 @@
 			image: "minecraft:item/blaze_rod"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: -1.4d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -1.4d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 6.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 6.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: -1.4d
 		}
 		{
 			alpha: 235
 			color: 16347926
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: -5.0d
 		}
 		{
 			alpha: 235
 			color: 16347926
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 2.2d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: -1.4d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 16347926
 			height: 7.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: -1.4d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 16347926
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 7.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -1.4d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 6.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: -1.4d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 16347926
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: -5.0d
+		}
+		{
+			alpha: 235
+			color: 16347926
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 2.2d
+		}
+		{
+			alpha: 140
+			color: 16347926
+			height: 7.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: -1.4d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 16347926
+			height: 7.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: -1.4d
+		}
+		{
+			alpha: 185
+			color: 16347926
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: -1.4d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: -1.4d
+		}
+		{
+			alpha: 245
+			color: 16347926
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: -1.4d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&c&lKHU VỰC III — THE NETHER: BIỂN LỬA ĐỊA NGỤC"
 				"&7Giai đoạn: Giữa Game (45k – 72k HP Expert)"
@@ -913,99 +1321,100 @@
 			image: "minecraft:block/netherrack"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: -1.4d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 6.0d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 3.28d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 3.32d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: 6.0d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 3718648
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 4.2d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 3718648
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 7.8d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: 6.0d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: 6.0d
 		}
 		{
-			alpha: 175
-			color: 3718648
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: 6.0d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 3718648
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: 6.0d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&b&lBOSS PHỤ THE AETHER (3 BOSS • TỰ DO)"
 				"&7• Lost Aether: Aerwhale King"
@@ -1015,99 +1424,177 @@
 			image: "minecraft:item/glowstone_dust"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: 6.0d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 6.0d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 3.28d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 3.32d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: 6.0d
 		}
 		{
 			alpha: 235
 			color: 3718648
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 4.2d
 		}
 		{
 			alpha: 235
 			color: 3718648
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 7.8d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: 6.0d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 3718648
 			height: 3.6d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: 6.0d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 3718648
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 3.6d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 6.0d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 3.32d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: 6.0d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 3718648
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 4.2d
+		}
+		{
+			alpha: 235
+			color: 3718648
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 7.8d
+		}
+		{
+			alpha: 140
+			color: 3718648
+			height: 3.6d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: 6.0d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 3718648
+			height: 3.6d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: 6.0d
+		}
+		{
+			alpha: 185
+			color: 3718648
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: 6.0d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: 6.0d
+		}
+		{
+			alpha: 245
+			color: 3718648
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: 6.0d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&b&lKHU VỰC IV — THE AETHER: THIÊN GIỚI ĐÁM MÂY"
 				"&7Giai đoạn: Giữa → Hậu Game (36k – 76.8k HP Expert)"
@@ -1116,99 +1603,100 @@
 			image: "minecraft:item/feather"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: 6.0d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 12.0d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 3.48d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 3.52d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: 12.0d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 11032055
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 10.1d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 11032055
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 13.9d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: 12.0d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: 12.0d
 		}
 		{
-			alpha: 175
-			color: 11032055
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: 12.0d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 11032055
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: 12.0d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&5&lBOSS PHỤ THE END (3 BOSS • TỰ DO)"
 				"&7• Endergetic: Brood Eetle (Nghi thức Purpur Pillar)"
@@ -1218,99 +1706,177 @@
 			image: "minecraft:item/chorus_fruit"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: 12.0d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 12.0d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 3.48d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 3.52d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: 12.0d
 		}
 		{
 			alpha: 235
 			color: 11032055
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 10.1d
 		}
 		{
 			alpha: 235
 			color: 11032055
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 13.9d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: 12.0d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 11032055
 			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: 12.0d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 11032055
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 3.8d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 12.0d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 3.52d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: 12.0d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 11032055
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 10.1d
+		}
+		{
+			alpha: 235
+			color: 11032055
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 13.9d
+		}
+		{
+			alpha: 140
+			color: 11032055
+			height: 3.8d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: 12.0d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 11032055
+			height: 3.8d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: 12.0d
+		}
+		{
+			alpha: 185
+			color: 11032055
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: 12.0d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: 12.0d
+		}
+		{
+			alpha: 245
+			color: 11032055
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: 12.0d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&5&lKHU VỰC V — THE END: VÙNG TẬN CÙNG"
 				"&7Giai đoạn: Hậu Game (64k – 105k HP Expert)"
@@ -1320,211 +1886,290 @@
 			image: "minecraft:block/end_stone"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: 12.0d
 		}
 		{
 			color: 11032055
-			height: 2.8d
+			height: 2.9d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -3
 			rotation: 0.0d
-			width: 2.8d
-			x: 6.8d
+			width: 2.9d
+			x: 2.5d
 			y: 12.0d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 20.0d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 7.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: 20.0d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 16766720
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 15.9d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 16766720
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 24.1d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: 20.0d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: 20.0d
 		}
 		{
-			alpha: 175
-			color: 16766720
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: 20.0d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 16766720
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: 20.0d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&6&lBOSS PHỤ HẬU CHIẾN (3 BOSS • TỰ DO)"
 				"&7• Terramity: Virtue"
 				"&7• Soulslike: Frenzied Shade (Phase 2 Old Champ)"
 				"&c• Dark Doppelganger (Siêu Boss 3 Phase • 126k HP Master)"
 			]
-			image: "minecraft:item/enchanted_golden_apple"
+			image: "minecraft:item/golden_apple"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: 20.0d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 20.0d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 7.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: 20.0d
 		}
 		{
 			alpha: 235
 			color: 16766720
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 15.9d
 		}
 		{
 			alpha: 235
 			color: 16766720
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 24.1d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: 20.0d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 16766720
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: 20.0d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 16766720
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 20.0d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: 20.0d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 16766720
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 15.9d
+		}
+		{
+			alpha: 235
+			color: 16766720
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 24.1d
+		}
+		{
+			alpha: 140
+			color: 16766720
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: 20.0d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 16766720
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: 20.0d
+		}
+		{
+			alpha: 185
+			color: 16766720
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: 20.0d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: 20.0d
+		}
+		{
+			alpha: 245
+			color: 16766720
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: 20.0d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&6&lKHU VỰC VI — ĐẠI LỤC THỨC TỈNH (3 Ổ KHÓA)"
 				"&7Giai đoạn: Cuối Game (67k – 151k HP Master)"
@@ -1534,99 +2179,100 @@
 			image: "minecraft:item/netherite_sword"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: 20.0d
 		}
 		{
-			alpha: 165
+			alpha: 28
+			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 30.0d
 		}
 		{
-			alpha: 210
-			color: 1315864
-			height: 7.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 145
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 13.46d
-			x: -14.1d
+			width: 10.3d
+			x: -15.5d
 			y: 30.0d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 11141120
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 25.9d
 		}
 		{
-			alpha: 210
+			alpha: 235
 			color: 11141120
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.07d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 13.8d
-			x: -14.1d
+			width: 10.6d
+			x: -15.5d
 			y: 34.1d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -21.0d
+			width: 0.05d
+			x: -20.8d
 			y: 30.0d
 		}
 		{
-			alpha: 130
+			alpha: 115
 			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.08d
-			x: -7.2d
+			width: 0.05d
+			x: -10.2d
 			y: 30.0d
 		}
 		{
-			alpha: 175
-			color: 11141120
-			height: 1.48d
-			image: "minecraft:block/white_stained_glass"
+			alpha: 240
+			color: 1712172
+			height: 1.18d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
 			order: -3
-			rotation: 45.0d
-			width: 1.48d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.18d
+			x: -20.8d
 			y: 30.0d
 		}
 		{
-			alpha: 230
-			color: 921106
-			height: 1.22d
-			image: "minecraft:block/black_concrete"
+			alpha: 245
+			color: 11141120
+			height: 1.32d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
 			order: -2
-			rotation: 45.0d
-			width: 1.22d
-			x: -21.0d
+			rotation: 0.0d
+			width: 1.32d
+			x: -20.8d
 			y: 30.0d
 		}
 		{
-			height: 0.78d
+			height: 0.64d
 			hover: [
 				"&4&lBOSS PHỤ MACABRE (4 DỊ THỂ ẨN • TỰ DO)"
 				"&7• Kusozu Fetus (Miếu Kusozu) • The Hollow Man"
@@ -1635,99 +2281,177 @@
 			image: "minecraft:item/rotten_flesh"
 			order: -1
 			rotation: 0.0d
-			width: 0.78d
-			x: -21.0d
+			width: 0.64d
+			x: -20.8d
 			y: 30.0d
 		}
 		{
-			alpha: 175
+			alpha: 52
+			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/black_concrete"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -7
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 30.0d
 		}
 		{
-			alpha: 220
-			color: 1447452
-			height: 7.88d
-			image: "minecraft:block/black_concrete"
+			alpha: 160
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -6
 			rotation: 0.0d
-			width: 21.84d
-			x: 5.3d
+			width: 21.9d
+			x: 2.5d
 			y: 30.0d
 		}
 		{
 			alpha: 235
 			color: 11141120
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 25.9d
 		}
 		{
 			alpha: 235
 			color: 11141120
-			height: 0.12d
-			image: "minecraft:block/white_stained_glass"
+			height: 0.14d
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
 			width: 22.2d
-			x: 5.3d
+			x: 2.5d
 			y: 34.1d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -5.8d
+			width: 0.1d
+			x: -8.6d
 			y: 30.0d
 		}
 		{
-			alpha: 155
+			alpha: 185
 			color: 11141120
 			height: 8.2d
-			image: "minecraft:block/white_stained_glass"
+			image: "ftbquests:textures/shapes/square/shape.png"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 16.4d
+			width: 0.1d
+			x: 13.6d
 			y: 30.0d
 		}
 		{
-			alpha: 200
+			alpha: 36
 			color: 11141120
-			height: 1.68d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.68d
-			x: 16.4d
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -7
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 30.0d
+		}
+		{
+			alpha: 150
+			color: 1448740
+			height: 7.92d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -6
+			rotation: 0.0d
+			width: 4.9d
+			x: 17.8d
 			y: 30.0d
 		}
 		{
 			alpha: 235
-			color: 921106
-			height: 1.4d
-			image: "minecraft:block/black_concrete"
-			order: -2
-			rotation: 45.0d
-			width: 1.4d
-			x: 16.4d
+			color: 11141120
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 25.9d
+		}
+		{
+			alpha: 235
+			color: 11141120
+			height: 0.1d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 5.2d
+			x: 17.8d
+			y: 34.1d
+		}
+		{
+			alpha: 140
+			color: 11141120
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 15.2d
 			y: 30.0d
 		}
 		{
-			height: 0.88d
+			alpha: 140
+			color: 11141120
+			height: 8.2d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.07d
+			x: 20.4d
+			y: 30.0d
+		}
+		{
+			alpha: 185
+			color: 11141120
+			height: 0.08d
+			image: "ftbquests:textures/shapes/square/shape.png"
+			order: -5
+			rotation: 0.0d
+			width: 1.6d
+			x: 14.4d
+			y: 30.0d
+		}
+		{
+			alpha: 240
+			color: 1712172
+			height: 1.56d
+			image: "ftbquests:textures/shapes/diamond/shape.png"
+			order: -3
+			rotation: 0.0d
+			width: 1.56d
+			x: 20.4d
+			y: 30.0d
+		}
+		{
+			alpha: 245
+			color: 11141120
+			height: 1.7d
+			image: "ftbquests:textures/shapes/diamond/outline.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.7d
+			x: 20.4d
+			y: 30.0d
+		}
+		{
+			height: 0.84d
 			hover: [
 				"&4&lKHU VỰC VII — MACABRE: CÕI THỊT ÁC MỘNG"
 				"&7Giai đoạn: Ác Mộng Cuối Cùng (227k – 2.42M HP Master)"
@@ -1737,38 +2461,38 @@
 			image: "minecraft:item/wither_rose"
 			order: -1
 			rotation: 0.0d
-			width: 0.88d
-			x: 16.4d
+			width: 0.84d
+			x: 20.4d
 			y: 30.0d
 		}
 		{
 			color: 15680580
-			height: 4.4d
+			height: 4.5d
 			image: "terramity:textures/entities/shadowflame_ring.png"
 			order: -3
 			rotation: 15.0d
-			width: 4.4d
-			x: 6.8d
+			width: 4.5d
+			x: 2.5d
 			y: 30.0d
 		}
 		{
 			color: 16766720
-			height: 3.3d
+			height: 3.4d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -2
 			rotation: 0.0d
-			width: 3.3d
-			x: 6.8d
+			width: 3.4d
+			x: 2.5d
 			y: 30.0d
 		}
 		{
 			color: 11141120
-			height: 3.3d
+			height: 3.4d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -2
 			rotation: 45.0d
-			width: 3.3d
-			x: 6.8d
+			width: 3.4d
+			x: 2.5d
 			y: 30.0d
 		}
 	]
@@ -1808,7 +2532,7 @@
 				type: "checkmark"
 			}]
 			title: "&b&lHướng Dẫn Phím Tắt & HUD"
-			x: 2.4d
+			x: 2.5d
 			y: -23.0d
 		}
 		{
@@ -1853,7 +2577,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.75d
+			size: 1.85d
 			subtitle: "Khởi đầu hành trình xuyên 7 Khu Vực Thế Giới"
 			tasks: [{
 				id: "3E56E2DC6A6C7B85"
@@ -1861,7 +2585,7 @@
 				type: "checkmark"
 			}]
 			title: "&6&lLời Thức Tỉnh — Biên Niên Sử Lục Giới"
-			x: -2.4d
+			x: -4.2d
 			y: -23.0d
 		}
 		{
@@ -1908,7 +2632,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • Overworld | Meet Your Fight (~9.6k HP)"
 			tasks: [{
 				entity: "meetyourfight:bellringer"
@@ -1919,7 +2643,7 @@
 				value: 1L
 			}]
 			title: "&aBellringer — Tiếng Chuông Ma"
-			x: -2.4d
+			x: -4.2d
 			y: -17.4d
 		}
 		{
@@ -1966,7 +2690,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • Overworld | Meet Your Fight (~12k HP)"
 			tasks: [{
 				entity: "meetyourfight:swampjaw"
@@ -1977,7 +2701,7 @@
 				value: 1L
 			}]
 			title: "&aSwampjaw — Quái Thú Đầm Lầy"
-			x: 1.4d
+			x: -0.4d
 			y: -17.4d
 		}
 		{
@@ -2025,7 +2749,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • Overworld | Dungeon Now Loading (~19.2k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:chaos_spawner"
@@ -2036,7 +2760,7 @@
 				value: 1L
 			}]
 			title: "&aChaos Spawner — Lõi Mê Cung"
-			x: 5.2d
+			x: 3.4d
 			y: -17.4d
 		}
 		{
@@ -2083,7 +2807,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • Overworld | Iron's Spells (~24k HP)"
 			tasks: [{
 				entity: "irons_spellbooks:dead_king"
@@ -2094,7 +2818,7 @@
 				value: 1L
 			}]
 			title: "&aThe Dead King — Vua Tử Linh"
-			x: 9.0d
+			x: 7.2d
 			y: -17.4d
 		}
 		{
@@ -2141,7 +2865,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Overworld | The Graveyard (~28.8k HP)"
 			tasks: [{
 				entity: "graveyard:lich"
@@ -2152,7 +2876,7 @@
 				value: 1L
 			}]
 			title: "&aCorrupted Lich — Chúa Tể Nghĩa Địa"
-			x: 12.8d
+			x: 11.0d
 			y: -17.4d
 		}
 		{
@@ -2198,7 +2922,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Overworld | Terramity (~32k HP)"
 			tasks: [{
 				entity: "terramity:gob"
@@ -2209,7 +2933,7 @@
 				value: 1L
 			}]
 			title: "&aGob — Vua Của Tộc Lùn"
-			x: 12.8d
+			x: 11.0d
 			y: -13.8d
 		}
 		{
@@ -2254,7 +2978,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.32d
+			size: 1.4d
 			subtitle: "Trùm Khu Vực I • Overworld | Terramity (~38k HP)"
 			tasks: [{
 				entity: "terramity:super_sniffer"
@@ -2265,7 +2989,7 @@
 				value: 1L
 			}]
 			title: "&a&lSuper Sniffer — Cổ Thú Lôi Đình"
-			x: 8.2d
+			x: 4.0d
 			y: -13.8d
 		}
 		{
@@ -2303,7 +3027,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Đại Lục Overworld"
 			tasks: [{
 				id: "2BA518734DBBF680"
@@ -2311,8 +3035,8 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương I"
-			x: -2.4d
-			y: -13.8d
+			x: 17.8d
+			y: -15.6d
 		}
 		{
 			description: [
@@ -2357,7 +3081,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Illage & Spillage (~24k HP)"
 			tasks: [{
 				entity: "illageandspillage:magispeller"
@@ -2368,7 +3092,7 @@
 				value: 1L
 			}]
 			title: "&aMagispeller — Đại Pháp Sư Raid"
-			x: -9.0d
+			x: -11.7d
 			y: -17.8d
 		}
 		{
@@ -2413,7 +3137,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Illage & Spillage (~18k HP)"
 			tasks: [{
 				entity: "illageandspillage:spiritcaller"
@@ -2470,7 +3194,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Illage & Spillage (~19k HP)"
 			tasks: [{
 				entity: "illageandspillage:freakager"
@@ -2481,7 +3205,7 @@
 				value: 1L
 			}]
 			title: "&aFreakager — Tên Hề Điên Loạn"
-			x: -15.8d
+			x: -16.7d
 			y: -17.8d
 		}
 		{
@@ -2527,7 +3251,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Illage & Spillage (~21k HP)"
 			tasks: [{
 				entity: "illageandspillage:ragno"
@@ -2538,7 +3262,7 @@
 				value: 1L
 			}]
 			title: "&aRagno — Nhện Quái Đột Kích"
-			x: -12.4d
+			x: -14.2d
 			y: -17.8d
 		}
 		{
@@ -2583,7 +3307,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Meet Your Fight (~28.8k HP)"
 			tasks: [{
 				entity: "meetyourfight:dame_fortuna"
@@ -2639,7 +3363,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • Meet Your Fight (~40k HP)"
 			tasks: [{
 				entity: "meetyourfight:rosalyne"
@@ -2650,7 +3374,7 @@
 				value: 1L
 			}]
 			title: "&aRosalyne — Vũ Điệu Đêm Sâu"
-			x: -15.8d
+			x: -16.7d
 			y: -15.6d
 		}
 		{
@@ -2696,7 +3420,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.05d
+			size: 0.78d
 			subtitle: "Phụ Overworld • DNL (~32k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_boros"
@@ -2707,7 +3431,7 @@
 				value: 1L
 			}]
 			title: "&aFairkeeper Boros — Sức Mạnh"
-			x: -12.4d
+			x: -14.2d
 			y: -15.6d
 		}
 		{
@@ -2753,7 +3477,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Overworld • DNL (~36k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_ouros"
@@ -2764,7 +3488,7 @@
 				value: 1L
 			}]
 			title: "&aFairkeeper Ouros — Trí Tuệ"
-			x: -9.0d
+			x: -11.7d
 			y: -15.6d
 		}
 		{
@@ -2810,7 +3534,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Overworld • Legendary Monsters (~30.4k HP)"
 			tasks: [{
 				entity: "legendary_monsters:posessed_paladin"
@@ -2821,7 +3545,7 @@
 				value: 1L
 			}]
 			title: "&aPossessed Paladin — Hiệp Sĩ Bị Nguyền"
-			x: -16.6d
+			x: -17.6d
 			y: -13.4d
 		}
 		{
@@ -2866,7 +3590,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.1d
+			size: 0.82d
 			subtitle: "Phụ Overworld • Legendary Monsters (~33.6k HP)"
 			tasks: [{
 				entity: "legendary_monsters:cloud_golem"
@@ -2877,7 +3601,7 @@
 				value: 1L
 			}]
 			title: "&aCumulonimbus — Cự Nhân Mây Bão"
-			x: -11.6d
+			x: -13.4d
 			y: -13.4d
 		}
 		{
@@ -2924,7 +3648,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Mine Cells (~32.4k HP)"
 			tasks: [{
 				entity: "minecells:concierge"
@@ -2935,7 +3659,7 @@
 				value: 1L
 			}]
 			title: "&2The Concierge — Kẻ Gác Cầu Đen"
-			x: 8.2d
+			x: 4.0d
 			y: -8.6d
 		}
 		{
@@ -2981,7 +3705,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.32d
+			size: 1.4d
 			subtitle: "Trùm Khu Vực II • Mine Cells (~40k HP)"
 			tasks: [{
 				entity: "minecells:conjunctivius"
@@ -2992,7 +3716,7 @@
 				value: 1L
 			}]
 			title: "&2&lConjunctivius — Con Mắt Vực Sâu"
-			x: 2.8d
+			x: -2.2d
 			y: -8.6d
 		}
 		{
@@ -3030,7 +3754,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Ngục Tù Mine Cells"
 			tasks: [{
 				id: "572E8F374AF2D28C"
@@ -3038,7 +3762,7 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương II"
-			x: -2.4d
+			x: 17.8d
 			y: -8.6d
 		}
 		{
@@ -3084,7 +3808,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • The Nether | Minecraft (~45k HP)"
 			tasks: [{
 				entity: "minecraft:wither"
@@ -3095,7 +3819,7 @@
 				value: 1L
 			}]
 			title: "&cThe Wither — Khô Héo Địa Ngục"
-			x: 2.8d
+			x: -2.2d
 			y: -3.2d
 		}
 		{
@@ -3141,7 +3865,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • The Nether | Iron's Spells (~52k HP)"
 			tasks: [{
 				entity: "irons_spellbooks:fire_boss"
@@ -3152,7 +3876,7 @@
 				value: 1L
 			}]
 			title: "&cEcho of Tyros — Tiếng Vọng Lửa Thiêng"
-			x: 7.6d
+			x: 3.4d
 			y: -3.2d
 		}
 		{
@@ -3198,7 +3922,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • The Nether | Soulslike (~56k HP)"
 			tasks: [{
 				entity: "soulsweapons:accursed_lord_boss"
@@ -3209,7 +3933,7 @@
 				value: 1L
 			}]
 			title: "&cDecaying King — Vua Mục Nát"
-			x: 12.4d
+			x: 9.0d
 			y: -3.2d
 		}
 		{
@@ -3255,7 +3979,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • The Nether | Terramity (~56k HP)"
 			tasks: [{
 				entity: "terramity:enchanter_merlin"
@@ -3266,8 +3990,8 @@
 				value: 1L
 			}]
 			title: "&cEnchanter Merlin"
-			x: 8.4d
-			y: -0.6d
+			x: 3.4d
+			y: -0.5d
 		}
 		{
 			dependencies: ["278F93CC16E8AE84"]
@@ -3312,7 +4036,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • The Nether | Terramity (~56k HP)"
 			tasks: [{
 				entity: "terramity:sorceress_circe"
@@ -3323,8 +4047,8 @@
 				value: 1L
 			}]
 			title: "&cSorceress Circe"
-			x: 8.4d
-			y: 1.6d
+			x: 3.4d
+			y: 1.7d
 		}
 		{
 			dependencies: [
@@ -3372,7 +4096,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.42d
 			subtitle: "Trùm Khu Vực III • The Nether | Terramity (~72k HP)"
 			tasks: [{
 				entity: "terramity:gundalf"
@@ -3383,7 +4107,7 @@
 				value: 1L
 			}]
 			title: "&c&lArchmage Gundalf — Đại Pháp Sư Hỏa Ngục"
-			x: 2.6d
+			x: -2.2d
 			y: 0.5d
 		}
 		{
@@ -3426,7 +4150,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Biển Lửa Nether"
 			tasks: [{
 				id: "15E550B4ED8D123A"
@@ -3434,7 +4158,7 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương III"
-			x: -2.4d
+			x: 17.8d
 			y: -1.4d
 		}
 		{
@@ -3480,7 +4204,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Nether • Stalwart Dungeons (~40k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:awful_ghast"
@@ -3491,7 +4215,7 @@
 				value: 1L
 			}]
 			title: "&cAwful Ghast — Hồn Ma Lửa Ngục"
-			x: -17.4d
+			x: -18.0d
 			y: -3.0d
 		}
 		{
@@ -3536,7 +4260,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Nether • Stalwart Dungeons (~45k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:nether_keeper"
@@ -3547,7 +4271,7 @@
 				value: 1L
 			}]
 			title: "&cNether Keeper — Kẻ Gác Thành Lửa"
-			x: -10.8d
+			x: -13.0d
 			y: -3.0d
 		}
 		{
@@ -3593,7 +4317,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 0.98d
 			subtitle: "SIÊU BOSS PHỤ NETHER • Cult of Azazel (150k HP/phase!)"
 			tasks: [{
 				entity: "netherman:azazel"
@@ -3604,7 +4328,7 @@
 				value: 1L
 			}]
 			title: "&4&lAzazel — Chiến Xa Thần Thánh"
-			x: -14.1d
+			x: -15.5d
 			y: 0.4d
 		}
 		{
@@ -3650,7 +4374,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính • The Aether (~36k HP)"
 			tasks: [{
 				entity: "aether:slider"
@@ -3661,7 +4385,7 @@
 				value: 1L
 			}]
 			title: "&bSlider — Cổ Máy Đền Đồng"
-			x: 2.6d
+			x: -2.2d
 			y: 6.0d
 		}
 		{
@@ -3707,7 +4431,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.18d
+			size: 1.24d
 			subtitle: "Chính • The Aether (~48k HP)"
 			tasks: [{
 				entity: "aether:valkyrie_queen"
@@ -3718,7 +4442,7 @@
 				value: 1L
 			}]
 			title: "&bValkyrie Queen — Nữ Hoàng Đền Bạc"
-			x: 6.2d
+			x: 1.8d
 			y: 6.0d
 		}
 		{
@@ -3763,7 +4487,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • The Aether (~56k HP)"
 			tasks: [{
 				entity: "aether:sun_spirit"
@@ -3774,7 +4498,7 @@
 				value: 1L
 			}]
 			title: "&bSun Spirit — Thần Mặt Trời"
-			x: 9.8d
+			x: 5.8d
 			y: 6.0d
 		}
 		{
@@ -3820,7 +4544,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.42d
 			subtitle: "Trùm Khu Vực IV • The Aether (~76k HP)"
 			tasks: [{
 				entity: "aether_dragon:aetherdragon"
@@ -3831,7 +4555,7 @@
 				value: 1L
 			}]
 			title: "&b&lAether Dragon — Rồng Thiên Giới"
-			x: 13.4d
+			x: 9.8d
 			y: 6.0d
 		}
 		{
@@ -3869,7 +4593,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Thiên Giới Aether"
 			tasks: [{
 				id: "4CE1DC4215A52730"
@@ -3877,7 +4601,7 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương IV"
-			x: -2.4d
+			x: 17.8d
 			y: 6.0d
 		}
 		{
@@ -3922,7 +4646,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Aether • Lost Aether (~48k HP)"
 			tasks: [{
 				entity: "lost_aether_content:aerwhale_king"
@@ -3933,7 +4657,7 @@
 				value: 1L
 			}]
 			title: "&bAerwhale King — Vua Cá Voi Mây"
-			x: -18.4d
+			x: -18.7d
 			y: 6.0d
 		}
 		{
@@ -3978,7 +4702,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Aether • Ancient Aether (~48k HP)"
 			tasks: [{
 				entity: "ancient_aether:mutated_aechor_plant"
@@ -3989,7 +4713,7 @@
 				value: 1L
 			}]
 			title: "&bMutated Aechor Plant"
-			x: -14.1d
+			x: -15.5d
 			y: 6.0d
 		}
 		{
@@ -4033,7 +4757,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.12d
+			size: 0.82d
 			subtitle: "Phụ Aether • Deep Aether (~57.2k HP)"
 			tasks: [{
 				entity: "deep_aether:eots_controller"
@@ -4044,7 +4768,7 @@
 				value: 1L
 			}]
 			title: "&bEye of the Storm — Con Mắt Bão"
-			x: -9.8d
+			x: -12.3d
 			y: 6.0d
 		}
 		{
@@ -4091,7 +4815,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.32d
 			subtitle: "Chính • Khảo Nghiệm Mở End | Terramity (~64k HP)"
 			tasks: [{
 				entity: "terramity:trial_guardian"
@@ -4102,7 +4826,7 @@
 				value: 1L
 			}]
 			title: "&5Trial Guardian — Cửa Ngõ Tận Cùng"
-			x: 13.4d
+			x: 9.8d
 			y: 12.0d
 		}
 		{
@@ -4149,7 +4873,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.65d
+			size: 1.75d
 			subtitle: "Trùm Khu Vực V • The End | Minecraft (~72k HP)"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
@@ -4160,7 +4884,7 @@
 				value: 1L
 			}]
 			title: "&5&lEnder Dragon — Con Rồng Hư Không"
-			x: 6.8d
+			x: 2.5d
 			y: 12.0d
 		}
 		{
@@ -4197,7 +4921,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Vùng Tận Cùng The End"
 			tasks: [{
 				id: "0424A7343F3D8953"
@@ -4205,7 +4929,7 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương V"
-			x: -2.4d
+			x: 17.8d
 			y: 12.0d
 		}
 		{
@@ -4251,7 +4975,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.1d
+			size: 0.8d
 			subtitle: "Phụ The End • Endergetic (~54k HP)"
 			tasks: [{
 				entity: "endergetic:brood_eetle"
@@ -4262,7 +4986,7 @@
 				value: 1L
 			}]
 			title: "&5Brood Eetle — Nữ Hoàng Hư Không"
-			x: -18.4d
+			x: -18.7d
 			y: 12.0d
 		}
 		{
@@ -4308,7 +5032,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.12d
+			size: 0.82d
 			subtitle: "Phụ The End • Stalwart Dungeons (~68k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:shelterer"
@@ -4319,7 +5043,7 @@
 				value: 1L
 			}]
 			title: "&5Shelterer — Pháo Đài Sống"
-			x: -14.1d
+			x: -15.5d
 			y: 12.0d
 		}
 		{
@@ -4364,7 +5088,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.28d
+			size: 0.96d
 			subtitle: "SIÊU BOSS PHỤ THE END • Legendary Monsters (~104.5k HP)"
 			tasks: [{
 				entity: "legendary_monsters:the_obliterator"
@@ -4375,7 +5099,7 @@
 				value: 1L
 			}]
 			title: "&5&lThe Obliterator — Cỗ Máy Hủy Diệt"
-			x: -9.8d
+			x: -12.3d
 			y: 12.0d
 		}
 		{
@@ -4422,7 +5146,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính 6A • Dungeons & Combat (~72k HP)"
 			tasks: [{
 				entity: "dungeons_and_combat:sunleia"
@@ -4433,7 +5157,7 @@
 				value: 1L
 			}]
 			title: "&6Sunleia — Thánh Nữ Ánh Dương"
-			x: 0.8d
+			x: -4.4d
 			y: 17.6d
 		}
 		{
@@ -4479,7 +5203,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.42d
 			subtitle: "Ổ KHÓA 6A • Dungeons & Combat (~90k HP)"
 			tasks: [{
 				entity: "dungeons_and_combat:kamath"
@@ -4490,7 +5214,7 @@
 				value: 1L
 			}]
 			title: "&6&lKamath — Chiến Thần Tàn Tích"
-			x: 0.8d
+			x: -4.4d
 			y: 22.4d
 		}
 		{
@@ -4536,7 +5260,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính 6B • Soulslike (~48k HP)"
 			tasks: [{
 				entity: "soulsweapons:draugr_boss"
@@ -4547,7 +5271,7 @@
 				value: 1L
 			}]
 			title: "&6Old Champion — Nhà Vô Địch Cũ"
-			x: 4.2d
+			x: -0.4d
 			y: 17.4d
 		}
 		{
@@ -4594,7 +5318,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Chính 6B • Soulslike (~64k HP)"
 			tasks: [{
 				entity: "soulsweapons:returning_knight"
@@ -4605,7 +5329,7 @@
 				value: 1L
 			}]
 			title: "&6Returning Knight — Hiệp Sĩ Trở Về"
-			x: 6.8d
+			x: 2.5d
 			y: 17.4d
 		}
 		{
@@ -4652,7 +5376,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.18d
+			size: 1.24d
 			subtitle: "Chính 6B • Soulslike (~80k HP)"
 			tasks: [{
 				entity: "soulsweapons:moonknight"
@@ -4663,7 +5387,7 @@
 				value: 1L
 			}]
 			title: "&6Fallen Icon — Sứ Giả Ánh Trăng"
-			x: 9.4d
+			x: 5.4d
 			y: 17.4d
 		}
 		{
@@ -4710,7 +5434,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.18d
+			size: 1.22d
 			subtitle: "Chính 6B • Soulslike (~88k HP)"
 			tasks: [{
 				entity: "soulsweapons:day_stalker"
@@ -4721,7 +5445,7 @@
 				value: 1L
 			}]
 			title: "&6Day Stalker — Kẻ Săn Ngày"
-			x: 5.2d
+			x: 0.8d
 			y: 20.0d
 		}
 		{
@@ -4768,7 +5492,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.18d
+			size: 1.22d
 			subtitle: "Chính 6B • Soulslike (~88k HP)"
 			tasks: [{
 				entity: "soulsweapons:night_prowler"
@@ -4779,7 +5503,7 @@
 				value: 1L
 			}]
 			title: "&6Night Prowler — Kẻ Rình Đêm"
-			x: 8.4d
+			x: 4.2d
 			y: 20.0d
 		}
 		{
@@ -4828,7 +5552,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.42d
 			subtitle: "Ổ KHÓA 6B • Soulslike (~108k HP)"
 			tasks: [{
 				entity: "soulsweapons:chaos_monarch"
@@ -4839,7 +5563,7 @@
 				value: 1L
 			}]
 			title: "&6&lChaos Monarch — Quân Vương Hỗn Mang"
-			x: 6.8d
+			x: 2.5d
 			y: 22.4d
 		}
 		{
@@ -4886,7 +5610,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.35d
+			size: 1.42d
 			subtitle: "Ổ KHÓA 6C • Terramity (~96k HP)"
 			tasks: [{
 				entity: "terramity:ultra_sniffer"
@@ -4897,7 +5621,7 @@
 				value: 1L
 			}]
 			title: "&6&lUltra Sniffer — Siêu Cổ Thú"
-			x: 13.4d
+			x: 9.8d
 			y: 20.0d
 		}
 		{
@@ -4939,7 +5663,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.15d
+			size: 1.2d
 			subtitle: "Biên Niên Sử: Tam Đại Chiến Tuyến"
 			tasks: [{
 				id: "2189AA3A5BA0B932"
@@ -4947,7 +5671,7 @@
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương VI"
-			x: -2.8d
+			x: 17.8d
 			y: 20.0d
 		}
 		{
@@ -4992,7 +5716,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.12d
+			size: 0.82d
 			subtitle: "Phụ Hậu Chiến • Terramity (~68k HP)"
 			tasks: [{
 				entity: "terramity:virtue"
@@ -5003,7 +5727,7 @@
 				value: 1L
 			}]
 			title: "&6Virtue — Thiên Sứ Phán Xét"
-			x: -18.4d
+			x: -18.7d
 			y: 20.0d
 		}
 		{
@@ -5049,7 +5773,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.12d
+			size: 0.82d
 			subtitle: "Phụ Hậu Chiến • Soulslike (~60k HP)"
 			tasks: [{
 				entity: "soulsweapons:night_shade"
@@ -5060,7 +5784,7 @@
 				value: 1L
 			}]
 			title: "&6Frenzied Shade — Bóng Ma Cuồng Loạn"
-			x: -14.1d
+			x: -15.5d
 			y: 20.0d
 		}
 		{
@@ -5106,7 +5830,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.32d
+			size: 0.98d
 			subtitle: "SIÊU BOSS PHỤ • Dark Doppelganger (~90k HP • 3 Phase)"
 			tasks: [{
 				entity: "darkdoppelganger:dark_doppelganger"
@@ -5117,7 +5841,7 @@
 				value: 1L
 			}]
 			title: "&c&lDark Doppelganger — Bản Thể Hắc Ám"
-			x: -9.8d
+			x: -12.3d
 			y: 20.0d
 		}
 		{
@@ -5169,7 +5893,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Macabre (1/6 • ~227k HP Master)"
 			tasks: [{
 				entity: "macabre:morphegor_split"
@@ -5180,7 +5904,7 @@
 				value: 1L
 			}]
 			title: "&4Morphegor — Kẻ Dối Trá Phân Thân"
-			x: 6.8d
+			x: 2.5d
 			y: 26.8d
 		}
 		{
@@ -5227,7 +5951,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Macabre (2/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:valamon"
@@ -5238,7 +5962,7 @@
 				value: 1L
 			}]
 			title: "&4Valamon — Đồ Tể Xác Thịt"
-			x: 1.6d
+			x: -2.8d
 			y: 28.4d
 		}
 		{
@@ -5284,7 +6008,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.26d
 			subtitle: "Chính • Macabre (3/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:gomoria"
@@ -5295,7 +6019,7 @@
 				value: 1L
 			}]
 			title: "&4Gomoria — Tu Sĩ Huyết Nhục"
-			x: 3.2d
+			x: -1.2d
 			y: 32.4d
 		}
 		{
@@ -5341,7 +6065,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Chính • Macabre (4/6 • ~278k HP Master)"
 			tasks: [{
 				entity: "macabre:baal"
@@ -5352,7 +6076,7 @@
 				value: 1L
 			}]
 			title: "&4Baal — Tai Họa Bất Động"
-			x: 10.4d
+			x: 6.2d
 			y: 32.4d
 		}
 		{
@@ -5398,7 +6122,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Chính • Macabre (5/6 • ~316k HP Master)"
 			tasks: [{
 				entity: "macabre:gargamaw"
@@ -5409,7 +6133,7 @@
 				value: 1L
 			}]
 			title: "&4Gargamaw — Cơn Đói Vô Tận"
-			x: 12.0d
+			x: 7.8d
 			y: 28.4d
 		}
 		{
@@ -5456,7 +6180,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.75d
+			size: 1.85d
 			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~2.42M HP Master)"
 			tasks: [{
 				entity: "macabre:dead_god"
@@ -5467,7 +6191,7 @@
 				value: 1L
 			}]
 			title: "&4&l☠ DEAD GOD — TRÙM CUỐI ÁC MỘNG ☠"
-			x: 6.8d
+			x: 2.5d
 			y: 30.0d
 		}
 		{
@@ -5510,7 +6234,7 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.35d
+			size: 1.4d
 			subtitle: "Bình Minh Sau Ngày Tận Thế"
 			tasks: [{
 				id: "27B1E85DDBEA5328"
@@ -5518,7 +6242,7 @@
 				type: "checkmark"
 			}]
 			title: "&6&lTiểu Thuyết — Chương VII (Lời Kết)"
-			x: -2.8d
+			x: 17.8d
 			y: 30.0d
 		}
 		{
@@ -5563,7 +6287,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.08d
+			size: 0.8d
 			subtitle: "Phụ Macabre • Miếu Kusozu (~52k HP)"
 			tasks: [{
 				entity: "macabre:kusozu_fetus"
@@ -5574,7 +6298,7 @@
 				value: 1L
 			}]
 			title: "&4Kusozu Fetus — Dị Thai Miếu Cổ"
-			x: -17.4d
+			x: -17.8d
 			y: 28.2d
 		}
 		{
@@ -5618,7 +6342,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.1d
+			size: 0.82d
 			subtitle: "Phụ Macabre • Dị Thể Đêm Trường (~42k HP)"
 			tasks: [{
 				entity: "macabre:the_hollow_man"
@@ -5629,7 +6353,7 @@
 				value: 1L
 			}]
 			title: "&4The Hollow Man — Kẻ Rỗng Hồn"
-			x: -10.8d
+			x: -13.2d
 			y: 28.2d
 		}
 		{
@@ -5673,7 +6397,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.12d
+			size: 0.82d
 			subtitle: "Phụ Macabre • Dị Thể Cuồng Loạn"
 			tasks: [{
 				entity: "macabre:tantrum"
@@ -5684,7 +6408,7 @@
 				value: 1L
 			}]
 			title: "&4The Strangled Man — Kẻ Cuồng Nộ"
-			x: -17.4d
+			x: -17.8d
 			y: 31.8d
 		}
 		{
@@ -5730,7 +6454,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.28d
+			size: 0.96d
 			subtitle: "SIÊU BOSS PHỤ MACABRE • The Pit (~75k HP)"
 			tasks: [{
 				entity: "macabre:meshuggeneh"
@@ -5741,7 +6465,7 @@
 				value: 1L
 			}]
 			title: "&4&lMeshuggeneh — Khái Niệm Hủy Diệt"
-			x: -10.8d
+			x: -13.2d
 			y: 31.8d
 		}
 	]
