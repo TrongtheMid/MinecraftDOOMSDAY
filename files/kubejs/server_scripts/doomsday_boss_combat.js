@@ -59,14 +59,125 @@ var DD_BC_EXEMPT_MULT_BOSSES = {
     "graveyard:lich": true // Corrupted Lich đã có sẵn 30 (P1) / 70 (P2) dame trong config
 };
 
+// Quái thường & quái mod thường gây Vết Thương Sâu Tầng I (-40% hồi máu gốc của ApothicAttributes, 3 giây)
+// Không nhân dame x2.4, không Phá Thủ, không sàn xuyên giáp, không ghi đè làm yếu Vết Thương Sâu của Boss.
+var DD_BC_GRIEVOUS_MOBS = {
+    // Vanilla (6)
+    "minecraft:wither_skeleton": true,
+    "minecraft:husk": true,
+    "minecraft:stray": true,
+    "minecraft:cave_spider": true,
+    "minecraft:vindicator": true,
+    "minecraft:hoglin": true,
+    // The Graveyard (6)
+    "graveyard:ghoul": true,
+    "graveyard:revenant": true,
+    "graveyard:reaper": true,
+    "graveyard:nightmare": true,
+    "graveyard:acolyte": true,
+    "graveyard:corrupted_vindicator": true,
+    // Mine Cells (6)
+    "minecells:leaping_zombie": true,
+    "minecells:runner": true,
+    "minecells:sweeper": true,
+    "minecells:inquisitor": true,
+    "minecells:sewers_tentacle": true,
+    "minecells:shieldbearer": true,
+    // Dungeons & Combat (7)
+    "dungeons_and_combat:ghoul": true,
+    "dungeons_and_combat:mummy": true,
+    "dungeons_and_combat:torture": true,
+    "dungeons_and_combat:the_aberrator": true,
+    "dungeons_and_combat:the_grave_watcher": true,
+    "dungeons_and_combat:remanent": true,
+    "dungeons_and_combat:infernus": true,
+    // Legendary Monsters (7)
+    "legendary_monsters:beheaded_knight": true,
+    "legendary_monsters:resurrected_knight": true,
+    "legendary_monsters:haunted_knight": true,
+    "legendary_monsters:flameborn_warrior": true,
+    "legendary_monsters:ambusher": true,
+    "legendary_monsters:annihilation_pursuer": true,
+    "legendary_monsters:fractured_apostle": true,
+    // Stalwart Dungeons (3)
+    "stalwart_dungeons:incomplete_wither": true,
+    "stalwart_dungeons:reinforced_blaze": true,
+    "stalwart_dungeons:giddy_blaze": true,
+    // Bygone Nether (4)
+    "bygonenether:wither_skeleton_knight": true,
+    "bygonenether:wraither": true,
+    "bygonenether:corpor": true,
+    "bygonenether:piglin_hunter": true,
+    // Soulslike Weaponry (4)
+    "soulsweapons:withered_demon": true,
+    "soulsweapons:dark_sorcerer": true,
+    "soulsweapons:remnant": true,
+    "soulsweapons:rime_spectre": true,
+    // Iron's Spells (4)
+    "irons_spellbooks:necromancer": true,
+    "irons_spellbooks:cultist": true,
+    "irons_spellbooks:cryomancer": true,
+    "irons_spellbooks:catacombs_zombie": true,
+    // Mutant Monsters (2)
+    "mutantmonsters:mutant_zombie": true,
+    "mutantmonsters:mutant_enderman": true
+};
+
 var DD_BC_CFG = {
     enabled: DD_BC_DEFAULTS.enabled,
     bossMult: DD_BC_DEFAULTS.bossMult,
     macabreMult: DD_BC_DEFAULTS.macabreMult,
     killHealPct: DD_BC_DEFAULTS.killHealPct,
     meleeDmgCap: DD_BC_DEFAULTS.meleeDmgCap,
-    pctDmgCap: DD_BC_DEFAULTS.pctDmgCap
+    pctDmgCap: DD_BC_DEFAULTS.pctDmgCap,
+    deadlyEnabled: true
 };
+
+// Nhóm Quái Ác Mộng / Tinh Anh End-Game — gây áp lực cực nặng kể cả với full giáp Apotheosis Protection VIII
+// Tier S (13 quái): x3.5 dame trước giáp + sàn xuyên giáp 22% maxHP + Vết Thương Sâu II (-90%, 3s) + Phá Thủ I (+20%, 4s)
+// Tier A (22 quái): x2.5 dame trước giáp + sàn xuyên giáp 14% maxHP + Vết Thương Sâu I (-70%, 3s)
+// Né/đỡ thành công -> 0 dame, không hiệu ứng; cooldown 1.0s/người; KHÔNG hồi máu cho boss khi giết người.
+var DD_BC_DEADLY_MOBS = {
+    // Tier S (13)
+    "minecraft:warden":                       { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "mutantmonsters:mutant_zombie":           { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "mutantmonsters:mutant_enderman":         { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "mutantmonsters:mutant_creeper":          { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "mutantmonsters:mutant_skeleton":         { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "legendary_monsters:annihilation_pursuer":{ tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "legendary_monsters:fractured_apostle":   { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "dungeons_and_combat:the_aberrator":      { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "dungeons_and_combat:the_grave_watcher":  { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "graveyard:reaper":                       { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "graveyard:nightmare":                    { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "soulsweapons:frost_giant":               { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    "soulsweapons:withered_demon":            { tier: "S", mult: 3.5, floorPct: 0.22, grievAmp: 1, sunder: true },
+    // Tier A (22)
+    "minecraft:wither_skeleton":              { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecraft:piglin_brute":                 { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecraft:vindicator":                   { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecraft:ravager":                      { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "legendary_monsters:beheaded_knight":     { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "legendary_monsters:resurrected_knight":  { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "legendary_monsters:haunted_knight":      { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "legendary_monsters:flameborn_warrior":   { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "bygonenether:wither_skeleton_knight":    { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecells:inquisitor":                   { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecells:sweeper":                      { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "minecells:runner":                       { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "stalwart_dungeons:incomplete_wither":    { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "dungeons_and_combat:infernus":           { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "dungeons_and_combat:torture":            { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "irons_spellbooks:necromancer":           { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "irons_spellbooks:archevoker":            { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "irons_spellbooks:cryomancer":            { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "irons_spellbooks:pyromancer":            { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "terramity:elite_skeleton":               { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "terramity:hellrok":                      { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false },
+    "terramity:uvogre":                       { tier: "A", mult: 2.5, floorPct: 0.14, grievAmp: 0, sunder: false }
+};
+
+var ddBcDeadlyCd = {};
 
 var DD_BC_BOSS_ENTITIES = {
     // Vanilla
@@ -86,7 +197,6 @@ var DD_BC_BOSS_ENTITIES = {
     // Iron's Spells & Graveyard
     "irons_spellbooks:dead_king": true,
     "irons_spellbooks:fire_boss": true,
-    "irons_spellbooks:citadel_keeper": true,
     "graveyard:lich": true,
     // Illage & Spillage (Raid Bosses)
     "illageandspillage:magispeller": true,
@@ -121,8 +231,6 @@ var DD_BC_BOSS_ENTITIES = {
     "deep_aether:eots_segment": true,
     "aether_dragon:aetherdragon": true,
     // Dungeons & Combat
-    "dungeons_and_combat:pyro_knight": true,
-    "dungeons_and_combat:high_priest": true,
     "dungeons_and_combat:sunleia": true,
     "dungeons_and_combat:kamath": true,
     // Marium's Soulslike Weaponry
@@ -131,7 +239,6 @@ var DD_BC_BOSS_ENTITIES = {
     "soulsweapons:accursed_lord_boss": true,
     "soulsweapons:moonknight": true,
     "soulsweapons:moonknight_phase_2": true,
-    "soulsweapons:big_chungus": true,
     "soulsweapons:day_stalker": true,
     "soulsweapons:night_prowler": true,
     "soulsweapons:night_shade": true,
@@ -148,24 +255,21 @@ var DD_BC_BOSS_ENTITIES = {
     "macabre:dead_god_projection": true,
     "macabre:the_hollow_man": true,
     // Legendary Monsters
-    "legendary_monsters:overgrown_colossus": true,
-    "legendary_monsters:frostbitten_golem": true,
-    "legendary_monsters:skeletosaurus": true,
-    "legendary_monsters:dune_sentinel": true,
     "legendary_monsters:posessed_paladin": true,
-    "legendary_monsters:ancient_guardian": true,
     "legendary_monsters:cloud_golem": true,
-    "legendary_monsters:dark_cloud_golem": true,
-    "legendary_monsters:lava_eater": true,
-    "legendary_monsters:withered_abomination": true,
-    "legendary_monsters:warped_fungussus": true,
-    "legendary_monsters:endersent": true,
-    "legendary_monsters:shulker_mimic": true,
     "legendary_monsters:the_obliterator": true,
     // Cult of Azazel
-    "netherman:bell_guardian": true,
     "netherman:azazel": true,
-    "netherman:azazel_human": true
+    "netherman:azazel_human": true,
+    // Boss mới bổ sung (có thanh máu Boss)
+    "darkdoppelganger:dark_doppelganger": true,
+    "endergetic:brood_eetle": true,
+    "illageandspillage:old_magispeller": true,
+    "illageandspillage:old_freakager": true,
+    "illageandspillage:old_ragno": true,
+    "macabre:kusozu_fetus": true,
+    "macabre:meshuggeneh": true,
+    "macabre:tantrum": true
 };
 
 var DD_BC_IGNORED_MSG_IDS = {
@@ -890,6 +994,9 @@ function ddBcLoadConfig(srv) {
             var kh = Number(tag.getDouble("killHealPct"));
             if (!isNaN(kh) && kh >= 0.0 && kh <= 1.0) DD_BC_CFG.killHealPct = kh;
         }
+        if (tag.contains("deadlyEnabled")) {
+            DD_BC_CFG.deadlyEnabled = Boolean(tag.getBoolean("deadlyEnabled"));
+        }
         // Tự động di trú lên cfgVer mới để áp dụng đúng thông số cân bằng (tránh kẹt số cũ trong persistentData)
         if (savedVer >= DD_BC_CFG_VER) {
             if (tag.contains("meleeDmgCap")) {
@@ -921,6 +1028,7 @@ function ddBcSaveConfig(srv) {
         tag.putDouble("killHealPct", Number(DD_BC_CFG.killHealPct));
         tag.putDouble("meleeDmgCap", Number(DD_BC_CFG.meleeDmgCap));
         tag.putDouble("pctDmgCap", Number(DD_BC_CFG.pctDmgCap));
+        tag.putBoolean("deadlyEnabled", Boolean(DD_BC_CFG.deadlyEnabled));
         srv.persistentData.put(DD_BC_DATA_KEY, tag);
     } catch (e) {}
 }
@@ -1001,6 +1109,7 @@ EntityEvents.death(function (event) {
         if (uuid) {
             delete ddBcPlayerState[uuid];
             delete ddBcPendingHit[uuid];
+            delete ddBcDeadlyCd[uuid];
         }
     } catch (e) {
         ddBcLogErrOnce("death", e);
@@ -1080,7 +1189,18 @@ global.doomsdayOnBossHurt = function (event) {
         if (msgId && DD_BC_IGNORED_MSG_IDS[msgId]) return;
 
         var resolved = ddBcResolveBossSource(source);
-        if (!resolved) return;
+        if (!resolved) {
+            if (DD_BC_CFG.deadlyEnabled) {
+                var dAtk = ddBcResolveAttacker(source);
+                var dId = dAtk.main ? ddBcGetEntityId(dAtk.main) : "";
+                if (!dId && dAtk.direct) dId = ddBcGetEntityId(dAtk.direct);
+                var dSpec = dId ? DD_BC_DEADLY_MOBS[dId] : null;
+                if (dSpec && typeof event.setAmount === "function") {
+                    event.setAmount(amount * dSpec.mult);
+                }
+            }
+            return;
+        }
 
         var isMacabre = (resolved.bossId.indexOf("macabre:") === 0);
         var isLich = Boolean(DD_BC_EXEMPT_MULT_BOSSES[resolved.bossId]);
@@ -1133,7 +1253,99 @@ global.doomsdayOnBossDamage = function (event) {
         if (msgId && DD_BC_IGNORED_MSG_IDS[msgId]) return;
 
         var resolved = ddBcResolveBossSource(source);
-        if (!resolved) return;
+        if (!resolved) {
+            if (afterArmor < 1.0) return;
+            var regAtk = ddBcResolveAttacker(source);
+            var regId = regAtk.main ? ddBcGetEntityId(regAtk.main) : "";
+            if (!regId && regAtk.direct) regId = ddBcGetEntityId(regAtk.direct);
+            if (!regId) return;
+
+            var rUuid = ddBcGetUuid(victim);
+            if (!rUuid) return;
+            var rNow = Date.now();
+
+            // 1) Quái Ác Mộng / Tinh Anh End-Game (DD_BC_DEADLY_MOBS): sàn xuyên giáp 14%-22% + Vết Thương Sâu -70%/-90% + Phá Thủ I (Tier S)
+            var dSpec = DD_BC_CFG.deadlyEnabled ? DD_BC_DEADLY_MOBS[regId] : null;
+            if (dSpec) {
+                var dSt = ddBcPlayerState[rUuid];
+                if (!dSt) {
+                    dSt = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
+                    ddBcPlayerState[rUuid] = dSt;
+                }
+                if (!ddBcDeadlyCd[rUuid] || (rNow - ddBcDeadlyCd[rUuid]) >= DD_BC_DEFAULTS.hitCooldownMs) {
+                    ddBcDeadlyCd[rUuid] = rNow;
+                    var dMaxHp = Math.max(20.0, ddBcGetMaxHp(victim));
+                    var dFloor = dMaxHp * dSpec.floorPct;
+                    if (dFloor > afterArmor && typeof event.setAmount === "function") {
+                        event.setAmount(dFloor);
+                    }
+                    ddBcEnsureEffects();
+                    var dSunderApplied = false;
+                    if (dSpec.sunder) {
+                        dSunderApplied = ddBcApplyEffect(victim, ddBcSunderingFx, "attributeslib:sundering", 80, 0);
+                    }
+                    // Chỉ ghi đè Vết Thương Sâu nếu không đang dính debuff mạnh hơn từ Boss/Tier S
+                    var hasStrongerBossGriev = (rNow < dSt.antiHealUntil && dSt.isBossAntiHeal && dSt.antiHealKeep <= 0.11);
+                    if (!hasStrongerBossGriev) {
+                        var dGrievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, dSpec.grievAmp);
+                        dSt.nativeGrievous = dGrievOk;
+                        dSt.isBossAntiHeal = true; // Bảo vệ khỏi bị quái thường -40% ghi đè làm yếu đi
+                        dSt.antiHealUntil = Math.max(dSt.antiHealUntil, rNow + DD_BC_DEFAULTS.antiHealDurationMs);
+                        if (dGrievOk) {
+                            dSt.antiHealKeep = (dSpec.grievAmp >= 1)
+                                ? (DD_BC_DEFAULTS.antiHealKeep2 / 0.20)
+                                : (DD_BC_DEFAULTS.antiHealKeep1 / 0.60);
+                        } else {
+                            dSt.antiHealKeep = (dSpec.grievAmp >= 1) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
+                        }
+                    }
+                    if ((rNow - dSt.lastNotifyMs) >= 1200 && typeof victim.displayClientMessage === "function") {
+                        dSt.lastNotifyMs = rNow;
+                        if (dSpec.tier === "S") {
+                            victim.displayClientMessage(
+                                Text.darkRed("☠ Quái Ác Mộng")
+                                    .append(Text.darkGray(" | "))
+                                    .append(Text.red("Vết Thương Sâu II (3s, -90% hồi máu)"))
+                                    .append(dSunderApplied ? Text.gold(" | Phá Thủ I") : Text.of("")),
+                                true
+                            );
+                        } else {
+                            victim.displayClientMessage(
+                                Text.gold("⚠ Quái Tinh Anh")
+                                    .append(Text.darkGray(" | "))
+                                    .append(Text.red("Vết Thương Sâu I (3s, -70% hồi máu)")),
+                                true
+                            );
+                        }
+                    }
+                }
+                return;
+            }
+
+            // 2) Quái thường & quái mod thường trong danh sách DD_BC_GRIEVOUS_MOBS -> gắn Vết Thương Sâu I (-40% hồi máu, 3s)
+            if (!DD_BC_GRIEVOUS_MOBS[regId]) return;
+            var rSt = ddBcPlayerState[rUuid];
+            // Không bao giờ ghi đè nếu người chơi đang dính Vết Thương Sâu mạnh hơn từ Boss/Quái Ác Mộng (-70%/-90%)
+            if (rSt && rNow < rSt.antiHealUntil && rSt.isBossAntiHeal) return;
+
+            ddBcEnsureEffects();
+            var regGrievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, 0);
+            if (!rSt) {
+                rSt = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
+                ddBcPlayerState[rUuid] = rSt;
+            }
+            rSt.nativeGrievous = regGrievOk;
+            rSt.isBossAntiHeal = false;
+            rSt.antiHealUntil = Math.max(rSt.antiHealUntil, rNow + DD_BC_DEFAULTS.antiHealDurationMs);
+            // Native Grievous I đã tự trừ 40% trong ApothicAttributes -> giữ antiHealKeep = 1.0 để không trừ chồng 2 lần
+            rSt.antiHealKeep = regGrievOk ? 1.0 : 0.60;
+
+            if ((rNow - rSt.lastNotifyMs) >= 1500 && typeof victim.displayClientMessage === "function") {
+                rSt.lastNotifyMs = rNow;
+                victim.displayClientMessage(Text.red("☠ Vết Thương Sâu I (3s, -40% hồi máu)"), true);
+            }
+            return;
+        }
 
         var uuid = ddBcGetUuid(victim);
         if (!uuid) return;
@@ -1149,7 +1361,7 @@ global.doomsdayOnBossDamage = function (event) {
 
         var st = ddBcPlayerState[uuid];
         if (!st) {
-            st = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
+            st = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
             ddBcPlayerState[uuid] = st;
         }
         // Ghi nhận boss cuối cùng đánh trúng người chơi để tính hồi máu khi người chơi tử trận
@@ -1170,6 +1382,13 @@ global.doomsdayOnBossDamage = function (event) {
                 var cdGrievAmp = (st.stacks >= 2) ? 1 : 0;
                 if (ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, cdGrievAmp)) {
                     st.nativeGrievous = true;
+                    st.isBossAntiHeal = true;
+                    st.antiHealKeep = (st.stacks >= 2)
+                        ? (DD_BC_DEFAULTS.antiHealKeep2 / 0.20)
+                        : (DD_BC_DEFAULTS.antiHealKeep1 / 0.60);
+                } else {
+                    st.isBossAntiHeal = true;
+                    st.antiHealKeep = (st.stacks >= 2) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
                 }
             }
             return;
@@ -1207,6 +1426,7 @@ global.doomsdayOnBossDamage = function (event) {
         var grievAmp = (st.stacks >= 2) ? 1 : 0;
         var grievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, grievAmp);
         st.nativeGrievous = grievOk;
+        st.isBossAntiHeal = true;
         st.antiHealUntil = now + DD_BC_DEFAULTS.antiHealDurationMs;
         if (grievOk) {
             st.antiHealKeep = (st.stacks >= 2)
@@ -1305,7 +1525,8 @@ ServerEvents.commandRegistry(function (event) {
             + " | Trần dame % máu: " + pctStr
             + " | Sàn xuyên giáp: " + Math.round(DD_BC_DEFAULTS.meleeFloorPct * 100) + "% (cận chiến) / " + Math.round(DD_BC_DEFAULTS.rangedFloorPct * 100) + "% (tầm xa)"
             + " | Phá Thủ: +" + Math.round(DD_BC_DEFAULTS.stackBonusPct * 100) + "%/tầng (max 4)"
-            + " | Giảm hút/hồi máu: " + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep1) * 100) + "%-" + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep2) * 100) + "% (3s)";
+            + " | Giảm hút/hồi máu: " + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep1) * 100) + "%-" + Math.round((1.0 - DD_BC_DEFAULTS.antiHealKeep2) * 100) + "% (3s)"
+            + " | Quái Tinh Anh/Ác Mộng: " + (DD_BC_CFG.deadlyEnabled ? "BẬT (35 quái)" : "TẮT");
         ctx.source.sendSuccess(Text.gold("⚔ Boss Combat: ").append(Text.white(msg)), false);
         return 1;
     }
@@ -1315,6 +1536,21 @@ ServerEvents.commandRegistry(function (event) {
             .requires(function (src) { return src.hasPermission(2); })
             .executes(sendStatus)
             .then(Commands.literal("status").executes(sendStatus))
+            .then(Commands.literal("deadly")
+                .then(Commands.literal("on").executes(function (ctx) {
+                    DD_BC_CFG.deadlyEnabled = true;
+                    ddBcSaveConfig(ctx.source.server);
+                    ctx.source.sendSuccess(Text.green("⚔ ĐÃ BẬT tăng mạnh dame & xuyên giáp cho 35 Quái Ác Mộng / Tinh Anh!"), false);
+                    return 1;
+                }))
+                .then(Commands.literal("off").executes(function (ctx) {
+                    DD_BC_CFG.deadlyEnabled = false;
+                    ddBcDeadlyCd = {};
+                    ddBcSaveConfig(ctx.source.server);
+                    ctx.source.sendSuccess(Text.yellow("⚔ ĐÃ TẮT tăng dame Quái Ác Mộng / Tinh Anh."), false);
+                    return 1;
+                }))
+            )
             .then(Commands.literal("on").executes(function (ctx) {
                 DD_BC_CFG.enabled = true;
                 ddBcSaveConfig(ctx.source.server);
@@ -1336,8 +1572,10 @@ ServerEvents.commandRegistry(function (event) {
                 DD_BC_CFG.killHealPct = DD_BC_DEFAULTS.killHealPct;
                 DD_BC_CFG.meleeDmgCap = DD_BC_DEFAULTS.meleeDmgCap;
                 DD_BC_CFG.pctDmgCap = DD_BC_DEFAULTS.pctDmgCap;
+                DD_BC_CFG.deadlyEnabled = true;
                 ddBcPlayerState = {};
                 ddBcPendingHit = {};
+                ddBcDeadlyCd = {};
                 ddBcSaveConfig(ctx.source.server);
                 ctx.source.sendSuccess(Text.green("⚔ Đã khôi phục mặc định: Boss x" + DD_BC_CFG.bossMult + " | Macabre x" + DD_BC_CFG.macabreMult + " | Hồi khi giết: +" + Math.round(DD_BC_CFG.killHealPct * 100) + "% | Trần cận chiến: " + Math.round(DD_BC_CFG.meleeDmgCap) + " HP | Trần % máu: " + (Math.round(DD_BC_CFG.pctDmgCap * 1000) / 10) + "%"), false);
                 return 1;

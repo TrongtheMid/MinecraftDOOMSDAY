@@ -131,6 +131,10 @@ global.doomsdayOnKeepXpDrop = function (event) {
             if (typeof event.setDroppedExperience === "function") event.setDroppedExperience(0);
             if (typeof event.setCanceled === "function") event.setCanceled(true);
             else if (typeof event.cancel === "function") event.cancel();
+            return;
+        }
+        if (typeof global !== "undefined" && global && global.doomsdayOnMobLevelXpDrop) {
+            global.doomsdayOnMobLevelXpDrop(event);
         }
     } catch (kxDropErr) {}
 };

@@ -6,6 +6,7 @@
 var DD_MOB_HP_UUID_STR = "f4d2c7a1-8b3e-4e92-9c10-7a5b3d2e1f08";
 var DD_MOB_HP_NAME = "doomsday_mob_hp_2x";
 var DD_MOB_HP_ADD_TOTAL = 1.0; // MULTIPLY_TOTAL +1.0 => máu ×2.0
+var DD_COCOON_ENTITY_ID = "stalwart_dungeons:nether_wart_cocoon";
 
 var ddMobHpClsTried = false;
 var ddMobHpRegTried = false;
@@ -46,6 +47,11 @@ var DD_EXCLUDED_ENTITIES = {
     "irons_spellbooks:dead_king": true,
     "irons_spellbooks:fire_boss": true,
     "graveyard:lich": true,
+    // Illage & Spillage (Raid Bosses)
+    "illageandspillage:magispeller": true,
+    "illageandspillage:spiritcaller": true,
+    "illageandspillage:freakager": true,
+    "illageandspillage:ragno": true,
     // Minecells
     "minecells:concierge": true,
     "minecells:conjunctivius": true,
@@ -53,6 +59,7 @@ var DD_EXCLUDED_ENTITIES = {
     "terramity:gob": true,
     "terramity:super_sniffer": true,
     "terramity:trial_guardian": true,
+    "terramity:tg_hand": true,
     "terramity:enchanter_merlin": true,
     "terramity:sorceress_circe": true,
     "terramity:gundalf": true,
@@ -63,6 +70,7 @@ var DD_EXCLUDED_ENTITIES = {
     "stalwart_dungeons:nether_keeper": true,
     "stalwart_dungeons:shelterer": true,
     "stalwart_dungeons:shelterer_without_armor": true,
+    "stalwart_dungeons:nether_wart_cocoon": true,
     // The Aether & Addons
     "aether:slider": true,
     "aether:valkyrie_queen": true,
@@ -73,8 +81,6 @@ var DD_EXCLUDED_ENTITIES = {
     "deep_aether:eots_segment": true,
     "aether_dragon:aetherdragon": true,
     // Dungeons & Combat
-    "dungeons_and_combat:pyro_knight": true,
-    "dungeons_and_combat:high_priest": true,
     "dungeons_and_combat:sunleia": true,
     "dungeons_and_combat:kamath": true,
     // Marium's Soulslike Weaponry
@@ -83,7 +89,6 @@ var DD_EXCLUDED_ENTITIES = {
     "soulsweapons:accursed_lord_boss": true,
     "soulsweapons:moonknight": true,
     "soulsweapons:moonknight_phase_2": true,
-    "soulsweapons:big_chungus": true,
     "soulsweapons:day_stalker": true,
     "soulsweapons:night_prowler": true,
     "soulsweapons:night_shade": true,
@@ -108,26 +113,34 @@ var DD_EXCLUDED_ENTITIES = {
     "macabre:morphegor_spawner": true,
     "macabre:valamon_spawner": true,
     // Legendary Monsters
-    "legendary_monsters:overgrown_colossus": true,
-    "legendary_monsters:frostbitten_golem": true,
-    "legendary_monsters:skeletosaurus": true,
-    "legendary_monsters:dune_sentinel": true,
     "legendary_monsters:posessed_paladin": true,
-    "legendary_monsters:ancient_guardian": true,
     "legendary_monsters:cloud_golem": true,
-    "legendary_monsters:dark_cloud_golem": true,
-    "legendary_monsters:lava_eater": true,
-    "legendary_monsters:withered_abomination": true,
-    "legendary_monsters:warped_fungussus": true,
-    "legendary_monsters:endersent": true,
-    "legendary_monsters:shulker_mimic": true,
     "legendary_monsters:the_obliterator": true,
     // Cult of Azazel (bosses managed by azazel_endgame_buff.js)
-    "netherman:bell_guardian": true,
     "netherman:azazel": true,
     "netherman:azazel_human": true,
-    // Misc utility
-    "dummmmmmy:target_dummy": true
+    // Misc utility & non-mob entities
+    "dummmmmmy:target_dummy": true,
+    "minecells:spawner_rune": true,
+    "minecells:concierge_obelisk": true,
+    "minecells:conjunctivius_obelisk": true,
+    "minecells:elite_obelisk": true,
+    "minecells:elevator": true,
+    "dungeons_and_combat:weakness": true,
+    "dungeons_and_combat:weakness_despawn": true,
+    "soulsweapons:forlorn": true,
+    "soulsweapons:warmth_entity": true,
+    "soulsweapons:soulmass": true,
+    // Boss mới bổ sung (có thanh máu Boss)
+    "darkdoppelganger:dark_doppelganger": true,
+    "endergetic:brood_eetle": true,
+    "illageandspillage:old_magispeller": true,
+    "illageandspillage:old_freakager": true,
+    "illageandspillage:old_ragno": true,
+    "macabre:the_hollow_man": true,
+    "macabre:kusozu_fetus": true,
+    "macabre:meshuggeneh": true,
+    "macabre:tantrum": true
 };
 
 function ddEnsureMobHpClasses() {
@@ -267,7 +280,8 @@ function ddIsExcludedType(typeId) {
     if (typeId.indexOf("netherman:") === 0) return true;
     if (typeId.indexOf("touhou_little_maid:") === 0) return true;
     if (typeId.indexOf("dummmmmmy:") === 0) return true;
-    if (typeId.indexOf("spawner") !== -1) return true;
+    if (typeId.indexOf("summon") !== -1) return true;
+    if (typeId !== "dungeonnowloading:spawner_carrier" && typeId.indexOf("spawner") !== -1) return true;
     if (typeId.indexOf("_projectile") !== -1) return true;
     return false;
 }
@@ -337,6 +351,40 @@ function ddAddPermanentModifier(attr, mod) {
     return false;
 }
 
+function ddForceAttrBase(entity, attrId, val, clearMods) {
+    try {
+        var attr = entity.getAttribute(attrId);
+        if (!attr) return false;
+        if (clearMods) {
+            try {
+                if (typeof attr.removeModifiers === "function") attr.removeModifiers();
+            } catch (cmErr) {}
+        }
+        try {
+            if (typeof attr.setBaseValue === "function") attr.setBaseValue(val);
+            else if (typeof attr.m_22100_ === "function") attr.m_22100_(val);
+        } catch (bvErr) {
+            return false;
+        }
+        return true;
+    } catch (e) {
+        return false;
+    }
+}
+
+function ddApplyCocoonOneHp(entity) {
+    if (!entity || !entity.isAlive()) return;
+    ddForceAttrBase(entity, "minecraft:generic.max_health", 1.0, true);
+    ddForceAttrBase(entity, "minecraft:generic.armor", 0.0, true);
+    ddForceAttrBase(entity, "minecraft:generic.armor_toughness", 0.0, true);
+    try {
+        var curHp = Number(entity.getHealth());
+        if (isNaN(curHp) || curHp > 1.0) entity.setHealth(1.0);
+    } catch (hpErr) {
+        try { entity.setHealth(1.0); } catch (hpErr2) {}
+    }
+}
+
 EntityEvents.spawned(function (event) {
     try {
         var entity = event.entity;
@@ -344,6 +392,15 @@ EntityEvents.spawned(function (event) {
         if (!entity.isLiving() || entity.isPlayer()) return;
 
         var typeId = ddMobHpGetEntityId(entity);
+        if (typeId === DD_COCOON_ENTITY_ID) {
+            ddApplyCocoonOneHp(entity);
+            if (event.server) {
+                event.server.scheduleInTicks(2, function () {
+                    try { ddApplyCocoonOneHp(entity); } catch (cErr) {}
+                });
+            }
+            return;
+        }
         if (ddIsExcludedType(typeId)) return;
 
         // Tránh nhân lặp khi load lại chunk

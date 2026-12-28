@@ -14,75 +14,110 @@ const HUD_IDS = [
     "dd_hud_footer"
 ];
 
-// Ánh xạ Entity ID -> Key cốt truyện để tự động cập nhật HUD ngay khi hạ boss
+// Phiên bản cốt truyện (nâng lên 2 => tự động reset tiến độ cốt truyện cũ 1 lần duy nhất cho Biên Niên Sử Lục Giới!)
+const DD_STORY_VER = 2;
+
+// Ánh xạ Entity ID -> Key cốt truyện 7 Khu Vực Thế Giới để tự động cập nhật HUD ngay khi hạ boss
 const BOSS_ENTITY_TO_KEY = {
-    "meetyourfight:bellringer": "q02_bellringer",
-    "meetyourfight:swampjaw": "q03_swampjaw",
-    "dungeonnowloading:chaos_spawner": "q04_chaos_spawner",
-    "irons_spellbooks:dead_king": "q05_dead_king",
-    "graveyard:lich": "q06_lich",
-    "minecells:concierge": "q15_concierge",
-    "minecells:conjunctivius": "q16_conjunctivius",
-    "terramity:gob": "q17_gob",
-    "terramity:super_sniffer": "q18_super_sniffer",
-    "minecraft:wither": "q20_wither",
-    "terramity:trial_guardian": "q21_trial_guardian",
-    "minecraft:ender_dragon": "q35_dragon",
-    // Chặng 5A: Dungeons & Combat
-    "dungeons_and_combat:pyro_knight": "q40_pyro_knight",
-    "dungeons_and_combat:high_priest": "q41_high_priest",
-    "dungeons_and_combat:sunleia": "q42_sunleia",
-    "dungeons_and_combat:kamath": "q43_kamath",
-    // Chặng 5B: Marium's Soulslike
-    "soulsweapons:draugr_boss": "q46_old_champion",
-    "soulsweapons:returning_knight": "q47_returning_knight",
-    "soulsweapons:accursed_lord_boss": "q48_decaying_king",
-    "soulsweapons:moonknight": "q49_moonknight",
-    "soulsweapons:big_chungus": "q50_big_chungus",
-    "soulsweapons:day_stalker": "q51_day_stalker",
-    "soulsweapons:night_prowler": "q52_night_prowler",
-    "soulsweapons:chaos_monarch": "q53_chaos_monarch",
-    // Chặng 5C: Terramity III
-    "terramity:enchanter_merlin": "q54_merlin",
-    "terramity:sorceress_circe": "q55_circe",
-    "terramity:gundalf": "q56_gundalf",
-    "terramity:ultra_sniffer": "q57_ultra_sniffer",
-    // Chặng 6: Macabre + Trùm Cuối
-    "macabre:morphegor_split": "q59_morphegor",
-    "macabre:valamon": "q60_valamon",
-    "macabre:gomoria": "q61_gomoria",
-    "macabre:baal": "q62_baal",
-    "macabre:gargamaw": "q63_gargamaw",
-    "macabre:dead_god": "q67_dead_god"
+    // Khu Vực I: Overworld
+    "meetyourfight:bellringer": "w1_bellringer",
+    "meetyourfight:swampjaw": "w1_swampjaw",
+    "dungeonnowloading:chaos_spawner": "w1_chaos_spawner",
+    "irons_spellbooks:dead_king": "w1_dead_king",
+    "graveyard:lich": "w1_lich",
+    "terramity:gob": "w1_gob",
+    "terramity:super_sniffer": "w1_super_sniffer",
+    // Khu Vực II: Mine Cells
+    "minecells:concierge": "w2_concierge",
+    "minecells:conjunctivius": "w2_conjunctivius",
+    // Khu Vực III: The Nether
+    "minecraft:wither": "w3_wither",
+    "irons_spellbooks:fire_boss": "w3_fire_boss",
+    "soulsweapons:accursed_lord_boss": "w3_decaying_king",
+    "terramity:enchanter_merlin": "w3_merlin",
+    "terramity:sorceress_circe": "w3_circe",
+    "terramity:gundalf": "w3_gundalf",
+    // Khu Vực IV: The Aether
+    "aether:slider": "w4_slider",
+    "aether:valkyrie_queen": "w4_valkyrie",
+    "aether:sun_spirit": "w4_sun_spirit",
+    "aether_dragon:aetherdragon": "w4_aether_dragon",
+    // Khu Vực V: The End
+    "terramity:trial_guardian": "w5_trial_guardian",
+    "minecraft:ender_dragon": "w5_ender_dragon",
+    // Khu Vực VI: Đại Lục Thức Tỉnh
+    "dungeons_and_combat:sunleia": "w6_sunleia",
+    "dungeons_and_combat:kamath": "w6_kamath",
+    "soulsweapons:draugr_boss": "w6_old_champ",
+    "soulsweapons:returning_knight": "w6_returning",
+    "soulsweapons:moonknight": "w6_moonknight",
+    "soulsweapons:day_stalker": "w6_day_stalker",
+    "soulsweapons:night_prowler": "w6_night_prowler",
+    "soulsweapons:chaos_monarch": "w6_chaos_monarch",
+    "terramity:ultra_sniffer": "w6_ultra_sniffer",
+    // Khu Vực VII: Macabre
+    "macabre:morphegor_split": "w7_morphegor",
+    "macabre:valamon": "w7_valamon",
+    "macabre:gomoria": "w7_gomoria",
+    "macabre:baal": "w7_baal",
+    "macabre:gargamaw": "w7_gargamaw",
+    "macabre:dead_god": "w7_dead_god"
 };
 
 // Thứ tự các mốc tuyến chính dùng cho /hud sync <số>
 const LINEAR_SYNC_KEYS = [
-    "q01_start",          // 1
-    "q02_bellringer",     // 2
-    "q03_swampjaw",       // 3
-    "q04_chaos_spawner",  // 4
-    "q05_dead_king",      // 5
-    "q06_lich",           // 6
-    "q15_concierge",      // 7
-    "q16_conjunctivius",  // 8
-    "q17_gob",            // 9
-    "q18_super_sniffer",  // 10
-    "q20_wither",         // 11
-    "q21_trial_guardian", // 12
-    "q35_dragon",         // 13
-    "q43_kamath",         // 14 (Khóa 5A)
-    "q53_chaos_monarch",  // 15 (Khóa 5B)
-    "q57_ultra_sniffer",  // 16 (Khóa 5C -> Mở Macabre)
-    "q59_morphegor",      // 17
-    "q60_valamon",        // 18
-    "q61_gomoria",        // 19
-    "q62_baal",           // 20
-    "q63_gargamaw",       // 21
-    "q67_dead_god"        // 22 (Phá đảo)
+    "w0_start",          // 1
+    "w1_bellringer",     // 2
+    "w1_swampjaw",       // 3
+    "w1_chaos_spawner",  // 4
+    "w1_dead_king",      // 5
+    "w1_lich",           // 6
+    "w1_gob",            // 7
+    "w1_super_sniffer",  // 8 (Xong Overworld)
+    "w2_concierge",      // 9
+    "w2_conjunctivius",  // 10 (Xong Mine Cells)
+    "w3_wither",         // 11
+    "w3_fire_boss",      // 12
+    "w3_decaying_king",  // 13
+    "w3_merlin",         // 14
+    "w3_circe",          // 15
+    "w3_gundalf",        // 16 (Xong Nether)
+    "w4_slider",         // 17
+    "w4_valkyrie",       // 18
+    "w4_sun_spirit",     // 19
+    "w4_aether_dragon",  // 20 (Xong Aether)
+    "w5_trial_guardian", // 21
+    "w5_ender_dragon",   // 22 (Xong The End)
+    "w6_kamath",         // 23 (Khóa 6A)
+    "w6_chaos_monarch",  // 24 (Khóa 6B)
+    "w6_ultra_sniffer",  // 25 (Khóa 6C -> Mở Macabre)
+    "w7_morphegor",      // 26
+    "w7_valamon",        // 27
+    "w7_gomoria",        // 28
+    "w7_baal",           // 29
+    "w7_gargamaw",       // 30
+    "w7_dead_god"        // 31 (Phá đảo)
 ];
 
+function ddEnsureStoryVersion(server) {
+    if (!server || !server.persistentData) return;
+    try {
+        const curVer = Number(server.persistentData.getInt("doomsday_story_ver") || 0);
+        if (curVer < DD_STORY_VER) {
+            server.persistentData.put("doomsday_progress", {});
+            server.persistentData.put("doomsday_played_scenes", {});
+            server.persistentData.putInt("doomsday_story_ver", DD_STORY_VER);
+            console.info("[ASHFALL-STORY] Reset clean storyline progress for 7-Realm Campaign v" + DD_STORY_VER + "!");
+        }
+    } catch (e) {}
+}
+
+ServerEvents.loaded(event => {
+    ddEnsureStoryVersion(event.server);
+});
+
 function getProgressMap(server) {
+    ddEnsureStoryVersion(server);
     const pdata = server.persistentData;
     if (!pdata.contains("doomsday_progress")) {
         pdata.put("doomsday_progress", {});
@@ -91,20 +126,15 @@ function getProgressMap(server) {
 }
 
 function isDone(prog, key) {
-    try {
-        return prog.getBoolean(key);
-    } catch (e) {
-        return false;
-    }
+    try { return prog.getBoolean(key); } catch (e) { return false; }
 }
 
 function markProgressKey(server, key) {
     const prog = getProgressMap(server);
     if (!isDone(prog, key)) {
         prog.putBoolean(key, true);
-        // Nếu đã hạ boss đầu tiên thì tự tính xong q01_start
-        if (key !== "q01_start") {
-            prog.putBoolean("q01_start", true);
+        if (key !== "w0_start") {
+            prog.putBoolean("w0_start", true);
         }
         server.persistentData.put("doomsday_progress", prog);
         refreshAllPlayersHud(server);
@@ -118,267 +148,95 @@ function sendActionbar(server, playerName, text, color) {
     } catch (e) {}
 }
 
-// Export hook để doomsday_story.js gọi mỗi khi hoàn thành nhiệm vụ trên FTB Quests
 global.doomsdayMarkScene = (server, sceneId) => {
-    try {
-        markProgressKey(server, sceneId);
-    } catch (e) {}
+    try { markProgressKey(server, sceneId); } catch (e) {}
 };
 
 function computeCurrentObjective(server) {
     const p = getProgressMap(server);
-
-    const anyBossDone = isDone(p, "q02_bellringer") || isDone(p, "q03_swampjaw") || isDone(p, "q04_chaos_spawner");
-    if (!isDone(p, "q01_start") && !anyBossDone) {
+    const started = isDone(p, "w0_start") || isDone(p, "w1_bellringer");
+    if (!started) {
         return {
             accent: "#FFD4A017",
-            stage: "CHẶNG 0 • KHỞI ĐẦU",
-            title: "Lời Thức Tỉnh Giữa Tro Tàn",
-            line1: "• Nhấn ] mở Sách Nhiệm Vụ",
-            line2: "• Nhận La Bàn Cổ & đọc Chương I",
-            line3: "• Gõ /phim để xem hướng dẫn nút"
+            stage: "KHỞI ĐẦU • BIÊN NIÊN SỬ LỤC GIỚI",
+            title: "Nhận La Bàn Cổ & Khởi Hành",
+            line1: "• Nhấn ] mở Bản Đồ 7 Thế Giới",
+            line2: "• Bấm Khởi Đầu để nhận La Bàn Cổ",
+            line3: "• Gõ /phim để xem phím chiến đấu"
         };
     }
 
-    // Chặng 1: Overworld
-    if (!isDone(p, "q02_bellringer")) {
-        return {
-            accent: "#FF55FF55",
-            stage: "CHẶNG 1 • MẶT ĐẤT (1/5)",
-            title: "Hạ Bellringer — Chuông Ma",
-            line1: "• Chế Haunted Bell rồi chuột phải",
-            line2: "• Đánh tại bãi đất trống cùng đội",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q03_swampjaw")) {
-        return {
-            accent: "#FF55FF55",
-            stage: "CHẶNG 1 • MẶT ĐẤT (2/5)",
-            title: "Hạ Swampjaw — Quái Thú Đầm Lầy",
-            line1: "• Chế Fossil Bait rồi chuột phải",
-            line2: "• Triệu hồi ở bãi trống / đầm lầy",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q04_chaos_spawner")) {
-        return {
-            accent: "#FF55FF55",
-            stage: "CHẶNG 1 • MẶT ĐẤT (3/5)",
-            title: "Phá Chaos Spawner — Mê Cung",
-            line1: "• La bàn: dungeonnowloading:labyrinth",
-            line2: "• Xuống phòng lõi bấm chuột phải",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q05_dead_king")) {
-        return {
-            accent: "#FF55FF55",
-            stage: "CHẶNG 1 • MẶT ĐẤT (4/5)",
-            title: "Hạ Dead King — Vua Pháp Sư",
-            line1: "• La bàn: irons_spellbooks:catacombs",
-            line2: "• Đánh xác vua ngồi trên ngai vàng",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q06_lich")) {
-        return {
-            accent: "#FF55FF55",
-            stage: "CHẶNG 1 • MẶT ĐẤT (5/5)",
-            title: "Hạ Corrupted Lich — Đảo Nghĩa Địa",
-            line1: "• La bàn: graveyard:lich_prison",
-            line2: "• 3 Bone Staff (ruins/dead_tree)",
-            line3: "• + Vial of Blood (8/8) vào ban đêm"
-        };
-    }
+    // I. OVERWORLD (7)
+    if (!isDone(p, "w1_bellringer")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (1/7)", title: "Hạ Bellringer — Chuông Ma", line1: "• Chế Haunted Bell rồi chuột phải", line2: "• Chuẩn bị giáp cơ bản (~9.6k HP)", line3: "" };
+    if (!isDone(p, "w1_swampjaw")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (2/7)", title: "Hạ Swampjaw — Quái Thú Đầm Lầy", line1: "• Chế Fossil Bait rồi chuột phải", line2: "• Đánh ngoài bãi trống (~12k HP)", line3: "" };
+    if (!isDone(p, "w1_chaos_spawner")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (3/7)", title: "Hạ Chaos Spawner — Lõi Mê Cung", line1: "• La bàn: dungeonnowloading:labyrinth", line2: "• Dùng Skull of Chaos (~19.2k HP)", line3: "" };
+    if (!isDone(p, "w1_dead_king")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (4/7)", title: "Hạ The Dead King — Vua Tử Linh", line1: "• La bàn: irons_spellbooks:catacombs", line2: "• Đánh thức trên ngai vàng (~24k HP)", line3: "" };
+    if (!isDone(p, "w1_lich")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (5/7)", title: "Hạ Corrupted Lich — Nghĩa Địa", line1: "• La bàn: graveyard:lich_prison", line2: "• 3 mảnh gậy + bình máu (~28.8k HP)", line3: "" };
+    if (!isDone(p, "w1_gob")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (6/7)", title: "Hạ Gob — Vua Của Tộc Lùn", line1: "• La bàn: terramity:court_of_gnomes", line2: "• Kích hoạt Tượng Vàng (~32k HP)", line3: "" };
+    if (!isDone(p, "w1_super_sniffer")) return { accent: "#FF55FF55", stage: "I. OVERWORLD (7/7)", title: "Hạ Super Sniffer — Cổ Thú Lôi Đình", line1: "• Dùng sét đánh trúng Sniffer", line2: "• Trùm kết Overworld (~38k HP)", line3: "" };
 
-    // Chặng 2: Minecells & Terramity I
-    if (!isDone(p, "q15_concierge")) {
-        return {
-            accent: "#FF00AA00",
-            stage: "CHẶNG 2 • MINECELLS (1/4)",
-            title: "Hạ The Concierge — Cầu Đen",
-            line1: "• La bàn: minecells:overworld_portal",
-            line2: "• Prison→Promenade→Ramparts→Bridge",
-            line3: "• Tránh cổng lỗi ở tọa độ 0, 0!"
-        };
-    }
-    if (!isDone(p, "q16_conjunctivius")) {
-        return {
-            accent: "#FF00AA00",
-            stage: "CHẶNG 2 • MINECELLS (2/4)",
-            title: "Hạ Conjunctivius — Mở Nether",
-            line1: "• Từ Prison xuống cổng Insufferable Crypt",
-            line2: "• Diệt xúc tu phá khiên, lấy Stem Cell",
-            line3: "• Hoàn thành để mở khóa cổng Nether!"
-        };
-    }
-    if (!isDone(p, "q17_gob")) {
-        return {
-            accent: "#FF00AA00",
-            stage: "CHẶNG 2 • TERRAMITY I (3/4)",
-            title: "Hạ Gob — Giai Đoạn 1",
-            line1: "• La bàn: terramity:court_of_gnomes",
-            line2: "• Dùng Red Gnome Hat lên tượng vàng",
-            line3: "• Lưu ý: Quái toàn server sẽ mạnh lên"
-        };
-    }
-    if (!isDone(p, "q18_super_sniffer")) {
-        return {
-            accent: "#FF00AA00",
-            stage: "CHẶNG 2 • TERRAMITY I (4/4)",
-            title: "Hạ Super Sniffer — Cổ Thú Sét",
-            line1: "• Đánh sét trực tiếp lên con Sniffer",
-            line2: "• Khuyên dùng Lightning Staff",
-            line3: "• Xong bước này sẽ mở Chương II"
-        };
-    }
+    // II. MINE CELLS (2)
+    if (!isDone(p, "w2_concierge")) return { accent: "#FF10B981", stage: "II. MINE CELLS (1/2)", title: "Hạ The Concierge — Cầu Đen", line1: "• La bàn: minecells:overworld_portal", line2: "• Tiến vào Black Bridge (~32.4k HP)", line3: "" };
+    if (!isDone(p, "w2_conjunctivius")) return { accent: "#FF10B981", stage: "II. MINE CELLS (2/2)", title: "Hạ Conjunctivius — Vực Sâu", line1: "• Xuống Insufferable Crypt (~40k HP)", line2: "• Đoạt Boss Stem Cell mở Nether!", line3: "" };
 
-    // Chặng 3: Nether & Trial Spire
-    if (!isDone(p, "q20_wither")) {
-        return {
-            accent: "#FF55FFFF",
-            stage: "CHẶNG 3 • ĐỊA NGỤC (1/2)",
-            title: "Hạ The Wither — Mở The End",
-            line1: "• Nether: gom 3 đầu Wither Skeleton",
-            line2: "• Xếp 4 Soul Sand + 3 đầu triệu hồi",
-            line3: "• Mở The End & kích hoạt Giai Đoạn 2"
-        };
-    }
-    if (!isDone(p, "q21_trial_guardian")) {
-        return {
-            accent: "#FF55FFFF",
-            stage: "CHẶNG 3 • THÁP THỬ THÁCH (2/2)",
-            title: "Hạ Trial Guardian — Giai Đoạn 3",
-            line1: "• Khuyên lên The Aether rèn đồ trước",
-            line2: "• La bàn: terramity:trial_spire",
-            line3: "• Xuống tầng hầm cắm Spire Key"
-        };
-    }
+    // III. THE NETHER (6)
+    if (!isDone(p, "w3_wither")) return { accent: "#FFFF7733", stage: "III. THE NETHER (1/6)", title: "Hạ The Wither — Khô Héo", line1: "• Triệu hồi bằng 3 đầu Wither Skull", line2: "• Mốc mở đầu Địa Ngục (~45k HP)", line3: "" };
+    if (!isDone(p, "w3_fire_boss")) return { accent: "#FFFF7733", stage: "III. THE NETHER (2/6)", title: "Hạ Echo of Tyros — Citadel", line1: "• La bàn: irons_spellbooks:citadel", line2: "• Dùng Cinderous Soulcaller (~52k HP)", line3: "• Nhớ mang Kháng Lửa!" };
+    if (!isDone(p, "w3_decaying_king")) return { accent: "#FFFF7733", stage: "III. THE NETHER (3/6)", title: "Hạ Decaying King — Vua Mục Nát", line1: "• La bàn: soulsweapons:decaying_kingdom", line2: "• Vương quốc đổ nát Nether (~56k HP)", line3: "" };
+    if (!isDone(p, "w3_merlin") || !isDone(p, "w3_circe")) return { accent: "#FFFF7733", stage: "III. THE NETHER (4-5/6)", title: "Hạ Merlin & Circe — Chthonic", line1: "• La bàn: terramity:chthonic_cathedral", line2: "• Đặt Occult Fabric lên Offering Pedestal", line3: "• Hạ cả 2 để hợp thể Archmage Gundalf!" };
+    if (!isDone(p, "w3_gundalf")) return { accent: "#FFFF7733", stage: "III. THE NETHER (6/6)", title: "Hạ Archmage Gundalf — Hợp Thể", line1: "• Trùm cuối Địa Ngục Nether (~72k HP)", line2: "• Hạ xong sẽ mở đường lên The Aether!", line3: "" };
 
-    // Chặng 4: The End
-    if (!isDone(p, "q35_dragon")) {
-        return {
-            accent: "#FFAA55FF",
-            stage: "CHẶNG 4 • THE END (1/1)",
-            title: "Hạ Ender Dragon — Rồng Hư Không",
-            line1: "• La bàn: minecraft:stronghold",
-            line2: "• Lắp 12 Eye of Ender mở cổng The End",
-            line3: "• Phá ổ khóa mở Tam Đại Chiến Dịch"
-        };
-    }
+    // IV. THE AETHER (4)
+    if (!isDone(p, "w4_slider")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (1/4)", title: "Hạ Slider — Đền Đồng Aether", line1: "• Dựng cổng Glowstone + Xô nước", line2: "• Dùng cúp đánh Slider (~36k HP)", line3: "" };
+    if (!isDone(p, "w4_valkyrie")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (2/4)", title: "Hạ Valkyrie Queen — Đền Bạc", line1: "• Gom 10 Victory Medal tại Silver Dungeon", line2: "• Khiêu chiến Nữ Hoàng (~48k HP)", line3: "" };
+    if (!isDone(p, "w4_sun_spirit")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (3/4)", title: "Hạ Sun Spirit — Đền Vàng", line1: "• Phản cầu băng phá khiên lửa", line2: "• Gold Dungeon (~56k HP)", line3: "" };
+    if (!isDone(p, "w4_aether_dragon")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (4/4)", title: "Hạ Aether Dragon — Rồng Thiên Giới", line1: "• La bàn: aether_dragon:dragon_aether", line2: "• Trùm cuối Thiên Giới (~76k HP)", line3: "" };
 
-    // Chặng 5: Tam Đại Chiến Dịch (theo dõi song song 3 ổ khóa)
-    const lockA = isDone(p, "q43_kamath");
-    const lockB = isDone(p, "q53_chaos_monarch");
-    const lockC = isDone(p, "q57_ultra_sniffer");
+    // V. THE END (2)
+    if (!isDone(p, "w5_trial_guardian")) return { accent: "#FFAA55FF", stage: "V. THE END (1/2)", title: "Hạ Trial Guardian — Khảo Nghiệm", line1: "• La bàn: terramity:trial_spire (Biển)", line2: "• Cắm Spire Key ở tầng hầm (~64k HP)", line3: "" };
+    if (!isDone(p, "w5_ender_dragon")) return { accent: "#FFAA55FF", stage: "V. THE END (2/2)", title: "Hạ Ender Dragon — Rồng Hư Không", line1: "• La bàn: minecraft:stronghold → The End", line2: "• Hạ Rồng (~72k HP) mở Khu Vực VI!", line3: "" };
+
+    // VI. ĐẠI LỤC THỨC TỈNH — TAM ĐẠI CHIẾN TUYẾN (3 Ổ KHÓA)
+    const lockA = isDone(p, "w6_kamath");
+    const lockB = isDone(p, "w6_chaos_monarch");
+    const lockC = isDone(p, "w6_ultra_sniffer");
     if (!lockA || !lockB || !lockC) {
         const doneLocks = (lockA ? 1 : 0) + (lockB ? 1 : 0) + (lockC ? 1 : 0);
-
-        let nextA = "✓ 5A: Xong Tứ Đại Chiến Thần";
-        if (!lockA) {
-            if (!isDone(p, "q40_pyro_knight")) nextA = "• 5A: Pyro Knight (Nether: blazing_fortress)";
-            else if (!isDone(p, "q41_high_priest")) nextA = "• 5A: High Priest (Nether: the_church)";
-            else if (!isDone(p, "q42_sunleia")) nextA = "• 5A: Sunleia (bấm Sunleia Light)";
-            else nextA = "• 5A: Kamath (bấm Champion Brazier)";
-        }
-
-        let nextB = "✓ 5B: Xong Bát Đại Cô Vương";
+        let nextA = "✓ 6A: Đã phá Khóa Kamath";
+        if (!lockA) nextA = !isDone(p, "w6_sunleia") ? "• 6A: Sunleia (pantheon_of_sunleia)" : "• 6A: Kamath (the_ruins_of_kamath)";
+        let nextB = "✓ 6B: Đã phá Khóa Chaos Monarch";
         if (!lockB) {
-            if (!isDone(p, "q46_old_champion")) nextB = "• 5B: Old Champion (champions_graves)";
-            else if (!isDone(p, "q47_returning_knight")) nextB = "• 5B: Returning Knight (Lost Soul→Altar)";
-            else if (!isDone(p, "q48_decaying_king")) nextB = "• 5B: Decaying King (Nether)";
-            else if (!isDone(p, "q49_moonknight")) nextB = "• 5B: Fallen Icon (Old Moon Altar)";
-            else if (!isDone(p, "q50_big_chungus")) nextB = "• 5B: Big Chungus (Overworld)";
-            else if (!isDone(p, "q51_day_stalker") || !isDone(p, "q52_night_prowler")) nextB = "• 5B: Song Thần (ném Chaos Orb)";
-            else nextB = "• 5B: Chaos Monarch (Pedestal)";
+            if (!isDone(p, "w6_old_champ")) nextB = "• 6B: Old Champion (champions_graves)";
+            else if (!isDone(p, "w6_returning")) nextB = "• 6B: Returning Knight (Lost Soul)";
+            else if (!isDone(p, "w6_moonknight")) nextB = "• 6B: Fallen Icon (Old Moon Altar)";
+            else if (!isDone(p, "w6_day_stalker") || !isDone(p, "w6_night_prowler")) nextB = "• 6B: Song Thần (ném Chaos Orb)";
+            else nextB = "• 6B: Chaos Monarch (Shard→Pedestal)";
         }
-
-        let nextC = "✓ 5C: Xong Đỉnh Cao Terramity";
-        if (!lockC) {
-            if (!isDone(p, "q54_merlin") || !isDone(p, "q55_circe")) nextC = "• 5C: Merlin & Circe (Chthonic)";
-            else if (!isDone(p, "q56_gundalf")) nextC = "• 5C: Archmage Gundalf (hợp thể)";
-            else nextC = "• 5C: Ultra Sniffer (sét lên Super)";
-        }
-
+        let nextC = lockC ? "✓ 6C: Đã phá Khóa Ultra Sniffer" : "• 6C: Ultra Sniffer (sét lên Super)";
         return {
             accent: "#FFFFAA00",
-            stage: `CHẶNG 5 • TAM ĐẠI CHIẾN DỊCH (${doneLocks}/3)`,
-            title: "Phá 3 ổ khóa mở cõi Macabre",
+            stage: `VI. ĐẠI LỤC THỨC TỈNH (${doneLocks}/3 Khóa)`,
+            title: "Phá 3 Ổ Khóa Mở Cõi Macabre",
             line1: nextA,
             line2: nextB,
             line3: nextC
         };
     }
 
-    // Chặng 6: Macabre + Trùm Cuối
-    if (!isDone(p, "q59_morphegor")) {
-        return {
-            accent: "#FFFF5555",
-            stage: "CHẶNG 6 • MACABRE (1/6)",
-            title: "Hạ Morphegor — Chúa Tể Áo Ảnh",
-            line1: "• Chuột phải Sacrificial Dirk 4 lần",
-            line2: "• Biome: macabre:crawling_field",
-            line3: "• Root of Infestation → tượng Morphegor"
-        };
-    }
-    if (!isDone(p, "q60_valamon")) {
-        return {
-            accent: "#FFFF5555",
-            stage: "CHẶNG 6 • MACABRE (2/6)",
-            title: "Hạ Valamon — Đồ Tể Xác Thịt",
-            line1: "• Biome: macabre:deathless_valley",
-            line2: "• Dùng Root of Infestation lên tượng",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q61_gomoria")) {
-        return {
-            accent: "#FFFF5555",
-            stage: "CHẶNG 6 • MACABRE (3/6)",
-            title: "Hạ Gomoria — Tu Sĩ Huyết Nhục",
-            line1: "• Biome: macabre:mortem_swamp",
-            line2: "• Dùng Root of Infestation lên tượng",
-            line3: ""
-        };
-    }
-    if (!isDone(p, "q62_baal")) {
-        return {
-            accent: "#FFFF5555",
-            stage: "CHẶNG 6 • MACABRE (4/6)",
-            title: "Hạ Baal — Giai Đoạn Cuối",
-            line1: "• Biome: macabre:teething_forest",
-            line2: "• Dùng Root of Infestation lên tượng",
-            line3: "• Hạ Baal sẽ mở Giai Đoạn Cuối!"
-        };
-    }
-    if (!isDone(p, "q63_gargamaw")) {
-        return {
-            accent: "#FFFF5555",
-            stage: "CHẶNG 6 • MACABRE (5/6)",
-            title: "Hạ Gargamaw — Cơn Đói Vô Tận",
-            line1: "• Biome: macabre:mountain_maw",
-            line2: "• Dùng Root of Infestation lên tượng",
-            line3: "• Chúa tể cuối cùng trước Trùm Cuối!"
-        };
-    }
-    if (!isDone(p, "q67_dead_god")) {
-        return {
-            accent: "#FFFF2222",
-            stage: "CHẶNG 6 • TRẬN CHIẾN CUỐI (6/6)",
-            title: "Hạ Dead God — Trùm Cuối Ác Mộng",
-            line1: "• Ghép Perturbation từ 5 trái tim boss",
-            line2: "• Giữ đội hình không để cả nhóm gục!",
-            line3: "• Đánh bại để giành lại bầu trời xanh"
-        };
-    }
+    // VII. MACABRE (6)
+    if (!isDone(p, "w7_morphegor")) return { accent: "#FFFF5555", stage: "VII. MACABRE (1/6)", title: "Hạ Morphegor — Sứ Giả 1", line1: "• Dùng Sacrificial Dirk 4 lần vào Macabre", line2: "• Crawling Field + Root of Infestation", line3: "" };
+    if (!isDone(p, "w7_valamon")) return { accent: "#FFFF5555", stage: "VII. MACABRE (2/6)", title: "Hạ Valamon — Sứ Giả 2", line1: "• Biome: macabre:deathless_valley", line2: "• Root of Infestation lên tượng Valamon", line3: "" };
+    if (!isDone(p, "w7_gomoria")) return { accent: "#FFFF5555", stage: "VII. MACABRE (3/6)", title: "Hạ Gomoria — Sứ Giả 3", line1: "• Biome: macabre:mortem_swamp", line2: "• Root of Infestation lên tượng Gomoria", line3: "" };
+    if (!isDone(p, "w7_baal")) return { accent: "#FFFF5555", stage: "VII. MACABRE (4/6)", title: "Hạ Baal — Giai Đoạn Cuối", line1: "• Biome: macabre:teething_forest", line2: "• Root of Infestation lên tượng Baal", line3: "" };
+    if (!isDone(p, "w7_gargamaw")) return { accent: "#FFFF5555", stage: "VII. MACABRE (5/6)", title: "Hạ Gargamaw — Sứ Giả 5", line1: "• Biome: macabre:mountain_maw", line2: "• Sứ giả cuối trước Trùm Cuối!", line3: "" };
+    if (!isDone(p, "w7_dead_god")) return { accent: "#FFFF2222", stage: "VII. MACABRE — TRẬN CUỐI (6/6)", title: "Hạ ☠ DEAD GOD ☠", line1: "• Ghép Perturbation từ 5 trái tim boss", line2: "• Giữ đội hình chặt (~174k HP Expert)!", line3: "• Giành lại bình minh cho Lục Giới" };
 
     return {
         accent: "#FFFFD700",
-        stage: "★ ASHFALL • BIÊN NIÊN SỬ TRO TÀN ★",
+        stage: "★ ASHFALL • BIÊN NIÊN SỬ LỤC GIỚI ★",
         title: "Bình Minh Sau Ngày Tận Thế",
-        line1: "• Đã hoàn tất toàn bộ 6 chặng chính!",
-        line2: "• Nhấn ] đọc Chương VI và Lời Kết",
+        line1: "• Đã hoàn tất cả 7 Khu Vực Thế Giới!",
+        line2: "• Nhấn ] đọc Chương VII — Lời Kết",
         line3: "• Nhấn F8 để ẩn bảng nhiệm vụ này"
     };
 }
@@ -565,10 +423,102 @@ function sendClientTopRightHud(player, server, hidden, mode) {
     } catch (e) {}
 }
 
-function getPlayerHudMode(player) {
+function getHudPrefsMap(server) {
+    var pdata = server.persistentData;
+    if (!pdata.contains("doomsday_hud_prefs")) {
+        pdata.put("doomsday_hud_prefs", {});
+    }
+    return pdata.getCompound("doomsday_hud_prefs");
+}
+
+function getHudPlayerKey(player) {
+    try {
+        if (player.uuid) return String(player.uuid).toLowerCase();
+    } catch (e0) {}
+    try {
+        if (typeof player.getUUID === "function") return String(player.getUUID()).toLowerCase();
+    } catch (e1) {}
+    return String(player.username || "").toLowerCase();
+}
+
+function getPlayerHudHidden(player, server) {
+    try {
+        var s = server || player.server;
+        if (s) {
+            var prefs = getHudPrefsMap(s);
+            var key = getHudPlayerKey(player);
+            if (key && prefs.contains(key)) {
+                return prefs.getCompound(key).getBoolean("hidden");
+            }
+            var uname = String(player.username || "").toLowerCase();
+            if (uname && prefs.contains(uname)) {
+                return prefs.getCompound(uname).getBoolean("hidden");
+            }
+        }
+    } catch (e) {}
+    try {
+        return player.persistentData.getBoolean("doomsday_hud_hidden");
+    } catch (e2) {
+        return false;
+    }
+}
+
+function setPlayerHudHidden(player, server, hidden) {
+    var flag = Boolean(hidden);
+    try { player.persistentData.putBoolean("doomsday_hud_hidden", flag); } catch (e0) {}
+    try {
+        var s = server || player.server;
+        if (s) {
+            var prefs = getHudPrefsMap(s);
+            var key = getHudPlayerKey(player);
+            if (!prefs.contains(key)) {
+                prefs.put(key, {});
+            }
+            var entry = prefs.getCompound(key);
+            entry.putBoolean("hidden", flag);
+            if (!entry.contains("mode")) {
+                entry.putString("mode", String(player.persistentData.getString("doomsday_hud_mode") || "topright"));
+            }
+            prefs.put(key, entry);
+            s.persistentData.put("doomsday_hud_prefs", prefs);
+        }
+    } catch (e1) {}
+}
+
+function getPlayerHudMode(player, server) {
+    try {
+        var s = server || player.server;
+        if (s) {
+            var prefs = getHudPrefsMap(s);
+            var key = getHudPlayerKey(player);
+            if (key && prefs.contains(key)) {
+                var pm = String(prefs.getCompound(key).getString("mode") || "");
+                if (pm === "sidebar" || pm === "topright") return pm;
+            }
+        }
+    } catch (e) {}
     var m = String(player.persistentData.getString("doomsday_hud_mode") || "");
     if (m === "sidebar") return "sidebar";
     return "topright";
+}
+
+function setPlayerHudMode(player, server, mode) {
+    var m = (mode === "sidebar") ? "sidebar" : "topright";
+    try { player.persistentData.putString("doomsday_hud_mode", m); } catch (e0) {}
+    try {
+        var s = server || player.server;
+        if (s) {
+            var prefs = getHudPrefsMap(s);
+            var key = getHudPlayerKey(player);
+            if (!prefs.contains(key)) {
+                prefs.put(key, {});
+            }
+            var entry = prefs.getCompound(key);
+            entry.putString("mode", m);
+            prefs.put(key, entry);
+            s.persistentData.put("doomsday_hud_prefs", prefs);
+        }
+    } catch (e1) {}
 }
 
 function clearPlayerHud(player, server) {
@@ -586,8 +536,8 @@ function renderPlayerHud(player, server) {
     clearOldKubeJsPaint(player);
     if (!server || !player) return;
     try {
-        var isHidden = player.persistentData.getBoolean("doomsday_hud_hidden");
-        var mode = getPlayerHudMode(player);
+        var isHidden = getPlayerHudHidden(player, server);
+        var mode = getPlayerHudMode(player, server);
 
         if (isHidden) {
             server.runCommandSilent("team leave " + player.username);
@@ -619,11 +569,11 @@ function refreshAllPlayersHud(server) {
 }
 
 function togglePlayerHud(player, server) {
-    const hidden = !player.persistentData.getBoolean("doomsday_hud_hidden");
-    player.persistentData.putBoolean("doomsday_hud_hidden", hidden);
+    var hidden = !getPlayerHudHidden(player, server);
+    setPlayerHudHidden(player, server, hidden);
     if (hidden) {
         clearPlayerHud(player, server);
-        sendActionbar(server, player.username, "» Đã TẮT bảng nhiệm vụ cốt truyện (gõ /hud hoặc F8 để bật lại) «", "gray");
+        sendActionbar(server, player.username, "» Đã TẮT bảng nhiệm vụ cốt truyện (lần sau vào game vẫn giữ tắt; F8 hoặc /hud để bật) «", "gray");
     } else {
         ddSbUpdateContent(server, true);
         renderPlayerHud(player, server);
@@ -761,6 +711,17 @@ PlayerEvents.loggedIn(event => {
                 { text: " «", color: "gold", bold: true }
             ]);
             server.runCommandSilent(`tellraw ${pName} ${tipJson}`);
+        } catch (e) {}
+    });
+});
+
+PlayerEvents.respawned(event => {
+    const player = event.player;
+    const server = event.server;
+    if (!player || !server) return;
+    server.scheduleInTicks(10, () => {
+        try {
+            renderPlayerHud(player, server);
         } catch (e) {}
     });
 });
@@ -943,7 +904,7 @@ ServerEvents.commandRegistry(event => {
             .then(Commands.literal("on").executes(ctx => {
                 const p = ctx.source.player;
                 if (!p) return 0;
-                p.persistentData.putBoolean("doomsday_hud_hidden", false);
+                setPlayerHudHidden(p, ctx.source.server, false);
                 renderPlayerHud(p, ctx.source.server);
                 sendActionbar(ctx.source.server, p.username, "» Đã BẬT bảng nhiệm vụ cốt truyện chính [F8] «", "gold");
                 return 1;
@@ -951,16 +912,16 @@ ServerEvents.commandRegistry(event => {
             .then(Commands.literal("off").executes(ctx => {
                 const p = ctx.source.player;
                 if (!p) return 0;
-                p.persistentData.putBoolean("doomsday_hud_hidden", true);
+                setPlayerHudHidden(p, ctx.source.server, true);
                 clearPlayerHud(p, ctx.source.server);
-                sendActionbar(ctx.source.server, p.username, "» Đã TẮT bảng nhiệm vụ cốt truyện [F8] «", "gray");
+                sendActionbar(ctx.source.server, p.username, "» Đã TẮT bảng nhiệm vụ cốt truyện (lần sau vào game vẫn giữ tắt) «", "gray");
                 return 1;
             }))
             .then(Commands.literal("topright").executes(ctx => {
                 const p = ctx.source.player;
                 if (!p) return 0;
-                p.persistentData.putString("doomsday_hud_mode", "topright");
-                p.persistentData.putBoolean("doomsday_hud_hidden", false);
+                setPlayerHudMode(p, ctx.source.server, "topright");
+                setPlayerHudHidden(p, ctx.source.server, false);
                 renderPlayerHud(p, ctx.source.server);
                 sendActionbar(ctx.source.server, p.username, "» Đã chuyển HUD về GÓC TRÊN BÊN PHẢI «", "gold");
                 return 1;
@@ -968,8 +929,8 @@ ServerEvents.commandRegistry(event => {
             .then(Commands.literal("sidebar").executes(ctx => {
                 const p = ctx.source.player;
                 if (!p) return 0;
-                p.persistentData.putString("doomsday_hud_mode", "sidebar");
-                p.persistentData.putBoolean("doomsday_hud_hidden", false);
+                setPlayerHudMode(p, ctx.source.server, "sidebar");
+                setPlayerHudHidden(p, ctx.source.server, false);
                 renderPlayerHud(p, ctx.source.server);
                 sendActionbar(ctx.source.server, p.username, "» Đã chuyển HUD sang bảng Scoreboard Sidebar «", "gold");
                 return 1;

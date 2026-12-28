@@ -178,7 +178,7 @@
 	kamath_movement_speed = 0.30000001192092896
 	#Kamath's Health
 	#Range: 0.0 ~ 100000.0
-	kamath_max_health = 12000.0
+	kamath_max_health = 45000.0
 	#Kamath's armor
 	#Range: 0.0 ~ 1000.0
 	kamath_armor = 20.0
@@ -201,13 +201,13 @@
 	sunleia_movement_speed = 0.2
 	#Sunleia's Health
 	#Range: 0.0 ~ 100000.0
-	sunleia_max_health = 12000.0
+	sunleia_max_health = 36000.0
 	#Sunleia's armor
 	#Range: 0.0 ~ 1000.0
 	sunleia_armor = 22.0
 	#Sunleia's damage 
 	#Range: 0.0 ~ 1000.0
-	sunleia_attack_damage = 1.0
+	sunleia_attack_damage = 18.0
 	#Sunleia's Follow Range
 	#Range: 0.0 ~ 1000.0
 	sunleia_follow_range = 64.0

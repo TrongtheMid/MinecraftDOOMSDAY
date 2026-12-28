@@ -162,116 +162,120 @@ function ddBlGetDim(level) {
     return "";
 }
 
-// Tên tiếng Việt ngắn gọn của từng mốc cốt truyện để báo rõ cần hạ con nào trước
+// Tên tiếng Việt ngắn gọn của từng mốc cốt truyện 7 Khu Vực Thế Giới
 var DD_BL_KEY_NAMES = {
-    "q01_start": "Khởi đầu cốt truyện",
-    "q02_bellringer": "Bellringer",
-    "q03_swampjaw": "Swampjaw",
-    "q04_chaos_spawner": "Chaos Spawner",
-    "q05_dead_king": "Dead King",
-    "q06_lich": "Corrupted Lich",
-    "q15_concierge": "The Concierge",
-    "q16_conjunctivius": "Conjunctivius",
-    "q17_gob": "Gob",
-    "q18_super_sniffer": "Super Sniffer",
-    "q20_wither": "The Wither",
-    "q21_trial_guardian": "Trial Guardian",
-    "q35_dragon": "Ender Dragon",
-    "q40_pyro_knight": "Pyro Knight",
-    "q41_high_priest": "High Priest",
-    "q42_sunleia": "Sunleia",
-    "q43_kamath": "Kamath",
-    "q46_old_champion": "Old Champion",
-    "q47_returning_knight": "Returning Knight",
-    "q48_decaying_king": "Decaying King",
-    "q49_moonknight": "Fallen Icon",
-    "q50_big_chungus": "Big Chungus",
-    "q51_day_stalker": "Day Stalker",
-    "q52_night_prowler": "Night Prowler",
-    "q53_chaos_monarch": "Chaos Monarch",
-    "q54_merlin": "Enchanter Merlin",
-    "q55_circe": "Sorceress Circe",
-    "q56_gundalf": "Archmage Gundalf",
-    "q57_ultra_sniffer": "Ultra Sniffer",
-    "q59_morphegor": "Morphegor",
-    "q60_valamon": "Valamon",
-    "q61_gomoria": "Gomoria",
-    "q62_baal": "Baal",
-    "q63_gargamaw": "Gargamaw",
-    "q67_dead_god": "Dead God"
+    "w0_start": "Khởi đầu Biên Niên Sử Lục Giới",
+    "w1_bellringer": "Bellringer",
+    "w1_swampjaw": "Swampjaw",
+    "w1_chaos_spawner": "Chaos Spawner",
+    "w1_dead_king": "The Dead King",
+    "w1_lich": "Corrupted Lich",
+    "w1_gob": "Gob",
+    "w1_super_sniffer": "Super Sniffer",
+    "w2_concierge": "The Concierge",
+    "w2_conjunctivius": "Conjunctivius",
+    "w3_wither": "The Wither",
+    "w3_fire_boss": "Echo of Tyros",
+    "w3_decaying_king": "Decaying King",
+    "w3_merlin": "Enchanter Merlin",
+    "w3_circe": "Sorceress Circe",
+    "w3_gundalf": "Archmage Gundalf",
+    "w4_slider": "Slider",
+    "w4_valkyrie": "Valkyrie Queen",
+    "w4_sun_spirit": "Sun Spirit",
+    "w4_aether_dragon": "Aether Dragon",
+    "w5_trial_guardian": "Trial Guardian",
+    "w5_ender_dragon": "Ender Dragon",
+    "w6_sunleia": "Sunleia",
+    "w6_kamath": "Kamath",
+    "w6_old_champ": "Old Champion",
+    "w6_returning": "Returning Knight",
+    "w6_moonknight": "Fallen Icon",
+    "w6_day_stalker": "Day Stalker",
+    "w6_night_prowler": "Night Prowler",
+    "w6_chaos_monarch": "Chaos Monarch",
+    "w6_ultra_sniffer": "Ultra Sniffer",
+    "w7_morphegor": "Morphegor",
+    "w7_valamon": "Valamon",
+    "w7_gomoria": "Gomoria",
+    "w7_baal": "Baal",
+    "w7_gargamaw": "Gargamaw",
+    "w7_dead_god": "Dead God"
 };
 
-// Danh sách luật khóa đúng theo dependencies của doomsday_storyline.snbt
+// Danh sách luật khóa theo đúng 7 Khu Vực Thế Giới trong doomsday_storyline.snbt
 // mode: "spawn" (hủy triệu hồi) | "damage" (giữ entity công trình, chặn người chơi gây sát thương)
 var DD_BL_RULES = {
-    // Chặng 1: Mặt Đất (Bellringer q02 mở sẵn ngay từ đầu)
-    "meetyourfight:swampjaw":             { name: "Swampjaw",         mode: "spawn",  req: ["q02_bellringer"] },
-    "dungeonnowloading:chaos_spawner":    { name: "Chaos Spawner",    mode: "damage", req: ["q03_swampjaw"] },
-    "irons_spellbooks:dead_king":         { name: "Dead King",        mode: "damage", req: ["q04_chaos_spawner"] },
-    "graveyard:lich":                     { name: "Corrupted Lich",   mode: "spawn",  req: ["q05_dead_king"] },
+    // Khu Vực I: Overworld (Bellringer mở sẵn ngay từ đầu)
+    "meetyourfight:swampjaw":             { name: "Swampjaw",         mode: "spawn",  req: ["w1_bellringer"] },
+    "dungeonnowloading:chaos_spawner":    { name: "Chaos Spawner",    mode: "damage", req: ["w1_swampjaw"] },
+    "irons_spellbooks:dead_king":         { name: "The Dead King",    mode: "damage", req: ["w1_chaos_spawner"] },
+    "graveyard:lich":                     { name: "Corrupted Lich",   mode: "spawn",  req: ["w1_dead_king"] },
+    "terramity:gob":                      { name: "Gob",              mode: "spawn",  req: ["w1_lich"] },
+    "terramity:super_sniffer":            { name: "Super Sniffer",    mode: "spawn",  req: ["w1_gob"] },
 
-    // Chặng 2: Minecells & Terramity I
-    "minecells:concierge":                { name: "The Concierge",    mode: "damage", req: ["q06_lich"] },
-    "minecells:conjunctivius":            { name: "Conjunctivius",    mode: "damage", req: ["q15_concierge"] },
-    "terramity:gob":                      { name: "Gob",              mode: "spawn",  req: ["q16_conjunctivius"] },
-    "terramity:super_sniffer":            { name: "Super Sniffer",    mode: "spawn",  req: ["q17_gob"] },
+    // Khu Vực II: Mine Cells
+    "minecells:concierge":                { name: "The Concierge",    mode: "damage", req: ["w1_super_sniffer"] },
+    "minecells:conjunctivius":            { name: "Conjunctivius",    mode: "damage", req: ["w2_concierge"] },
 
-    // Chặng 3: Nether & Trial Spire
-    "minecraft:wither":                   { name: "The Wither",       mode: "spawn",  req: ["q18_super_sniffer"] },
-    "terramity:trial_guardian":           { name: "Trial Guardian",   mode: "spawn",  req: ["q20_wither"] },
+    // Khu Vực III: The Nether
+    "minecraft:wither":                   { name: "The Wither",       mode: "spawn",  req: ["w2_conjunctivius"] },
+    "irons_spellbooks:fire_boss":         { name: "Echo of Tyros",    mode: "spawn",  req: ["w3_wither"] },
+    "soulsweapons:accursed_lord_boss":    { name: "Decaying King",    mode: "damage", req: ["w3_fire_boss"] },
+    "terramity:enchanter_merlin":         { name: "Enchanter Merlin", mode: "damage", req: ["w3_decaying_king"] },
+    "terramity:sorceress_circe":          { name: "Sorceress Circe",  mode: "damage", req: ["w3_decaying_king"] },
+    "terramity:gundalf":                  { name: "Archmage Gundalf", mode: "damage", req: ["w3_merlin", "w3_circe"] },
 
-    // Chặng 4: The End
-    "minecraft:ender_dragon":             { name: "Ender Dragon",     mode: "damage", req: ["q21_trial_guardian"] },
+    // Khu Vực IV: The Aether
+    "aether:slider":                      { name: "Slider",           mode: "damage", req: ["w3_gundalf"] },
+    "aether:valkyrie_queen":              { name: "Valkyrie Queen",   mode: "damage", req: ["w4_slider"] },
+    "aether:sun_spirit":                  { name: "Sun Spirit",       mode: "damage", req: ["w4_valkyrie"] },
+    "aether_dragon:aetherdragon":         { name: "Aether Dragon",    mode: "damage", req: ["w4_sun_spirit"] },
 
-    // Chặng 5A: Dungeons & Combat (mở sau Ender Dragon)
-    "dungeons_and_combat:pyro_knight":    { name: "Pyro Knight",      mode: "damage", req: ["q35_dragon"] },
-    "dungeons_and_combat:high_priest":    { name: "High Priest",      mode: "damage", req: ["q40_pyro_knight"] },
-    "dungeons_and_combat:sunleia":        { name: "Sunleia",          mode: "spawn",  req: ["q41_high_priest"] },
-    "dungeons_and_combat:kamath":         { name: "Kamath",           mode: "spawn",  req: ["q42_sunleia"] },
+    // Khu Vực V: The End
+    "terramity:trial_guardian":           { name: "Trial Guardian",   mode: "spawn",  req: ["w4_aether_dragon"] },
+    "minecraft:ender_dragon":             { name: "Ender Dragon",     mode: "damage", req: ["w5_trial_guardian"] },
 
-    // Chặng 5B: Marium's Soulslike (mở sau Ender Dragon)
-    "soulsweapons:draugr_boss":           { name: "Old Champion",     mode: "damage", req: ["q35_dragon"] },
-    "soulsweapons:returning_knight":      { name: "Returning Knight", mode: "spawn",  req: ["q46_old_champion"] },
-    "soulsweapons:accursed_lord_boss":    { name: "Decaying King",    mode: "damage", req: ["q47_returning_knight"] },
-    "soulsweapons:moonknight":            { name: "Fallen Icon",      mode: "spawn",  req: ["q48_decaying_king"] },
-    "soulsweapons:big_chungus":           { name: "Big Chungus",      mode: "damage", req: ["q49_moonknight"] },
-    "soulsweapons:day_stalker":           { name: "Day Stalker",      mode: "spawn",  req: ["q50_big_chungus"] },
-    "soulsweapons:night_prowler":         { name: "Night Prowler",    mode: "spawn",  req: ["q50_big_chungus"] },
-    "soulsweapons:chaos_monarch":         { name: "Chaos Monarch",    mode: "spawn",  req: ["q51_day_stalker", "q52_night_prowler"] },
+    // Khu Vực VI: Đại Lục Thức Tỉnh (Tam Đại Chiến Tuyến — mở sau Ender Dragon)
+    "dungeons_and_combat:sunleia":        { name: "Sunleia",          mode: "spawn",  req: ["w5_ender_dragon"] },
+    "dungeons_and_combat:kamath":         { name: "Kamath",           mode: "spawn",  req: ["w6_sunleia"] },
+    "soulsweapons:draugr_boss":           { name: "Old Champion",     mode: "damage", req: ["w5_ender_dragon"] },
+    "soulsweapons:returning_knight":      { name: "Returning Knight", mode: "spawn",  req: ["w6_old_champ"] },
+    "soulsweapons:moonknight":            { name: "Fallen Icon",      mode: "spawn",  req: ["w6_returning"] },
+    "soulsweapons:day_stalker":           { name: "Day Stalker",      mode: "spawn",  req: ["w6_moonknight"] },
+    "soulsweapons:night_prowler":         { name: "Night Prowler",    mode: "spawn",  req: ["w6_moonknight"] },
+    "soulsweapons:chaos_monarch":         { name: "Chaos Monarch",    mode: "spawn",  req: ["w6_day_stalker", "w6_night_prowler"] },
+    "terramity:ultra_sniffer":            { name: "Ultra Sniffer",    mode: "spawn",  req: ["w5_ender_dragon"] },
 
-    // Chặng 5C: Terramity III (mở sau Ender Dragon)
-    "terramity:enchanter_merlin":         { name: "Enchanter Merlin", mode: "damage", req: ["q35_dragon"] },
-    "terramity:sorceress_circe":          { name: "Sorceress Circe",  mode: "damage", req: ["q35_dragon"] },
-    "terramity:gundalf":                  { name: "Archmage Gundalf", mode: "damage", req: ["q54_merlin", "q55_circe"] },
-    "terramity:ultra_sniffer":            { name: "Ultra Sniffer",    mode: "spawn",  req: ["q56_gundalf"] },
-
-    // Chặng 6: Macabre + Trùm Cuối (mở sau khi phá đủ 3 ổ khóa 5A, 5B, 5C)
-    "macabre:morphegor":                  { name: "Morphegor",        mode: "spawn",  req: ["q43_kamath", "q53_chaos_monarch", "q57_ultra_sniffer"] },
-    "macabre:morphegor_split":            { name: "Morphegor",        mode: "spawn",  req: ["q43_kamath", "q53_chaos_monarch", "q57_ultra_sniffer"] },
-    "macabre:valamon":                    { name: "Valamon",          mode: "spawn",  req: ["q59_morphegor"] },
-    "macabre:gomoria":                    { name: "Gomoria",          mode: "spawn",  req: ["q60_valamon"] },
-    "macabre:baal":                       { name: "Baal",             mode: "spawn",  req: ["q61_gomoria"] },
-    "macabre:gargamaw":                   { name: "Gargamaw",         mode: "spawn",  req: ["q62_baal"] },
-    "macabre:dead_god":                   { name: "Dead God",        mode: "spawn",  req: ["q63_gargamaw"] }
+    // Khu Vực VII: Macabre + Trùm Cuối (mở sau khi phá đủ 3 ổ khóa 6A, 6B, 6C)
+    "macabre:morphegor":                  { name: "Morphegor",        mode: "spawn",  req: ["w6_kamath", "w6_chaos_monarch", "w6_ultra_sniffer"] },
+    "macabre:morphegor_split":            { name: "Morphegor",        mode: "spawn",  req: ["w6_kamath", "w6_chaos_monarch", "w6_ultra_sniffer"] },
+    "macabre:valamon":                    { name: "Valamon",          mode: "spawn",  req: ["w7_morphegor"] },
+    "macabre:gomoria":                    { name: "Gomoria",          mode: "spawn",  req: ["w7_valamon"] },
+    "macabre:baal":                       { name: "Baal",             mode: "spawn",  req: ["w7_gomoria"] },
+    "macabre:gargamaw":                   { name: "Gargamaw",         mode: "spawn",  req: ["w7_baal"] },
+    "macabre:dead_god":                   { name: "Dead God",         mode: "spawn",  req: ["w7_gargamaw"] }
 };
 
 // Chặn bấm vật phẩm triệu hồi trước để tránh mất đồ oan
 var DD_BL_ITEM_LOCKS = {
-    "meetyourfight:fossil_bait":          { name: "Swampjaw",         req: ["q02_bellringer"] },
-    "terramity:spire_key":                { name: "Trial Guardian",   req: ["q20_wither"] },
-    "soulsweapons:lost_soul":             { name: "Returning Knight", req: ["q46_old_champion"] },
-    "soulsweapons:essence_of_eventide":   { name: "Fallen Icon",      req: ["q48_decaying_king"] },
-    "soulsweapons:chaos_orb":             { name: "Song Thần Ngày Đêm", req: ["q50_big_chungus"] },
-    "macabre:sacrificial_dirk":           { name: "Macabre (Morphegor)", req: ["q43_kamath", "q53_chaos_monarch", "q57_ultra_sniffer"] },
-    "macabre:perturbation":               { name: "Dead God",        req: ["q63_gargamaw"] }
+    "meetyourfight:fossil_bait":          { name: "Swampjaw",            req: ["w1_bellringer"] },
+    "irons_spellbooks:cinderous_soulcaller": { name: "Echo of Tyros",    req: ["w3_wither"] },
+    "terramity:spire_key":                { name: "Trial Guardian",      req: ["w4_aether_dragon"] },
+    "soulsweapons:lost_soul":             { name: "Returning Knight",    req: ["w6_old_champ"] },
+    "soulsweapons:essence_of_eventide":   { name: "Fallen Icon",         req: ["w6_returning"] },
+    "soulsweapons:chaos_orb":             { name: "Song Thần Ngày Đêm",  req: ["w6_moonknight"] },
+    "soulsweapons:shard_of_uncertainty":  { name: "Chaos Monarch",       req: ["w6_day_stalker", "w6_night_prowler"] },
+    "macabre:sacrificial_dirk":           { name: "Macabre (Morphegor)", req: ["w6_kamath", "w6_chaos_monarch", "w6_ultra_sniffer"] },
+    "macabre:perturbation":               { name: "Dead God",            req: ["w7_gargamaw"] }
 };
 
 // Chặn bấm khối triệu hồi / bàn tế trước để tránh mất vật phẩm hoặc kích hoạt sớm
 var DD_BL_BLOCK_LOCKS = {
-    "terramity:golden_gnome_statue":      { name: "Gob",              req: ["q16_conjunctivius"] },
-    "terramity:spire_keyhole":            { name: "Trial Guardian",   req: ["q20_wither"] },
-    "dungeons_and_combat:sunleia_light":  { name: "Sunleia",          req: ["q41_high_priest"] },
-    "dungeons_and_combat:champion_brazier": { name: "Kamath",         req: ["q42_sunleia"] }
+    "terramity:golden_gnome_statue":      { name: "Gob",                 req: ["w1_lich"] },
+    "terramity:spire_keyhole":            { name: "Trial Guardian",      req: ["w4_aether_dragon"] },
+    "dungeons_and_combat:sunleia_light":  { name: "Sunleia",             req: ["w5_ender_dragon"] },
+    "dungeons_and_combat:champion_brazier": { name: "Kamath",            req: ["w6_sunleia"] }
 };
 
 function ddBlIsEnabled(server) {

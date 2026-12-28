@@ -41,7 +41,6 @@ var DD_BHS_BOSSES = {
     // Iron's Spells & Graveyard
     "irons_spellbooks:dead_king": true,
     "irons_spellbooks:fire_boss": true,
-    "irons_spellbooks:citadel_keeper": true,
     "graveyard:lich": true,
     // Illage & Spillage
     "illageandspillage:magispeller": true,
@@ -74,8 +73,6 @@ var DD_BHS_BOSSES = {
     "deep_aether:eots_controller": true,
     "aether_dragon:aetherdragon": true,
     // Dungeons & Combat
-    "dungeons_and_combat:pyro_knight": true,
-    "dungeons_and_combat:high_priest": true,
     "dungeons_and_combat:sunleia": true,
     "dungeons_and_combat:kamath": true,
     // Marium's Soulslike Weaponry
@@ -84,7 +81,6 @@ var DD_BHS_BOSSES = {
     "soulsweapons:accursed_lord_boss": true,
     "soulsweapons:moonknight": true,
     "soulsweapons:moonknight_phase_2": true,
-    "soulsweapons:big_chungus": true,
     "soulsweapons:day_stalker": true,
     "soulsweapons:night_prowler": true,
     "soulsweapons:night_shade": true,
@@ -101,24 +97,21 @@ var DD_BHS_BOSSES = {
     "macabre:dead_god_projection": true,
     "macabre:the_hollow_man": true,
     // Legendary Monsters
-    "legendary_monsters:overgrown_colossus": true,
-    "legendary_monsters:frostbitten_golem": true,
-    "legendary_monsters:skeletosaurus": true,
-    "legendary_monsters:dune_sentinel": true,
     "legendary_monsters:posessed_paladin": true,
-    "legendary_monsters:ancient_guardian": true,
     "legendary_monsters:cloud_golem": true,
-    "legendary_monsters:dark_cloud_golem": true,
-    "legendary_monsters:lava_eater": true,
-    "legendary_monsters:withered_abomination": true,
-    "legendary_monsters:warped_fungussus": true,
-    "legendary_monsters:endersent": true,
-    "legendary_monsters:shulker_mimic": true,
     "legendary_monsters:the_obliterator": true,
     // Cult of Azazel
-    "netherman:bell_guardian": true,
     "netherman:azazel": true,
-    "netherman:azazel_human": true
+    "netherman:azazel_human": true,
+    // Boss mới bổ sung (có thanh máu Boss)
+    "darkdoppelganger:dark_doppelganger": true,
+    "endergetic:brood_eetle": true,
+    "illageandspillage:old_magispeller": true,
+    "illageandspillage:old_freakager": true,
+    "illageandspillage:old_ragno": true,
+    "macabre:kusozu_fetus": true,
+    "macabre:meshuggeneh": true,
+    "macabre:tantrum": true
 };
 
 var ddBhsClsTried = false;
@@ -540,9 +533,18 @@ EntityEvents.spawned(function (event) {
         var srv = event.server;
         if (!srv) return;
 
-        // Chờ 2 tick để mod boss / config gốc set máu xong rồi mới nhân hệ số
+        // Chờ 2 tick để InControl / Majrusz / mod boss set máu xong rồi mới nhân hệ số
         srv.scheduleInTicks(2, function () {
             try {
+                // Wither vanilla gọi makeInvulnerable() đặt máu về 1/3 khi triệu hồi -> lấp đầy 100% maxHP mới (chỉ 1 lần lúc mới gọi)
+                if (bossId === "minecraft:wither" && ddBhsIsAlive(ent) && ent.persistentData && !ent.persistentData.getBoolean("dd_wither_fullhp")) {
+                    ent.persistentData.putBoolean("dd_wither_fullhp", true);
+                    var wMax = Number(typeof ent.getMaxHealth === "function" ? ent.getMaxHealth() : ent.m_21233_());
+                    if (wMax > 0 && !isNaN(wMax)) {
+                        if (typeof ent.setHealth === "function") ent.setHealth(wMax);
+                        else if (typeof ent.m_21153_ === "function") ent.m_21153_(wMax);
+                    }
+                }
                 ddBhsScaleBossUp(ent, ddBhsGetOnlineCount(srv), "spawn");
             } catch (e) {}
         });

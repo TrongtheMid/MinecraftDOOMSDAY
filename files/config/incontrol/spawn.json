@@ -15,138 +15,6 @@
     "result": "deny"
   },
   {
-    "mob": [
-      "dungeons_and_combat:kamath"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 24,
-    "damagemultiply": 1,
-    "speedmultiply": 1,
-    "armormultiply": 2
-  },
-  {
-    "mob": [
-      "dungeons_and_combat:sunleia"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 24,
-    "damagemultiply": 1,
-    "speedmultiply": 1,
-    "armormultiply": 2
-  },
-  {
-    "mob": [
-      "dungeons_and_combat:high_priest"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 30,
-    "damagemultiply": 1,
-    "speedmultiply": 1,
-    "armormultiply": 2
-  },
-  {
-    "mob": [
-      "dungeons_and_combat:pyro_knight"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 36,
-    "damagemultiply": 1,
-    "speedmultiply": 1,
-    "armormultiply": 2
-  },
-  {
-    "mob": [
-      "soulsweapons:accursed_lord_boss"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:draugr_boss"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:moonknight"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:returning_knight"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:night_shade"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:night_prowler"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:chaos_monarch"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
-    "mob": [
-      "soulsweapons:day_stalker"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 32,
-    "damagemultiply": 2.4,
-    "speedmultiply": 1,
-    "armormultiply": 2.4
-  },
-  {
     "phase": "mobcount",
     "mob": [
       "macabre:canine",
@@ -180,38 +48,12 @@
   },
   {
     "mob": [
-      "minecraft:ender_dragon"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "difficulty": "hard",
-    "healthmultiply": 48,
-    "damagemultiply": 3,
-    "speedmultiply": 1,
-    "armormultiply": 2,
-    "armortoughnessmultiply": 2
-  },
-  {
-    "mob": [
-      "minecraft:ender_dragon"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "difficulty": "normal",
-    "healthmultiply": 40,
-    "damagemultiply": 2,
-    "speedmultiply": 1,
-    "armormultiply": 2,
-    "armortoughnessmultiply": 2
-  },
-  {
-    "mob": [
       "infinitygolem:infinity_golem"
     ],
     "when": "finalize",
     "result": "default",
     "difficulty": "hard",
-    "healthmultiply": 1.2,
+    "healthmultiply": 3.6,
     "damagemultiply": 2,
     "speedmultiply": 1,
     "armormultiply": 1,
@@ -224,7 +66,7 @@
     "when": "finalize",
     "result": "default",
     "difficulty": "normal",
-    "healthmultiply": 1.1,
+    "healthmultiply": 3.3,
     "damagemultiply": 1.5,
     "speedmultiply": 1,
     "armormultiply": 1,
@@ -237,47 +79,8 @@
     "when": "finalize",
     "result": "default",
     "difficulty": "normal",
-    "healthmultiply": 1,
+    "healthmultiply": 3,
     "damagemultiply": 1.2,
-    "speedmultiply": 1,
-    "armormultiply": 1,
-    "armortoughnessmultiply": 1
-  },
-  {
-    "mob": [
-      "terramity:ultra_sniffer"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "difficulty": "easy",
-    "healthmultiply": 1,
-    "damagemultiply": 0.6,
-    "speedmultiply": 1,
-    "armormultiply": 1,
-    "armortoughnessmultiply": 1
-  },
-  {
-    "mob": [
-      "terramity:ultra_sniffer"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "difficulty": "normal",
-    "healthmultiply": 1,
-    "damagemultiply": 0.6,
-    "speedmultiply": 1,
-    "armormultiply": 1,
-    "armortoughnessmultiply": 1
-  },
-  {
-    "mob": [
-      "terramity:ultra_sniffer"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "difficulty": "hard",
-    "healthmultiply": 1,
-    "damagemultiply": 0.6,
     "speedmultiply": 1,
     "armormultiply": 1,
     "armortoughnessmultiply": 1
@@ -1122,138 +925,408 @@
   },
   {
     "mob": [
-      "dungeonnowloading:chaos_spawner",
-      "legendary_monsters:overgrown_colossus",
-      "legendary_monsters:frostbitten_golem",
-      "legendary_monsters:skeletosaurus",
-      "legendary_monsters:dune_sentinel",
-      "legendary_monsters:posessed_paladin",
-      "legendary_monsters:ancient_guardian",
-      "legendary_monsters:cloud_golem"
+      "dungeonnowloading:chaos_spawner"
     ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 12.8,
-    "damagemultiply": 1.25,
-    "speedmultiply": 1,
-    "armormultiply": 1.2
-  },
-  {
-    "mob": [
-      "dungeonnowloading:fairkeeper_boros",
-      "dungeonnowloading:fairkeeper_ouros",
-      "stalwart_dungeons:awful_ghast",
-      "stalwart_dungeons:nether_keeper",
-      "legendary_monsters:lava_eater",
-      "legendary_monsters:withered_abomination"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 17.6,
-    "damagemultiply": 1.5,
-    "speedmultiply": 1,
-    "armormultiply": 1.5
-  },
-  {
-    "mob": [
-      "aether_dragon:aetherdragon",
-      "stalwart_dungeons:shelterer",
-      "legendary_monsters:endersent",
-      "legendary_monsters:shulker_mimic"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 20,
-    "damagemultiply": 1.7,
-    "speedmultiply": 1,
-    "armormultiply": 1.6
-  },
-  {
-    "mob": [
-      "irons_spellbooks:dead_king",
-      "aether:slider",
-      "aether:valkyrie_queen",
-      "aether:sun_spirit",
-      "lost_aether_content:aerwhale_king",
-      "ancient_aether:mutated_aechor_plant"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 8
-  },
-  {
-    "mob": [
-      "legendary_monsters:the_obliterator"
-    ],
-    "when": "finalize",
-    "result": "default",
-    "healthmultiply": 36,
-    "damagemultiply": 2.0,
-    "speedmultiply": 1,
-    "armormultiply": 2.0
-  },
-  {
-    "mob": [
-      "soulsweapons:big_chungus"
-    ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
     "healthmultiply": 32,
-    "damagemultiply": 10,
-    "speedmultiply": 1,
-    "armormultiply": 1.5
+    "damagemultiply": 1.1,
+    "armormultiply": 1.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "irons_spellbooks:dead_king"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 12,
+    "damagemultiply": 1.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "legendary_monsters:posessed_paladin"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 38,
+    "damagemultiply": 1.25,
+    "armormultiply": 1.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "dungeonnowloading:fairkeeper_boros"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 32,
+    "damagemultiply": 1.25,
+    "armormultiply": 1.3,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "legendary_monsters:cloud_golem"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 48,
+    "damagemultiply": 1.3,
+    "armormultiply": 1.3,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "dungeonnowloading:fairkeeper_ouros"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 36,
+    "damagemultiply": 1.35,
+    "armormultiply": 1.4,
+    "firstjoin": true
   },
   {
     "mob": [
       "minecells:concierge"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 16,
-    "damagemultiply": 2.0
+    "healthmultiply": 54,
+    "damagemultiply": 1.8,
+    "firstjoin": true
   },
   {
     "mob": [
       "minecells:conjunctivius"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 14,
-    "damagemultiply": 1.5
+    "healthmultiply": 50,
+    "damagemultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "stalwart_dungeons:awful_ghast"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 100,
+    "damagemultiply": 1.4,
+    "armormultiply": 1.5,
+    "firstjoin": true
   },
   {
     "mob": [
       "minecraft:wither"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 20
+    "healthmultiply": 75,
+    "damagemultiply": 1.4,
+    "firstjoin": true
   },
   {
     "mob": [
-      "legendary_monsters:warped_fungussus"
+      "stalwart_dungeons:nether_keeper"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 24,
+    "healthmultiply": 150,
     "damagemultiply": 1.5,
-    "speedmultiply": 1,
-    "armormultiply": 1.5
+    "armormultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "irons_spellbooks:fire_boss"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 26,
+    "damagemultiply": 1.5,
+    "armormultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:accursed_lord_boss"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 56,
+    "damagemultiply": 1.6,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "aether:slider"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 45,
+    "damagemultiply": 1.25,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "aether:valkyrie_queen"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 48,
+    "damagemultiply": 1.4,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "lost_aether_content:aerwhale_king"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 48,
+    "damagemultiply": 1.4,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "ancient_aether:mutated_aechor_plant"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 48,
+    "damagemultiply": 1.4,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "aether:sun_spirit"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 56,
+    "damagemultiply": 1.5,
+    "firstjoin": true
   },
   {
     "mob": [
       "deep_aether:eots_controller"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 16
+    "healthmultiply": 130,
+    "damagemultiply": 1.6,
+    "firstjoin": true
   },
   {
     "mob": [
+      "aether_dragon:aetherdragon"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 64,
+    "damagemultiply": 1.7,
+    "armormultiply": 1.6,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "endergetic:brood_eetle"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 90,
+    "damagemultiply": 1.6,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "terramity:trial_guardian"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "stalwart_dungeons:shelterer",
       "stalwart_dungeons:shelterer_without_armor"
     ],
-    "when": "finalize",
+    "when": "onjoin",
     "result": "default",
-    "healthmultiply": 20
+    "healthmultiply": 68,
+    "damagemultiply": 1.8,
+    "armormultiply": 1.6,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "minecraft:ender_dragon"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 180,
+    "damagemultiply": 2.2,
+    "armormultiply": 2.0,
+    "armortoughnessmultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "legendary_monsters:the_obliterator"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 95,
+    "damagemultiply": 1.9,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:sunleia"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.3,
+    "armormultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "dungeons_and_combat:kamath"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.3,
+    "armormultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:draugr_boss"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 120,
+    "damagemultiply": 1.6,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:returning_knight"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 80,
+    "damagemultiply": 1.8,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:night_shade"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 100,
+    "damagemultiply": 1.9,
+    "armormultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:moonknight"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 80,
+    "damagemultiply": 1.9,
+    "armormultiply": 2.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:day_stalker"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 88,
+    "damagemultiply": 2.0,
+    "armormultiply": 2.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:night_prowler"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 110,
+    "damagemultiply": 2.0,
+    "armormultiply": 2.2,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "soulsweapons:chaos_monarch"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 135,
+    "damagemultiply": 2.2,
+    "armormultiply": 2.4,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "terramity:virtue"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 2.0,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "terramity:ultra_sniffer"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 0.7,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "darkdoppelganger:dark_doppelganger"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 75,
+    "damagemultiply": 1.8,
+    "armormultiply": 1.5,
+    "firstjoin": true
+  },
+  {
+    "mob": [
+      "macabre:kusozu_fetus"
+    ],
+    "when": "onjoin",
+    "result": "default",
+    "healthmultiply": 12,
+    "damagemultiply": 1.4,
+    "firstjoin": true
   }
 ]

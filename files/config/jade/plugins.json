@@ -72,6 +72,9 @@
     "maid": true,
     "shrine_lamp": true
   },
+  "supplementaries": {
+    "hat_stand": true
+  },
   "jade": {
     "coordinates.rel": false,
     "distance": false,

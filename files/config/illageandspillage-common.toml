@@ -72,7 +72,7 @@
 		#Spiritcaller's max health
 		#Requires game restart
 		#Default: 160.0
-		spiritcaller_health = 160.0
+		spiritcaller_health = 9000.0
 		#How many Spiritcallers each wave
 		#Requires game restart
 		#Must have no more and no less than 8 integers
@@ -100,11 +100,11 @@
 		#Freakager's max health
 		#Requires game restart
 		#Default: 160.0
-		freakager_health = 160.0
+		freakager_health = 9500.0
 		#Ragno's max health
 		#Requires game restart
 		#Default: 180.0
-		ragno_health = 180.0
+		ragno_health = 10500.0
 		#How many Freakagers each wave
 		#Requires game restart
 		#Must have no more and no less than 8 integers
@@ -125,7 +125,7 @@
 		#Magispeller's max health
 		#Requires game restart
 		#Default: 250.0
-		magispeller_health = 250.0
+		magispeller_health = 12000.0
 		#How many Magispellers each wave
 		#Requires game restart
 		#Must have no more and no less than 8 integers
@@ -248,21 +248,21 @@
 		#The Spiritcaller's damage will be multiplied by this number
 		#Only applies when Nightmare Mode is enabled
 		#Default: 2.5
-		spiritcaller_damage_multiplier = 2.5
+		spiritcaller_damage_multiplier = 1.6
 
 	["Nightmare Mode"."Freakager & Ragno settings"]
 		#The Freakager's damage will be multiplied by this number
 		#Only applies when Nightmare Mode is enabled
 		#Default: 2.5
-		freakager_damage_multiplier = 2.5
+		freakager_damage_multiplier = 1.6
 		#Ragno's damage will be multiplied by this number
 		#Only applies when Nightmare Mode is enabled
 		#Default: 5.0
-		ragno_damage_multiplier = 5.0
+		ragno_damage_multiplier = 2.0
 
 	["Nightmare Mode"."Magispeller settings"]
 		#The Magispeller's damage will be multiplied by this number
 		#Only applies when Nightmare Mode is enabled
 		#Default: 2.5
-		magispeller_damage_multiplier = 2.5
+		magispeller_damage_multiplier = 1.8
 

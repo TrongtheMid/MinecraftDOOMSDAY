@@ -618,7 +618,7 @@
   "old_champions_remains_is_fire_immune": true,
   "old_champions_remains_is_undead": true,
   "old_champions_remains_group_type": "UNDEAD",
-  "frenzied_shade_health": 100.0,
+  "frenzied_shade_health": 300.0,
   "frenzied_shade_damage_modifier": 1.0,
   "frenzied_shade_cooldown": 10,
   "frenzied_shade_xp": 400,
