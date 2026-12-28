@@ -30,7 +30,7 @@
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 8;
+var DD_BC_CFG_VER = 9;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
@@ -45,7 +45,7 @@ var DD_BC_DEFAULTS = {
     antiHealDurationMs: 3000, // 3 giây giảm hồi/hút máu
     antiHealKeep1: 0.30,    // Tầng 1: còn 30% hồi máu (giảm 70%)
     antiHealKeep2: 0.10,    // Tầng 2+: còn 10% hồi máu (giảm 90%)
-    killHealPct: 0.08,      // Hồi 8% máu tối đa cho Boss khi giết được 1 người chơi (đã hạ từ 15% cho tổ đội 4 người)
+    killHealPct: 0.15,      // Hồi 15% máu tối đa cho Boss khi giết được 1 người chơi
     killCreditWindowMs: 10000, // 10 giây tính công giết nếu người chơi chết do lửa/chảy máu sau đòn Boss
     meleeDmgCap: 1111.0,    // Trần sát thương tối đa 1,111 HP / đòn cho vũ khí cận chiến của người chơi
     pctDmgCap: 0.01,        // Trần phần sát thương CỘNG THÊM theo % máu: tối đa 1.0% maxHP / đòn (giữ nguyên dame vũ khí)

@@ -177,7 +177,7 @@ function computeCurrentObjective(server) {
 
     // II. MINE CELLS (2)
     if (!isDone(p, "w2_concierge")) return { accent: "#FF10B981", stage: "II. MINE CELLS (1/2)", title: "Hạ The Concierge — Cầu Đen", line1: "• La bàn: minecells:overworld_portal", line2: "• Tiến vào Black Bridge (~32.4k HP)", line3: "" };
-    if (!isDone(p, "w2_conjunctivius")) return { accent: "#FF10B981", stage: "II. MINE CELLS (2/2)", title: "Hạ Conjunctivius — Vực Sâu", line1: "• Xuống Insufferable Crypt (~40k HP)", line2: "• Đoạt Boss Stem Cell mở Nether!", line3: "" };
+    if (!isDone(p, "w2_conjunctivius")) return { accent: "#FF10B981", stage: "II. MINE CELLS (2/2)", title: "Hạ Conjunctivius — Vực Sâu", line1: "• Xuống Insufferable Crypt (~44k HP)", line2: "• Đoạt Boss Stem Cell mở Nether!", line3: "" };
 
     // III. THE NETHER (6)
     if (!isDone(p, "w3_wither")) return { accent: "#FFFF7733", stage: "III. THE NETHER (1/6)", title: "Hạ The Wither — Khô Héo", line1: "• Triệu hồi bằng 3 đầu Wither Skull", line2: "• Mốc mở đầu Địa Ngục (~45k HP)", line3: "" };
@@ -187,14 +187,14 @@ function computeCurrentObjective(server) {
     if (!isDone(p, "w3_gundalf")) return { accent: "#FFFF7733", stage: "III. THE NETHER (6/6)", title: "Hạ Archmage Gundalf — Hợp Thể", line1: "• Trùm cuối Địa Ngục Nether (~72k HP)", line2: "• Hạ xong sẽ mở đường lên The Aether!", line3: "" };
 
     // IV. THE AETHER (4)
-    if (!isDone(p, "w4_slider")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (1/4)", title: "Hạ Slider — Đền Đồng Aether", line1: "• Dựng cổng Glowstone + Xô nước", line2: "• Dùng cúp đánh Slider (~36k HP)", line3: "" };
-    if (!isDone(p, "w4_valkyrie")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (2/4)", title: "Hạ Valkyrie Queen — Đền Bạc", line1: "• Gom 10 Victory Medal tại Silver Dungeon", line2: "• Khiêu chiến Nữ Hoàng (~48k HP)", line3: "" };
-    if (!isDone(p, "w4_sun_spirit")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (3/4)", title: "Hạ Sun Spirit — Đền Vàng", line1: "• Phản cầu băng phá khiên lửa", line2: "• Gold Dungeon (~56k HP)", line3: "" };
+    if (!isDone(p, "w4_slider")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (1/4)", title: "Hạ Slider — Đền Đồng Aether", line1: "• Dựng cổng Glowstone + Xô nước", line2: "• Dùng cúp đánh Slider (~44k HP)", line3: "" };
+    if (!isDone(p, "w4_valkyrie")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (2/4)", title: "Hạ Valkyrie Queen — Đền Bạc", line1: "• Gom 10 Victory Medal tại Silver Dungeon", line2: "• Khiêu chiến Nữ Hoàng (~54k HP)", line3: "" };
+    if (!isDone(p, "w4_sun_spirit")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (3/4)", title: "Hạ Sun Spirit — Đền Vàng", line1: "• Phản cầu băng phá khiên lửa", line2: "• Gold Dungeon (~62k HP)", line3: "" };
     if (!isDone(p, "w4_aether_dragon")) return { accent: "#FF55FFFF", stage: "IV. THE AETHER (4/4)", title: "Hạ Aether Dragon — Rồng Thiên Giới", line1: "• La bàn: aether_dragon:dragon_aether", line2: "• Trùm cuối Thiên Giới (~76k HP)", line3: "" };
 
     // V. THE END (2)
     if (!isDone(p, "w5_trial_guardian")) return { accent: "#FFAA55FF", stage: "V. THE END (1/2)", title: "Hạ Trial Guardian — Khảo Nghiệm", line1: "• La bàn: terramity:trial_spire (Biển)", line2: "• Cắm Spire Key ở tầng hầm (~64k HP)", line3: "" };
-    if (!isDone(p, "w5_ender_dragon")) return { accent: "#FFAA55FF", stage: "V. THE END (2/2)", title: "Hạ Ender Dragon — Rồng Hư Không", line1: "• La bàn: minecraft:stronghold → The End", line2: "• Hạ Rồng (~72k HP) mở Khu Vực VI!", line3: "" };
+    if (!isDone(p, "w5_ender_dragon")) return { accent: "#FFAA55FF", stage: "V. THE END (2/2)", title: "Hạ Ender Dragon — Rồng Hư Không", line1: "• La bàn: minecraft:stronghold → The End", line2: "• Hạ Rồng (~84k HP) mở Khu Vực VI!", line3: "" };
 
     // VI. ĐẠI LỤC THỨC TỈNH — TAM ĐẠI CHIẾN TUYẾN (3 Ổ KHÓA)
     const lockA = isDone(p, "w6_kamath");

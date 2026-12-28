@@ -3672,7 +3672,7 @@
 				"&e▶ Cách vào & triệu hồi:"
 				"&7  1. Từ &fPrisoner's Quarters &7(hoặc qua hầm cống/Ramparts), tìm cổng dẫn xuống &eInsufferable Crypt&7."
 				"&7  2. Tiến vào phòng giam đáy hầm (dùng &eConjunctivius Respawn Rune &7tại trụ nếu muốn gọi lại)."
-				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Phá nhanh xúc tu mỗi khi Boss tạo khiên bất tử; rơi &eBoss Stem Cell &fmở The Nether!"
+				"&c▶ Lưu ý: &f~44,000 HP (Expert) — Phá nhanh xúc tu mỗi khi Boss tạo khiên bất tử; rơi &eBoss Stem Cell &fmở The Nether!"
 			]
 			icon: "minecells:boss_stem_cell"
 			id: "6A913A272F8EFC16"
@@ -3706,7 +3706,7 @@
 			]
 			shape: "hexagon"
 			size: 1.4d
-			subtitle: "Trùm Khu Vực II • Mine Cells (~40k HP)"
+			subtitle: "Trùm Khu Vực II • Mine Cells (~44k HP)"
 			tasks: [{
 				entity: "minecells:conjunctivius"
 				icon: "minecells:boss_stem_cell"
@@ -4341,7 +4341,7 @@
 				"&e▶ Cách đánh thức:"
 				"&7  1. Tìm cửa hang Bronze Dungeon trên sườn đảo mây, vào phòng boss cuối cùng."
 				"&7  2. Dùng &eCúp (Pickaxe) &fđập vào khối đá Slider để đánh thức!"
-				"&c▶ Lưu ý: &f~36,000 HP (Expert) — &eCHỈ Cúp (Pickaxe) mới gây sát thương lên Slider&f!"
+				"&c▶ Lưu ý: &f~44,000 HP (Expert) — &eCHỈ Cúp (Pickaxe) mới gây sát thương lên Slider&f!"
 			]
 			icon: "aether:bronze_dungeon_key"
 			id: "7827AF4EE344DFE9"
@@ -4375,7 +4375,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • The Aether (~36k HP)"
+			subtitle: "Chính • The Aether (~44k HP)"
 			tasks: [{
 				entity: "aether:slider"
 				icon: "aether:bronze_dungeon_key"
@@ -4398,7 +4398,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Đánh các chiến binh Valkyrie trong Silver Dungeon thu thập đủ &e10 Victory Medal&7."
 				"&7  2. Lên tầng ngai vàng, cầm 10 huy chương &fChuột Phải nói chuyện với Valkyrie Queen &7và chọn khiêu chiến."
-				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Hay dịch chuyển tức thời & bắn cầu sấm."
+				"&c▶ Lưu ý: &f~54,000 HP (Expert) — Hay dịch chuyển tức thời & bắn cầu sấm."
 			]
 			icon: "aether:silver_dungeon_key"
 			id: "05408A420C798F39"
@@ -4432,7 +4432,7 @@
 			]
 			shape: "octagon"
 			size: 1.24d
-			subtitle: "Chính • The Aether (~48k HP)"
+			subtitle: "Chính • The Aether (~54k HP)"
 			tasks: [{
 				entity: "aether:valkyrie_queen"
 				icon: "aether:silver_dungeon_key"
@@ -4455,7 +4455,7 @@
 				"&e▶ Cách đánh thức:"
 				"&7  1. Tìm đường vào hang dung nham bên trong hòn đảo cây vàng Gold Dungeon."
 				"&7  2. &fChuột Phải nói chuyện với Sun Spirit &7để bắt đầu trận đấu."
-				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Boss miễn nhiễm sát thương lửa! &bĐánh phản lại Cầu Băng (Ice Ball) &fvào người nó để gây sát thương!"
+				"&c▶ Lưu ý: &f~62,000 HP (Expert) — Boss miễn nhiễm sát thương lửa! &bĐánh phản lại Cầu Băng (Ice Ball) &fvào người nó để gây sát thương!"
 			]
 			icon: "aether:gold_dungeon_key"
 			id: "0D513C3A938E0803"
@@ -4488,7 +4488,7 @@
 			]
 			shape: "octagon"
 			size: 1.26d
-			subtitle: "Chính • The Aether (~56k HP)"
+			subtitle: "Chính • The Aether (~62k HP)"
 			tasks: [{
 				entity: "aether:sun_spirit"
 				icon: "aether:gold_dungeon_key"
@@ -4839,7 +4839,7 @@
 				"&e▶ Cách vào:"
 				"&7  1. Ở Overworld, dùng &eLa Bàn Cổ &ftìm &eminecraft:stronghold&7."
 				"&7  2. Lắp đủ &e12 Eye of Ender &7vào khung End Portal rồi nhảy xuống The End."
-				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Phá hết End Crystal trên các cột Obsidian trước khi dồn sát thương!"
+				"&c▶ Lưu ý: &f~84,000 HP (Expert) — Phá hết End Crystal trên các cột Obsidian trước khi dồn sát thương!"
 			]
 			icon: "minecraft:dragon_head"
 			id: "2185F61F65353E3D"
@@ -4874,7 +4874,7 @@
 			]
 			shape: "rsquare"
 			size: 1.75d
-			subtitle: "Trùm Khu Vực V • The End | Minecraft (~72k HP)"
+			subtitle: "Trùm Khu Vực V • The End | Minecraft (~84k HP)"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
 				icon: "minecraft:dragon_head"
@@ -4942,7 +4942,7 @@
 				"&7  1. Đặt &e1 khối Purpur Pillar &7xuống đất tại The End."
 				"&7  2. Đặt &e1 bông Chorus Flower &7lên ngay mặt trên của khối Purpur Pillar."
 				"&7  3. Cầm &eEye of Ender&7, giữ &fShift + Chuột Phải &7vào khối Purpur Pillar → Brood Eetle giáng lâm!"
-				"&c▶ Lưu ý: &f~54,000 HP (Expert) — Phá nhanh trứng bọ trên mặt đất để tránh bị vây."
+				"&c▶ Lưu ý: &f~60,000 HP (Expert) — Phá nhanh trứng bọ trên mặt đất để tránh bị vây."
 			]
 			icon: "endergetic:eetle_egg"
 			id: "520852EC35C2D7B1"
@@ -4976,7 +4976,7 @@
 			]
 			shape: "diamond"
 			size: 0.8d
-			subtitle: "Phụ The End • Endergetic (~54k HP)"
+			subtitle: "Phụ The End • Endergetic (~60k HP)"
 			tasks: [{
 				entity: "endergetic:brood_eetle"
 				icon: "endergetic:eetle_egg"
@@ -5227,7 +5227,7 @@
 				"&e▶ Cách gặp:"
 				"&7  1. Boss xuất hiện sẵn ngay trong khu mộ &eChampion's Graves&7."
 				"&7  2. Áp sát hoặc tấn công để bắt đầu giao chiến."
-				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Ngay khi gục ngã sẽ tự triệu hồi Phase 2: &6Frenzied Shade &f(Boss Phụ)!"
+				"&c▶ Lưu ý: &f~64,000 HP (Expert) — Ngay khi gục ngã sẽ tự triệu hồi Phase 2: &6Frenzied Shade &f(Boss Phụ)!"
 			]
 			icon: "soulsweapons:nightfall"
 			id: "225360B45D29C4B1"
@@ -5261,7 +5261,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính 6B • Soulslike (~48k HP)"
+			subtitle: "Chính 6B • Soulslike (~64k HP)"
 			tasks: [{
 				entity: "soulsweapons:draugr_boss"
 				icon: "soulsweapons:nightfall"
@@ -5739,7 +5739,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tìm và đánh bại &eOld Champion's Remains &7(soulsweapons:draugr_boss) ở Champion's Graves."
 				"&7  2. &fFrenzied Shade sẽ tự động xuất hiện ngay lập tức làm Phase 2 &7sau khi Old Champion ngã xuống!"
-				"&c▶ Lưu ý: &f~60,000 HP (Expert) — Đòn chém liên hoàn rất nhanh, canh nhịp đỡ/né."
+				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Đòn chém liên hoàn rất nhanh, canh nhịp đỡ/né."
 			]
 			icon: "soulsweapons:frenzied_shade_disc"
 			id: "57A9CCA5C9230C14"
@@ -5774,7 +5774,7 @@
 			]
 			shape: "diamond"
 			size: 0.82d
-			subtitle: "Phụ Hậu Chiến • Soulslike (~60k HP)"
+			subtitle: "Phụ Hậu Chiến • Soulslike (~72k HP)"
 			tasks: [{
 				entity: "soulsweapons:night_shade"
 				icon: "soulsweapons:frenzied_shade_disc"
@@ -6253,7 +6253,7 @@
 				"&b▶ Vị trí: &fCõi &4Macabre &f— khám phá mặt đất các quần xã (&erotting_field, decaying_meadow, deathless_valley, gloom_forest, teething_forest...&f) tìm &eKusozu Shrine&f."
 				"&e▶ Cách triệu hồi:"
 				"&7  • Tiến lại gần bàn tế &eKusozu Altar &7bên trong miếu và bấm &fChuột Phải &7để đánh thức!"
-				"&c▶ Lưu ý: &f~52,000 HP (Expert) — Sức mạnh thay đổi theo cấp tiến độ Macabre của bạn."
+				"&c▶ Lưu ý: &f~78,000 HP (Expert) — Sức mạnh thay đổi theo cấp tiến độ Macabre của bạn."
 			]
 			icon: "macabre:kusozu_altar"
 			id: "448A3CCAD7931113"
@@ -6288,7 +6288,7 @@
 			]
 			shape: "diamond"
 			size: 0.8d
-			subtitle: "Phụ Macabre • Miếu Kusozu (~52k HP)"
+			subtitle: "Phụ Macabre • Miếu Kusozu (~78k HP)"
 			tasks: [{
 				entity: "macabre:kusozu_fetus"
 				icon: "macabre:kusozu_altar"
@@ -6309,7 +6309,7 @@
 				"&b▶ Vị trí: &fCõi &4Macabre &f— các hầm ngục tự nhiên (&eBig Bad Dungeon, Pyramid Labyrinth, Tower Dungeon, Dungeon Boss Room&f)."
 				"&e▶ Cách gặp:"
 				"&7  • Tiến sâu vào phòng Boss trong các hầm ngục trên mặt đất/lòng đất Macabre — Boss sẽ tự xuất hiện khi bạn lại gần!"
-				"&c▶ Lưu ý: &f~42,000 HP (Expert) — &eBắt buộc săn để lấy Root of Infestation &ftriệu hồi 5 Boss Chính Macabre!"
+				"&c▶ Lưu ý: &f~83,000 HP (Expert) — &eBắt buộc săn để lấy Root of Infestation &ftriệu hồi 5 Boss Chính Macabre!"
 			]
 			icon: "macabre:hollowman_wave"
 			id: "3FA751D6A0B4E593"
@@ -6343,7 +6343,7 @@
 			]
 			shape: "diamond"
 			size: 0.82d
-			subtitle: "Phụ Macabre • Dị Thể Đêm Trường (~42k HP)"
+			subtitle: "Phụ Macabre • Dị Thể Đêm Trường (~83k HP)"
 			tasks: [{
 				entity: "macabre:the_hollow_man"
 				icon: "macabre:hollowman_wave"

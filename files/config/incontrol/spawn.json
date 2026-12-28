@@ -941,7 +941,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 12,
-    "damagemultiply": 1.0,
+    "damagemultiply": 1.8,
     "firstjoin": true
   },
   {
@@ -973,7 +973,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 48,
-    "damagemultiply": 1.3,
+    "damagemultiply": 1.8,
     "armormultiply": 1.3,
     "firstjoin": true
   },
@@ -995,7 +995,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 54,
-    "damagemultiply": 1.8,
+    "damagemultiply": 2.3,
     "firstjoin": true
   },
   {
@@ -1004,8 +1004,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 50,
-    "damagemultiply": 1.5,
+    "healthmultiply": 55,
+    "damagemultiply": 2.3,
     "firstjoin": true
   },
   {
@@ -1026,7 +1026,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 75,
-    "damagemultiply": 1.4,
+    "damagemultiply": 2.0,
     "firstjoin": true
   },
   {
@@ -1047,7 +1047,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 26,
-    "damagemultiply": 1.5,
+    "damagemultiply": 2.2,
     "armormultiply": 1.5,
     "firstjoin": true
   },
@@ -1068,8 +1068,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 45,
-    "damagemultiply": 1.25,
+    "healthmultiply": 55,
+    "damagemultiply": 2.0,
     "firstjoin": true
   },
   {
@@ -1078,8 +1078,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 48,
-    "damagemultiply": 1.4,
+    "healthmultiply": 54,
+    "damagemultiply": 1.9,
     "firstjoin": true
   },
   {
@@ -1099,7 +1099,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 48,
-    "damagemultiply": 1.4,
+    "damagemultiply": 2.1,
     "firstjoin": true
   },
   {
@@ -1108,8 +1108,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 56,
-    "damagemultiply": 1.5,
+    "healthmultiply": 62,
+    "damagemultiply": 2.3,
     "firstjoin": true
   },
   {
@@ -1119,7 +1119,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 130,
-    "damagemultiply": 1.6,
+    "damagemultiply": 2.3,
     "firstjoin": true
   },
   {
@@ -1139,8 +1139,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 90,
-    "damagemultiply": 1.6,
+    "healthmultiply": 100,
+    "damagemultiply": 2.2,
     "armormultiply": 2.0,
     "firstjoin": true
   },
@@ -1162,7 +1162,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 68,
-    "damagemultiply": 1.8,
+    "damagemultiply": 2.8,
     "armormultiply": 1.6,
     "firstjoin": true
   },
@@ -1172,8 +1172,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 180,
-    "damagemultiply": 2.2,
+    "healthmultiply": 210,
+    "damagemultiply": 2.8,
     "armormultiply": 2.0,
     "armortoughnessmultiply": 2.0,
     "firstjoin": true
@@ -1217,8 +1217,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 120,
-    "damagemultiply": 1.6,
+    "healthmultiply": 160,
+    "damagemultiply": 2.3,
     "armormultiply": 2.0,
     "firstjoin": true
   },
@@ -1239,8 +1239,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 100,
-    "damagemultiply": 1.9,
+    "healthmultiply": 120,
+    "damagemultiply": 2.5,
     "armormultiply": 2.0,
     "firstjoin": true
   },
@@ -1295,7 +1295,7 @@
     "when": "onjoin",
     "result": "default",
     "healthmultiply": 1.0,
-    "damagemultiply": 2.0,
+    "damagemultiply": 2.8,
     "firstjoin": true
   },
   {
@@ -1325,8 +1325,8 @@
     ],
     "when": "onjoin",
     "result": "default",
-    "healthmultiply": 12,
-    "damagemultiply": 1.4,
+    "healthmultiply": 18,
+    "damagemultiply": 1.7,
     "firstjoin": true
   },
   {
@@ -1358,5 +1358,55 @@
     "result": "default",
     "healthmultiply": 1.0,
     "damagemultiply": 0.75
+  },
+  {
+    "mob": [
+      "illageandspillage:spiritcaller"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.6
+  },
+  {
+    "mob": [
+      "illageandspillage:freakager"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.6
+  },
+  {
+    "mob": [
+      "illageandspillage:ragno"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.4
+  },
+  {
+    "mob": [
+      "illageandspillage:magispeller"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 1.0,
+    "damagemultiply": 1.8
+  },
+  {
+    "mob": [
+      "macabre:the_hollow_man"
+    ],
+    "when": "onjoin",
+    "firstjoin": true,
+    "result": "default",
+    "healthmultiply": 2.0,
+    "damagemultiply": 1.3
   }
 ]

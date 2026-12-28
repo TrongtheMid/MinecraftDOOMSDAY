@@ -110,7 +110,7 @@
 	bossHealthMultiplier = 36.0
 	#Multiplier on damage bosses and their minions/projectiles deal to players.
 	#Range: 0.0 ~ 1000.0
-	bossDamageMultiplier = 3.2
+	bossDamageMultiplier = 3.6
 	#After a boss uses an ability it waits this long before the next (ticks, 20 = 1 s).
 	#Range: 0 ~ 600
 	abilityCooldownTicks = 30
