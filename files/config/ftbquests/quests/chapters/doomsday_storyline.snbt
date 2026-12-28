@@ -1629,7 +1629,7 @@
 			height: 0.88d
 			hover: [
 				"&4&lKHU VỰC VII — MACABRE: CÕI THỊT ÁC MỘNG"
-				"&7Giai đoạn: Ác Mộng Cuối Cùng (39k – 174k HP Expert)"
+				"&7Giai đoạn: Ác Mộng Cuối Cùng (227k – 2.42M HP Master)"
 				"&f6 Boss Chính: Morphegor → Valamon → Gomoria → Baal → Gargamaw"
 				"&c☠ TRÙM CUỐI: DEAD GOD — CHÚA TỂ ÁC MỘNG ☠"
 			]
@@ -5135,7 +5135,7 @@
 				"&7  2. Tìm quần xã &emacabre:crawling_field &7(dùng Nature's Compass hoặc đi khám phá)."
 				"&e▶ Cách triệu hồi:"
 				"&7  • Tìm &eTượng Morphegor (False Idol) &7→ &fChuột Phải bằng Root of Infestation &7(rơi từ &eThe Hollow Man &7trong hầm ngục Macabre)."
-				"&c▶ Lưu ý: &f~39,000 HP (Expert) — Rơi &4Morphegor Heart &f(1/5 trái tim gọi Dead God)."
+				"&c▶ Lưu ý: &f~162k HP (Expert) / ~227k HP (Master) — Rơi &4Morphegor Heart &f(1/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:morphegor_heart"
 			id: "A1913A2A581787A7"
@@ -5170,7 +5170,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • Macabre (1/6 • ~39k HP)"
+			subtitle: "Chính • Macabre (1/6 • ~227k HP Master)"
 			tasks: [{
 				entity: "macabre:morphegor_split"
 				icon: "macabre:morphegor_heart"
@@ -5193,7 +5193,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tìm &eTượng Valamon &7tại quần xã Deathless Valley."
 				"&7  2. Cầm &eRoot of Infestation &fChuột Phải &7lên tượng để đánh thức!"
-				"&c▶ Lưu ý: &f~74,000 HP (Expert) — Rơi &4Valamon Heart &f(2/5 trái tim gọi Dead God)."
+				"&c▶ Lưu ý: &f~232k HP (Expert) / ~325k HP (Master) — Rơi &4Valamon Heart &f(2/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:valamon_heart"
 			id: "506DA5004FCBAD69"
@@ -5228,7 +5228,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • Macabre (2/6 • ~74k HP)"
+			subtitle: "Chính • Macabre (2/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:valamon"
 				icon: "macabre:valamon_heart"
@@ -5251,7 +5251,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tìm &eTượng Gomoria &7tại quần xã Mortem Swamp."
 				"&7  2. Cầm &eRoot of Infestation &fChuột Phải &7lên tượng để đánh thức!"
-				"&c▶ Lưu ý: &f~74,000 HP (Expert) — Rơi &4Gomoria Heart &f(3/5 trái tim gọi Dead God)."
+				"&c▶ Lưu ý: &f~232k HP (Expert) / ~325k HP (Master) — Rơi &4Gomoria Heart &f(3/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:gomoria_heart"
 			id: "D1E89479BA89D4CA"
@@ -5285,7 +5285,7 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			subtitle: "Chính • Macabre (3/6 • ~74k HP)"
+			subtitle: "Chính • Macabre (3/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:gomoria"
 				icon: "macabre:gomoria_heart"
@@ -5308,7 +5308,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tìm &eTượng Baal &7giữa rừng răng nanh Teething Forest."
 				"&7  2. Cầm &eRoot of Infestation &fChuột Phải &7lên tượng để triệu hồi!"
-				"&c▶ Lưu ý: &f~57,400 HP (Expert) — Thoát khỏi vòng hút xoáy trước khi nổ; rơi &4Baal Heart &f(4/5)."
+				"&c▶ Lưu ý: &f~199k HP (Expert) / ~278k HP (Master) — Thoát khỏi vòng hút xoáy trước khi nổ; rơi &4Baal Heart &f(4/5)."
 			]
 			icon: "macabre:baal_heart"
 			id: "C6FFB88A8CDB4895"
@@ -5342,7 +5342,7 @@
 			]
 			shape: "octagon"
 			size: 1.25d
-			subtitle: "Chính • Macabre (4/6 • ~57.4k HP)"
+			subtitle: "Chính • Macabre (4/6 • ~278k HP Master)"
 			tasks: [{
 				entity: "macabre:baal"
 				icon: "macabre:baal_heart"
@@ -5365,7 +5365,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Leo lên vùng núi &eMountain Maw &7tìm Tượng Gargamaw."
 				"&7  2. Cầm &eRoot of Infestation &fChuột Phải &7lên tượng để triệu hồi!"
-				"&c▶ Lưu ý: &f~70,800 HP (Expert) — Rơi &4Gargamaw Heart &f(đủ 5/5 trái tim ghép Perturbation!)."
+				"&c▶ Lưu ý: &f~226k HP (Expert) / ~316k HP (Master) — Rơi &4Gargamaw Heart &f(đủ 5/5 trái tim ghép Perturbation!)."
 			]
 			icon: "macabre:gargamaw_heart"
 			id: "9E79C9D4ECA22ABE"
@@ -5399,7 +5399,7 @@
 			]
 			shape: "octagon"
 			size: 1.25d
-			subtitle: "Chính • Macabre (5/6 • ~70.8k HP)"
+			subtitle: "Chính • Macabre (5/6 • ~316k HP Master)"
 			tasks: [{
 				entity: "macabre:gargamaw"
 				icon: "macabre:gargamaw_heart"
@@ -5422,7 +5422,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Thu thập đủ &e5 Trái Tim Sứ Giả &7(Morphegor, Valamon, Gomoria, Baal, Gargamaw) + &e4× Abhorrent&7."
 				"&7  2. Ghép thành &4Perturbation &7→ tập hợp cả tổ đội rồi bấm &fChuột Phải Perturbation&7!"
-				"&c▶ Cảnh báo: &f~174,000 HP (Expert) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
+				"&c▶ Cảnh báo: &f~1.73M HP (Expert) / ~2.42M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
 			]
 			icon: "macabre:perturbation"
 			id: "6DCBE2AEF611539C"
@@ -5457,7 +5457,7 @@
 			]
 			shape: "rsquare"
 			size: 1.75d
-			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~174k HP)"
+			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~2.42M HP Master)"
 			tasks: [{
 				entity: "macabre:dead_god"
 				icon: "macabre:perturbation"

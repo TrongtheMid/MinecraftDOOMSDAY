@@ -229,7 +229,7 @@ function computeCurrentObjective(server) {
     if (!isDone(p, "w7_gomoria")) return { accent: "#FFFF5555", stage: "VII. MACABRE (3/6)", title: "Hạ Gomoria — Sứ Giả 3", line1: "• Biome: macabre:mortem_swamp", line2: "• Root of Infestation lên tượng Gomoria", line3: "" };
     if (!isDone(p, "w7_baal")) return { accent: "#FFFF5555", stage: "VII. MACABRE (4/6)", title: "Hạ Baal — Giai Đoạn Cuối", line1: "• Biome: macabre:teething_forest", line2: "• Root of Infestation lên tượng Baal", line3: "" };
     if (!isDone(p, "w7_gargamaw")) return { accent: "#FFFF5555", stage: "VII. MACABRE (5/6)", title: "Hạ Gargamaw — Sứ Giả 5", line1: "• Biome: macabre:mountain_maw", line2: "• Sứ giả cuối trước Trùm Cuối!", line3: "" };
-    if (!isDone(p, "w7_dead_god")) return { accent: "#FFFF2222", stage: "VII. MACABRE — TRẬN CUỐI (6/6)", title: "Hạ ☠ DEAD GOD ☠", line1: "• Ghép Perturbation từ 5 trái tim boss", line2: "• Giữ đội hình chặt (~174k HP Expert)!", line3: "• Giành lại bình minh cho Lục Giới" };
+    if (!isDone(p, "w7_dead_god")) return { accent: "#FFFF2222", stage: "VII. MACABRE — TRẬN CUỐI (6/6)", title: "Hạ ☠ DEAD GOD ☠", line1: "• Ghép Perturbation từ 5 trái tim boss", line2: "• Giữ đội hình chặt (~2.42M HP Master)!", line3: "• Giành lại bình minh cho Lục Giới" };
 
     return {
         accent: "#FFFFD700",
