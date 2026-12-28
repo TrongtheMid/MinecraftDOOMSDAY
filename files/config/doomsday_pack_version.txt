@@ -1,3 +1,3 @@
-version=2026.12.28.2104
-released_at=2026-12-28 21:04:09
-note=Nâng máu 5 Sứ Giả Macabre x2 và Trùm Cuối Dead God x8
+version=2026.12.28.2115
+released_at=2026-12-28 21:15:12
+note=Sửa lỗi đứt dây nối FTB Quests, vẽ lại giao diện Sách Nhiệm Vụ: Boss Phụ bên trái, Boss Chính bên phải thẳng hàng khoa học

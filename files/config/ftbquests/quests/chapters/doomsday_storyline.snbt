@@ -1,5 +1,5 @@
 {
-	autofocus_id: "3B307D6474934C29"
+	autofocus_id: "2AA4A358861632BC"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "doomsday_storyline"
@@ -8,13 +8,13 @@
 	id: "684569DA9D19C128"
 	images: [
 		{
-			color: 0
+			color: 592141
 			height: 260.0d
-			image: "minecraft:block/black_stained_glass"
+			image: "minecraft:block/black_concrete"
 			order: -10
 			rotation: 0.0d
 			width: 260.0d
-			x: 3.0d
+			x: -2.3d
 			y: 6.0d
 		}
 		{
@@ -24,9 +24,9 @@
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 40.6d
-			x: 2.9d
-			y: -25.2d
+			width: 41.0d
+			x: -2.3d
+			y: -25.8d
 		}
 		{
 			alpha: 215
@@ -35,471 +35,371 @@
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 40.6d
-			x: 2.9d
-			y: 33.6d
+			width: 41.0d
+			x: -2.3d
+			y: 35.6d
 		}
 		{
-			alpha: 180
+			alpha: 185
 			color: 16766720
-			height: 58.8d
+			height: 61.4d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.18d
-			x: -17.4d
-			y: 4.2d
+			x: -22.8d
+			y: 4.9d
 		}
 		{
-			alpha: 180
+			alpha: 185
 			color: 16766720
-			height: 58.8d
+			height: 61.4d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.18d
-			x: 23.2d
-			y: 4.2d
+			x: 18.2d
+			y: 4.9d
 		}
 		{
-			alpha: 210
+			alpha: 215
 			color: 16766720
-			height: 1.3d
+			height: 1.35d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.3d
-			x: -17.4d
-			y: -25.2d
+			width: 1.35d
+			x: -22.8d
+			y: -25.8d
 		}
 		{
-			alpha: 210
-			color: 0
-			height: 0.9d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 240
+			color: 592141
+			height: 0.92d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 0.9d
-			x: -17.4d
-			y: -25.2d
+			width: 0.92d
+			x: -22.8d
+			y: -25.8d
 		}
 		{
-			alpha: 210
+			alpha: 215
 			color: 16766720
-			height: 1.3d
+			height: 1.35d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.3d
-			x: -17.4d
-			y: 33.6d
+			width: 1.35d
+			x: -22.8d
+			y: 35.6d
 		}
 		{
-			alpha: 210
-			color: 0
-			height: 0.9d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 240
+			color: 592141
+			height: 0.92d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 0.9d
-			x: -17.4d
-			y: 33.6d
+			width: 0.92d
+			x: -22.8d
+			y: 35.6d
 		}
 		{
-			alpha: 210
+			alpha: 215
 			color: 16766720
-			height: 1.3d
+			height: 1.35d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.3d
-			x: 23.2d
-			y: -25.2d
+			width: 1.35d
+			x: 18.2d
+			y: -25.8d
 		}
 		{
-			alpha: 210
-			color: 0
-			height: 0.9d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 240
+			color: 592141
+			height: 0.92d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 0.9d
-			x: 23.2d
-			y: -25.2d
+			width: 0.92d
+			x: 18.2d
+			y: -25.8d
 		}
 		{
-			alpha: 210
+			alpha: 215
 			color: 16766720
-			height: 1.3d
+			height: 1.35d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.3d
-			x: 23.2d
-			y: 33.6d
+			width: 1.35d
+			x: 18.2d
+			y: 35.6d
 		}
 		{
-			alpha: 210
-			color: 0
-			height: 0.9d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 240
+			color: 592141
+			height: 0.92d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 0.9d
-			x: 23.2d
-			y: 33.6d
+			width: 0.92d
+			x: 18.2d
+			y: 35.6d
 		}
 		{
-			alpha: 95
+			alpha: 130
 			color: 16766720
-			height: 52.0d
+			height: 56.0d
 			image: "minecraft:block/white_stained_glass"
 			order: -7
 			rotation: 0.0d
-			width: 0.09d
-			x: 6.8d
+			width: 0.11d
+			x: -6.5d
 			y: 6.2d
 		}
 		{
-			alpha: 55
+			alpha: 180
 			height: 2.2d
-			image: "minecraft:block/yellow_stained_glass"
+			image: "minecraft:block/black_concrete"
 			order: -7
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -22.4d
-		}
-		{
-			alpha: 150
-			color: 0
-			height: 1.9d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 21.4d
-			x: -4.7d
-			y: -22.4d
-		}
-		{
-			alpha: 210
-			color: 16766720
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -23.5d
-		}
-		{
-			alpha: 210
-			color: 16766720
-			height: 0.1d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -21.3d
-		}
-		{
-			alpha: 55
-			height: 2.2d
-			image: "minecraft:block/orange_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -22.4d
-		}
-		{
-			alpha: 150
-			color: 0
-			height: 1.9d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
 			rotation: 0.0d
 			width: 13.8d
-			x: 14.5d
-			y: -22.4d
+			x: -14.1d
+			y: -23.0d
 		}
 		{
-			alpha: 210
+			alpha: 220
+			color: 1446930
+			height: 1.9d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 13.4d
+			x: -14.1d
+			y: -23.0d
+		}
+		{
+			alpha: 220
 			color: 16755200
-			height: 0.1d
+			height: 0.11d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -23.5d
+			width: 13.8d
+			x: -14.1d
+			y: -24.1d
 		}
 		{
-			alpha: 210
+			alpha: 220
 			color: 16755200
-			height: 0.1d
+			height: 0.11d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -21.3d
+			width: 13.8d
+			x: -14.1d
+			y: -21.9d
 		}
 		{
 			height: 0.95d
 			hover: [
-				"&6&l⚔ CỘT PHẢI: BOSS PHỤ THEO TỪNG THẾ GIỚI (26 BOSS)"
+				"&6&l⚔ CỘT TRÁI: BOSS PHỤ THEO TỪNG THẾ GIỚI (26 BOSS)"
 				"&7Mỗi Boss Phụ nằm ngang hàng đúng Thế Giới nơi nó xuất hiện!"
-				"&a• Không bị khóa cốt truyện — tự do săn bất cứ lúc nào"
-				"&e• 100% đều có thanh máu Boss & đã cân bằng máu/dame theo giai đoạn"
+				"&a• KHÔNG bị khóa cốt truyện — tự do săn bất cứ lúc nào"
+				"&e• 100% đều có thanh máu Boss & hướng dẫn tìm + triệu hồi chuẩn"
 				"&8(15 quái không thanh máu Boss đã chuyển thành quái thường)"
 			]
 			image: "minecraft:item/nether_star"
 			order: -1
 			rotation: 0.0d
 			width: 0.95d
-			x: 14.5d
-			y: -22.4d
+			x: -14.1d
+			y: -23.0d
+		}
+		{
+			alpha: 180
+			height: 2.2d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -23.0d
+		}
+		{
+			alpha: 225
+			color: 1578514
+			height: 1.9d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 21.8d
+			x: 5.3d
+			y: -23.0d
+		}
+		{
+			alpha: 230
+			color: 16766720
+			height: 0.11d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -24.1d
+		}
+		{
+			alpha: 230
+			color: 16766720
+			height: 0.11d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -21.9d
 		}
 		{
 			color: 16766720
-			height: 3.0d
+			height: 2.8d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -3
 			rotation: 0.0d
-			width: 3.0d
-			x: -4.7d
-			y: -22.4d
+			width: 2.8d
+			x: -2.4d
+			y: -23.0d
 		}
 		{
 			color: 16755200
-			height: 3.0d
+			height: 2.8d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -3
 			rotation: 45.0d
-			width: 3.0d
-			x: -4.7d
-			y: -22.4d
+			width: 2.8d
+			x: -2.4d
+			y: -23.0d
 		}
 		{
 			color: 16766720
-			height: 4.0d
+			height: 3.6d
 			image: "terramity:textures/entities/shadowflame_ring.png"
 			order: -4
 			rotation: 22.5d
-			width: 4.0d
-			x: -4.7d
-			y: -22.4d
+			width: 3.6d
+			x: -2.4d
+			y: -23.0d
 		}
 		{
-			height: 0.85d
+			height: 0.9d
 			hover: [
-				"&6&l✦ ASHFALL — BIÊN NIÊN SỬ LỤC GIỚI (7 KHU VỰC) ✦"
-				"&fTổng: &e62 Boss có thanh máu Boss &7(36 Chính + 26 Phụ)"
+				"&6&l✦ CỘT PHẢI: CỐT TRUYỆN CHÍNH LỤC GIỚI (36 BOSS • CÓ KHÓA) ✦"
+				"&c🔒 BẮT BUỘC đi đúng theo mũi tên nối để mở khóa Boss tiếp theo!"
+				"&7(Chưa hạ Boss trước sẽ bị khóa không thể triệu hồi / gây sát thương)"
 				"&aI. Overworld &7→ &2II. Mine Cells &7→ &cIII. The Nether"
-				"&7→ &bIV. The Aether &7→ &5V. The End &7→ &6VI. Đại Lục Thức Tỉnh &7→ &4VII. Macabre"
-				"&e⬡ Bát/Lục Giác: Boss Chính &7| &b◆ Kim Cương: Boss Phụ &7| &6⬟ Ngũ Giác: Tiểu Thuyết"
+				"&7→ &bIV. The Aether &7→ &5V. The End &7→ &6VI. 3 Ổ Khóa &7→ &4VII. Macabre"
+				"&e⬡ Bát/Lục Giác: Boss Chính &7| &b◆ Kim Cương (Trái): Boss Phụ &7| &6⬟ Ngũ Giác: Tiểu Thuyết"
 			]
 			image: "minecraft:item/filled_map"
 			order: -1
 			rotation: 0.0d
-			width: 0.85d
-			x: 0.5d
-			y: -22.4d
+			width: 0.9d
+			x: 7.2d
+			y: -23.0d
 		}
 		{
-			alpha: 62
-			height: 7.6d
-			image: "minecraft:block/lime_stained_glass"
+			alpha: 165
+			height: 7.4d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -15.5d
+			width: 13.8d
+			x: -14.1d
+			y: -15.6d
 		}
 		{
-			alpha: 145
-			color: 0
-			height: 7.28d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 210
+			color: 1315864
+			height: 7.08d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: -15.5d
+			width: 13.46d
+			x: -14.1d
+			y: -15.6d
 		}
 		{
-			alpha: 225
+			alpha: 210
 			color: 5635925
-			height: 0.11d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
+			width: 13.8d
+			x: -14.1d
 			y: -19.3d
 		}
 		{
-			alpha: 225
+			alpha: 210
 			color: 5635925
-			height: 0.11d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -11.7d
+			width: 13.8d
+			x: -14.1d
+			y: -11.9d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 5635925
-			height: 7.6d
+			height: 7.4d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: -15.5d
+			width: 0.08d
+			x: -21.0d
+			y: -15.6d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 5635925
-			height: 7.6d
+			height: 7.4d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 6.2d
-			y: -15.5d
+			width: 0.08d
+			x: -7.2d
+			y: -15.6d
 		}
 		{
 			alpha: 175
 			color: 5635925
-			height: 1.65d
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: -15.5d
+			width: 1.48d
+			x: -21.0d
+			y: -15.6d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: -15.5d
-		}
-		{
-			height: 0.88d
-			hover: [
-				"&a&lKHU VỰC I — OVERWORLD: ĐẠI LỤC ĐỔ NÁT"
-				"&7Giai đoạn: Đầu Game (9.6k – 38k HP Expert)"
-				"&f7 Boss Chính: Meet Your Fight • DNL • Iron's Spells • Graveyard • Terramity I"
-			]
-			image: "minecraft:block/grass_block_side"
-			order: -1
-			rotation: 0.0d
-			width: 0.88d
-			x: -15.6d
-			y: -15.5d
-		}
-		{
-			alpha: 45
-			height: 7.6d
-			image: "minecraft:block/lime_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -15.5d
-		}
-		{
-			alpha: 155
-			color: 0
-			height: 7.28d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: -15.5d
-		}
-		{
-			alpha: 185
-			color: 5635925
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -19.3d
-		}
-		{
-			alpha: 185
-			color: 5635925
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -11.7d
-		}
-		{
-			alpha: 110
-			color: 5635925
-			height: 7.6d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: -15.5d
-		}
-		{
-			alpha: 110
-			color: 5635925
-			height: 7.6d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 21.6d
-			y: -15.5d
-		}
-		{
-			alpha: 150
-			color: 5635925
-			height: 1.45d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: -15.5d
-		}
-		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
-			order: -2
-			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: -15.5d
+			width: 1.22d
+			x: -21.0d
+			y: -15.6d
 		}
 		{
 			height: 0.78d
 			hover: [
-				"&a&lBOSS PHỤ OVERWORLD (10 BOSS • 4 MOD)"
+				"&a&lBOSS PHỤ OVERWORLD (10 BOSS • TỰ DO)"
 				"&7• Illage & Spillage (4 Raid Boss)"
 				"&7• Meet Your Fight+ (2) • DNL Đền Lưỡng Cực (2)"
 				"&7• Legendary Monsters Mặt Đất (2)"
@@ -508,196 +408,195 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
-			y: -15.5d
+			x: -21.0d
+			y: -15.6d
 		}
 		{
-			alpha: 62
-			height: 3.2d
-			image: "minecraft:block/green_stained_glass"
+			alpha: 175
+			height: 7.4d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -8.6d
+			width: 22.2d
+			x: 5.3d
+			y: -15.6d
 		}
 		{
-			alpha: 145
-			color: 0
-			height: 2.88d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 220
+			color: 1447452
+			height: 7.08d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: -8.6d
+			width: 21.84d
+			x: 5.3d
+			y: -15.6d
 		}
 		{
-			alpha: 225
-			color: 1096065
-			height: 0.11d
+			alpha: 235
+			color: 5635925
+			height: 0.12d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
+			width: 22.2d
+			x: 5.3d
+			y: -19.3d
+		}
+		{
+			alpha: 235
+			color: 5635925
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -11.9d
+		}
+		{
+			alpha: 155
+			color: 5635925
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -5.8d
+			y: -15.6d
+		}
+		{
+			alpha: 155
+			color: 5635925
+			height: 7.4d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: -15.6d
+		}
+		{
+			alpha: 200
+			color: 5635925
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 1.68d
+			x: 16.4d
+			y: -15.6d
+		}
+		{
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
+			order: -2
+			rotation: 45.0d
+			width: 1.4d
+			x: 16.4d
+			y: -15.6d
+		}
+		{
+			height: 0.88d
+			hover: [
+				"&a&lKHU VỰC I — OVERWORLD: ĐẠI LỤC ĐỔ NÁT"
+				"&7Giai đoạn: Đầu Game (9.6k – 38k HP Expert)"
+				"&f7 Boss Chính theo thứ tự: Bellringer → Swampjaw → Chaos Spawner → Dead King → Lich → Gob → Super Sniffer"
+			]
+			image: "minecraft:block/grass_block_side"
+			order: -1
+			rotation: 0.0d
+			width: 0.88d
+			x: 16.4d
+			y: -15.6d
+		}
+		{
+			alpha: 165
+			height: 3.2d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 13.8d
+			x: -14.1d
+			y: -8.6d
+		}
+		{
+			alpha: 210
+			color: 1315864
+			height: 2.88d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 13.46d
+			x: -14.1d
+			y: -8.6d
+		}
+		{
+			alpha: 210
+			color: 1096065
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 13.8d
+			x: -14.1d
 			y: -10.2d
 		}
 		{
-			alpha: 225
+			alpha: 210
 			color: 1096065
-			height: 0.11d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
+			width: 13.8d
+			x: -14.1d
 			y: -7.0d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 1096065
 			height: 3.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
+			width: 0.08d
+			x: -21.0d
 			y: -8.6d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 1096065
 			height: 3.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 6.2d
+			width: 0.08d
+			x: -7.2d
 			y: -8.6d
 		}
 		{
 			alpha: 175
 			color: 1096065
-			height: 1.65d
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
+			width: 1.48d
+			x: -21.0d
 			y: -8.6d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: -8.6d
-		}
-		{
-			height: 0.88d
-			hover: [
-				"&2&lKHU VỰC II — MINE CELLS: NHÀ TÙ DỊ GIỚI"
-				"&7Giai đoạn: Chuyển Giao (32k – 40k HP Expert)"
-				"&f2 Boss Chính: The Concierge → Conjunctivius"
-				"&eĐoạt Boss Stem Cell để phá phong ấn Địa Ngục!"
-			]
-			image: "minecraft:block/mossy_stone_bricks"
-			order: -1
-			rotation: 0.0d
-			width: 0.88d
-			x: -15.6d
-			y: -8.6d
-		}
-		{
-			alpha: 45
-			height: 3.2d
-			image: "minecraft:block/green_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -8.6d
-		}
-		{
-			alpha: 155
-			color: 0
-			height: 2.88d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: -8.6d
-		}
-		{
-			alpha: 185
-			color: 1096065
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -10.2d
-		}
-		{
-			alpha: 185
-			color: 1096065
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -7.0d
-		}
-		{
-			alpha: 110
-			color: 1096065
-			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: -8.6d
-		}
-		{
-			alpha: 110
-			color: 1096065
-			height: 3.2d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 21.6d
-			y: -8.6d
-		}
-		{
-			alpha: 150
-			color: 1096065
-			height: 1.45d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: -8.6d
-		}
-		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
-			order: -2
-			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
+			width: 1.22d
+			x: -21.0d
 			y: -8.6d
 		}
 		{
@@ -705,208 +604,208 @@
 			hover: [
 				"&2&lHƯỚNG DẪN VÀO MINE CELLS"
 				"&7Dùng La Bàn Cổ tìm: &eminecells:overworld_portal"
-				"&7Vượt Nhà Tù → Cầu Đen (Concierge) → Hầm Ngục (Conjunctivius)"
+				"&7Prisoner's Quarters → Black Bridge (Concierge) → Insufferable Crypt (Conjunctivius)"
 			]
 			image: "minecraft:item/ender_eye"
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
+			x: -21.0d
 			y: -8.6d
 		}
 		{
-			alpha: 62
-			height: 7.0d
-			image: "minecraft:block/orange_stained_glass"
+			alpha: 175
+			height: 3.2d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -1.6d
+			width: 22.2d
+			x: 5.3d
+			y: -8.6d
 		}
 		{
-			alpha: 145
-			color: 0
-			height: 6.68d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 220
+			color: 1447452
+			height: 2.88d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: -1.6d
+			width: 21.84d
+			x: 5.3d
+			y: -8.6d
 		}
 		{
-			alpha: 225
-			color: 16347926
-			height: 0.11d
+			alpha: 235
+			color: 1096065
+			height: 0.12d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: -5.1d
+			width: 22.2d
+			x: 5.3d
+			y: -10.2d
 		}
 		{
-			alpha: 225
-			color: 16347926
-			height: 0.11d
+			alpha: 235
+			color: 1096065
+			height: 0.12d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 1.9d
+			width: 22.2d
+			x: 5.3d
+			y: -7.0d
 		}
 		{
-			alpha: 140
-			color: 16347926
-			height: 7.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: -1.6d
-		}
-		{
-			alpha: 140
-			color: 16347926
-			height: 7.0d
+			alpha: 155
+			color: 1096065
+			height: 3.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.09d
-			x: 6.2d
-			y: -1.6d
+			x: -5.8d
+			y: -8.6d
 		}
 		{
-			alpha: 175
-			color: 16347926
-			height: 1.65d
+			alpha: 155
+			color: 1096065
+			height: 3.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: -8.6d
+		}
+		{
+			alpha: 200
+			color: 1096065
+			height: 1.68d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: -1.6d
+			width: 1.68d
+			x: 16.4d
+			y: -8.6d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: -1.6d
+			width: 1.4d
+			x: 16.4d
+			y: -8.6d
 		}
 		{
 			height: 0.88d
 			hover: [
-				"&c&lKHU VỰC III — THE NETHER: BIỂN LỬA ĐỊA NGỤC"
-				"&7Giai đoạn: Giữa Game (45k – 72k HP Expert)"
-				"&f6 Boss Chính: Vanilla (Wither) • Iron's Spells (Tyros)"
-				"&f• Soulslike (Decaying King) • Terramity (Merlin, Circe, Gundalf)"
+				"&2&lKHU VỰC II — MINE CELLS: NHÀ TÙ DỊ GIỚI"
+				"&7Giai đoạn: Chuyển Giao (32k – 40k HP Expert)"
+				"&fMở sau Super Sniffer: The Concierge → Conjunctivius"
+				"&eĐoạt Boss Stem Cell để mở khóa The Nether!"
 			]
-			image: "minecraft:block/netherrack"
+			image: "minecraft:block/mossy_stone_bricks"
 			order: -1
 			rotation: 0.0d
 			width: 0.88d
-			x: -15.6d
-			y: -1.6d
+			x: 16.4d
+			y: -8.6d
 		}
 		{
-			alpha: 45
-			height: 7.0d
-			image: "minecraft:block/orange_stained_glass"
+			alpha: 165
+			height: 7.2d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -1.6d
+			width: 13.8d
+			x: -14.1d
+			y: -1.4d
 		}
 		{
-			alpha: 155
-			color: 0
-			height: 6.68d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 210
+			color: 1315864
+			height: 6.88d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: -1.6d
+			width: 13.46d
+			x: -14.1d
+			y: -1.4d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 16347926
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: -5.1d
+			width: 13.8d
+			x: -14.1d
+			y: -5.0d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 16347926
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 1.9d
+			width: 13.8d
+			x: -14.1d
+			y: 2.2d
 		}
 		{
-			alpha: 110
+			alpha: 130
 			color: 16347926
-			height: 7.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: -1.6d
-		}
-		{
-			alpha: 110
-			color: 16347926
-			height: 7.0d
+			height: 7.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.08d
-			x: 21.6d
-			y: -1.6d
+			x: -21.0d
+			y: -1.4d
 		}
 		{
-			alpha: 150
+			alpha: 130
 			color: 16347926
-			height: 1.45d
+			height: 7.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -7.2d
+			y: -1.4d
+		}
+		{
+			alpha: 175
+			color: 16347926
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: -1.6d
+			width: 1.48d
+			x: -21.0d
+			y: -1.4d
 		}
 		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: -1.6d
+			width: 1.22d
+			x: -21.0d
+			y: -1.4d
 		}
 		{
 			height: 0.78d
 			hover: [
-				"&c&lBOSS PHỤ THE NETHER (3 BOSS • 2 MOD)"
+				"&c&lBOSS PHỤ THE NETHER (3 BOSS • TỰ DO)"
 				"&7• Stalwart Dungeons: Awful Ghast, Nether Keeper"
 				"&4• Cult of Azazel (Siêu Boss Endgame): Azazel (150k HP/phase!)"
 			]
@@ -914,201 +813,201 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
-			y: -1.6d
-		}
-		{
-			alpha: 62
-			height: 3.8d
-			image: "minecraft:block/light_blue_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 5.4d
-		}
-		{
-			alpha: 145
-			color: 0
-			height: 3.48d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: 5.4d
-		}
-		{
-			alpha: 225
-			color: 3718648
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 3.5d
-		}
-		{
-			alpha: 225
-			color: 3718648
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 7.3d
-		}
-		{
-			alpha: 140
-			color: 3718648
-			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: 5.4d
-		}
-		{
-			alpha: 140
-			color: 3718648
-			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: 6.2d
-			y: 5.4d
+			x: -21.0d
+			y: -1.4d
 		}
 		{
 			alpha: 175
-			color: 3718648
-			height: 1.65d
+			height: 7.2d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -1.4d
+		}
+		{
+			alpha: 220
+			color: 1447452
+			height: 6.88d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 21.84d
+			x: 5.3d
+			y: -1.4d
+		}
+		{
+			alpha: 235
+			color: 16347926
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: -5.0d
+		}
+		{
+			alpha: 235
+			color: 16347926
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 2.2d
+		}
+		{
+			alpha: 155
+			color: 16347926
+			height: 7.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -5.8d
+			y: -1.4d
+		}
+		{
+			alpha: 155
+			color: 16347926
+			height: 7.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: -1.4d
+		}
+		{
+			alpha: 200
+			color: 16347926
+			height: 1.68d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: 5.4d
+			width: 1.68d
+			x: 16.4d
+			y: -1.4d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: 5.4d
+			width: 1.4d
+			x: 16.4d
+			y: -1.4d
 		}
 		{
 			height: 0.88d
 			hover: [
-				"&b&lKHU VỰC IV — THE AETHER: THIÊN GIỚI ĐÁM MÂY"
-				"&7Giai đoạn: Giữa → Hậu Game (36k – 76k HP Expert)"
-				"&f4 Boss Chính: Slider → Valkyrie Queen → Sun Spirit → Aether Dragon"
+				"&c&lKHU VỰC III — THE NETHER: BIỂN LỬA ĐỊA NGỤC"
+				"&7Giai đoạn: Giữa Game (45k – 72k HP Expert)"
+				"&fMở sau Conjunctivius: Wither → Tyros → Decaying King → Merlin & Circe → Archmage Gundalf"
 			]
-			image: "minecraft:item/feather"
+			image: "minecraft:block/netherrack"
 			order: -1
 			rotation: 0.0d
 			width: 0.88d
-			x: -15.6d
-			y: 5.4d
+			x: 16.4d
+			y: -1.4d
 		}
 		{
-			alpha: 45
-			height: 3.8d
-			image: "minecraft:block/light_blue_stained_glass"
+			alpha: 165
+			height: 3.6d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 5.4d
+			width: 13.8d
+			x: -14.1d
+			y: 6.0d
 		}
 		{
-			alpha: 155
-			color: 0
-			height: 3.48d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 210
+			color: 1315864
+			height: 3.28d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: 5.4d
+			width: 13.46d
+			x: -14.1d
+			y: 6.0d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 3718648
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 3.5d
+			width: 13.8d
+			x: -14.1d
+			y: 4.2d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 3718648
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 7.3d
+			width: 13.8d
+			x: -14.1d
+			y: 7.8d
 		}
 		{
-			alpha: 110
+			alpha: 130
 			color: 3718648
-			height: 3.8d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: 5.4d
-		}
-		{
-			alpha: 110
-			color: 3718648
-			height: 3.8d
+			height: 3.6d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.08d
-			x: 21.6d
-			y: 5.4d
+			x: -21.0d
+			y: 6.0d
 		}
 		{
-			alpha: 150
+			alpha: 130
 			color: 3718648
-			height: 1.45d
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -7.2d
+			y: 6.0d
+		}
+		{
+			alpha: 175
+			color: 3718648
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: 5.4d
+			width: 1.48d
+			x: -21.0d
+			y: 6.0d
 		}
 		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: 5.4d
+			width: 1.22d
+			x: -21.0d
+			y: 6.0d
 		}
 		{
 			height: 0.78d
 			hover: [
-				"&b&lBOSS PHỤ THE AETHER (3 BOSS • 3 ADDON)"
+				"&b&lBOSS PHỤ THE AETHER (3 BOSS • TỰ DO)"
 				"&7• Lost Aether: Aerwhale King"
 				"&7• Ancient Aether: Mutated Aechor Plant"
 				"&7• Deep Aether: Eye of the Storm"
@@ -1117,203 +1016,202 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
-			y: 5.4d
-		}
-		{
-			alpha: 62
-			height: 4.0d
-			image: "minecraft:block/purple_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 11.6d
-		}
-		{
-			alpha: 145
-			color: 0
-			height: 3.68d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: 11.6d
-		}
-		{
-			alpha: 225
-			color: 11032055
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 9.6d
-		}
-		{
-			alpha: 225
-			color: 11032055
-			height: 0.11d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 13.6d
-		}
-		{
-			alpha: 140
-			color: 11032055
-			height: 4.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: 11.6d
-		}
-		{
-			alpha: 140
-			color: 11032055
-			height: 4.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: 6.2d
-			y: 11.6d
+			x: -21.0d
+			y: 6.0d
 		}
 		{
 			alpha: 175
-			color: 11032055
-			height: 1.65d
+			height: 3.6d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 6.0d
+		}
+		{
+			alpha: 220
+			color: 1447452
+			height: 3.28d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 21.84d
+			x: 5.3d
+			y: 6.0d
+		}
+		{
+			alpha: 235
+			color: 3718648
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 4.2d
+		}
+		{
+			alpha: 235
+			color: 3718648
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 7.8d
+		}
+		{
+			alpha: 155
+			color: 3718648
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -5.8d
+			y: 6.0d
+		}
+		{
+			alpha: 155
+			color: 3718648
+			height: 3.6d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: 6.0d
+		}
+		{
+			alpha: 200
+			color: 3718648
+			height: 1.68d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: 11.6d
+			width: 1.68d
+			x: 16.4d
+			y: 6.0d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: 11.6d
+			width: 1.4d
+			x: 16.4d
+			y: 6.0d
 		}
 		{
 			height: 0.88d
 			hover: [
-				"&5&lKHU VỰC V — THE END: VÙNG TẬN CÙNG"
-				"&7Giai đoạn: Hậu Game (64k – 105k HP Expert)"
-				"&f2 Boss Chính: Trial Guardian (Khảo Nghiệm) → ★ Ender Dragon ★"
-				"&eĐánh bại Rồng Hư Không để mở Tam Đại Chiến Tuyến Cuối!"
+				"&b&lKHU VỰC IV — THE AETHER: THIÊN GIỚI ĐÁM MÂY"
+				"&7Giai đoạn: Giữa → Hậu Game (36k – 76.8k HP Expert)"
+				"&fMở sau Gundalf: Slider → Valkyrie Queen → Sun Spirit → Aether Dragon"
 			]
-			image: "minecraft:block/end_stone"
+			image: "minecraft:item/feather"
 			order: -1
 			rotation: 0.0d
 			width: 0.88d
-			x: -15.6d
-			y: 11.6d
+			x: 16.4d
+			y: 6.0d
 		}
 		{
-			alpha: 45
-			height: 4.0d
-			image: "minecraft:block/purple_stained_glass"
+			alpha: 165
+			height: 3.8d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 11.6d
+			width: 13.8d
+			x: -14.1d
+			y: 12.0d
 		}
 		{
-			alpha: 155
-			color: 0
-			height: 3.68d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 210
+			color: 1315864
+			height: 3.48d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: 11.6d
+			width: 13.46d
+			x: -14.1d
+			y: 12.0d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 11032055
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 9.6d
+			width: 13.8d
+			x: -14.1d
+			y: 10.1d
 		}
 		{
-			alpha: 185
+			alpha: 210
 			color: 11032055
-			height: 0.09d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 13.6d
+			width: 13.8d
+			x: -14.1d
+			y: 13.9d
 		}
 		{
-			alpha: 110
+			alpha: 130
 			color: 11032055
-			height: 4.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: 11.6d
-		}
-		{
-			alpha: 110
-			color: 11032055
-			height: 4.0d
+			height: 3.8d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.08d
-			x: 21.6d
-			y: 11.6d
+			x: -21.0d
+			y: 12.0d
 		}
 		{
-			alpha: 150
+			alpha: 130
 			color: 11032055
-			height: 1.45d
+			height: 3.8d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -7.2d
+			y: 12.0d
+		}
+		{
+			alpha: 175
+			color: 11032055
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: 11.6d
+			width: 1.48d
+			x: -21.0d
+			y: 12.0d
 		}
 		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: 11.6d
+			width: 1.22d
+			x: -21.0d
+			y: 12.0d
 		}
 		{
 			height: 0.78d
 			hover: [
-				"&5&lBOSS PHỤ THE END (3 BOSS • 3 MOD)"
-				"&7• Endergetic: Brood Eetle (Eetle Nest)"
+				"&5&lBOSS PHỤ THE END (3 BOSS • TỰ DO)"
+				"&7• Endergetic: Brood Eetle (Nghi thức Purpur Pillar)"
 				"&7• Stalwart Dungeons: Shelterer (End Dungeon)"
 				"&7• Legendary Monsters: The Obliterator (Space Station)"
 			]
@@ -1321,8 +1219,110 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
-			y: 11.6d
+			x: -21.0d
+			y: 12.0d
+		}
+		{
+			alpha: 175
+			height: 3.8d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 12.0d
+		}
+		{
+			alpha: 220
+			color: 1447452
+			height: 3.48d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 21.84d
+			x: 5.3d
+			y: 12.0d
+		}
+		{
+			alpha: 235
+			color: 11032055
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 10.1d
+		}
+		{
+			alpha: 235
+			color: 11032055
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 13.9d
+		}
+		{
+			alpha: 155
+			color: 11032055
+			height: 3.8d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -5.8d
+			y: 12.0d
+		}
+		{
+			alpha: 155
+			color: 11032055
+			height: 3.8d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: 12.0d
+		}
+		{
+			alpha: 200
+			color: 11032055
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 1.68d
+			x: 16.4d
+			y: 12.0d
+		}
+		{
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
+			order: -2
+			rotation: 45.0d
+			width: 1.4d
+			x: 16.4d
+			y: 12.0d
+		}
+		{
+			height: 0.88d
+			hover: [
+				"&5&lKHU VỰC V — THE END: VÙNG TẬN CÙNG"
+				"&7Giai đoạn: Hậu Game (64k – 105k HP Expert)"
+				"&fMở sau Aether Dragon: Trial Guardian → ★ Ender Dragon ★"
+				"&eHạ Rồng Hư Không để mở Tam Đại Chiến Tuyến & độ khó Master!"
+			]
+			image: "minecraft:block/end_stone"
+			order: -1
+			rotation: 0.0d
+			width: 0.88d
+			x: 16.4d
+			y: 12.0d
 		}
 		{
 			color: 11032055
@@ -1331,445 +1331,445 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.8d
-			x: -1.5d
-			y: 11.6d
+			x: 6.8d
+			y: 12.0d
 		}
 		{
-			alpha: 62
-			height: 8.0d
-			image: "minecraft:block/yellow_stained_glass"
+			alpha: 165
+			height: 8.2d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 19.6d
+			width: 13.8d
+			x: -14.1d
+			y: 20.0d
 		}
 		{
-			alpha: 145
-			color: 0
-			height: 7.68d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 210
+			color: 1315864
+			height: 7.88d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: 19.6d
+			width: 13.46d
+			x: -14.1d
+			y: 20.0d
 		}
 		{
-			alpha: 225
+			alpha: 210
 			color: 16766720
-			height: 0.11d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 15.6d
+			width: 13.8d
+			x: -14.1d
+			y: 15.9d
 		}
 		{
-			alpha: 225
+			alpha: 210
 			color: 16766720
-			height: 0.11d
+			height: 0.1d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 23.6d
+			width: 13.8d
+			x: -14.1d
+			y: 24.1d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 16766720
-			height: 8.0d
+			height: 8.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: 19.6d
+			width: 0.08d
+			x: -21.0d
+			y: 20.0d
 		}
 		{
-			alpha: 140
+			alpha: 130
 			color: 16766720
-			height: 8.0d
+			height: 8.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 0.09d
-			x: 6.2d
-			y: 19.6d
+			width: 0.08d
+			x: -7.2d
+			y: 20.0d
 		}
 		{
 			alpha: 175
 			color: 16766720
-			height: 1.65d
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: 19.6d
+			width: 1.48d
+			x: -21.0d
+			y: 20.0d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: 19.6d
-		}
-		{
-			height: 0.88d
-			hover: [
-				"&6&lKHU VỰC VI — ĐẠI LỤC THỨC TỈNH (TAM ĐẠI CHIẾN TUYẾN)"
-				"&7Giai đoạn: Cuối Game (48k – 108k HP Expert)"
-				"&fPhá đủ 3 Ổ Khóa sau Ender Dragon để mở cõi Macabre:"
-				"&e6A: Dungeons & Combat (2) • 6B: Soulslike (6) • 6C: Ultra Sniffer (1)"
-			]
-			image: "minecraft:item/netherite_sword"
-			order: -1
-			rotation: 0.0d
-			width: 0.88d
-			x: -15.6d
-			y: 19.6d
-		}
-		{
-			alpha: 45
-			height: 8.0d
-			image: "minecraft:block/yellow_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 19.6d
-		}
-		{
-			alpha: 155
-			color: 0
-			height: 7.68d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: 19.6d
-		}
-		{
-			alpha: 185
-			color: 16766720
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 15.6d
-		}
-		{
-			alpha: 185
-			color: 16766720
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 23.6d
-		}
-		{
-			alpha: 110
-			color: 16766720
-			height: 8.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: 19.6d
-		}
-		{
-			alpha: 110
-			color: 16766720
-			height: 8.0d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 21.6d
-			y: 19.6d
-		}
-		{
-			alpha: 150
-			color: 16766720
-			height: 1.45d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: 19.6d
-		}
-		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
-			order: -2
-			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: 19.6d
+			width: 1.22d
+			x: -21.0d
+			y: 20.0d
 		}
 		{
 			height: 0.78d
 			hover: [
-				"&6&lBOSS PHỤ HẬU CHIẾN (3 BOSS • 3 MOD)"
+				"&6&lBOSS PHỤ HẬU CHIẾN (3 BOSS • TỰ DO)"
 				"&7• Terramity: Virtue"
-				"&7• Soulslike: Frenzied Shade"
-				"&c• Dark Doppelganger (Siêu Boss Phép 3 Phase • 90k HP)"
+				"&7• Soulslike: Frenzied Shade (Phase 2 Old Champ)"
+				"&c• Dark Doppelganger (Siêu Boss 3 Phase • 126k HP Master)"
 			]
 			image: "minecraft:item/enchanted_golden_apple"
 			order: -1
 			rotation: 0.0d
 			width: 0.78d
-			x: 21.6d
-			y: 19.6d
+			x: -21.0d
+			y: 20.0d
 		}
 		{
-			alpha: 62
-			height: 7.6d
-			image: "minecraft:block/red_stained_glass"
+			alpha: 175
+			height: 8.2d
+			image: "minecraft:block/black_concrete"
 			order: -7
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 28.8d
+			width: 22.2d
+			x: 5.3d
+			y: 20.0d
 		}
 		{
-			alpha: 145
-			color: 0
-			height: 7.28d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 220
+			color: 1447452
+			height: 7.88d
+			image: "minecraft:block/black_concrete"
 			order: -6
 			rotation: 0.0d
-			width: 21.44d
-			x: -4.7d
-			y: 28.8d
+			width: 21.84d
+			x: 5.3d
+			y: 20.0d
 		}
 		{
-			alpha: 225
-			color: 11141120
-			height: 0.11d
+			alpha: 235
+			color: 16766720
+			height: 0.12d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 25.0d
+			width: 22.2d
+			x: 5.3d
+			y: 15.9d
 		}
 		{
-			alpha: 225
-			color: 11141120
-			height: 0.11d
+			alpha: 235
+			color: 16766720
+			height: 0.12d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
-			width: 21.8d
-			x: -4.7d
-			y: 32.6d
+			width: 22.2d
+			x: 5.3d
+			y: 24.1d
 		}
 		{
-			alpha: 140
-			color: 11141120
-			height: 7.6d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.09d
-			x: -15.6d
-			y: 28.8d
-		}
-		{
-			alpha: 140
-			color: 11141120
-			height: 7.6d
+			alpha: 155
+			color: 16766720
+			height: 8.2d
 			image: "minecraft:block/white_stained_glass"
 			order: -4
 			rotation: 0.0d
 			width: 0.09d
-			x: 6.2d
-			y: 28.8d
+			x: -5.8d
+			y: 20.0d
+		}
+		{
+			alpha: 155
+			color: 16766720
+			height: 8.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: 20.0d
+		}
+		{
+			alpha: 200
+			color: 16766720
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 1.68d
+			x: 16.4d
+			y: 20.0d
+		}
+		{
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
+			order: -2
+			rotation: 45.0d
+			width: 1.4d
+			x: 16.4d
+			y: 20.0d
+		}
+		{
+			height: 0.88d
+			hover: [
+				"&6&lKHU VỰC VI — ĐẠI LỤC THỨC TỈNH (3 Ổ KHÓA)"
+				"&7Giai đoạn: Cuối Game (67k – 151k HP Master)"
+				"&fMở sau Ender Dragon — BẮT BUỘC phá đủ 3 Ổ Khóa để mở Macabre:"
+				"&e6A (Trái): Sunleia → Kamath • 6B (Giữa): Soulslike → Chaos Monarch • 6C (Phải): Ultra Sniffer"
+			]
+			image: "minecraft:item/netherite_sword"
+			order: -1
+			rotation: 0.0d
+			width: 0.88d
+			x: 16.4d
+			y: 20.0d
+		}
+		{
+			alpha: 165
+			height: 8.2d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 13.8d
+			x: -14.1d
+			y: 30.0d
+		}
+		{
+			alpha: 210
+			color: 1315864
+			height: 7.88d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 13.46d
+			x: -14.1d
+			y: 30.0d
+		}
+		{
+			alpha: 210
+			color: 11141120
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 13.8d
+			x: -14.1d
+			y: 25.9d
+		}
+		{
+			alpha: 210
+			color: 11141120
+			height: 0.1d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 13.8d
+			x: -14.1d
+			y: 34.1d
+		}
+		{
+			alpha: 130
+			color: 11141120
+			height: 8.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -21.0d
+			y: 30.0d
+		}
+		{
+			alpha: 130
+			color: 11141120
+			height: 8.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.08d
+			x: -7.2d
+			y: 30.0d
 		}
 		{
 			alpha: 175
 			color: 11141120
-			height: 1.65d
+			height: 1.48d
 			image: "minecraft:block/white_stained_glass"
 			order: -3
 			rotation: 45.0d
-			width: 1.65d
-			x: -15.6d
-			y: 28.8d
+			width: 1.48d
+			x: -21.0d
+			y: 30.0d
 		}
 		{
-			alpha: 195
-			color: 0
-			height: 1.38d
-			image: "minecraft:block/black_stained_glass"
+			alpha: 230
+			color: 921106
+			height: 1.22d
+			image: "minecraft:block/black_concrete"
 			order: -2
 			rotation: 45.0d
-			width: 1.38d
-			x: -15.6d
-			y: 28.8d
+			width: 1.22d
+			x: -21.0d
+			y: 30.0d
+		}
+		{
+			height: 0.78d
+			hover: [
+				"&4&lBOSS PHỤ MACABRE (4 DỊ THỂ ẨN • TỰ DO)"
+				"&7• Kusozu Fetus (Miếu Kusozu) • The Hollow Man"
+				"&7• The Strangled Man (Tantrum) • Meshuggeneh (Limbo)"
+			]
+			image: "minecraft:item/rotten_flesh"
+			order: -1
+			rotation: 0.0d
+			width: 0.78d
+			x: -21.0d
+			y: 30.0d
+		}
+		{
+			alpha: 175
+			height: 8.2d
+			image: "minecraft:block/black_concrete"
+			order: -7
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 30.0d
+		}
+		{
+			alpha: 220
+			color: 1447452
+			height: 7.88d
+			image: "minecraft:block/black_concrete"
+			order: -6
+			rotation: 0.0d
+			width: 21.84d
+			x: 5.3d
+			y: 30.0d
+		}
+		{
+			alpha: 235
+			color: 11141120
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 25.9d
+		}
+		{
+			alpha: 235
+			color: 11141120
+			height: 0.12d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 22.2d
+			x: 5.3d
+			y: 34.1d
+		}
+		{
+			alpha: 155
+			color: 11141120
+			height: 8.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: -5.8d
+			y: 30.0d
+		}
+		{
+			alpha: 155
+			color: 11141120
+			height: 8.2d
+			image: "minecraft:block/white_stained_glass"
+			order: -4
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.4d
+			y: 30.0d
+		}
+		{
+			alpha: 200
+			color: 11141120
+			height: 1.68d
+			image: "minecraft:block/white_stained_glass"
+			order: -3
+			rotation: 45.0d
+			width: 1.68d
+			x: 16.4d
+			y: 30.0d
+		}
+		{
+			alpha: 235
+			color: 921106
+			height: 1.4d
+			image: "minecraft:block/black_concrete"
+			order: -2
+			rotation: 45.0d
+			width: 1.4d
+			x: 16.4d
+			y: 30.0d
 		}
 		{
 			height: 0.88d
 			hover: [
 				"&4&lKHU VỰC VII — MACABRE: CÕI THỊT ÁC MỘNG"
 				"&7Giai đoạn: Ác Mộng Cuối Cùng (227k – 2.42M HP Master)"
-				"&f6 Boss Chính: Morphegor → Valamon → Gomoria → Baal → Gargamaw"
-				"&c☠ TRÙM CUỐI: DEAD GOD — CHÚA TỂ ÁC MỘNG ☠"
+				"&fMở sau đủ 3 Ổ Khóa: Morphegor → Valamon → Gomoria → Baal → Gargamaw"
+				"&c☠ TRÙM CUỐI: DEAD GOD (2.42M HP Master) ☠"
 			]
 			image: "minecraft:item/wither_rose"
 			order: -1
 			rotation: 0.0d
 			width: 0.88d
-			x: -15.6d
-			y: 28.8d
-		}
-		{
-			alpha: 45
-			height: 7.6d
-			image: "minecraft:block/red_stained_glass"
-			order: -7
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 28.8d
-		}
-		{
-			alpha: 155
-			color: 0
-			height: 7.28d
-			image: "minecraft:block/black_stained_glass"
-			order: -6
-			rotation: 0.0d
-			width: 13.86d
-			x: 14.5d
-			y: 28.8d
-		}
-		{
-			alpha: 185
-			color: 11141120
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 25.0d
-		}
-		{
-			alpha: 185
-			color: 11141120
-			height: 0.09d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 14.2d
-			x: 14.5d
-			y: 32.6d
-		}
-		{
-			alpha: 110
-			color: 11141120
-			height: 7.6d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 7.4d
-			y: 28.8d
-		}
-		{
-			alpha: 110
-			color: 11141120
-			height: 7.6d
-			image: "minecraft:block/white_stained_glass"
-			order: -4
-			rotation: 0.0d
-			width: 0.08d
-			x: 21.6d
-			y: 28.8d
-		}
-		{
-			alpha: 150
-			color: 11141120
-			height: 1.45d
-			image: "minecraft:block/white_stained_glass"
-			order: -3
-			rotation: 45.0d
-			width: 1.45d
-			x: 21.6d
-			y: 28.8d
-		}
-		{
-			alpha: 185
-			color: 0
-			height: 1.2d
-			image: "minecraft:block/black_stained_glass"
-			order: -2
-			rotation: 45.0d
-			width: 1.2d
-			x: 21.6d
-			y: 28.8d
-		}
-		{
-			height: 0.78d
-			hover: [
-				"&4&lBOSS PHỤ MACABRE — TỨ ĐẠI DỊ THỂ ẨN (4 BOSS)"
-				"&7• Kusozu Fetus (Miếu Kusozu) • The Hollow Man"
-				"&7• The Strangled Man (Tantrum) • Meshuggeneh (The Pit)"
-			]
-			image: "minecraft:item/rotten_flesh"
-			order: -1
-			rotation: 0.0d
-			width: 0.78d
-			x: 21.6d
-			y: 28.8d
+			x: 16.4d
+			y: 30.0d
 		}
 		{
 			color: 15680580
-			height: 4.6d
+			height: 4.4d
 			image: "terramity:textures/entities/shadowflame_ring.png"
 			order: -3
 			rotation: 15.0d
-			width: 4.6d
-			x: -2.0d
-			y: 28.8d
+			width: 4.4d
+			x: 6.8d
+			y: 30.0d
 		}
 		{
 			color: 16766720
-			height: 3.4d
+			height: 3.3d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -2
 			rotation: 0.0d
-			width: 3.4d
-			x: -2.0d
-			y: 28.8d
+			width: 3.3d
+			x: 6.8d
+			y: 30.0d
 		}
 		{
 			color: 11141120
-			height: 3.4d
+			height: 3.3d
 			image: "dungeons_and_combat:textures/mob_effect/giant_aura.png"
 			order: -2
 			rotation: 45.0d
-			width: 3.4d
-			x: -2.0d
-			y: 28.8d
+			width: 3.3d
+			x: 6.8d
+			y: 30.0d
 		}
 	]
 	order_index: 0
@@ -1785,16 +1785,16 @@
 				"&e• Lưu ý: &fBấm vào từng ô Boss để xem &aVị trí La Bàn Cổ, công thức ghép đồ & cách triệu hồi chính xác 100%&f!"
 			]
 			icon: "minecraft:compass"
-			id: "AF96CB9A3D09153C"
+			id: "188A087D531126B4"
 			rewards: [
 				{
 					count: 16
-					id: "A2F1E92DEB03A17D"
+					id: "37C4035C472D386D"
 					item: "minecraft:bread"
 					type: "item"
 				}
 				{
-					id: "7CE5A11E317E0929"
+					id: "31ED096BFD3570B8"
 					type: "xp"
 					xp: 50
 				}
@@ -1803,13 +1803,13 @@
 			size: 1.15d
 			subtitle: "Mở sổ tay lệnh & phím chiến đấu"
 			tasks: [{
-				id: "B0ABA13B18099691"
+				id: "28BD89D9A39FC75B"
 				title: "Đã xem hướng dẫn phím tắt và HUD"
 				type: "checkmark"
 			}]
 			title: "&b&lHướng Dẫn Phím Tắt & HUD"
-			x: -9.2d
-			y: -22.4d
+			x: 2.4d
+			y: -23.0d
 		}
 		{
 			description: [
@@ -1823,21 +1823,21 @@
 				"&fNhấn xác nhận để nhận &eLa Bàn Cổ &fvà bắt đầu Khu Vực I!"
 			]
 			icon: "explorerscompass:explorerscompass"
-			id: "3B307D6474934C29"
+			id: "2AA4A358861632BC"
 			rewards: [
 				{
-					id: "8721766DAFA05064"
+					id: "593EACB46C25A420"
 					item: "explorerscompass:explorerscompass"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "64B5EB030CFA7856"
+					id: "60C05D191C936A75"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "956B7BD14846AB38"
+					id: "1F697BCEA1825367"
 					type: "xp"
 					xp: 100
 				}
@@ -1846,7 +1846,7 @@
 					command: "doomsday_story w0_start"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "F7855A3B2D95DDE8"
+					id: "775025DEDE388FB9"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -1856,16 +1856,16 @@
 			size: 1.75d
 			subtitle: "Khởi đầu hành trình xuyên 7 Khu Vực Thế Giới"
 			tasks: [{
-				id: "9F3C92D3A1AFE19B"
+				id: "3E56E2DC6A6C7B85"
 				title: "Nhận La Bàn Cổ & Khởi Hành"
 				type: "checkmark"
 			}]
 			title: "&6&lLời Thức Tỉnh — Biên Niên Sử Lục Giới"
-			x: -4.7d
-			y: -22.4d
+			x: -2.4d
+			y: -23.0d
 		}
 		{
-			dependencies: ["3B307D6474934C29"]
+			dependencies: ["2AA4A358861632BC"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 1/7]"
 				"&7Linh hồn gõ chuông lẩn khuất giữa đồng sương mặt đất."
@@ -1877,22 +1877,22 @@
 				"&c▶ Lưu ý: &f~9,600 HP (Expert) — Boss hay tàng hình dịch chuyển quanh bạn."
 			]
 			icon: "meetyourfight:haunted_bell"
-			id: "E758020FFF7E0346"
+			id: "6EAF8D2DABED14C8"
 			rewards: [
 				{
 					count: 3
-					id: "2A445C9BB95DBA11"
+					id: "1A6BA1B22289324D"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "5A148670F51EEB38"
+					id: "02BAB11C0C938343"
 					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
-					id: "DD16A5F3700E0EC8"
+					id: "1635D861812809E3"
 					type: "xp"
 					xp: 200
 				}
@@ -1901,7 +1901,7 @@
 					command: "doomsday_story w1_bellringer"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "C4887E5D3D023B42"
+					id: "44621D072D76DDD6"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -1913,17 +1913,17 @@
 			tasks: [{
 				entity: "meetyourfight:bellringer"
 				icon: "meetyourfight:haunted_bell"
-				id: "02B40C65B60D0A88"
+				id: "79EDCC12A2235A58"
 				title: "Tiêu diệt Bellringer"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aBellringer — Tiếng Chuông Ma"
-			x: -12.0d
-			y: -17.2d
+			x: -2.4d
+			y: -17.4d
 		}
 		{
-			dependencies: ["E758020FFF7E0346"]
+			dependencies: ["6EAF8D2DABED14C8"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 2/7]"
 				"&7Cổ thú hàm sắt ngủ sâu dưới lớp bùn đầm lầy."
@@ -1935,22 +1935,22 @@
 				"&c▶ Lưu ý: &f~12,000 HP (Expert) — Né cú lao hàm cắn và giữ khoảng trống."
 			]
 			icon: "meetyourfight:fossil_bait"
-			id: "047012CA44A64C2B"
+			id: "63990BEC30D57627"
 			rewards: [
 				{
 					count: 4
-					id: "F8782C4091581625"
+					id: "3113DB0BA8CEC2EB"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "8C635813EA6F8139"
+					id: "0419FD3D4FA9B76B"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "647529BFFCB27222"
+					id: "304E0818093A762D"
 					type: "xp"
 					xp: 250
 				}
@@ -1959,7 +1959,7 @@
 					command: "doomsday_story w1_swampjaw"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "36384F5FE11C7306"
+					id: "230AD2B047EB48A9"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -1971,17 +1971,17 @@
 			tasks: [{
 				entity: "meetyourfight:swampjaw"
 				icon: "meetyourfight:fossil_bait"
-				id: "C6DFCB14440D9D85"
+				id: "5084E8C6F5B45AB7"
 				title: "Tiêu diệt Swampjaw"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aSwampjaw — Quái Thú Đầm Lầy"
-			x: -8.0d
-			y: -17.2d
+			x: 1.4d
+			y: -17.4d
 		}
 		{
-			dependencies: ["047012CA44A64C2B"]
+			dependencies: ["63990BEC30D57627"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 3/7]"
 				"&7Cỗ máy hỗn mang ẩn sâu trong phòng cuối Mê Cung."
@@ -1994,22 +1994,22 @@
 				"&c▶ Lưu ý: &f~19,200 HP (Expert) — Phá nhanh quái lồng triệu hồi quanh phòng."
 			]
 			icon: "dungeonnowloading:skull_of_chaos"
-			id: "E9F85D44532A6EF9"
+			id: "74EAA493280FF646"
 			rewards: [
 				{
 					count: 5
-					id: "E03C38B4A1B81E3A"
+					id: "60D77D2E9A579BF7"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "CE9686B7348F5DB5"
+					id: "404A37DB58927C3D"
 					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
-					id: "9EEC1DFBD77CBE8A"
+					id: "7A343C608901A651"
 					type: "xp"
 					xp: 350
 				}
@@ -2018,7 +2018,7 @@
 					command: "doomsday_story w1_chaos_spawner"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "1140AA5A40E55C2B"
+					id: "0A9583414DE13139"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2030,17 +2030,17 @@
 			tasks: [{
 				entity: "dungeonnowloading:chaos_spawner"
 				icon: "dungeonnowloading:skull_of_chaos"
-				id: "38593134AEF640CC"
+				id: "0C27BFBE47CAECFF"
 				title: "Tiêu diệt Chaos Spawner"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aChaos Spawner — Lõi Mê Cung"
-			x: -4.0d
-			y: -17.2d
+			x: 5.2d
+			y: -17.4d
 		}
 		{
-			dependencies: ["E9F85D44532A6EF9"]
+			dependencies: ["74EAA493280FF646"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 4/7]"
 				"&7Vị vua pháp sư tử linh bất tử tọa trấn dưới lòng đất."
@@ -2052,22 +2052,22 @@
 				"&c▶ Lưu ý: &f~24,000 HP (Expert • 2 Phase) — Né tia phép máu và đòn triệu hồi xương."
 			]
 			icon: "irons_spellbooks:blood_staff"
-			id: "76365A2C26B1B284"
+			id: "62AEC4FF4B5C8622"
 			rewards: [
 				{
 					count: 2
-					id: "470111463FD10662"
+					id: "60484DBAAAF3325D"
 					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
 					count: 6
-					id: "33016F835C5C12BC"
+					id: "1565C6D616A2AE91"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
-					id: "8300784DD44D661D"
+					id: "4654A167D63E54D6"
 					type: "xp"
 					xp: 400
 				}
@@ -2076,7 +2076,7 @@
 					command: "doomsday_story w1_dead_king"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "EEB89613AED5AFE9"
+					id: "5C3CC4AC0BAAFD12"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2088,17 +2088,17 @@
 			tasks: [{
 				entity: "irons_spellbooks:dead_king"
 				icon: "irons_spellbooks:blood_staff"
-				id: "91703217B3DAB877"
+				id: "1E0F6E70EC19CEAB"
 				title: "Tiêu diệt The Dead King"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aThe Dead King — Vua Tử Linh"
-			x: 0.0d
-			y: -17.2d
+			x: 9.0d
+			y: -17.4d
 		}
 		{
-			dependencies: ["76365A2C26B1B284"]
+			dependencies: ["62AEC4FF4B5C8622"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 5/7]"
 				"&7Ác linh hai giai đoạn bị giam cầm tại đảo nghĩa địa giữa đại dương."
@@ -2111,21 +2111,21 @@
 				"&c▶ Lưu ý: &f~28,800 HP (Expert • 2 Phase) — Có pha gọi quái và bắn sọ ma liên hoàn."
 			]
 			icon: "graveyard:bone_dagger"
-			id: "C2F545DAE1A4EFA1"
+			id: "6061344720777E7D"
 			rewards: [
 				{
-					id: "5C8A47E04DCFF6DB"
+					id: "79ED13F9B1442E48"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "6BA5A12B91E4EFE3"
+					id: "4E20B28A485AC9A6"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "19A696CB3F1D63FC"
+					id: "54789EDE7343D892"
 					type: "xp"
 					xp: 500
 				}
@@ -2134,7 +2134,7 @@
 					command: "doomsday_story w1_lich"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "023AC413BFF0ED75"
+					id: "4BEB21D730FD811C"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2146,17 +2146,17 @@
 			tasks: [{
 				entity: "graveyard:lich"
 				icon: "graveyard:bone_dagger"
-				id: "77CE5DFD1C23F70F"
+				id: "2D15EF2B3C4F5413"
 				title: "Tiêu diệt Corrupted Lich"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aCorrupted Lich — Chúa Tể Nghĩa Địa"
-			x: 4.0d
-			y: -17.2d
+			x: 12.8d
+			y: -17.4d
 		}
 		{
-			dependencies: ["C2F545DAE1A4EFA1"]
+			dependencies: ["6061344720777E7D"]
 			description: [
 				"&a&l[KHU VỰC I • OVERWORLD — BOSS CHÍNH 6/7]"
 				"&7Vị vua nổi loạn của tộc Gnome canh giữ kho báu Terramity."
@@ -2168,21 +2168,21 @@
 				"&c▶ Lưu ý: &f~32,000 HP (Expert) — Rơi nguyên liệu & vũ khí mở đường Terramity."
 			]
 			icon: "terramity:gobs_claymore"
-			id: "A86408F402EE1983"
+			id: "435D82069379B22A"
 			rewards: [
 				{
-					id: "EA9EE39D2716253A"
+					id: "7450F194151FD704"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "D9DC31C320A34D55"
+					id: "76F607F1F8B6B829"
 					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
-					id: "0A7EED4D8ADFE0DA"
+					id: "1F582F2C3A065811"
 					type: "xp"
 					xp: 550
 				}
@@ -2191,7 +2191,7 @@
 					command: "doomsday_story w1_gob"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "EB370325FB5EE6D8"
+					id: "5594B570771F4275"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2203,17 +2203,17 @@
 			tasks: [{
 				entity: "terramity:gob"
 				icon: "terramity:gobs_claymore"
-				id: "AE7D2C59A0788AAB"
+				id: "54ABBD6727D83533"
 				title: "Tiêu diệt Gob"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aGob — Vua Của Tộc Lùn"
-			x: 4.0d
+			x: 12.8d
 			y: -13.8d
 		}
 		{
-			dependencies: ["A86408F402EE1983"]
+			dependencies: ["435D82069379B22A"]
 			description: [
 				"&a&l[TRÙM KHU VỰC I • OVERWORLD — 7/7]"
 				"&7Cổ thú thức tỉnh bởi lôi đình — chốt chặn cuối cùng của Overworld Sơ Khởi."
@@ -2225,20 +2225,20 @@
 				"&c▶ Lưu ý: &f~38,000 HP (Expert) — Hạ xong sẽ mở khóa Khu Vực II: Mine Cells!"
 			]
 			icon: "minecraft:sniffer_egg"
-			id: "C26692BB1EB31D48"
+			id: "4E79EAC45C2A942E"
 			rewards: [
 				{
-					id: "514518A9E97375F4"
+					id: "4A046BC9E8619621"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
-					id: "A23F7F3269E34A3E"
+					id: "7FE492C7E98624B6"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "9CFFE1C951564796"
+					id: "398A9CF8F7B3B450"
 					type: "xp"
 					xp: 650
 				}
@@ -2247,7 +2247,7 @@
 					command: "doomsday_story w1_super_sniffer"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "81A3D98E8CCDBF1E"
+					id: "6EF153C985B274A3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2259,17 +2259,17 @@
 			tasks: [{
 				entity: "terramity:super_sniffer"
 				icon: "minecraft:sniffer_egg"
-				id: "D17A22DB8126B942"
+				id: "3CFBC978F2DC1445"
 				title: "Tiêu diệt Super Sniffer"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&a&lSuper Sniffer — Cổ Thú Lôi Đình"
-			x: 0.0d
+			x: 8.2d
 			y: -13.8d
 		}
 		{
-			dependencies: ["C26692BB1EB31D48"]
+			dependencies: ["4E79EAC45C2A942E"]
 			description: [
 				"&6&lCHƯƠNG I — ĐẠI LỤC ĐỔ NÁT"
 				"&7Ghi lại chặng mở màn thanh tẩy Overworld (7 Boss Chính + 10 Boss Phụ mặt đất)."
@@ -2278,16 +2278,16 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "D4242C46F31EB08C"
+			id: "2261475B9EAA67BC"
 			rewards: [
 				{
 					count: 16
-					id: "96782180E13D7114"
+					id: "39E465938902DDD5"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "3C15F3CE233155AC"
+					id: "096F2B6E7AB41F77"
 					type: "xp"
 					xp: 200
 				}
@@ -2296,7 +2296,7 @@
 					command: "doomsday_story novel_1"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "AAD28E3336E01631"
+					id: "609077645AE91BC2"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2306,12 +2306,12 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Đại Lục Overworld"
 			tasks: [{
-				id: "764634081E3E32A4"
+				id: "2BA518734DBBF680"
 				title: "Đọc xong Chương I"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương I"
-			x: -12.0d
+			x: -2.4d
 			y: -13.8d
 		}
 		{
@@ -2326,22 +2326,22 @@
 				"&c▶ Lưu ý: &f~24,000 HP (Expert) — Tìm bản thật giữa các phân thân giả."
 			]
 			icon: "illageandspillage:spellbound_book"
-			id: "6C38A4318D73EA91"
+			id: "7DBCCD40290C491F"
 			rewards: [
 				{
 					count: 2
-					id: "CD933CC1CA0D91D7"
+					id: "0852C4DFF35CB853"
 					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "2C6A2EC43658D807"
+					id: "04B56A07343AA648"
 					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
-					id: "65E33AE362CA39E5"
+					id: "78957486FA6AD34C"
 					type: "xp"
 					xp: 450
 				}
@@ -2350,7 +2350,7 @@
 					command: "doomsday_story s1_magispeller"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "84A6F0098DA9498F"
+					id: "5EF1E165097188A2"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2362,14 +2362,14 @@
 			tasks: [{
 				entity: "illageandspillage:magispeller"
 				icon: "illageandspillage:spellbound_book"
-				id: "3DA30F661930B960"
+				id: "0C35E67C6C3AEAD8"
 				title: "Tiêu diệt Magispeller"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aMagispeller — Đại Pháp Sư Raid"
-			x: 9.4d
-			y: -17.6d
+			x: -9.0d
+			y: -17.8d
 		}
 		{
 			description: [
@@ -2383,21 +2383,21 @@
 				"&c▶ Lưu ý: &f~18,000 HP (Expert) — Né vòng bàn tay linh hồn trồi từ mặt đất."
 			]
 			icon: "illageandspillage:totem_of_banishment"
-			id: "155C3F3FABAB7ADC"
+			id: "72008AE939FD371D"
 			rewards: [
 				{
 					count: 2
-					id: "714FCC2638B49F63"
+					id: "236CE8CFC4AB4DF2"
 					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
-					id: "7B12B01050F50F9D"
+					id: "031AD0CD62F5661C"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
-					id: "C0B08C57927ECDAD"
+					id: "414164785FF0FA45"
 					type: "xp"
 					xp: 400
 				}
@@ -2406,7 +2406,7 @@
 					command: "doomsday_story s1_spiritcaller"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "A5E0998D473C8F21"
+					id: "72BF8D2AB5810876"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2418,14 +2418,14 @@
 			tasks: [{
 				entity: "illageandspillage:spiritcaller"
 				icon: "illageandspillage:totem_of_banishment"
-				id: "F17B65F1DA32DA71"
+				id: "2DB00C3E708DA2B6"
 				title: "Tiêu diệt Spiritcaller"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aSpiritcaller — Kẻ Gọi Hồn"
-			x: 12.8d
-			y: -17.6d
+			x: -19.2d
+			y: -17.8d
 		}
 		{
 			description: [
@@ -2439,22 +2439,22 @@
 				"&c▶ Lưu ý: &f~19,000 HP (Expert) — Rất nhiều bom diện rộng, nên giữ khoảng cách."
 			]
 			icon: "illageandspillage:bag_of_horrors"
-			id: "060700A68BD3F19D"
+			id: "5E21B310A6970006"
 			rewards: [
 				{
 					count: 4
-					id: "2DC3714464565ABF"
+					id: "28D45D9841F7D469"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "DA9EA328C0F4FD85"
+					id: "4C61B8740FFAA0C2"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "4EBDA6BD8269970B"
+					id: "6F71B70B745D4206"
 					type: "xp"
 					xp: 420
 				}
@@ -2463,7 +2463,7 @@
 					command: "doomsday_story s1_freakager"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "8E7B172CEE0C1C3C"
+					id: "0C95439A393C5C38"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2475,14 +2475,14 @@
 			tasks: [{
 				entity: "illageandspillage:freakager"
 				icon: "illageandspillage:bag_of_horrors"
-				id: "396A6B3E3086EEC4"
+				id: "6369881452148083"
 				title: "Tiêu diệt Freakager"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aFreakager — Tên Hề Điên Loạn"
-			x: 16.2d
-			y: -17.6d
+			x: -15.8d
+			y: -17.8d
 		}
 		{
 			description: [
@@ -2496,22 +2496,22 @@
 				"&c▶ Lưu ý: &f~21,000 HP (Expert) — Cẩn thận cú nhảy vồ và phun tơ nhện."
 			]
 			icon: "illageandspillage:freaky_disc"
-			id: "4CB75AD6FCB20B7B"
+			id: "52C1086652EB5FB9"
 			rewards: [
 				{
 					count: 5
-					id: "A247989BA7EDB197"
+					id: "13312087AE174C7A"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "036FD1A12D5CC036"
+					id: "7067641772E86162"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "EF34B51BEE0DEC60"
+					id: "182999AA9624DDC5"
 					type: "xp"
 					xp: 450
 				}
@@ -2520,7 +2520,7 @@
 					command: "doomsday_story s1_ragno"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "59DCD40D95484CDB"
+					id: "7224290EEB98E90F"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2532,14 +2532,14 @@
 			tasks: [{
 				entity: "illageandspillage:ragno"
 				icon: "illageandspillage:freaky_disc"
-				id: "FBDBA857CD656130"
+				id: "7D712BA604A3609B"
 				title: "Tiêu diệt Ragno"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aRagno — Nhện Quái Đột Kích"
-			x: 19.6d
-			y: -17.6d
+			x: -12.4d
+			y: -17.8d
 		}
 		{
 			description: [
@@ -2553,21 +2553,21 @@
 				"&c▶ Lưu ý: &f~28,800 HP (Expert) — Bắn vỡ hoặc né đầu bài phát sáng khi Boss tạo vòng."
 			]
 			icon: "meetyourfight:devils_ante"
-			id: "01E254035ECFD8E0"
+			id: "63AD62C0EF806301"
 			rewards: [
 				{
 					count: 6
-					id: "EF2B29A07705712D"
+					id: "4C949DD6B70EFE12"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
-					id: "44466BBAD6FD04D6"
+					id: "16AB3DD5236622EC"
 					item: "minecraft:emerald_block"
 					type: "item"
 				}
 				{
-					id: "662745DFE9C6EDC7"
+					id: "65ACEE603F23CADC"
 					type: "xp"
 					xp: 500
 				}
@@ -2576,7 +2576,7 @@
 					command: "doomsday_story s1_fortuna"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "F331D7E968B808E7"
+					id: "3325DFDEB77E105D"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2588,14 +2588,14 @@
 			tasks: [{
 				entity: "meetyourfight:dame_fortuna"
 				icon: "meetyourfight:devils_ante"
-				id: "782A9FD5E24B625A"
+				id: "0008AF3346389A0E"
 				title: "Tiêu diệt Dame Fortuna"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aDame Fortuna — Nữ Thần Cờ Bạc"
-			x: 9.4d
-			y: -15.4d
+			x: -19.2d
+			y: -15.6d
 		}
 		{
 			description: [
@@ -2609,21 +2609,21 @@
 				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Nên trang bị giáp Kim Cương trở lên + kỹ năng né."
 			]
 			icon: "meetyourfight:dusk_key"
-			id: "731459913065B371"
+			id: "24501A86738220DA"
 			rewards: [
 				{
-					id: "1CFA6E2D3646C35A"
+					id: "66410A4669A4D44C"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "D435EEE5E05F9DFE"
+					id: "28653016B251DC88"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "54BF5C4EF29C259A"
+					id: "05541C161197D936"
 					type: "xp"
 					xp: 650
 				}
@@ -2632,7 +2632,7 @@
 					command: "doomsday_story s1_rosalyne"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "72FFCC2048C4816C"
+					id: "7B9A3911D92C508E"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2644,14 +2644,14 @@
 			tasks: [{
 				entity: "meetyourfight:rosalyne"
 				icon: "meetyourfight:dusk_key"
-				id: "4C7F9E8B8A6ABD84"
+				id: "516974BB20CF26DB"
 				title: "Tiêu diệt Rosalyne"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aRosalyne — Vũ Điệu Đêm Sâu"
-			x: 12.8d
-			y: -15.4d
+			x: -15.8d
+			y: -15.6d
 		}
 		{
 			description: [
@@ -2665,22 +2665,22 @@
 				"&c▶ Lưu ý: &f~32,000 HP (Expert) — Dùng khiên hoặc cột đá chắn loạt tên năng lượng."
 			]
 			icon: "dungeonnowloading:chaotic_hexahedron"
-			id: "4F03657555651A36"
+			id: "139ACD58AD391FD6"
 			rewards: [
 				{
 					count: 6
-					id: "AA0E98DB5E7592A3"
+					id: "3E09DA94FF4907C8"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "911D623A3B75FB17"
+					id: "4ADF12EEAACBE3C1"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "E530A0D86EBE2FC4"
+					id: "7A1230047C54902A"
 					type: "xp"
 					xp: 550
 				}
@@ -2689,7 +2689,7 @@
 					command: "doomsday_story s1_boros"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "C54E706AB2E9F773"
+					id: "0810DD3720AEE608"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2701,17 +2701,17 @@
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_boros"
 				icon: "dungeonnowloading:chaotic_hexahedron"
-				id: "03A78D3D10D1EDD2"
+				id: "04F6AEE2C69A1197"
 				title: "Tiêu diệt Fairkeeper Boros"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aFairkeeper Boros — Sức Mạnh"
-			x: 16.2d
-			y: -15.4d
+			x: -12.4d
+			y: -15.6d
 		}
 		{
-			dependencies: ["4F03657555651A36"]
+			dependencies: ["139ACD58AD391FD6"]
 			description: [
 				"&a&l[BOSS PHỤ OVERWORLD • DUNGEON NOW LOADING]"
 				"&7Chiến binh đại diện cho Trí Tuệ trấn giữ đại điện Đông Đền Lưỡng Cực."
@@ -2723,21 +2723,21 @@
 				"&c▶ Lưu ý: &f~36,000 HP (Expert) — Chiến đấu cận chiến kết hợp đòn phép phản đòn."
 			]
 			icon: "dungeonnowloading:great_experience_bottle"
-			id: "6898D3654C9523AD"
+			id: "49272D1DB8A1BB62"
 			rewards: [
 				{
-					id: "5BBAA49411CD4861"
+					id: "63B2432E58FB9D6B"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 16
-					id: "DC7A9C08B634D443"
+					id: "359A47EB20881467"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "3BE8D6E7A7836CF3"
+					id: "11E997D482A972A6"
 					type: "xp"
 					xp: 600
 				}
@@ -2746,7 +2746,7 @@
 					command: "doomsday_story s1_ouros"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "C68B45A922F4B5C3"
+					id: "03A0410EB7A3C0F0"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2758,14 +2758,14 @@
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_ouros"
 				icon: "dungeonnowloading:great_experience_bottle"
-				id: "184642E6D99B6117"
+				id: "58A25A6BDC01D948"
 				title: "Tiêu diệt Fairkeeper Ouros"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aFairkeeper Ouros — Trí Tuệ"
-			x: 19.6d
-			y: -15.4d
+			x: -9.0d
+			y: -15.6d
 		}
 		{
 			description: [
@@ -2780,21 +2780,21 @@
 				"&c▶ Lưu ý: &f~30,400 HP (Expert • 2 Phase) — Phase 2 hóa thân thành &5Orion, The Fractured Omen&f!"
 			]
 			icon: "legendary_monsters:music_disc_possessed_paladin"
-			id: "8BD1805F285C75AF"
+			id: "5DD7F6F97AC67659"
 			rewards: [
 				{
-					id: "CD3B6BF85759EEE0"
+					id: "2A69B797050A7170"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "3E5299181A79DC03"
+					id: "7A76B8DDBE45FE48"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
-					id: "04694C38F7F0A41C"
+					id: "6AC92A2566FF0FDC"
 					type: "xp"
 					xp: 550
 				}
@@ -2803,7 +2803,7 @@
 					command: "doomsday_story s1_paladin"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "A2269809E1A537FB"
+					id: "367CEF73DCE5AFE4"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2815,14 +2815,14 @@
 			tasks: [{
 				entity: "legendary_monsters:posessed_paladin"
 				icon: "legendary_monsters:music_disc_possessed_paladin"
-				id: "26B12B1CC278CF07"
+				id: "38E0D53EE27CFE43"
 				title: "Tiêu diệt Possessed Paladin"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aPossessed Paladin — Hiệp Sĩ Bị Nguyền"
-			x: 11.8d
-			y: -13.2d
+			x: -16.6d
+			y: -13.4d
 		}
 		{
 			description: [
@@ -2836,21 +2836,21 @@
 				"&c▶ Lưu ý: &f~33,600 HP (Expert) — Mang &eWater Bucket / Feather Falling &fphòng bị hất văng khỏi đền!"
 			]
 			icon: "legendary_monsters:wand_of_clouds"
-			id: "C97FE417072E6688"
+			id: "3020131D270F109A"
 			rewards: [
 				{
-					id: "94A180B87423D474"
+					id: "39F53078EA6FADAF"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "D108E319F645B41C"
+					id: "484D3BB73BFCBF94"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
-					id: "77782110520F2B51"
+					id: "1DAFCE2A4CC0E925"
 					type: "xp"
 					xp: 600
 				}
@@ -2859,7 +2859,7 @@
 					command: "doomsday_story s1_cloud_golem"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "BC110322DB882CA5"
+					id: "42062367F36D9317"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2871,17 +2871,17 @@
 			tasks: [{
 				entity: "legendary_monsters:cloud_golem"
 				icon: "legendary_monsters:wand_of_clouds"
-				id: "8FDBA74C060D690F"
+				id: "3824D372D9886D60"
 				title: "Tiêu diệt Cumulonimbus"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&aCumulonimbus — Cự Nhân Mây Bão"
-			x: 16.8d
-			y: -13.2d
+			x: -11.6d
+			y: -13.4d
 		}
 		{
-			dependencies: ["C26692BB1EB31D48"]
+			dependencies: ["4E79EAC45C2A942E"]
 			description: [
 				"&2&l[KHU VỰC II • MINE CELLS — BOSS CHÍNH 1/2]"
 				"&7Gã cai ngục khổng lồ canh giữ Cây Cầu Đen giữa nhà tù không bầu trời."
@@ -2894,21 +2894,21 @@
 				"&c▶ Lưu ý: &f~32,400 HP (Expert) — Nhảy qua sóng lửa chạy dọc mặt cầu và tránh vòng hào quang đỏ."
 			]
 			icon: "minecells:concierge_respawn_rune"
-			id: "A96563B3065CC7B5"
+			id: "6998ABE6714A0039"
 			rewards: [
 				{
-					id: "54CF550E478C6D53"
+					id: "16B14295E99A0929"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "537C0F7E313261DA"
+					id: "26F3170D4AA8AAA8"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "8CDE49D813DFD66C"
+					id: "5C1FDA828359E022"
 					type: "xp"
 					xp: 600
 				}
@@ -2917,7 +2917,7 @@
 					command: "doomsday_story w2_concierge"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "07D957832CCE168A"
+					id: "0E17EFCE094839CF"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2929,17 +2929,17 @@
 			tasks: [{
 				entity: "minecells:concierge"
 				icon: "minecells:concierge_respawn_rune"
-				id: "A10B154FACCC17B3"
+				id: "4690E53BAD898EB5"
 				title: "Tiêu diệt The Concierge"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&2The Concierge — Kẻ Gác Cầu Đen"
-			x: -4.0d
+			x: 8.2d
 			y: -8.6d
 		}
 		{
-			dependencies: ["A96563B3065CC7B5"]
+			dependencies: ["6998ABE6714A0039"]
 			description: [
 				"&2&l[TRÙM KHU VỰC II • MINE CELLS — 2/2]"
 				"&7Quái vật mắt khổng lồ bị xiềng xích dưới đáy Insufferable Crypt."
@@ -2951,21 +2951,21 @@
 				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Phá nhanh xúc tu mỗi khi Boss tạo khiên bất tử; rơi &eBoss Stem Cell &fmở The Nether!"
 			]
 			icon: "minecells:boss_stem_cell"
-			id: "52838E1FFBFF7D77"
+			id: "6A913A272F8EFC16"
 			rewards: [
 				{
 					count: 4
-					id: "3257E8686B7D7551"
+					id: "3C1EAFEE9510B22B"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
-					id: "7C9E3541F3A9D620"
+					id: "1255394445C8844F"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "9CD123DEEADA23F0"
+					id: "64A4202CC66343F7"
 					type: "xp"
 					xp: 750
 				}
@@ -2974,7 +2974,7 @@
 					command: "doomsday_story w2_conjunctivius"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "40ADA307C01ABF7F"
+					id: "3FEA0F41C079036E"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -2986,17 +2986,17 @@
 			tasks: [{
 				entity: "minecells:conjunctivius"
 				icon: "minecells:boss_stem_cell"
-				id: "8E8A2F655D458029"
+				id: "112A32FC7E4EE377"
 				title: "Tiêu diệt Conjunctivius"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&2&lConjunctivius — Con Mắt Vực Sâu"
-			x: 2.0d
+			x: 2.8d
 			y: -8.6d
 		}
 		{
-			dependencies: ["52838E1FFBFF7D77"]
+			dependencies: ["6A913A272F8EFC16"]
 			description: [
 				"&6&lCHƯƠNG II — NHÀ TÙ KHÔNG BẦU TRỜI"
 				"&7Ghi lại cuộc vượt ngục tại chiều không gian Mine Cells."
@@ -3005,16 +3005,16 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "D944479046B91FAE"
+			id: "0BB1F5A9A00C79B5"
 			rewards: [
 				{
 					count: 20
-					id: "BCDB69EADC48177A"
+					id: "39FB81A7A5A6A98A"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "C99E2B176B16BB74"
+					id: "3C7D8A085B336F0B"
 					type: "xp"
 					xp: 250
 				}
@@ -3023,7 +3023,7 @@
 					command: "doomsday_story novel_2"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "EF6695857725F562"
+					id: "2A92227FBE23EAAF"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3033,16 +3033,16 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Ngục Tù Mine Cells"
 			tasks: [{
-				id: "31252764CAE81A00"
+				id: "572E8F374AF2D28C"
 				title: "Đọc xong Chương II"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương II"
-			x: -12.0d
+			x: -2.4d
 			y: -8.6d
 		}
 		{
-			dependencies: ["52838E1FFBFF7D77"]
+			dependencies: ["6A913A272F8EFC16"]
 			description: [
 				"&c&l[KHU VỰC III • THE NETHER — BOSS CHÍNH 1/6]"
 				"&7Ác thần ba đầu của Địa Ngục — mốc mở màn chinh phục The Nether."
@@ -3054,21 +3054,21 @@
 				"&c▶ Lưu ý: &f~45,000 HP (Expert) — Khi dưới 50% máu sẽ miễn nhiễm cung tên, hãy chuyển cận chiến!"
 			]
 			icon: "minecraft:nether_star"
-			id: "41BBEB65574C209A"
+			id: "0F8E2EDF2D97EB3A"
 			rewards: [
 				{
-					id: "4A16DF6B155BABF7"
+					id: "0B0D39B6E4627B78"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "DA0DC57410B00C70"
+					id: "7588ED3F2E312D50"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "FBB56466868B5FA1"
+					id: "3BF6A4C2F8CA3EB0"
 					type: "xp"
 					xp: 800
 				}
@@ -3077,7 +3077,7 @@
 					command: "doomsday_story w3_wither"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E91748172948007C"
+					id: "1FC31C513F425129"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3089,17 +3089,17 @@
 			tasks: [{
 				entity: "minecraft:wither"
 				icon: "minecraft:nether_star"
-				id: "7E9059D27A60AFD5"
+				id: "20AB68C82A93ED95"
 				title: "Tiêu diệt The Wither"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cThe Wither — Khô Héo Địa Ngục"
-			x: 3.6d
+			x: 2.8d
 			y: -3.2d
 		}
 		{
-			dependencies: ["41BBEB65574C209A"]
+			dependencies: ["0F8E2EDF2D97EB3A"]
 			description: [
 				"&c&l[KHU VỰC III • THE NETHER — BOSS CHÍNH 2/6]"
 				"&7Hỏa thần tối thượng Echo of Tyros ngự trị tại thành cổ Citadel ở Nether."
@@ -3111,21 +3111,21 @@
 				"&c▶ Lưu ý: &f~52,000 HP (Expert) — BẮT BUỘC mang thuốc &6Kháng Lửa (Fire Resistance)&f!"
 			]
 			icon: "irons_spellbooks:cinderous_soulcaller"
-			id: "A24540B103C4F456"
+			id: "6971F3FF398981CF"
 			rewards: [
 				{
 					count: 2
-					id: "9291750D597DE02E"
+					id: "3CD24BF33340E84B"
 					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
-					id: "603981B461B6E7B3"
+					id: "4C9D8621B414AB8C"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "BFB816CD9F857DC6"
+					id: "2241DFD26EA2A2EE"
 					type: "xp"
 					xp: 900
 				}
@@ -3134,7 +3134,7 @@
 					command: "doomsday_story w3_fire_boss"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "EFDD153E716B302C"
+					id: "21515E7345684F6E"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3146,17 +3146,17 @@
 			tasks: [{
 				entity: "irons_spellbooks:fire_boss"
 				icon: "irons_spellbooks:cinderous_soulcaller"
-				id: "5A7BEB3347559E36"
+				id: "2B14B51ED7ABD8CE"
 				title: "Tiêu diệt Echo of Tyros"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cEcho of Tyros — Tiếng Vọng Lửa Thiêng"
-			x: -0.6d
+			x: 7.6d
 			y: -3.2d
 		}
 		{
-			dependencies: ["A24540B103C4F456"]
+			dependencies: ["6971F3FF398981CF"]
 			description: [
 				"&c&l[KHU VỰC III • THE NETHER — BOSS CHÍNH 3/6]"
 				"&7Vị vua mục nát của Marium's Soulslike thống trị vùng đất chết trong Nether."
@@ -3168,21 +3168,21 @@
 				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Rơi &eWithered Demon Heart &fcực kỳ quan trọng để ghép Chaos Orb sau này!"
 			]
 			icon: "soulsweapons:darkin_blade"
-			id: "144BE3E0CC5B8083"
+			id: "278F93CC16E8AE84"
 			rewards: [
 				{
 					count: 6
-					id: "6F81EE39FB5D4C15"
+					id: "67B7861C69841E09"
 					item: "soulsweapons:moonstone"
 					type: "item"
 				}
 				{
-					id: "11818163DB8D23D7"
+					id: "799F2F76537D195D"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "FA90E5B48BD9E55D"
+					id: "2386E4E0738F83CB"
 					type: "xp"
 					xp: 950
 				}
@@ -3191,7 +3191,7 @@
 					command: "doomsday_story w3_decaying_king"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "AA605EA48112D97C"
+					id: "59E74DE6BA703188"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3203,17 +3203,17 @@
 			tasks: [{
 				entity: "soulsweapons:accursed_lord_boss"
 				icon: "soulsweapons:darkin_blade"
-				id: "EF0F92561C1E2925"
+				id: "05822E0C8E3814AD"
 				title: "Tiêu diệt Decaying King"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cDecaying King — Vua Mục Nát"
-			x: -4.8d
+			x: 12.4d
 			y: -3.2d
 		}
 		{
-			dependencies: ["144BE3E0CC5B8083"]
+			dependencies: ["278F93CC16E8AE84"]
 			description: [
 				"&c&l[KHU VỰC III • THE NETHER — BOSS CHÍNH 4/6]"
 				"&7Đại Pháp Sư của Thánh Đường Địa Ngục Chthonic Cathedral."
@@ -3225,21 +3225,21 @@
 				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Hạ cả Merlin lẫn Circe sẽ hợp thể ngay thành Archmage Gundalf!"
 			]
 			icon: "terramity:chthonic_crystal"
-			id: "9DEC1575FA859EEC"
+			id: "18E0911E83D55DE5"
 			rewards: [
 				{
-					id: "7A04383086E17CE9"
+					id: "4C15CB11D61BB521"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "CD632DA03D15CE87"
+					id: "49EDADE8ADAC65C2"
 					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
-					id: "E50A415DAE1C4A84"
+					id: "15D423542D999F3C"
 					type: "xp"
 					xp: 950
 				}
@@ -3248,7 +3248,7 @@
 					command: "doomsday_story w3_merlin"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E547ECA3DDFD7BF8"
+					id: "476771610A22C2F6"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3260,17 +3260,17 @@
 			tasks: [{
 				entity: "terramity:enchanter_merlin"
 				icon: "terramity:chthonic_crystal"
-				id: "D97A2D21B80BDCA6"
+				id: "14430B5053017E94"
 				title: "Tiêu diệt Enchanter Merlin"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cEnchanter Merlin"
-			x: -6.8d
-			y: 0.2d
+			x: 8.4d
+			y: -0.6d
 		}
 		{
-			dependencies: ["144BE3E0CC5B8083"]
+			dependencies: ["278F93CC16E8AE84"]
 			description: [
 				"&c&l[KHU VỰC III • THE NETHER — BOSS CHÍNH 5/6]"
 				"&7Nữ Phù Thủy đồng trấn giữ Chthonic Cathedral cùng Enchanter Merlin."
@@ -3282,21 +3282,21 @@
 				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Né vòng bùa chú tím và chuẩn bị máu cho pha hợp thể Gundalf!"
 			]
 			icon: "terramity:spectral_soul"
-			id: "A1E0585036EA1EBA"
+			id: "220C6580887D3085"
 			rewards: [
 				{
-					id: "6877AABE1D15C239"
+					id: "058E38EE0FB60F8F"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "50E81A6DAA6F649E"
+					id: "01BAC1E9F5730250"
 					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
-					id: "289F0BB8A2ED55E2"
+					id: "2FF1FA73A8158A85"
 					type: "xp"
 					xp: 950
 				}
@@ -3305,7 +3305,7 @@
 					command: "doomsday_story w3_circe"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E0995149CA74AB5E"
+					id: "0CB86DF7D4513F9B"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3317,19 +3317,19 @@
 			tasks: [{
 				entity: "terramity:sorceress_circe"
 				icon: "terramity:spectral_soul"
-				id: "FE8FBB64920B40CE"
+				id: "39C3706E027C9094"
 				title: "Tiêu diệt Sorceress Circe"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cSorceress Circe"
-			x: -2.6d
-			y: 0.2d
+			x: 8.4d
+			y: 1.6d
 		}
 		{
 			dependencies: [
-				"9DEC1575FA859EEC"
-				"A1E0585036EA1EBA"
+				"18E0911E83D55DE5"
+				"220C6580887D3085"
 			]
 			description: [
 				"&c&l[TRÙM KHU VỰC III • THE NETHER — 6/6]"
@@ -3342,21 +3342,21 @@
 				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Hạ xong hoàn tất The Nether, mở đường lên &bThe Aether&f!"
 			]
 			icon: "terramity:fortunes_favor"
-			id: "C6F9C986D7983D2B"
+			id: "7F7E26A71B11117E"
 			rewards: [
 				{
 					count: 2
-					id: "DDB3723B031AD31D"
+					id: "4EA1A47B8646EC1D"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "0066C69144815C13"
+					id: "5CBBF5976F086848"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "7DB2F1FF91128F51"
+					id: "1D29B455A40953E1"
 					type: "xp"
 					xp: 1200
 				}
@@ -3365,7 +3365,7 @@
 					command: "doomsday_story w3_gundalf"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "4E1D1EFE286E5478"
+					id: "2CF6D4929C2E9212"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3377,17 +3377,17 @@
 			tasks: [{
 				entity: "terramity:gundalf"
 				icon: "terramity:fortunes_favor"
-				id: "CD13AB1E999BB118"
+				id: "0BE472CF133B91B1"
 				title: "Tiêu diệt Archmage Gundalf"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&c&lArchmage Gundalf — Đại Pháp Sư Hỏa Ngục"
-			x: 2.4d
-			y: 0.2d
+			x: 2.6d
+			y: 0.5d
 		}
 		{
-			dependencies: ["C6F9C986D7983D2B"]
+			dependencies: ["7F7E26A71B11117E"]
 			description: [
 				"&6&lCHƯƠNG III — BIỂN LỬA ĐỊA NGỤC"
 				"&7Ghi lại cuộc chinh phạt toàn bộ chiều không gian The Nether."
@@ -3396,21 +3396,21 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "D58C223C8BE3F6A1"
+			id: "1377198AD8FCDDBB"
 			rewards: [
 				{
 					count: 16
-					id: "E79853993D82B987"
+					id: "7A0BE91F652D6AD4"
 					item: "minecraft:glowstone"
 					type: "item"
 				}
 				{
-					id: "F4AE3981137F2ED4"
+					id: "561945D4AB826C5D"
 					item: "minecraft:water_bucket"
 					type: "item"
 				}
 				{
-					id: "A44A961D4E919331"
+					id: "1BB5BBBD0E4F5952"
 					type: "xp"
 					xp: 300
 				}
@@ -3419,7 +3419,7 @@
 					command: "doomsday_story novel_3"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "1E61C035B95A63CD"
+					id: "5DD04773E2C5ABC3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3429,13 +3429,13 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Biển Lửa Nether"
 			tasks: [{
-				id: "B2791976BEA9BC66"
+				id: "15E550B4ED8D123A"
 				title: "Đọc xong Chương III"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương III"
-			x: -12.0d
-			y: -1.6d
+			x: -2.4d
+			y: -1.4d
 		}
 		{
 			description: [
@@ -3449,22 +3449,22 @@
 				"&c▶ Lưu ý: &f~40,000 HP (Expert) — Mang cung/phép tầm xa + thuốc Kháng Lửa."
 			]
 			icon: "stalwart_dungeons:awful_crystal"
-			id: "00E8D3AE8B654360"
+			id: "06C3B1D99FE30C0E"
 			rewards: [
 				{
 					count: 4
-					id: "B1694A6E1EEA0CC4"
+					id: "650044DED111F088"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
 					count: 6
-					id: "109CBCB43F93193C"
+					id: "70A6696E9BC32B59"
 					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 				{
-					id: "F902DAA20B20CE0A"
+					id: "174CAB79FE18EA83"
 					type: "xp"
 					xp: 650
 				}
@@ -3473,7 +3473,7 @@
 					command: "doomsday_story s3_awful_ghast"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "8359524EEF498259"
+					id: "4533260563E1A3CE"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3485,14 +3485,14 @@
 			tasks: [{
 				entity: "stalwart_dungeons:awful_ghast"
 				icon: "stalwart_dungeons:awful_crystal"
-				id: "35257FFD1DABA2C6"
+				id: "2CAFFD9121CB1676"
 				title: "Tiêu diệt Awful Ghast"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cAwful Ghast — Hồn Ma Lửa Ngục"
-			x: 11.4d
-			y: -3.2d
+			x: -17.4d
+			y: -3.0d
 		}
 		{
 			description: [
@@ -3506,21 +3506,21 @@
 				"&c▶ Lưu ý: &f~45,000 HP (Expert) — Đòn bổ rìu lửa có tầm rộng, tránh góc tường hẹp."
 			]
 			icon: "stalwart_dungeons:keeping_castle_spawner"
-			id: "EBD7C37FB7594154"
+			id: "14ACA64BE163EBE7"
 			rewards: [
 				{
-					id: "7DBD6DCEF8896942"
+					id: "12508C7C0094E0E6"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "D3EDCE8411DC0F6F"
+					id: "7811DB655D016B55"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "61429A7C85B49348"
+					id: "7479A787FF04FC0B"
 					type: "xp"
 					xp: 700
 				}
@@ -3529,7 +3529,7 @@
 					command: "doomsday_story s3_nether_keeper"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "24724D7209112410"
+					id: "5AA2AF6FECBB5172"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3541,14 +3541,14 @@
 			tasks: [{
 				entity: "stalwart_dungeons:nether_keeper"
 				icon: "stalwart_dungeons:keeping_castle_spawner"
-				id: "776CBF5AB614F303"
+				id: "2B9DCF67C017CFBD"
 				title: "Tiêu diệt Nether Keeper"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&cNether Keeper — Kẻ Gác Thành Lửa"
-			x: 17.4d
-			y: -3.2d
+			x: -10.8d
+			y: -3.0d
 		}
 		{
 			description: [
@@ -3563,21 +3563,21 @@
 				"&c▶ Cảnh báo: &f2 giai đoạn liên tiếp (&c150,000 HP/phase trên Expert&f) — chỉ nên đánh khi đã full đồ cuối game!"
 			]
 			icon: "netherman:azazel_trophy"
-			id: "8200EE62793605E7"
+			id: "55A1C7FA75888C0C"
 			rewards: [
 				{
-					id: "77A5148FA4CB25FD"
+					id: "157CD7E557580DB6"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "5E5A6FD9A3B4067E"
+					id: "6CE9A2C2FF08887F"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "3773A4BDC7B8A86A"
+					id: "33522414F4867E28"
 					type: "xp"
 					xp: 2000
 				}
@@ -3586,7 +3586,7 @@
 					command: "doomsday_story s3_azazel"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E55EAC06E42A9C2F"
+					id: "21CEEE4FB3A156A3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3598,17 +3598,17 @@
 			tasks: [{
 				entity: "netherman:azazel"
 				icon: "netherman:azazel_trophy"
-				id: "806CF17828638324"
+				id: "7AC54C950C1B472C"
 				title: "Tiêu diệt Azazel"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4&lAzazel — Chiến Xa Thần Thánh"
-			x: 14.4d
-			y: 0.2d
+			x: -14.1d
+			y: 0.4d
 		}
 		{
-			dependencies: ["C6F9C986D7983D2B"]
+			dependencies: ["7F7E26A71B11117E"]
 			description: [
 				"&b&l[KHU VỰC IV • THE AETHER — BOSS CHÍNH 1/4]"
 				"&7Cổ máy đá sống khổng lồ canh giữ Đền Đồng trên Thiên Giới."
@@ -3620,21 +3620,21 @@
 				"&c▶ Lưu ý: &f~36,000 HP (Expert) — &eCHỈ Cúp (Pickaxe) mới gây sát thương lên Slider&f!"
 			]
 			icon: "aether:bronze_dungeon_key"
-			id: "8FC3642B8F1B3C25"
+			id: "7827AF4EE344DFE9"
 			rewards: [
 				{
-					id: "30AFAF4827AB4E45"
+					id: "47EB02B852C37E4C"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "574289F0B59DCB2C"
+					id: "05C86C35BC1D3E67"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "971399075985DCB6"
+					id: "747A3E43E0187933"
 					type: "xp"
 					xp: 650
 				}
@@ -3643,7 +3643,7 @@
 					command: "doomsday_story w4_slider"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "FDE7A49410722DD4"
+					id: "1BAEC55B1D8BD698"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3655,17 +3655,17 @@
 			tasks: [{
 				entity: "aether:slider"
 				icon: "aether:bronze_dungeon_key"
-				id: "B151DF03842E5502"
+				id: "7ED37C5DC1D6946C"
 				title: "Tiêu diệt Slider"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bSlider — Cổ Máy Đền Đồng"
-			x: 3.6d
-			y: 5.4d
+			x: 2.6d
+			y: 6.0d
 		}
 		{
-			dependencies: ["8FC3642B8F1B3C25"]
+			dependencies: ["7827AF4EE344DFE9"]
 			description: [
 				"&b&l[KHU VỰC IV • THE AETHER — BOSS CHÍNH 2/4]"
 				"&7Nữ hoàng chiến thần ngự trên ngai vàng giữa Đền Bạc."
@@ -3677,21 +3677,21 @@
 				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Hay dịch chuyển tức thời & bắn cầu sấm."
 			]
 			icon: "aether:silver_dungeon_key"
-			id: "1D84AD2B023D4258"
+			id: "05408A420C798F39"
 			rewards: [
 				{
-					id: "F4E46D2C8C9E2073"
+					id: "3921596DFE6ED424"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "C780503531543191"
+					id: "3ADDE235D41ECEB3"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "DECB91F69F0F3DD5"
+					id: "23A34D97816DFFCC"
 					type: "xp"
 					xp: 800
 				}
@@ -3700,7 +3700,7 @@
 					command: "doomsday_story w4_valkyrie"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E0D56ADB387C0843"
+					id: "3527DC1C3D93BEDC"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3712,17 +3712,17 @@
 			tasks: [{
 				entity: "aether:valkyrie_queen"
 				icon: "aether:silver_dungeon_key"
-				id: "ABB6DBC07C5A3BE6"
+				id: "6C9FF54E366BB5CD"
 				title: "Tiêu diệt Valkyrie Queen"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bValkyrie Queen — Nữ Hoàng Đền Bạc"
-			x: -0.2d
-			y: 5.4d
+			x: 6.2d
+			y: 6.0d
 		}
 		{
-			dependencies: ["1D84AD2B023D4258"]
+			dependencies: ["05408A420C798F39"]
 			description: [
 				"&b&l[KHU VỰC IV • THE AETHER — BOSS CHÍNH 3/4]"
 				"&7Hỏa thần bất diệt canh giữ Đền Vàng trên bầu trời Thiên Giới."
@@ -3734,20 +3734,20 @@
 				"&c▶ Lưu ý: &f~56,000 HP (Expert) — Boss miễn nhiễm sát thương lửa! &bĐánh phản lại Cầu Băng (Ice Ball) &fvào người nó để gây sát thương!"
 			]
 			icon: "aether:gold_dungeon_key"
-			id: "80DE98BCF4F3B642"
+			id: "0D513C3A938E0803"
 			rewards: [
 				{
-					id: "F35346F9505AA865"
+					id: "58EB514A35EAD711"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "0BCADD7B40A2B7D1"
+					id: "208D04AE21A05911"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "F6910A8496AC2257"
+					id: "25111376EF99EE8E"
 					type: "xp"
 					xp: 900
 				}
@@ -3756,7 +3756,7 @@
 					command: "doomsday_story w4_sun_spirit"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "232C061E5322FCB4"
+					id: "72CE8049A79404C2"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3768,17 +3768,17 @@
 			tasks: [{
 				entity: "aether:sun_spirit"
 				icon: "aether:gold_dungeon_key"
-				id: "52097BE030D38EAD"
+				id: "28C2BB4A05E9B8B2"
 				title: "Tiêu diệt Sun Spirit"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bSun Spirit — Thần Mặt Trời"
-			x: -4.0d
-			y: 5.4d
+			x: 9.8d
+			y: 6.0d
 		}
 		{
-			dependencies: ["80DE98BCF4F3B642"]
+			dependencies: ["0D513C3A938E0803"]
 			description: [
 				"&b&l[TRÙM KHU VỰC IV • THE AETHER — 4/4]"
 				"&7Thần long tối thượng cai quản Thành Phố Vàng lơ lửng trên mây."
@@ -3790,21 +3790,21 @@
 				"&c▶ Lưu ý: &f~76,000 HP (Expert) — Chuẩn bị cung/phép tầm xa + chống rơi khỏi đảo mây!"
 			]
 			icon: "minecraft:elytra"
-			id: "F4ABC33C75E1404D"
+			id: "22B9B309E2A07055"
 			rewards: [
 				{
 					count: 2
-					id: "3475A53754B54CED"
+					id: "324AAA0FB03D7DE5"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "2F56747D70255DB5"
+					id: "037386DA711ED24D"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "0700ACE0D2B22867"
+					id: "191C7B340DAE2F9F"
 					type: "xp"
 					xp: 1150
 				}
@@ -3813,7 +3813,7 @@
 					command: "doomsday_story w4_aether_dragon"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "5C4B3DDD8E5C1B23"
+					id: "776EC588C501E17D"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3825,17 +3825,17 @@
 			tasks: [{
 				entity: "aether_dragon:aetherdragon"
 				icon: "minecraft:elytra"
-				id: "73B5E038DC762E2B"
+				id: "67F09F7A993297F3"
 				title: "Tiêu diệt Aether Dragon"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&b&lAether Dragon — Rồng Thiên Giới"
-			x: -8.0d
-			y: 5.4d
+			x: 13.4d
+			y: 6.0d
 		}
 		{
-			dependencies: ["F4ABC33C75E1404D"]
+			dependencies: ["22B9B309E2A07055"]
 			description: [
 				"&6&lCHƯƠNG IV — BIÊN NIÊN THIÊN GIỚI"
 				"&7Ghi lại cuộc chinh phục The Aether và Rồng Thiên Giới."
@@ -3844,16 +3844,16 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "FC37D82C5A529F6C"
+			id: "0ACDE0D89B9B85D8"
 			rewards: [
 				{
 					count: 12
-					id: "D4098D40C4FC489D"
+					id: "0AC91125E39AB910"
 					item: "minecraft:ender_eye"
 					type: "item"
 				}
 				{
-					id: "0FB4B6E2AA1421F7"
+					id: "4DF59819E3797698"
 					type: "xp"
 					xp: 300
 				}
@@ -3862,7 +3862,7 @@
 					command: "doomsday_story novel_4"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "F670592BAA664E6C"
+					id: "221D8FC6959E0BCA"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3872,13 +3872,13 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Thiên Giới Aether"
 			tasks: [{
-				id: "35C43185084E04EE"
+				id: "4CE1DC4215A52730"
 				title: "Đọc xong Chương IV"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương IV"
-			x: -12.4d
-			y: 5.4d
+			x: -2.4d
+			y: 6.0d
 		}
 		{
 			description: [
@@ -3892,21 +3892,21 @@
 				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Boss bay liên tục, nên có vũ khí tầm xa hoặc kỹ năng áp sát trên không."
 			]
 			icon: "lost_aether_content:platinum_key"
-			id: "2992BF499EEB1E4F"
+			id: "01CEFF9E86CC4868"
 			rewards: [
 				{
-					id: "4071058EEF870F4B"
+					id: "311629BA993EEC0F"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "4BE4FEA437F607D3"
+					id: "2B038E1A1766BFC3"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "0C512B8503DAAB13"
+					id: "2DEDA14EBF592411"
 					type: "xp"
 					xp: 750
 				}
@@ -3915,7 +3915,7 @@
 					command: "doomsday_story s4_aerwhale"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "B6088FD30B6FBD50"
+					id: "344A4E40A86165D3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3927,14 +3927,14 @@
 			tasks: [{
 				entity: "lost_aether_content:aerwhale_king"
 				icon: "lost_aether_content:platinum_key"
-				id: "245F796171B278C2"
+				id: "1350461CE8941F9B"
 				title: "Tiêu diệt Aerwhale King"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bAerwhale King — Vua Cá Voi Mây"
-			x: 10.0d
-			y: 5.4d
+			x: -18.4d
+			y: 6.0d
 		}
 		{
 			description: [
@@ -3948,21 +3948,21 @@
 				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Mang xô sữa hoặc trang bị kháng Độc!"
 			]
 			icon: "aether:aechor_petal"
-			id: "0C5A1AF9C7148672"
+			id: "1549A85AFBEAEA17"
 			rewards: [
 				{
-					id: "8FAD4875CCD68335"
+					id: "0E69F8B1747DB20E"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "9E5A5B4A15EDB9A6"
+					id: "5F5D2669D21EABAB"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "39D39C8752CDBF51"
+					id: "5877ECBA912A5F38"
 					type: "xp"
 					xp: 750
 				}
@@ -3971,7 +3971,7 @@
 					command: "doomsday_story s4_mutated_aechor"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "D6D9567C36837CE2"
+					id: "45E12539996704AA"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -3983,14 +3983,14 @@
 			tasks: [{
 				entity: "ancient_aether:mutated_aechor_plant"
 				icon: "aether:aechor_petal"
-				id: "7818AB142B079B42"
+				id: "416A20379E1A672A"
 				title: "Tiêu diệt Mutated Aechor Plant"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bMutated Aechor Plant"
-			x: 14.5d
-			y: 5.4d
+			x: -14.1d
+			y: 6.0d
 		}
 		{
 			description: [
@@ -4004,20 +4004,20 @@
 				"&c▶ Lưu ý: &f~57,200 HP (Expert) — Cẩn thận lốc xoáy đẩy ngã khỏi công trình trên không!"
 			]
 			icon: "deep_aether:storm_sword"
-			id: "50C0C6F56EEC1231"
+			id: "0E0FA67D48490616"
 			rewards: [
 				{
-					id: "AE61BD6443D76FAA"
+					id: "5E9760257554205F"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "E15740FB6166498A"
+					id: "1FEE551FC006D1FC"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "37B11B17F9B98F85"
+					id: "110A256EC6AA8B91"
 					type: "xp"
 					xp: 850
 				}
@@ -4026,7 +4026,7 @@
 					command: "doomsday_story s4_eots"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "7C64180228F652A4"
+					id: "00433CBA6AA61D48"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4038,17 +4038,17 @@
 			tasks: [{
 				entity: "deep_aether:eots_controller"
 				icon: "deep_aether:storm_sword"
-				id: "C780793E5153EAF7"
+				id: "3A3AC4B83ABAD562"
 				title: "Tiêu diệt Eye of the Storm"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&bEye of the Storm — Con Mắt Bão"
-			x: 19.0d
-			y: 5.4d
+			x: -9.8d
+			y: 6.0d
 		}
 		{
-			dependencies: ["F4ABC33C75E1404D"]
+			dependencies: ["22B9B309E2A07055"]
 			description: [
 				"&5&l[KHU VỰC V • KHẢO NGHIỆM VÀO THE END — 1/2]"
 				"&7Người Phán Xét trấn giữ tầng hầm Tháp Đại Dương — cửa ải cuối trước Rồng Hư Không."
@@ -4060,22 +4060,22 @@
 				"&c▶ Lưu ý: &f~64,000 HP (Expert) — Hạ xong mở khóa quyền gây sát thương lên Ender Dragon!"
 			]
 			icon: "terramity:spire_key"
-			id: "50486F13807A52A2"
+			id: "05D5542830B5E723"
 			rewards: [
 				{
 					count: 2
-					id: "B69C86BF6FED6092"
+					id: "173839305B5F90EC"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "3A65A938E0C9546E"
+					id: "1815F61D00410BC4"
 					item: "minecraft:ender_eye"
 					type: "item"
 				}
 				{
-					id: "A10E34D96E16129C"
+					id: "0CD800D8B025BD17"
 					type: "xp"
 					xp: 1000
 				}
@@ -4084,7 +4084,7 @@
 					command: "doomsday_story w5_trial_guardian"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "634CC079177779E3"
+					id: "2BAFD4E0440AA79A"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4096,17 +4096,17 @@
 			tasks: [{
 				entity: "terramity:trial_guardian"
 				icon: "terramity:spire_key"
-				id: "1FD9DAB9D3A052F3"
+				id: "01EBAD9CBB1B51B4"
 				title: "Tiêu diệt Trial Guardian"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&5Trial Guardian — Cửa Ngõ Tận Cùng"
-			x: -7.4d
-			y: 11.6d
+			x: 13.4d
+			y: 12.0d
 		}
 		{
-			dependencies: ["50486F13807A52A2"]
+			dependencies: ["05D5542830B5E723"]
 			description: [
 				"&5&l[TRÙM KHU VỰC V • THE END — 2/2]"
 				"&7Chúa tể chiều không gian The End — đánh bại để phá vỡ phong ấn mở Khu Vực VI!"
@@ -4118,22 +4118,22 @@
 				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Phá hết End Crystal trên các cột Obsidian trước khi dồn sát thương!"
 			]
 			icon: "minecraft:dragon_head"
-			id: "4DAA372200BFAB8F"
+			id: "2185F61F65353E3D"
 			rewards: [
 				{
 					count: 2
-					id: "AD8E57A08A9866B1"
+					id: "2912C0573E22F8D9"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "7B99EE8ED968F8AA"
+					id: "3D76DE2ACF7E4CAB"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "C9E2234211532348"
+					id: "147388E70B356260"
 					type: "xp"
 					xp: 1300
 				}
@@ -4142,7 +4142,7 @@
 					command: "doomsday_story w5_ender_dragon"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "15B01746F94CA1CE"
+					id: "63B9EE462EC568D3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4154,17 +4154,17 @@
 			tasks: [{
 				entity: "minecraft:ender_dragon"
 				icon: "minecraft:dragon_head"
-				id: "0A73F4716E73DAC5"
+				id: "53E241F6AEC47BE7"
 				title: "Tiêu diệt Ender Dragon"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&5&lEnder Dragon — Con Rồng Hư Không"
-			x: -1.5d
-			y: 11.6d
+			x: 6.8d
+			y: 12.0d
 		}
 		{
-			dependencies: ["4DAA372200BFAB8F"]
+			dependencies: ["2185F61F65353E3D"]
 			description: [
 				"&6&lCHƯƠNG V — SỤP ĐỔ VÙNG TẬN CÙNG"
 				"&7Ghi lại trận đại chiến tại The End."
@@ -4173,15 +4173,15 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "149F7374F1839040"
+			id: "2FF4281F8F529B7C"
 			rewards: [
 				{
-					id: "8798778611291B89"
+					id: "6A064063E0FF77C6"
 					item: "minecraft:shulker_box"
 					type: "item"
 				}
 				{
-					id: "BD3E1CD2963DB151"
+					id: "4AA71E0EF5F4C717"
 					type: "xp"
 					xp: 350
 				}
@@ -4190,7 +4190,7 @@
 					command: "doomsday_story novel_5"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "393CC84F0C261AC6"
+					id: "72EBDBB2699512BA"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4200,13 +4200,13 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Vùng Tận Cùng The End"
 			tasks: [{
-				id: "04842E61F15758BF"
+				id: "0424A7343F3D8953"
 				title: "Đọc xong Chương V"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương V"
-			x: -12.4d
-			y: 11.6d
+			x: -2.4d
+			y: 12.0d
 		}
 		{
 			description: [
@@ -4221,21 +4221,21 @@
 				"&c▶ Lưu ý: &f~54,000 HP (Expert) — Phá nhanh trứng bọ trên mặt đất để tránh bị vây."
 			]
 			icon: "endergetic:eetle_egg"
-			id: "656419DB8A26E4E4"
+			id: "520852EC35C2D7B1"
 			rewards: [
 				{
 					count: 4
-					id: "BE76CC4CB38A5175"
+					id: "1EE69587EF894E6A"
 					item: "minecraft:shulker_shell"
 					type: "item"
 				}
 				{
-					id: "9DA620AED95196B3"
+					id: "08AF58202EC8E828"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
-					id: "2AFAED7435D493BB"
+					id: "0E92402873A575C2"
 					type: "xp"
 					xp: 900
 				}
@@ -4244,7 +4244,7 @@
 					command: "doomsday_story s5_brood_eetle"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "123C057D366E2EBD"
+					id: "20369C43E0F8AF6F"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4256,14 +4256,14 @@
 			tasks: [{
 				entity: "endergetic:brood_eetle"
 				icon: "endergetic:eetle_egg"
-				id: "36D0AEEF0324AD6D"
+				id: "5688E0FE98DDC214"
 				title: "Tiêu diệt Brood Eetle"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&5Brood Eetle — Nữ Hoàng Hư Không"
-			x: 10.0d
-			y: 11.6d
+			x: -18.4d
+			y: 12.0d
 		}
 		{
 			description: [
@@ -4277,22 +4277,22 @@
 				"&c▶ Lưu ý: &f~68,000 HP (Expert) — Đạn Shulker gây bay lên trời, mang &eWater Bucket / Elytra&f!"
 			]
 			icon: "stalwart_dungeons:chorundum"
-			id: "03A6FEC86B9A922B"
+			id: "70DC9384500E948D"
 			rewards: [
 				{
 					count: 2
-					id: "5CD15C13B955E727"
+					id: "10EEC566FDB10BA6"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "BEC8B07E7DF7F682"
+					id: "0240BF7586A0C352"
 					item: "minecraft:shulker_shell"
 					type: "item"
 				}
 				{
-					id: "E529525FB8F4AE1C"
+					id: "7CCBE5C346B73A95"
 					type: "xp"
 					xp: 1000
 				}
@@ -4301,7 +4301,7 @@
 					command: "doomsday_story s5_shelterer"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "BC5E41F94AB219C8"
+					id: "07F18CE85D9CE0F6"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4313,14 +4313,14 @@
 			tasks: [{
 				entity: "stalwart_dungeons:shelterer"
 				icon: "stalwart_dungeons:chorundum"
-				id: "7F1E49D06D75C669"
+				id: "6EBDBAD6142BEC0E"
 				title: "Tiêu diệt Shelterer"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&5Shelterer — Pháo Đài Sống"
-			x: 14.5d
-			y: 11.6d
+			x: -14.1d
+			y: 12.0d
 		}
 		{
 			description: [
@@ -4334,21 +4334,21 @@
 				"&c▶ Lưu ý: &f~104,500 HP (Expert • 3 Phase) — Né tia laser quét và hố đen hút người!"
 			]
 			icon: "legendary_monsters:music_disc_obliterator"
-			id: "D34E8152280C8DD2"
+			id: "6251DD69940F5D14"
 			rewards: [
 				{
-					id: "F2060D88BCEE4617"
+					id: "10BD69AA9955F563"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "B39AB177F77CA3A4"
+					id: "30CE438390318EA8"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "2DAF58367CB21D0D"
+					id: "31DA7C82426C7ED9"
 					type: "xp"
 					xp: 1600
 				}
@@ -4357,7 +4357,7 @@
 					command: "doomsday_story s5_obliterator"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "BECCD56D47696869"
+					id: "4F8747B0A2198EED"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4369,17 +4369,17 @@
 			tasks: [{
 				entity: "legendary_monsters:the_obliterator"
 				icon: "legendary_monsters:music_disc_obliterator"
-				id: "C58ABEB86A728999"
+				id: "491E09F1B09FB3BB"
 				title: "Tiêu diệt The Obliterator"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&5&lThe Obliterator — Cỗ Máy Hủy Diệt"
-			x: 19.0d
-			y: 11.6d
+			x: -9.8d
+			y: 12.0d
 		}
 		{
-			dependencies: ["4DAA372200BFAB8F"]
+			dependencies: ["2185F61F65353E3D"]
 			description: [
 				"&6&l[KHU VỰC VI-A • DUNGEONS & COMBAT — 1/2]"
 				"&7Thánh nữ ánh dương canh giữ ngôi đền cổ giữa biển cát sa mạc."
@@ -4391,22 +4391,22 @@
 				"&c▶ Lưu ý: &f~72,000 HP (Expert) — Đòn kiếm ánh dương có tầm quét rộng, giữ nhịp đỡ/né."
 			]
 			icon: "dungeons_and_combat:sunleia_light"
-			id: "7371783FA1A56BD2"
+			id: "176E594B638D0FEE"
 			rewards: [
 				{
 					count: 2
-					id: "445A7D82D975F37E"
+					id: "7F64EC7D1400793B"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "8619A78D5839D1DE"
+					id: "2FB9D6761CC398B6"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "F2435F7B5D4E6C79"
+					id: "35DB54CF8326ADC7"
 					type: "xp"
 					xp: 1100
 				}
@@ -4415,7 +4415,7 @@
 					command: "doomsday_story w6_sunleia"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "139A7AE669C49805"
+					id: "6217A62E76B542ED"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4427,17 +4427,17 @@
 			tasks: [{
 				entity: "dungeons_and_combat:sunleia"
 				icon: "dungeons_and_combat:sunleia_light"
-				id: "2549EE8D949105F9"
+				id: "1E70DF644A26B1DB"
 				title: "Tiêu diệt Sunleia"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Sunleia — Thánh Nữ Ánh Dương"
-			x: -9.4d
+			x: 0.8d
 			y: 17.6d
 		}
 		{
-			dependencies: ["7371783FA1A56BD2"]
+			dependencies: ["176E594B638D0FEE"]
 			description: [
 				"&6&l[Ổ KHÓA 6A • DUNGEONS & COMBAT — 2/2]"
 				"&7Chiến thần tàn tích canh giữ The Ruins of Kamath — Ổ Khóa Thứ Nhất mở cõi Macabre!"
@@ -4449,21 +4449,21 @@
 				"&c▶ Lưu ý: &f~90,000 HP (Expert) — Chiến thần cận chiến cực gắt, không nên đứng mặt đối mặt khi gồng chiêu!"
 			]
 			icon: "dungeons_and_combat:champion_brazier"
-			id: "FD9FDCF8D651E0BB"
+			id: "1ACB1162095CB066"
 			rewards: [
 				{
 					count: 3
-					id: "370DF017196D6C8C"
+					id: "18D72C91203C4962"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "D16FCA9900DB13A4"
+					id: "6CA89E8A61CE43DB"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "ACF6276D786EE9A5"
+					id: "7323D715E1CC2904"
 					type: "xp"
 					xp: 1350
 				}
@@ -4472,7 +4472,7 @@
 					command: "doomsday_story w6_kamath"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "A2E9D1BE2D2FD50B"
+					id: "530E4D01B082D479"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4484,17 +4484,17 @@
 			tasks: [{
 				entity: "dungeons_and_combat:kamath"
 				icon: "dungeons_and_combat:champion_brazier"
-				id: "0B074696A3145855"
+				id: "56B4C7A18DA2419A"
 				title: "Tiêu diệt Kamath"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6&lKamath — Chiến Thần Tàn Tích"
-			x: -9.4d
-			y: 21.4d
+			x: 0.8d
+			y: 22.4d
 		}
 		{
-			dependencies: ["4DAA372200BFAB8F"]
+			dependencies: ["2185F61F65353E3D"]
 			description: [
 				"&6&l[KHU VỰC VI-B • MARIUM'S SOULSLIKE — 1/6]"
 				"&7Di hài Nhà Vô Địch Cũ ngủ yên trong khu mộ cổ giữa rừng Taiga."
@@ -4506,21 +4506,21 @@
 				"&c▶ Lưu ý: &f~48,000 HP (Expert) — Ngay khi gục ngã sẽ tự triệu hồi Phase 2: &6Frenzied Shade &f(Boss Phụ)!"
 			]
 			icon: "soulsweapons:nightfall"
-			id: "0A4F289487168638"
+			id: "225360B45D29C4B1"
 			rewards: [
 				{
 					count: 6
-					id: "5A3C6549EE35F991"
+					id: "73AAE814BE9862DE"
 					item: "soulsweapons:moonstone"
 					type: "item"
 				}
 				{
-					id: "34247964104DD7F3"
+					id: "14ADAACCDB02923E"
 					item: "minecraft:diamond_block"
 					type: "item"
 				}
 				{
-					id: "4A8461364812B20A"
+					id: "5EFE72891B81112D"
 					type: "xp"
 					xp: 850
 				}
@@ -4529,7 +4529,7 @@
 					command: "doomsday_story w6_old_champ"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "962AAAA0C1019652"
+					id: "22DC03BBB768C4D3"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4541,17 +4541,17 @@
 			tasks: [{
 				entity: "soulsweapons:draugr_boss"
 				icon: "soulsweapons:nightfall"
-				id: "E1FCCA35D4BF3B19"
+				id: "5237F2F333E38398"
 				title: "Tiêu diệt Old Champion"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Old Champion — Nhà Vô Địch Cũ"
-			x: -5.0d
-			y: 17.0d
+			x: 4.2d
+			y: 17.4d
 		}
 		{
-			dependencies: ["0A4F289487168638"]
+			dependencies: ["225360B45D29C4B1"]
 			description: [
 				"&6&l[KHU VỰC VI-B • MARIUM'S SOULSLIKE — 2/6]"
 				"&7Hiệp sĩ bóng đêm trở về từ cõi chết theo tiếng gọi linh hồn."
@@ -4564,21 +4564,21 @@
 				"&c▶ Lưu ý: &f~64,000 HP (Expert) — Rơi &eEssence of Eventide &fdùng gọi Fallen Icon!"
 			]
 			icon: "soulsweapons:lost_soul"
-			id: "8E7AB8C31EB66E95"
+			id: "20108B5A1C090DEC"
 			rewards: [
 				{
 					count: 8
-					id: "ED11D46CCD22C2D9"
+					id: "67459C2F6247235A"
 					item: "soulsweapons:moonstone"
 					type: "item"
 				}
 				{
-					id: "41FB077625C89C70"
+					id: "66FC763AA0283C69"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "BF30DD856CB5AE10"
+					id: "17B99208F005D9F0"
 					type: "xp"
 					xp: 950
 				}
@@ -4587,7 +4587,7 @@
 					command: "doomsday_story w6_returning"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "7CA7958DE4B1BEBB"
+					id: "22B3D4D29A443ECE"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4599,17 +4599,17 @@
 			tasks: [{
 				entity: "soulsweapons:returning_knight"
 				icon: "soulsweapons:lost_soul"
-				id: "2A2A353CA4077476"
+				id: "0FEEB8221DD6ECEA"
 				title: "Tiêu diệt Returning Knight"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Returning Knight — Hiệp Sĩ Trở Về"
-			x: -1.8d
-			y: 17.0d
+			x: 6.8d
+			y: 17.4d
 		}
 		{
-			dependencies: ["8E7AB8C31EB66E95"]
+			dependencies: ["20108B5A1C090DEC"]
 			description: [
 				"&6&l[KHU VỰC VI-B • MARIUM'S SOULSLIKE — 3/6]"
 				"&7Biểu Tượng Sa Ngã — vị thần ánh trăng hai giai đoạn rực sáng."
@@ -4621,22 +4621,22 @@
 				"&c▶ Lưu ý: &f~80,000 HP (Expert • 2 Phase) — Né chùm kiếm sóng ánh trăng xuyên mặt đất."
 			]
 			icon: "soulsweapons:essence_of_eventide"
-			id: "2031A193270E40A1"
+			id: "36AD7A3D082C9A94"
 			rewards: [
 				{
 					count: 10
-					id: "AB936EF9359ACF3E"
+					id: "76E476579C0D4641"
 					item: "soulsweapons:moonstone"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "5EAFEEB6E920C568"
+					id: "2DB0C69207344632"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "7D2F665D58F9A65B"
+					id: "1DEDCA081E402F0F"
 					type: "xp"
 					xp: 1100
 				}
@@ -4645,7 +4645,7 @@
 					command: "doomsday_story w6_moonknight"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "DABCAD3D9B444EDD"
+					id: "2B9B9A71839410BD"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4657,17 +4657,17 @@
 			tasks: [{
 				entity: "soulsweapons:moonknight"
 				icon: "soulsweapons:essence_of_eventide"
-				id: "2CBF5A6DD3615596"
+				id: "746894742B093730"
 				title: "Tiêu diệt Fallen Icon"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Fallen Icon — Sứ Giả Ánh Trăng"
-			x: 1.4d
-			y: 17.0d
+			x: 9.4d
+			y: 17.4d
 		}
 		{
-			dependencies: ["2031A193270E40A1"]
+			dependencies: ["36AD7A3D082C9A94"]
 			description: [
 				"&6&l[KHU VỰC VI-B • MARIUM'S SOULSLIKE — 4/6]"
 				"&7Một nửa của Song Thần Ngày Đêm — chiến thần ánh dương thiêu đốt."
@@ -4679,22 +4679,22 @@
 				"&c▶ Lưu ý: &f~88,000 HP (Expert) — Nên rủ đồng đội chia nhau kéo 2 Boss ra 2 phía!"
 			]
 			icon: "soulsweapons:lord_soul_day_stalker"
-			id: "92C0D7EF34138E75"
+			id: "58391EEBA9DAC6BA"
 			rewards: [
 				{
 					count: 2
-					id: "3525568CEDF0ED53"
+					id: "4267310F7F4F86BB"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "5578A3BB7F938067"
+					id: "3072D0633D7F1E97"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "9F33360F7F12E6DE"
+					id: "5F251F7CCF65D1E6"
 					type: "xp"
 					xp: 1200
 				}
@@ -4703,7 +4703,7 @@
 					command: "doomsday_story w6_day_stalker"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "BD6578D4484472AE"
+					id: "5CF9A1D052DDA0F7"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4715,17 +4715,17 @@
 			tasks: [{
 				entity: "soulsweapons:day_stalker"
 				icon: "soulsweapons:lord_soul_day_stalker"
-				id: "DD6DA9DEB99308AD"
+				id: "7CBC079A1FFFB536"
 				title: "Tiêu diệt Day Stalker"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Day Stalker — Kẻ Săn Ngày"
-			x: -4.6d
-			y: 19.6d
+			x: 5.2d
+			y: 20.0d
 		}
 		{
-			dependencies: ["2031A193270E40A1"]
+			dependencies: ["36AD7A3D082C9A94"]
 			description: [
 				"&6&l[KHU VỰC VI-B • MARIUM'S SOULSLIKE — 5/6]"
 				"&7Nửa còn lại của Song Thần Ngày Đêm — sát thủ bóng đêm siêu tốc."
@@ -4737,22 +4737,22 @@
 				"&c▶ Lưu ý: &f~88,000 HP (Expert) — Cẩn thận đòn lướt tàng hình sau lưng."
 			]
 			icon: "soulsweapons:lord_soul_night_prowler"
-			id: "A7CD6AAE48132136"
+			id: "74D095870834DBE3"
 			rewards: [
 				{
 					count: 2
-					id: "90632CCF989CD8D3"
+					id: "54471D5326FFF2F4"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "8A76D4F60CDF4CE9"
+					id: "0B61B0A5C3C2ABD2"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "2C5D2BC7FC1A049D"
+					id: "546C60E1548683EA"
 					type: "xp"
 					xp: 1200
 				}
@@ -4761,7 +4761,7 @@
 					command: "doomsday_story w6_night_prowler"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "350323C699526566"
+					id: "39B8E8D5AA954758"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4773,19 +4773,19 @@
 			tasks: [{
 				entity: "soulsweapons:night_prowler"
 				icon: "soulsweapons:lord_soul_night_prowler"
-				id: "AF328045B5CC7F08"
+				id: "7E6C88D381F3359C"
 				title: "Tiêu diệt Night Prowler"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Night Prowler — Kẻ Rình Đêm"
-			x: 1.0d
-			y: 19.6d
+			x: 8.4d
+			y: 20.0d
 		}
 		{
 			dependencies: [
-				"92C0D7EF34138E75"
-				"A7CD6AAE48132136"
+				"58391EEBA9DAC6BA"
+				"74D095870834DBE3"
 			]
 			description: [
 				"&6&l[Ổ KHÓA 6B • MARIUM'S SOULSLIKE — 6/6]"
@@ -4798,21 +4798,21 @@
 				"&c▶ Lưu ý: &f~108,000 HP (Expert) — Rất nhiều đòn dịch chuyển & nổ hắc ám, đừng đứng tụm 1 chỗ!"
 			]
 			icon: "soulsweapons:chaos_crown"
-			id: "FD03E127082E27EB"
+			id: "17D2F0391061E77A"
 			rewards: [
 				{
-					id: "B119CC096023A3FD"
+					id: "3F1AF31AD97D0815"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "CA1E17C2094FD952"
+					id: "0C73A6CBF388C01C"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "A0AF5BEE8C0D6635"
+					id: "12FF5DFE9A726D58"
 					type: "xp"
 					xp: 1600
 				}
@@ -4821,7 +4821,7 @@
 					command: "doomsday_story w6_chaos_monarch"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "19B7891FFF661C83"
+					id: "2D115E926DB8599B"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4833,17 +4833,17 @@
 			tasks: [{
 				entity: "soulsweapons:chaos_monarch"
 				icon: "soulsweapons:chaos_crown"
-				id: "D4686C2B2D574596"
+				id: "369D9826855D6A38"
 				title: "Tiêu diệt Chaos Monarch"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6&lChaos Monarch — Quân Vương Hỗn Mang"
-			x: -1.8d
-			y: 22.0d
+			x: 6.8d
+			y: 22.4d
 		}
 		{
-			dependencies: ["4DAA372200BFAB8F"]
+			dependencies: ["2185F61F65353E3D"]
 			description: [
 				"&6&l[Ổ KHÓA 6C • TERRAMITY ĐỈNH CAO]"
 				"&7Hình thái lôi đình tối thượng — Ổ Khóa Thứ Ba để mở cánh cổng Macabre!"
@@ -4855,22 +4855,22 @@
 				"&c▶ Lưu ý: &f~96,000 HP (Expert) — Đòn dậm sấm nổ cực mạnh, nhớ mang hồi máu & kháng giật."
 			]
 			icon: "terramity:virentium_alloy_ingot"
-			id: "8E2FC82DBCD3CE9E"
+			id: "3ED35D8CF275FECD"
 			rewards: [
 				{
 					count: 3
-					id: "000523295B61086C"
+					id: "12E0B157CD870A4B"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "7C69DC1BE1359FA3"
+					id: "5EED7158FE18B127"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "E5FBDF4858F57A80"
+					id: "7FB8A4DB6819A187"
 					type: "xp"
 					xp: 1500
 				}
@@ -4879,7 +4879,7 @@
 					command: "doomsday_story w6_ultra_sniffer"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "89D34F9459CD66E7"
+					id: "136300B9C462C394"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4891,20 +4891,20 @@
 			tasks: [{
 				entity: "terramity:ultra_sniffer"
 				icon: "terramity:virentium_alloy_ingot"
-				id: "5EDBFFDF95FCAA9E"
+				id: "45507FF8A8DDE263"
 				title: "Tiêu diệt Ultra Sniffer"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6&lUltra Sniffer — Siêu Cổ Thú"
-			x: 4.6d
-			y: 19.6d
+			x: 13.4d
+			y: 20.0d
 		}
 		{
 			dependencies: [
-				"FD9FDCF8D651E0BB"
-				"FD03E127082E27EB"
-				"8E2FC82DBCD3CE9E"
+				"1ACB1162095CB066"
+				"17D2F0391061E77A"
+				"3ED35D8CF275FECD"
 			]
 			description: [
 				"&6&lCHƯƠNG VI — TAM ĐẠI CHIẾN TUYẾN"
@@ -4914,16 +4914,16 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
-			id: "1C2955EE98BE7ABD"
+			id: "178BBCB5CBB7150A"
 			rewards: [
 				{
 					count: 2
-					id: "7B547DA37A691727"
+					id: "7B25A15E21188AFF"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "60704B1A1A85754C"
+					id: "6EFF2DA203148DFB"
 					type: "xp"
 					xp: 450
 				}
@@ -4932,7 +4932,7 @@
 					command: "doomsday_story novel_6"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "CC6DE7D3B43D8AC3"
+					id: "0370FA12B3987A33"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4942,13 +4942,13 @@
 			size: 1.15d
 			subtitle: "Biên Niên Sử: Tam Đại Chiến Tuyến"
 			tasks: [{
-				id: "F197EC3C6A13B769"
+				id: "2189AA3A5BA0B932"
 				title: "Đọc xong Chương VI"
 				type: "checkmark"
 			}]
 			title: "&e&lTiểu Thuyết — Chương VI"
-			x: -13.2d
-			y: 19.6d
+			x: -2.8d
+			y: 20.0d
 		}
 		{
 			description: [
@@ -4962,21 +4962,21 @@
 				"&c▶ Lưu ý: &f~68,000 HP (Expert) — Boss bay trên cao bắn tia sáng thánh, nhớ mang vũ khí tầm xa."
 			]
 			icon: "terramity:archangel_halo"
-			id: "9F60C62A6E75869F"
+			id: "47ED624511C1909F"
 			rewards: [
 				{
 					count: 2
-					id: "42EE075F5F87014E"
+					id: "64B640C20459408F"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "1234A37E50C02FBB"
+					id: "56412050EACD3685"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "071FF3AFAC305BAA"
+					id: "4C51D37AF40B18E0"
 					type: "xp"
 					xp: 1150
 				}
@@ -4985,7 +4985,7 @@
 					command: "doomsday_story s6_virtue"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "E3695FDA40E0674C"
+					id: "288AEAE3E693B71F"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -4997,14 +4997,14 @@
 			tasks: [{
 				entity: "terramity:virtue"
 				icon: "terramity:archangel_halo"
-				id: "B5CC875B59B4042E"
+				id: "487F7B40383749FF"
 				title: "Tiêu diệt Virtue"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Virtue — Thiên Sứ Phán Xét"
-			x: 10.0d
-			y: 19.6d
+			x: -18.4d
+			y: 20.0d
 		}
 		{
 			description: [
@@ -5018,22 +5018,22 @@
 				"&c▶ Lưu ý: &f~60,000 HP (Expert) — Đòn chém liên hoàn rất nhanh, canh nhịp đỡ/né."
 			]
 			icon: "soulsweapons:frenzied_shade_disc"
-			id: "ACD9BCF7F5BBF172"
+			id: "57A9CCA5C9230C14"
 			rewards: [
 				{
 					count: 8
-					id: "DCCFAE9CC95ECD31"
+					id: "100F3C4CE677FF01"
 					item: "soulsweapons:moonstone"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "B6679F9423E92E3B"
+					id: "2956847A7AB45243"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "2B175D49DFF19204"
+					id: "0A406DC0DF8BAF84"
 					type: "xp"
 					xp: 1100
 				}
@@ -5042,7 +5042,7 @@
 					command: "doomsday_story s6_night_shade"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "46B0D2BAD443EBBD"
+					id: "4E4D4E96E76E6CA8"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5054,14 +5054,14 @@
 			tasks: [{
 				entity: "soulsweapons:night_shade"
 				icon: "soulsweapons:frenzied_shade_disc"
-				id: "F613A354F0FBC872"
+				id: "0AD670ED4D815AE3"
 				title: "Tiêu diệt Frenzied Shade"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&6Frenzied Shade — Bóng Ma Cuồng Loạn"
-			x: 14.5d
-			y: 19.6d
+			x: -14.1d
+			y: 20.0d
 		}
 		{
 			description: [
@@ -5076,21 +5076,21 @@
 				"&c▶ Lưu ý: &f~90,000 HP (Expert • 3 Phase) — Né các vòng phép diện rộng và dồn sát thương theo tổ đội!"
 			]
 			icon: "darkdoppelganger:shadow_orb"
-			id: "5136A373B027F5CD"
+			id: "5E007DB31AC95BD2"
 			rewards: [
 				{
-					id: "A66C940FC38DCC17"
+					id: "58E2D5EF20CB1585"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "1CE86B20FA403C96"
+					id: "028E16D133D93706"
 					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
-					id: "4ED9FF06296769D8"
+					id: "6AB2DD4841B9A3A2"
 					type: "xp"
 					xp: 1800
 				}
@@ -5099,7 +5099,7 @@
 					command: "doomsday_story s6_dark_doppelganger"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "2020089530D0CADA"
+					id: "33C088665675989E"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5111,20 +5111,20 @@
 			tasks: [{
 				entity: "darkdoppelganger:dark_doppelganger"
 				icon: "darkdoppelganger:shadow_orb"
-				id: "D04DF672831BBDFE"
+				id: "5015B5B7B69CF339"
 				title: "Tiêu diệt Dark Doppelganger"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&c&lDark Doppelganger — Bản Thể Hắc Ám"
-			x: 19.0d
-			y: 19.6d
+			x: -9.8d
+			y: 20.0d
 		}
 		{
 			dependencies: [
-				"FD9FDCF8D651E0BB"
-				"FD03E127082E27EB"
-				"8E2FC82DBCD3CE9E"
+				"1ACB1162095CB066"
+				"17D2F0391061E77A"
+				"3ED35D8CF275FECD"
 			]
 			description: [
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 1/6]"
@@ -5138,22 +5138,22 @@
 				"&c▶ Lưu ý: &f~162k HP (Expert) / ~227k HP (Master) — Rơi &4Morphegor Heart &f(1/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:morphegor_heart"
-			id: "A1913A2A581787A7"
+			id: "19AFDD5ADE0278DB"
 			rewards: [
 				{
 					count: 2
-					id: "381961F032100044"
+					id: "1FEECFDD84C5AC4C"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "35CA8721A2655580"
+					id: "70A4FF45F68E1DBC"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "113E7E1733BF2EFB"
+					id: "0165D244361B526B"
 					type: "xp"
 					xp: 1200
 				}
@@ -5162,7 +5162,7 @@
 					command: "doomsday_story w7_morphegor"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "0FAE18149DD46847"
+					id: "2278F23964FDA17A"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5174,17 +5174,17 @@
 			tasks: [{
 				entity: "macabre:morphegor_split"
 				icon: "macabre:morphegor_heart"
-				id: "57C0F2D9055F7672"
+				id: "3AE72807DDEDB24A"
 				title: "Tiêu diệt Morphegor"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Morphegor — Kẻ Dối Trá Phân Thân"
-			x: -2.0d
-			y: 26.2d
+			x: 6.8d
+			y: 26.8d
 		}
 		{
-			dependencies: ["A1913A2A581787A7"]
+			dependencies: ["19AFDD5ADE0278DB"]
 			description: [
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 2/6]"
 				"&7Đồ tể xác thịt tàn bạo với những cú chém đứt đôi không gian."
@@ -5196,22 +5196,22 @@
 				"&c▶ Lưu ý: &f~232k HP (Expert) / ~325k HP (Master) — Rơi &4Valamon Heart &f(2/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:valamon_heart"
-			id: "506DA5004FCBAD69"
+			id: "36B815DA5FC43C08"
 			rewards: [
 				{
 					count: 2
-					id: "4692917B282F6FCF"
+					id: "0C026973314942A4"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "5AE8BED35AA7DBF7"
+					id: "60DC9E254C6AF8BC"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "DA69907CC1462088"
+					id: "340E7C9E773171E8"
 					type: "xp"
 					xp: 1300
 				}
@@ -5220,7 +5220,7 @@
 					command: "doomsday_story w7_valamon"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "C1F0A0A726C59BE4"
+					id: "691B64BA00E4E704"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5232,17 +5232,17 @@
 			tasks: [{
 				entity: "macabre:valamon"
 				icon: "macabre:valamon_heart"
-				id: "A034BD1921C934C9"
+				id: "2E591457C1D09CA3"
 				title: "Tiêu diệt Valamon"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Valamon — Đồ Tể Xác Thịt"
-			x: -7.0d
-			y: 27.6d
+			x: 1.6d
+			y: 28.4d
 		}
 		{
-			dependencies: ["506DA5004FCBAD69"]
+			dependencies: ["36B815DA5FC43C08"]
 			description: [
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 3/6]"
 				"&7Tu sĩ huyết nhục thao túng phân thân và mưa huyết trong đầm lầy chết."
@@ -5254,21 +5254,21 @@
 				"&c▶ Lưu ý: &f~232k HP (Expert) / ~325k HP (Master) — Rơi &4Gomoria Heart &f(3/5 trái tim gọi Dead God)."
 			]
 			icon: "macabre:gomoria_heart"
-			id: "D1E89479BA89D4CA"
+			id: "46C3120D69C3D408"
 			rewards: [
 				{
 					count: 3
-					id: "80A71C741277F1A6"
+					id: "59AB1159E464D912"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "7B8631B27E0FB789"
+					id: "70F6F847A91DC630"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "1BF90EF0C558A9D8"
+					id: "76D10CF3F027A308"
 					type: "xp"
 					xp: 1400
 				}
@@ -5277,7 +5277,7 @@
 					command: "doomsday_story w7_gomoria"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "CE5AB45AF9A8DAAE"
+					id: "5C4FDB80FCD0E53D"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5289,17 +5289,17 @@
 			tasks: [{
 				entity: "macabre:gomoria"
 				icon: "macabre:gomoria_heart"
-				id: "789BF630EB7E222C"
+				id: "5261FB9AD0D2C3BD"
 				title: "Tiêu diệt Gomoria"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Gomoria — Tu Sĩ Huyết Nhục"
-			x: -5.2d
-			y: 30.8d
+			x: 3.2d
+			y: 32.4d
 		}
 		{
-			dependencies: ["D1E89479BA89D4CA"]
+			dependencies: ["46C3120D69C3D408"]
 			description: [
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 4/6]"
 				"&7Tai họa bất động tạo vực xoáy nuốt chửng mọi sinh vật lại gần."
@@ -5311,21 +5311,21 @@
 				"&c▶ Lưu ý: &f~199k HP (Expert) / ~278k HP (Master) — Thoát khỏi vòng hút xoáy trước khi nổ; rơi &4Baal Heart &f(4/5)."
 			]
 			icon: "macabre:baal_heart"
-			id: "C6FFB88A8CDB4895"
+			id: "5D0360FA7220C8E2"
 			rewards: [
 				{
 					count: 3
-					id: "ECE44FE756041FED"
+					id: "15578CA66D32D134"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "17D78747F728EC84"
+					id: "3F5327CCEC51A6BF"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "CEDADA3AB24FD239"
+					id: "6F0122AF5BD58DA5"
 					type: "xp"
 					xp: 1600
 				}
@@ -5334,7 +5334,7 @@
 					command: "doomsday_story w7_baal"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "F1113B89E6F0C09A"
+					id: "5A5C56CB3C9BA814"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5346,17 +5346,17 @@
 			tasks: [{
 				entity: "macabre:baal"
 				icon: "macabre:baal_heart"
-				id: "787F07309B3B11CC"
+				id: "78C71B3A9181D1D4"
 				title: "Tiêu diệt Baal"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Baal — Tai Họa Bất Động"
-			x: 1.2d
-			y: 30.8d
+			x: 10.4d
+			y: 32.4d
 		}
 		{
-			dependencies: ["C6FFB88A8CDB4895"]
+			dependencies: ["5D0360FA7220C8E2"]
 			description: [
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 5/6]"
 				"&7Cơn đói vô tận canh giữ đỉnh núi thịt — chốt chặn cuối trước Trùm Cuối!"
@@ -5368,21 +5368,21 @@
 				"&c▶ Lưu ý: &f~226k HP (Expert) / ~316k HP (Master) — Rơi &4Gargamaw Heart &f(đủ 5/5 trái tim ghép Perturbation!)."
 			]
 			icon: "macabre:gargamaw_heart"
-			id: "9E79C9D4ECA22ABE"
+			id: "509006443F16A5DA"
 			rewards: [
 				{
-					id: "81958268D4461AF3"
+					id: "0A6C62CC352F1E95"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "D4E1170C9D0E7A93"
+					id: "7C4B9B7901221F58"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "BAE897FA08B289EA"
+					id: "4B30699302C26739"
 					type: "xp"
 					xp: 1800
 				}
@@ -5391,7 +5391,7 @@
 					command: "doomsday_story w7_gargamaw"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "3FB31E8C725828E1"
+					id: "48B200A7930327E6"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5403,17 +5403,17 @@
 			tasks: [{
 				entity: "macabre:gargamaw"
 				icon: "macabre:gargamaw_heart"
-				id: "08545452FF8BEDA9"
+				id: "7EE10C3F794E0A47"
 				title: "Tiêu diệt Gargamaw"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Gargamaw — Cơn Đói Vô Tận"
-			x: 3.0d
-			y: 27.6d
+			x: 12.0d
+			y: 28.4d
 		}
 		{
-			dependencies: ["9E79C9D4ECA22ABE"]
+			dependencies: ["509006443F16A5DA"]
 			description: [
 				"&4&l[TRÙM CUỐI • KHU VỰC VII — MACABRE 6/6]"
 				"&7Chúa Tể Ác Mộng — nguồn cội tận thế của toàn bộ Lục Giới ASHFALL!"
@@ -5425,22 +5425,22 @@
 				"&c▶ Cảnh báo: &f~1.73M HP (Expert) / ~2.42M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
 			]
 			icon: "macabre:perturbation"
-			id: "6DCBE2AEF611539C"
+			id: "6BA06806046946E0"
 			rewards: [
 				{
 					count: 2
-					id: "3CDD1E7BFDF497BC"
+					id: "2FF633C6A46DAC13"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "43458BBDA955CFF5"
+					id: "04107754264C1ABC"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "4DD2A269BFEA5511"
+					id: "066E20344CC38266"
 					type: "xp"
 					xp: 3000
 				}
@@ -5449,7 +5449,7 @@
 					command: "doomsday_story w7_dead_god"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "56C5BB7895743AA5"
+					id: "6F544A602C30EB64"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5461,17 +5461,17 @@
 			tasks: [{
 				entity: "macabre:dead_god"
 				icon: "macabre:perturbation"
-				id: "6C2BB9B0F13E81E1"
+				id: "18446B4716CC68F7"
 				title: "Tiêu diệt ☠ DEAD GOD"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4&l☠ DEAD GOD — TRÙM CUỐI ÁC MỘNG ☠"
-			x: -2.0d
-			y: 28.8d
+			x: 6.8d
+			y: 30.0d
 		}
 		{
-			dependencies: ["6DCBE2AEF611539C"]
+			dependencies: ["6BA06806046946E0"]
 			description: [
 				"&6&lCHƯƠNG VII — LỜI KẾT BIÊN NIÊN SỬ LỤC GIỚI"
 				"&7Khép lại hành trình chinh phục 7 Khu Vực Thế Giới và 62 Đại Trùm ASHFALL."
@@ -5480,21 +5480,21 @@
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:enchanted_book"
-			id: "83D732696704F6E0"
+			id: "39D0490626F2B173"
 			rewards: [
 				{
-					id: "28166EA5316F3721"
+					id: "3487116EC3ECC246"
 					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "6BA6C7A0925A2C11"
+					id: "66BB9144600AADB9"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "FFDF2F6A3A7A8839"
+					id: "1CD1577FEB480913"
 					type: "xp"
 					xp: 1000
 				}
@@ -5503,7 +5503,7 @@
 					command: "doomsday_story novel_7"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "98DCAB4E6EF564F4"
+					id: "5186287CB6208D79"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5513,13 +5513,13 @@
 			size: 1.35d
 			subtitle: "Bình Minh Sau Ngày Tận Thế"
 			tasks: [{
-				id: "E89C094CC18D092A"
+				id: "27B1E85DDBEA5328"
 				title: "Đọc xong Lời Kết"
 				type: "checkmark"
 			}]
 			title: "&6&lTiểu Thuyết — Chương VII (Lời Kết)"
-			x: -12.4d
-			y: 28.8d
+			x: -2.8d
+			y: 30.0d
 		}
 		{
 			description: [
@@ -5532,22 +5532,22 @@
 				"&c▶ Lưu ý: &f~52,000 HP (Expert) — Sức mạnh thay đổi theo cấp tiến độ Macabre của bạn."
 			]
 			icon: "macabre:kusozu_altar"
-			id: "2CD9A0CBC911F405"
+			id: "448A3CCAD7931113"
 			rewards: [
 				{
 					count: 2
-					id: "1C15C3A9139851ED"
+					id: "1D1FFE60E11BECF5"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "287EEAE8FD72FAA1"
+					id: "1F4327485AE40A0D"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "8732A8A10BCE53CC"
+					id: "2CC7AC467DCEB6A8"
 					type: "xp"
 					xp: 1100
 				}
@@ -5556,7 +5556,7 @@
 					command: "doomsday_story s7_kusozu"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "6A35542CE0D46411"
+					id: "0CE2E3D11A16A533"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5568,14 +5568,14 @@
 			tasks: [{
 				entity: "macabre:kusozu_fetus"
 				icon: "macabre:kusozu_altar"
-				id: "E9EE13E54C8EF0C6"
+				id: "08F7682060A1CFF4"
 				title: "Tiêu diệt Kusozu Fetus"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4Kusozu Fetus — Dị Thai Miếu Cổ"
-			x: 11.4d
-			y: 27.2d
+			x: -17.4d
+			y: 28.2d
 		}
 		{
 			description: [
@@ -5588,21 +5588,21 @@
 				"&c▶ Lưu ý: &f~42,000 HP (Expert) — &eBắt buộc săn để lấy Root of Infestation &ftriệu hồi 5 Boss Chính Macabre!"
 			]
 			icon: "macabre:hollowman_wave"
-			id: "CCFC8F6B1A253D16"
+			id: "3FA751D6A0B4E593"
 			rewards: [
 				{
 					count: 2
-					id: "D5280BDD3416D6C0"
+					id: "7C2F8E9EBC11071C"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "3332DF7674AC36CA"
+					id: "77D7DBEB68948862"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "9A6944CF7913659C"
+					id: "53CFDE8FC81FFD0A"
 					type: "xp"
 					xp: 1200
 				}
@@ -5611,7 +5611,7 @@
 					command: "doomsday_story s7_hollow_man"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "2A734E8B568D2DD9"
+					id: "083E1A040EEF451E"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5623,14 +5623,14 @@
 			tasks: [{
 				entity: "macabre:the_hollow_man"
 				icon: "macabre:hollowman_wave"
-				id: "27E43F4AD3CBF595"
+				id: "794E722CAF345E9D"
 				title: "Tiêu diệt The Hollow Man"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4The Hollow Man — Kẻ Rỗng Hồn"
-			x: 17.4d
-			y: 27.2d
+			x: -10.8d
+			y: 28.2d
 		}
 		{
 			description: [
@@ -5643,21 +5643,21 @@
 				"&c▶ Lưu ý: &fĐòn túm bắt & nện đất gây sát thương cực lớn — mang Totem & giữ khoảng cách khi Boss gầm."
 			]
 			icon: "macabre:gorescythe"
-			id: "70DCFDF870BECA57"
+			id: "30A0BD1E9D9C507F"
 			rewards: [
 				{
 					count: 3
-					id: "ABCED2E7AF0FF7C0"
+					id: "37FBCC94005F8F55"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "BF0CEB15BF0053EA"
+					id: "1AA601804490F008"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "2317286AF929204D"
+					id: "5CA77F316AC3E4E5"
 					type: "xp"
 					xp: 1400
 				}
@@ -5666,7 +5666,7 @@
 					command: "doomsday_story s7_tantrum"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "36F0818BDA1E7777"
+					id: "68DD509F4E8A3B77"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5678,14 +5678,14 @@
 			tasks: [{
 				entity: "macabre:tantrum"
 				icon: "macabre:gorescythe"
-				id: "2793BEDFB5D83328"
+				id: "72313FE4F62ACF44"
 				title: "Tiêu diệt The Strangled Man"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4The Strangled Man — Kẻ Cuồng Nộ"
-			x: 11.4d
-			y: 30.2d
+			x: -17.4d
+			y: 31.8d
 		}
 		{
 			description: [
@@ -5700,21 +5700,21 @@
 				"&c▶ Lưu ý: &f~75,000 HP (Expert) — Siêu Boss ẩn rất khó, hãy chuẩn bị trang bị endgame!"
 			]
 			icon: "macabre:tabula_rasa"
-			id: "4DDF796D95A3B9CE"
+			id: "7380903601C2B44B"
 			rewards: [
 				{
-					id: "8F64F61F9290F2FE"
+					id: "3B170FA84B351361"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "6428BA26E879CB41"
+					id: "3865BA954D76CC3E"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "B897DFEDF1822B12"
+					id: "057EB7620D49A523"
 					type: "xp"
 					xp: 1800
 				}
@@ -5723,7 +5723,7 @@
 					command: "doomsday_story s7_meshuggeneh"
 					elevate_perms: true
 					icon: "minecraft:writable_book"
-					id: "68A0186F028B5D9C"
+					id: "690454088D6905AA"
 					silent: true
 					title: "Dẫn truyện trên màn hình"
 					type: "command"
@@ -5735,14 +5735,14 @@
 			tasks: [{
 				entity: "macabre:meshuggeneh"
 				icon: "macabre:tabula_rasa"
-				id: "7806AE22B8C3DCAE"
+				id: "2F2D22A04B3FA0AE"
 				title: "Tiêu diệt Meshuggeneh"
 				type: "kill"
 				value: 1L
 			}]
 			title: "&4&lMeshuggeneh — Khái Niệm Hủy Diệt"
-			x: 17.4d
-			y: 30.2d
+			x: -10.8d
+			y: 31.8d
 		}
 	]
 	title: "&6&lCốt Truyện: Biên Niên Sử Lục Giới&r"
