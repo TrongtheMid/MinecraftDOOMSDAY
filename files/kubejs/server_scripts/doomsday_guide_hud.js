@@ -1,5 +1,5 @@
 // priority: 10
-// Biên Niên Sử Tro Tàn — Hướng dẫn phím tắt trong game (/phim, /huongdan)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Hướng dẫn phím tắt trong game (/phim, /huongdan)
 // + Bảng theo dõi nhiệm vụ Cốt Truyện Chính trên màn hình (bật/tắt bằng phím F8 hoặc /hud, /nhiemvu)
 
 const HUD_IDS = [
@@ -107,7 +107,7 @@ function ddEnsureStoryVersion(server) {
             server.persistentData.put("doomsday_progress", {});
             server.persistentData.put("doomsday_played_scenes", {});
             server.persistentData.putInt("doomsday_story_ver", DD_STORY_VER);
-            console.info("[ASHFALL-STORY] Reset clean storyline progress for 7-Realm Campaign v" + DD_STORY_VER + "!");
+            console.info("[LUCGIOI-STORY] Reset clean storyline progress for 7-Realm Campaign v" + DD_STORY_VER + "!");
         }
     } catch (e) {}
 }
@@ -233,8 +233,8 @@ function computeCurrentObjective(server) {
 
     return {
         accent: "#FFFFD700",
-        stage: "★ ASHFALL • BIÊN NIÊN SỬ LỤC GIỚI ★",
-        title: "Bình Minh Sau Ngày Tận Thế",
+        stage: "★ BIÊN NIÊN SỬ LỤC GIỚI • KẺ LỮ HÀNH CUỐI CÙNG ★",
+        title: "Bình Minh Sau Đêm Tận Thế",
         line1: "• Đã hoàn tất cả 7 Khu Vực Thế Giới!",
         line2: "• Nhấn ] đọc Chương VII — Lời Kết",
         line3: "• Nhấn F8 để ẩn bảng nhiệm vụ này"
@@ -813,7 +813,7 @@ function sendGuidePage(server, playerName, pageNum) {
 
     const header = JSON.stringify([
         { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-        { text: "✦ HƯỚNG DẪN PHÍM TẮT ASHFALL ✦\n", color: "gold", bold: true },
+        { text: "✦ HƯỚNG DẪN PHÍM TẮT • KẺ LỮ HÀNH CUỐI CÙNG ✦\n", color: "gold", bold: true },
         { text: "  " + page.title, color: "yellow", bold: true }
     ]);
     server.runCommandSilent(`tellraw ${playerName} ${header}`);
@@ -1002,7 +1002,7 @@ ServerEvents.commandRegistry(event => {
         }
         const parts = [
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-            { text: "♫ NHẠC NỀN BIÊN NIÊN SỬ TRO TÀN ♫\n", color: "gold", bold: true },
+            { text: "♫ NHẠC NỀN • BIÊN NIÊN SỬ LỤC GIỚI ♫\n", color: "gold", bold: true },
             { text: "  Trạng thái: ", color: "gray" },
             { text: statusText + "\n", color: statusColor, bold: true }
         ];

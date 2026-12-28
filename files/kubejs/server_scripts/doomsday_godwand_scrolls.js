@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Tách toàn bộ 24 phép & chiêu con của God Wand thành Cổ Thư / Cấm Thư dùng 1 lần!
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tách toàn bộ 24 phép & chiêu con của God Wand thành Cổ Thư / Cấm Thư dùng 1 lần!
 // - Dùng vật phẩm nền minecraft:knowledge_book (bìa xanh ngọc viền vàng — hoàn toàn khác Enchanted Book nâu tím)
 //   kèm hiệu ứng ánh sáng enchant (HideFlags:127), tên màu + mô tả tiếng Việt + vòng hạt hào quang riêng khi cầm trên tay.
 // - Không cần cài thêm mod, không cần bạn bè chạy Updater (chạy 100% phía server).

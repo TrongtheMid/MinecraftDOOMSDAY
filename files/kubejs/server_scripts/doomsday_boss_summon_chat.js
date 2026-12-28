@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Lời thoại ngắn trên thanh chat (T) khi người chơi triệu hồi Boss
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Lời thoại ngắn trên thanh chat (T) khi người chơi triệu hồi Boss
 // Chỉ áp dụng cho 29 boss phải triệu hồi (không spawn sẵn ngoài thế giới).
 // Chống lặp khi load lại chunk / restart server / cặp boss sinh cùng lúc.
 

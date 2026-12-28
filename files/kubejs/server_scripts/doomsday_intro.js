@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Cutscene thức tỉnh khi nhân vật lần đầu bước vào thế giới
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Cutscene thức tỉnh khi nhân vật lần đầu bước vào thế giới
 // Tự chạy đúng 1 lần cho từng người chơi khi vào map mới (có lệnh /doomsday_intro để xem lại bất cứ lúc nào).
 
 function playIntroCutscene(server, player) {
@@ -41,8 +41,8 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(36, () => {
         const titleNbt = `{bold:1, size:2.5f, wrap:1, slideup:1, slideoutdown:1, y:-24.0f, color:"gold"}`;
         const subNbt = `{italic:1, size:1.35f, wrap:1, slideup:1, slideoutdown:1, y:10.0f, color:"gray"}`;
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 ASHFALL`);
-        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Biên Niên Sử Lục Giới • by Noirius`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${titleNbt} 4.2 BIÊN NIÊN SỬ LỤC GIỚI`);
+        server.runCommandSilent(`immersivemessages sendcustom ${name} ${subNbt} 4.2 Kẻ Lữ Hành Cuối Cùng • by Noirius`);
         server.runCommandSilent(`playsound minecraft:block.bell.resonate master ${name} ~ ~ ~ 0.85 0.62`);
     });
 
@@ -87,7 +87,7 @@ function playIntroCutscene(server, player) {
     server.scheduleInTicks(hintTick + 120, () => {
         let introHeaderJson = JSON.stringify([
             { text: "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n", color: "dark_gray" },
-            { text: "✦ ASHFALL — BIÊN NIÊN SỬ TRO TÀN ✦", color: "gold", bold: true },
+            { text: "✦ BIÊN NIÊN SỬ LỤC GIỚI: KẺ LỮ HÀNH CUỐI CÙNG ✦", color: "gold", bold: true },
             { text: "\n  Ngày Ấn Tín Bình Minh Vỡ Tan • by Noirius", color: "gray", italic: true }
         ]);
         server.runCommandSilent(`tellraw ${name} ${introHeaderJson}`);

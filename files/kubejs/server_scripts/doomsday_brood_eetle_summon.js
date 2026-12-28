@@ -1,5 +1,5 @@
 // priority: 0
-// ASHFALL — Nghi thức triệu hồi Brood Eetle tại The End
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Nghi thức triệu hồi Brood Eetle tại The End
 // (Endergetic 1.20.1-5.0.1 để trống biome tag của eetle_nest nên không tự sinh tự nhiên —
 //  nghi thức này giúp người chơi triệu hồi Brood Eetle 100% ổn định, không rủi ro worldgen!)
 

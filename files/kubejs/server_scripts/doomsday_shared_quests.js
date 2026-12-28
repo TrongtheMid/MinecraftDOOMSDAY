@@ -1,7 +1,7 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Đồng bộ 100% tiến trình nhiệm vụ FTB Quests chung cho toàn bộ người chơi trên server
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Đồng bộ 100% tiến trình nhiệm vụ FTB Quests chung cho toàn bộ người chơi trên server
 // Cơ chế:
-// - Tự động tạo (hoặc nhận lại) DUY NHẤT 1 tổ đội FTB Teams chung cho toàn server ("Biên Niên Sử Tro Tàn").
+// - Tự động tạo (hoặc nhận lại) DUY NHẤT 1 tổ đội FTB Teams chung cho toàn server ("Biên Niên Sử Lục Giới").
 // - Mọi người chơi khi đăng nhập vào server (kể cả người mới vào sau hoặc đã thoát ra vào lại) sẽ tự động gia nhập tổ đội chung này.
 // - Bất kỳ ai hoàn thành nhiệm vụ, hạ boss, mở khóa chương hay nhặt vật phẩm nhiệm vụ đều được tính chung cho TẤT CẢ mọi người (kể cả người đang offline).
 // - Phần thưởng vật phẩm/XP của từng nhiệm vụ vẫn cho phép mỗi thành viên tự nhận riêng phần của mình.
@@ -86,7 +86,7 @@ function ddGetOrCreateSharedParty(stSrv, stTriggerPlayer) {
         var stColor = ddFtColorCls ? ddFtColorCls.rgb(0xE8B931) : null;
         var stNewParty = stMgr.createPartyTeam(
             stTriggerPlayer,
-            "Biên Niên Sử Tro Tàn",
+            "Biên Niên Sử Lục Giới",
             "Tiến trình nhiệm vụ chung toàn server",
             stColor
         );

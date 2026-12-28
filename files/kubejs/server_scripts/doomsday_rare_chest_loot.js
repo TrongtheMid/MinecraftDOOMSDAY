@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Tỉ lệ rớt kho báu hiếm đa mod trong toàn bộ rương (tương thích Lootr 6 người)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tỉ lệ rớt kho báu hiếm đa mod trong toàn bộ rương (tương thích Lootr 6 người)
 // Nguyên tắc cân bằng:
 // - Không bao giờ chèn vật phẩm khóa cổng / triệu hồi boss cốt truyện chính (Boss Stem Cell, Sacrificial Dirk, Perturbation...)
 // - Chia tầng hiếm theo chiều không gian (Overworld / Nether / The Aether / The End & Macabre) để không làm vỡ tiến trình game.

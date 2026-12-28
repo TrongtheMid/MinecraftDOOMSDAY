@@ -1,32 +1,32 @@
 // priority: 0
-// ASHFALL — Biên Niên Sử Lục Giới (7 Khu Vực Thế Giới • 70 phân cảnh dẫn truyện)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Biên Niên Sử Lục Giới (7 Khu Vực Thế Giới • 70 phân cảnh dẫn truyện)
 // Hiển thị chữ lớn rõ nét không khung nền bằng ImmersiveMessages + in song song xuống thanh chat
 
 const STORY_SCENES = {
     "w0_start": {
         "title": "BIÊN NIÊN SỬ LỤC GIỚI",
         "titleColor": "gold",
-        "subtitle": "Bảy Vùng Đất • Một Sứ Mệnh",
+        "subtitle": "Ấn Tín Bình Minh Vỡ Tan • Hành Trình Đơn Độc",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.72,
+        "pitch": 0.68,
         "lines": [
-            "Ấn Tín Bình Minh vỡ tan đã xé toạc ranh giới giữa bảy chiều không gian: Overworld, Mine Cells, Nether, Aether, The End và cõi ác mộng Macabre.",
-            "Toàn bộ hành trình giờ đây đã được khắc lại thành bản đồ Lục Giới — đi từ Mặt Đất đổ nát, vượt Ngục Tù, băng qua Biển Lửa, chinh phục Thiên Giới, đập tan The End rồi tiến thẳng vào Trái Tim Macabre.",
-            "Hãy cầm La Bàn Cổ lên: cuộc viễn chinh mới của đội quân Tro Tàn chính thức khai hỏa!"
+            "Ngày Ấn Tín Bình Minh nứt vỡ, mưa tro xám phủ kín bảy cõi — từ mặt đất đổ nát tới tận đáy vực Macabre.",
+            "Các vị thần ngoảnh mặt bỏ đi. Những kẻ sống sót chỉ còn biết nép sau mái đá đổ ở sảnh cũ, truyền nhau vài mảnh tin đồn vụn vặt.",
+            "Chỉ có một dấu chân đơn độc rời khỏi đống lửa tàn, mang theo chiếc La Bàn Cổ và trang giấy trắng đầu tiên."
         ],
         "actionbar": "» Khu Vực I (Overworld): Chế Haunted Bell triệu hồi Bellringer «"
     },
     "w1_bellringer": {
-        "title": "TIẾNG CHUÔNG TẮT LỊM",
+        "title": "HỒI CHUÔNG VỠ NÁT",
         "titleColor": "green",
         "subtitle": "Khu Vực I • Overworld (1/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Nhát chém đầu tiên xé toạc màn sương trắng, đập tan tiếng chuông ma của Bellringer thành tro bụi.",
-            "Chiến công mở màn trên mặt đất đã khắc dấu ấn của đội quân Tro Tàn — phía đầm lầy đen, Swampjaw đang trồi lên."
+            "Một nhát thép chém đôi màn sương trắng, khiến hồi chuông chiêu hồn của Bellringer tắt lịm giữa bãi tro lạnh lẽo.",
+            "Chẳng có tiếng reo hò nào sau lưng. Chỉ còn mũi kim la bàn cổ run khẽ, chỉ về vùng đầm lầy đen của Swampjaw."
         ],
         "actionbar": "» Tiếp theo: Chế Fossil Bait triệu hồi Swampjaw «"
     },
@@ -36,209 +36,209 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực I • Overworld (2/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Swampjaw chìm nghỉm xuống lớp bùn sâu, giải thoát vùng đầm lầy khỏi nỗi kinh hoàng cổ đại.",
-            "La bàn cổ chỉ về Mê Cung Hỗn Mang dưới lòng đất, nơi Chaos Spawner đang bơm quái vật tràn ra mặt đất."
+            "Hàm răng sắt khổng lồ của Swampjaw chìm nghỉm xuống bùn sâu, trả lại vẻ im lìm vốn có cho mặt đầm đen ngòm.",
+            "Một gã lái buôn đi lạc từng thì thầm về Mê Cung Hỗn Mang dưới lòng đất — nơi quái vật vẫn trào lên không dứt."
         ],
         "actionbar": "» Tiếp theo: Tìm dungeonnowloading:labyrinth hạ Chaos Spawner «"
     },
     "w1_chaos_spawner": {
-        "title": "MÊ CUNG HỖN MANG SỤP ĐỔ",
+        "title": "TRÁI TIM MÊ CUNG SỤP ĐỔ",
         "titleColor": "green",
         "subtitle": "Khu Vực I • Overworld (3/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.85,
         "lines": [
-            "Lõi sắt đen của Chaos Spawner nổ tung giữa đại sảnh mê cung, cắt đứt nguồn sinh quái vật dưới lòng đất.",
-            "Giữa đống tro còn vương dấu ấn tử linh dẫn thẳng tới hầm mộ Catacombs của vị Vua Xác Sống."
+            "Lồng sắt đen của Chaos Spawner nổ tung giữa đại sảnh mê cung trống vắng, cắt đứt mạch máu quái dị dưới lòng đất.",
+            "Từ đám tro bay lên một mảnh phù văn tử linh lạnh buốt, chỉ thẳng về hầm mộ Catacombs của vị Vua Xác Sống."
         ],
         "actionbar": "» Tiếp theo: Tìm irons_spellbooks:catacombs hạ Dead King «"
     },
     "w1_dead_king": {
-        "title": "VUA XÁC SỐNG NGÃ XUỐNG",
+        "title": "NGAI VÀNG XƯƠNG TẮT LỬA",
         "titleColor": "aqua",
         "subtitle": "Khu Vực I • Overworld (4/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.8,
+        "pitch": 0.78,
         "lines": [
-            "Ánh lửa tử linh trong hốc mắt Dead King tắt lịm trên ngai vàng xương giữa hầm mộ Catacombs.",
-            "Trên mặt đất, hòn đảo nghĩa địa của Corrupted Lich là tụ điểm oán khí nặng nề tiếp theo cần thanh tẩy."
+            "Ánh lửa tử linh trong hốc mắt Dead King tắt lịm trên ngai vàng xương; chiếc vương miện cổ rơi lăn xuống nền đá rêu phong.",
+            "Ngoài rìa đại lục, một lão gác đèn qua đường chỉ tay về phía đảo nghĩa địa — nơi Corrupted Lich vẫn đang gọi oán hồn dưới trăng."
         ],
         "actionbar": "» Tiếp theo: Tìm graveyard:lich_prison hạ Corrupted Lich «"
     },
     "w1_lich": {
-        "title": "NGHĨA ĐỊA ĐƯỢC THANH TẨY",
+        "title": "NGHĨA ĐỊA RỬA SẠCH OÁN KHÍ",
         "titleColor": "green",
         "subtitle": "Khu Vực I • Overworld (5/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.85,
         "lines": [
-            "Corrupted Lich vỡ tan thành tro xanh dưới vầng trăng máu, chấm dứt hàng thế kỷ ác mộng tại đảo nghĩa địa.",
-            "Thế nhưng ở vùng đầm lầy tối, tiếng cười ngạo mạn của Vua Lùn Gob đang báo hiệu một cơn biến động lớn sắp ập tới toàn thế giới!"
+            "Thân xác mục rữa của Corrupted Lich vỡ tan thành tro xanh ngay khoảnh khắc trăng máu rách làm đôi giữa biển đêm.",
+            "Tưởng như con đường sắp yên ả, tiếng cười ngạo mạn của Vua Lùn Gob lại vọng ra từ khu đầm lầy tối đầy bí thuật."
         ],
         "actionbar": "» Tiếp theo: Tìm terramity:court_of_gnomes khiêu chiến Gob «"
     },
     "w1_gob": {
-        "title": "HỒI CHUÔNG VƯƠNG QUỐC LÙN",
+        "title": "VƯƠNG QUỐC LÙN TAN VỠ",
         "titleColor": "yellow",
         "subtitle": "Khu Vực I • Overworld (6/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:entity.wither.spawn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Tượng vàng vỡ tan và Vua Lùn Gob gục xuống trước mũi kiếm — hồi chuông đầu tiên của Terramity vang rền khắp đại lục.",
-            "Sức mạnh lôi đình vừa thức tỉnh trong lòng đất: hãy gọi sấm đánh thức Super Sniffer để khép lại Khu Vực I!"
+            "Tượng vàng nứt toác, quyền trượng Gob rơi lăn lóc trên đá lạnh — hồi chuông đầu tiên của Terramity ngân vang khắp mặt đất.",
+            "Từng luồng điện xé ngang mây xám: cổ thú lôi đình Super Sniffer đang thức giấc trước cánh cổng rời khỏi Overworld."
         ],
         "actionbar": "» Tiếp theo: Dùng sét lên Sniffer gọi Super Sniffer «"
     },
     "w1_super_sniffer": {
-        "title": "MẶT ĐẤT KHAI THÔNG",
+        "title": "MẶT ĐẤT ĐƯỢC KHAI THÔNG",
         "titleColor": "green",
         "subtitle": "Hoàn Tất Khu Vực I • Overworld (7/7)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Cổ thú lôi đình Super Sniffer đổ gục giữa tiếng sấm rền — toàn bộ 7 Đại Trùm mở màn trên Overworld đã khuất phục!",
-            "Cánh cổng cổ đại dẫn vào Nhà Tù Không Bầu Trời Mine Cells vừa bừng sáng rực rỡ.",
-            "Đọc Chương I Tiểu Thuyết rồi tiến sang Khu Vực II: Mine Cells!"
+            "Giữa cơn mưa sét chói lòa, Super Sniffer gục xuống mặt đất cháy sém — bảy cơn ác mộng mặt đất đã lần lượt khuất phục.",
+            "Không tiếng trống khải hoàn, chỉ có một cánh cổng đá cổ dẫn vào Ngục Tù Mine Cells bừng sáng giữa màn sương đặc.",
+            "Trang đầu cuốn nhật ký khép lại. Hãy mở Chương I tiểu thuyết rồi bước tiếp một mình qua ranh giới dị giới!"
         ],
         "actionbar": "» Xong Overworld! Khu Vực II: Tìm minecells:overworld_portal hạ The Concierge «"
     },
     "novel_1": {
         "title": "CHƯƠNG I: ĐẠI LỤC ĐỔ NÁT",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử Overworld",
+        "subtitle": "Nhật Ký Khu Vực I • Overworld",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Từ tiếng chuông ma Bellringer cho đến sấm sét của Super Sniffer, bảy Đại Trùm mặt đất đã lần lượt ngã xuống.",
-            "Đội quân Tro Tàn giờ đây đã đủ bản lĩnh rời khỏi mặt đất quen thuộc để bước qua cánh cổng dị giới đầu tiên: Mine Cells."
+            "Bảy đại trùm mặt đất đã tan thành tro lạnh, từ tiếng chuông Bellringer tới sấm sét cuối cùng của Super Sniffer.",
+            "Những lữ khách qua đường đã quay về trú dưới mái sảnh cũ — chỉ còn một bóng lưng bước thẳng vào cánh cổng Mine Cells."
         ],
-        "actionbar": "» Tiến vào Khu Vực II: Mine Cells! «"
+        "actionbar": "» Bước qua cánh cổng sang Khu Vực II: Mine Cells! «"
     },
     "s1_magispeller": {
-        "title": "ẢO THUẬT GIA ĐỘT KÍCH GỤC NGÃ",
+        "title": "ẢO ẢNH TAN BIẾN GIỮA LỬA KHÓI",
         "titleColor": "green",
         "subtitle": "Boss Phụ Overworld • Illage & Spillage",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Từng phân thân ảo ảnh của Magispeller vỡ tan trước lưỡi thép đội quân Tro Tàn, giải cứu ngôi làng khỏi trận Raid khốc liệt."
+            "Bức màn ảo thuật của Magispeller rách nát — dân làng vội đóng cửa cảm tạ rồi lặng lẽ nhìn kẻ lữ hành lại biến vào màn sương."
         ],
         "actionbar": ""
     },
     "s1_spiritcaller": {
-        "title": "TIẾNG GỌI OÁN HỒN TẮT LỊM",
+        "title": "OÁN LINH TRỞ VỀ CÁT BỤI",
         "titleColor": "green",
         "subtitle": "Boss Phụ Overworld • Illage & Spillage",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Những bàn tay linh hồn xanh xao tan biến ngay khi Spiritcaller ngã xuống giữa quảng trường làng."
+            "Tiếng niệm chú gọi hồn tắt lịm giữa quảng trường; Spiritcaller ngã xuống, trả lại sự tĩnh lặng cho những nấm mồ bên rìa làng."
         ],
         "actionbar": ""
     },
     "s1_freakager": {
-        "title": "MÀN KỊCH ĐẪM MÁU HẠ MÀN",
+        "title": "MÀN KỊCH ĐIÊN LOẠN HẠ MÀN",
         "titleColor": "green",
         "subtitle": "Boss Phụ Overworld • Illage & Spillage",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Tiếng cười điên dại của Freakager tắt ngấm giữa mùi thuốc súng và những mảnh bí ngô cháy xém."
+            "Những mảnh bí ngô cháy khét vương đầy mặt đất khi tiếng cười bệnh hoạn của Freakager vỡ vụn sau cú chém cuối."
         ],
         "actionbar": ""
     },
     "s1_ragno": {
-        "title": "QUÁI NHỆN ĐỘT KÍCH ĐỨT HƠI",
+        "title": "MÓNG VUỐT NHỆN ĐÊM GÃY GỤC",
         "titleColor": "green",
         "subtitle": "Boss Phụ Overworld • Illage & Spillage",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Tám chiếc chân sắc nhọn của Ragno co quắp lại rồi đổ rầm xuống nền đất sau cú kết liễu dứt khoát."
+            "Tám chiếc chân thép sắc nhọn của Ragno khựng lại giữa không trung rồi sập xuống nền đất lạnh buốt."
         ],
         "actionbar": ""
     },
     "s1_fortuna": {
-        "title": "VÁN BÀI ĐỊNH MỆNH KHÉP LẠI",
+        "title": "VÁN CƯỢC ĐỊNH MỆNH ĐÃ NGÃ NGŨ",
         "titleColor": "light_purple",
         "subtitle": "Boss Phụ Overworld • Meet Your Fight",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Những quân bài ma thuật của Dame Fortuna rơi lả tả xuống đất — may mắn đã đứng về phía lưỡi thép."
+            "Quân bài cuối cùng của Dame Fortuna xoay tròn trong gió rồi rơi úp xuống tro — vận mệnh không dành cho kẻ giễu cợt cái chết."
         ],
         "actionbar": ""
     },
     "s1_rosalyne": {
-        "title": "VŨ ĐIỆU ÁNH TRĂNG TAN BIẾN",
+        "title": "VŨ ĐIỆU TRĂNG TÀN",
         "titleColor": "light_purple",
         "subtitle": "Boss Phụ Overworld • Meet Your Fight",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Rosalyne khép lại vũ điệu cuối cùng dưới ánh trăng, để lại thanh kiếm ánh bạc giữa cánh đồng tro."
+            "Rosalyne khép lại nhịp múa cuối dưới ánh trăng bạc, buông lưỡi kiếm xuống cánh đồng tro như một lời từ biệt lặng lẽ."
         ],
         "actionbar": ""
     },
     "s1_boros": {
-        "title": "MƯA TÊN NGỪNG RƠI",
+        "title": "HỘ VỆ SỨC MẠNH KHUỴU GỐI",
         "titleColor": "aqua",
         "subtitle": "Boss Phụ Overworld • Dungeon Now Loading",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Hộ vệ Sức Mạnh Fairkeeper Boros hạ cung khuỵu gối giữa đại điện Đền Lưỡng Cực — nửa còn lại Ouros đang chờ đón."
+            "Mưa tên lặng hẳn giữa Đền Lưỡng Cực khi Fairkeeper Boros hạ cung — nửa trí tuệ còn lại, Ouros, vẫn đang dõi theo từ bóng tối."
         ],
         "actionbar": ""
     },
     "s1_ouros": {
-        "title": "ĐỀN LƯỠNG CỰC TĨNH LẶNG",
+        "title": "ĐỀN LƯỠNG CỰC NGỦ YÊN",
         "titleColor": "aqua",
         "subtitle": "Boss Phụ Overworld • Dungeon Now Loading",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Khi Fairkeeper Ouros ngã xuống, cả Sức Mạnh lẫn Trí Tuệ của Đền Lưỡng Cực đều đã bị khuất phục."
+            "Fairkeeper Ouros tan biến thành ánh sáng lạnh; cả Sức Mạnh lẫn Trí Tuệ của cổ điện nghìn năm đều đã cúi đầu."
         ],
         "actionbar": ""
     },
     "s1_paladin": {
-        "title": "LỜI NGUYỀN HIỆP SĨ ĐỨT ĐOẠN",
+        "title": "XIỀNG XÍCH HIỆP SĨ ĐỨT ĐOẠN",
         "titleColor": "aqua",
         "subtitle": "Boss Phụ Overworld • Legendary Monsters",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Lớp sương đen quanh bộ giáp Possessed Paladin rút sạch trong khoảnh khắc cuối cùng — vị hiệp sĩ cổ đại rốt cuộc đã được tự do."
+            "Khói đen rút sạch khỏi bộ giáp rỉ máu của Possessed Paladin — sau bao thế kỷ bị giam cầm, vị hiệp sĩ cổ cuối cùng cũng được yên nghỉ."
         ],
         "actionbar": ""
     },
     "s1_cloud_golem": {
-        "title": "CƠN BÃO TẦNG MÂY TAN RÃ",
+        "title": "CƠN BÃO TRÊN TẦNG MÂY TAN RÃ",
         "titleColor": "gold",
         "subtitle": "Boss Phụ Overworld • Legendary Monsters",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
         "pitch": 0.9,
         "lines": [
-            "Từng khối mây sấm sét của Cumulonimbus nổ tung thành màn sương trắng xóa giữa ngôi đền không trung."
+            "Lõi sét giữa ngực Cumulonimbus rạn vỡ, hóa cơn giông khổng lồ thành làn sương trắng trôi lững lờ qua điện thờ không trung."
         ],
         "actionbar": ""
     },
@@ -248,48 +248,49 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực II • Mine Cells (1/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.85,
         "lines": [
-            "Gã cai ngục khổng lồ The Concierge đổ gục xuống mặt cầu đá đen, mở đường dẫn xuống hầm tối Insufferable Crypt."
+            "Gã cai ngục khổng lồ The Concierge đổ ầm trên cây cầu đá đen không bầu trời, để lại tiếng xích sắt ngân dài vào vực sâu.",
+            "Cầu thang ẩm mốc dẫn xuống Insufferable Crypt vừa hé mở — phía dưới là ánh mắt lạnh ngắt đang chờ kẻ xâm nhập duy nhất."
         ],
         "actionbar": "» Tiếp theo: Xuống Insufferable Crypt hạ Conjunctivius «"
     },
     "w2_conjunctivius": {
-        "title": "PHONG ẤN ĐỊA NGỤC VỠ TAN",
+        "title": "CON MẮT VỰC SÂU VỠ TAN",
         "titleColor": "dark_red",
         "subtitle": "Hoàn Tất Khu Vực II • Mine Cells (2/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.82,
+        "pitch": 0.78,
         "lines": [
-            "Con mắt khổng lồ Conjunctivius vỡ tan trong Insufferable Crypt, rơi lại viên Boss Stem Cell rực lửa.",
-            "Cánh cổng xuống Khu Vực III: THE NETHER đã rộng mở — biển lửa Địa Ngục đang chờ đón!"
+            "Conjunctivius rít lên tiếng gầm xé vách đá rồi nổ tung giữa hầm tối, rơi lại viên Boss Stem Cell còn ấm nóng nhịp đập.",
+            "Hơi nóng đỏ thẫm tan chảy lớp sương lạnh trong lòng bàn tay — cánh cửa xuống biển lửa The Nether đã mở rộng."
         ],
         "actionbar": "» Xong Mine Cells! Khu Vực III (The Nether): Triệu hồi The Wither «"
     },
     "novel_2": {
         "title": "CHƯƠNG II: NHÀ TÙ KHÔNG BẦU TRỜI",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử Mine Cells",
+        "subtitle": "Nhật Ký Khu Vực II • Mine Cells",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Sau những hành lang ẩm mốc và cầu đá đen của Mine Cells, đôi mắt vực sâu Conjunctivius đã nhắm nghiền mãi mãi.",
-            "Cầm chặt hơi nóng của Boss Stem Cell, nhóm chiến binh bước thẳng qua khung Hắc Diện Thạch xuống Địa Ngục."
+            "Chẳng có bóng người nào giữa những hành lang ẩm mốc của Mine Cells — chỉ có tiếng xích sắt và nhịp tim dội lại từ vách đá.",
+            "Nắm chặt viên Boss Stem Cell nóng rực, kẻ lữ hành đơn độc bước thẳng qua khung Hắc Diện Thạch xuống biển lửa."
         ],
         "actionbar": "» Bước xuống Khu Vực III: The Nether! «"
     },
     "w3_wither": {
-        "title": "NGÔI SAO ĐỊA NGỤC BỪNG SÁNG",
+        "title": "NGÔI SAO GIỮA BIỂN LỬA",
         "titleColor": "red",
         "subtitle": "Khu Vực III • The Nether (1/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.85,
         "lines": [
-            "Khô Héo Địa Ngục The Wither nổ tung giữa bầu trời dung nham, để lại Ngôi Sao Nether rực sáng.",
-            "Xa phía pháo đài Citadel, ngọn lửa cổ xưa của Echo of Tyros đang bốc cháy dữ dội."
+            "Hắc tinh của sự khô héo tan xác giữa bầu trời dung nham đỏ rực, trao lại Ngôi Sao Nether lạnh lẽo như dấu tích đầu tiên dưới Địa Ngục.",
+            "Xa phía pháo đài Citadel cháy sém, tiếng gầm của tàn ảnh Hỏa Thần Echo of Tyros đang vọng qua từng cơn gió tro."
         ],
         "actionbar": "» Tiếp theo: Chế Cinderous Soulcaller gọi Echo of Tyros tại Citadel Nether «"
     },
@@ -299,10 +300,10 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực III • The Nether (2/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.8,
+        "pitch": 0.78,
         "lines": [
-            "Tàn ảnh Hỏa Thần Echo of Tyros tan thành mưa than hồng giữa đại điện thành cổ Citadel.",
-            "Giữa vương quốc mục nát dưới biển dung nham, The Decaying King đang vươn thanh cự kiếm chờ nghênh chiến."
+            "Echo of Tyros tan thành cơn mưa than hồng giữa đại điện Citadel trống trải, để lại mùi lưu huỳnh khét lẹt.",
+            "Dưới chân vách đá đen, vương quốc mục nát Decaying Kingdom đã mở cổng — vị vua xác khô vẫn lặng lẽ chờ một nhát kiếm danh dự."
         ],
         "actionbar": "» Tiếp theo: Tìm soulsweapons:decaying_kingdom ở Nether hạ Decaying King «"
     },
@@ -312,133 +313,135 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực III • The Nether (3/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.84,
         "lines": [
-            "Vị vua mục nát của Địa Ngục khuỵu xuống giữa tro tàn, chấm dứt triều đại bóng tối của Decaying Kingdom.",
-            "Phía trước là Thánh Đường Chthonic Cathedral ở Nether — nơi hai đại pháp sư Merlin và Circe đang canh giữ bí thuật hợp thể!"
+            "Thanh đại kiếm của The Decaying King cắm sâu xuống nền tro, khép lại triều đại mục ruỗng nghìn năm giữa Địa Ngục câm lặng.",
+            "Nhưng sâu hơn trong Thánh Đường Chthonic Cathedral, hai đại pháp sư Merlin và Circe đang dệt sẵn pháp trận hợp thể tử thần."
         ],
         "actionbar": "» Tiếp theo: Tìm terramity:chthonic_cathedral ở Nether hạ Merlin & Circe «"
     },
     "w3_merlin": {
-        "title": "PHÁP TRẬN MERLIN TAN VỠ",
+        "title": "PHÁP TRẬN MERLIN VỠ VỤN",
         "titleColor": "light_purple",
         "subtitle": "Khu Vực III • The Nether (4/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Enchanter Merlin gục xuống giữa ánh sáng pháp trận trong Chthonic Cathedral."
+            "Vòng cổ ngữ quanh Enchanter Merlin nứt toác dưới thép lạnh — một nửa ma lực của Thánh Đường vừa sụp đổ."
         ],
         "actionbar": "» Hạ nốt Sorceress Circe để đánh thức Archmage Gundalf! «"
     },
     "w3_circe": {
-        "title": "BÙA CHÚ CIRCE LỤI TÀN",
+        "title": "LỬA TÍM CIRCE TẮT LỊM",
         "titleColor": "light_purple",
         "subtitle": "Khu Vực III • The Nether (5/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Sorceress Circe tan biến trong ngọn lửa tím — hai nguồn ma lực hợp nhất triệu hồi Archmage Gundalf!"
+            "Sorceress Circe ngã xuống trong tiếng thở dài rùng rợn — hai luồng cổ pháp lập tức xoắn lại, đánh thức Archmage Gundalf!"
         ],
         "actionbar": "» Hợp thể đã xuất hiện: Tiêu diệt Archmage Gundalf! «"
     },
     "w3_gundalf": {
-        "title": "ĐỊA NGỤC BỊ CHINH PHỤC",
+        "title": "BIỂN LỬA ĐỊA NGỤC QUY PHỤC",
         "titleColor": "gold",
         "subtitle": "Hoàn Tất Khu Vực III • The Nether (6/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.85,
+        "pitch": 0.82,
         "lines": [
-            "Archmage Gundalf gục ngã giữa biển lửa Chthonic Cathedral — toàn bộ Địa Ngục Nether đã nằm dưới chân đội quân Tro Tàn!",
-            "Từ biển lửa sâu thẳm, hãy dựng khung Đá Phát Sáng đổ nước mở cánh cổng lên Khu Vực IV: THE AETHER — Thiên Giới Đám Mây!"
+            "Archmage Gundalf nổ tung giữa tâm bão cổ pháp Chthonic Cathedral — toàn bộ Địa Ngục đã lùi bước trước một bóng người bám đầy tro.",
+            "Rời khỏi hơi nóng dung nham, lời kể xưa của một pháp sư qua đường lại hiện về: hãy dựng khung Đá Phát Sáng mở cánh cổng lên The Aether!"
         ],
         "actionbar": "» Xong The Nether! Khu Vực IV (The Aether): Vào Đền Đồng hạ Slider «"
     },
     "novel_3": {
         "title": "CHƯƠNG III: BIỂN LỬA ĐỊA NGỤC",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử The Nether",
+        "subtitle": "Nhật Ký Khu Vực III • The Nether",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Khô Héo, Hỏa Thần Tyros, Vua Mục Nát và Tam Đại Pháp Sư Chthonic đều đã bị đánh bại giữa biển dung nham.",
-            "Giờ là lúc giũ bỏ tro lửa Địa Ngục để vươn cánh bay lên Thiên Giới The Aether."
+            "Tro lưu huỳnh ám đầy áo choàng sau những trận sinh tử đơn độc trước Wither, Tyros, Decaying King và Tam Đại Pháp Sư Chthonic.",
+            "Đã đến lúc rời khỏi biển lửa ngột ngạt để hít lấy làn gió đầu tiên của Thiên Giới — The Aether."
         ],
         "actionbar": "» Bước lên Khu Vực IV: The Aether! «"
     },
     "s3_awful_ghast": {
-        "title": "TIẾNG THÉT ĐỊA NGỤC IM BẶT",
+        "title": "TIẾNG GÀO ĐỊA NGỤC IM BẶT",
         "titleColor": "red",
         "subtitle": "Boss Phụ Nether • Stalwart Dungeons",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Awful Ghast nổ tung giữa ngục tối địa ngục, giải tỏa bầu trời dung nham khỏi cơn mưa cầu lửa."
+            "Awful Ghast vỡ tan trên đỉnh tháp lửa, dập tắt cơn mưa cầu dung nham từng phủ kín khoảng trời đỏ rực."
         ],
         "actionbar": ""
     },
     "s3_nether_keeper": {
-        "title": "LÂU ĐÀI HỎA NGỤC SỤP ĐỔ",
+        "title": "THIẾT GIÁP LÂU ĐÀI SỤP ĐỔ",
         "titleColor": "red",
         "subtitle": "Boss Phụ Nether • Stalwart Dungeons",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Nether Keeper buông búa ngã xuống giữa lâu đài Keeping Castle trong The Nether."
+            "Búa thép của Nether Keeper rơi nặng nề xuống sàn đá Keeping Castle — kẻ canh gác cuối cùng của ngục lửa đã ngã."
         ],
         "actionbar": ""
     },
     "s3_azazel": {
-        "title": "CHIẾN XA THẦN THÁNH VỠ NÁT",
+        "title": "CHIẾN XA THẦN THÁNH TAN XÁC",
         "titleColor": "dark_red",
         "subtitle": "Siêu Boss Phụ Nether • Cult of Azazel",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.72,
+        "pitch": 0.68,
         "lines": [
-            "Chiến Xa Thần Thánh và chân thân Azazel đều đã gục ngã giữa biển lửa — một trong những Siêu Boss khủng khiếp nhất Lục Giới đã bị khuất phục!"
+            "Chiến xa rực lửa gãy vụn, chân thân Azazel đổ sụp giữa tàn tro — cơn ác mộng khiến cả Địa Ngục run sợ đã gục dưới một lưỡi thép!"
         ],
         "actionbar": ""
     },
     "w4_slider": {
-        "title": "CỔ MÁY ĐỀN ĐỒNG TAN VỠ",
+        "title": "KHỐI ĐÁ ĐỀN ĐỒNG VỠ VỤN",
         "titleColor": "aqua",
         "subtitle": "Khu Vực IV • The Aether (1/4)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Khối đá sống Slider vỡ vụn giữa Đền Đồng — cánh cửa đầu tiên của Thiên Giới The Aether đã rộng mở."
+            "Cổ máy đá Slider nổ tung thành ngàn mảnh lam ngọc giữa Đền Đồng — lần đầu sau bao tháng trời, bầu trời xanh lại hé lộ qua kẽ mây.",
+            "Càng lên cao gió càng buốt giá: Đền Bạc của Valkyrie Queen đang lơ lửng ngay phía trước."
         ],
         "actionbar": "» Tiếp theo: Vào Đền Bạc Aether khiêu chiến Valkyrie Queen «"
     },
     "w4_valkyrie": {
-        "title": "NỮ HOÀNG ĐỀN BẠC KHUẤT PHỤC",
+        "title": "NỮ HOÀNG ĐỀN BẠC CÚI ĐẦU",
         "titleColor": "aqua",
         "subtitle": "Khu Vực IV • The Aether (2/4)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Valkyrie Queen thu cánh cúi đầu công nhận sức mạnh của đội quân Tro Tàn giữa đại điện Đền Bạc."
+            "Valkyrie Queen thu đôi cánh bạc lại sau màn giao kiếm rực lửa, cúi đầu trước bản lĩnh của kẻ lữ hành phàm trần.",
+            "Đền Vàng đã hiện ra giữa chân trời chói lòa — Sun Spirit vẫn đang thiêu đốt bầu trời mây bằng cơn giận cổ xưa."
         ],
         "actionbar": "» Tiếp theo: Vào Đền Vàng Aether khiêu chiến Sun Spirit «"
     },
     "w4_sun_spirit": {
-        "title": "MẶT TRỜI THIÊN GIỚI DỊU LẠI",
+        "title": "MẶT TRỜI THIÊN GIỚI DỊU XUỐNG",
         "titleColor": "yellow",
         "subtitle": "Khu Vực IV • The Aether (3/4)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Thần Mặt Trời Sun Spirit tắt lửa giữa Đền Vàng, trả lại chu kỳ ngày đêm yên bình cho các hòn đảo mây.",
-            "Trên Thành Phố Vàng lơ lửng phía chân trời, Rồng Thiên Giới Aether Dragon vừa cất tiếng gầm thách thức!"
+            "Ngọn lửa điên cuồng của Sun Spirit dịu lại thành ánh hoàng hôn xanh bạc, trả lại đêm yên bình đầu tiên cho Aether.",
+            "Trên Thành Phố Vàng cao tít, Aether Dragon vừa tung cánh gầm vang, thách thức kẻ đơn độc dám chạm vào vương miện bầu trời."
         ],
         "actionbar": "» Tiếp theo: Tìm aether_dragon:dragon_aether hạ Aether Dragon «"
     },
@@ -448,23 +451,24 @@ const STORY_SCENES = {
         "subtitle": "Hoàn Tất Khu Vực IV • The Aether (4/4)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.88,
+        "pitch": 0.86,
         "lines": [
-            "Rồng Thiên Giới Aether Dragon sải cánh lần cuối rồi tan biến thành mưa ánh sáng vàng rực giữa tầng mây.",
-            "Cả Thiên Giới đã quy phục — giờ là lúc vượt qua bài Phán Xét ở Tháp Đại Dương để bước vào Khu Vực V: THE END!"
+            "Aether Dragon lượn vòng cuối rồi tan biến thành cơn mưa ánh vàng phủ kín biển mây trắng xóa.",
+            "Bàn tay đầy sẹo nhặt một cánh hoa xanh bạc mọc sát mép vực, kẹp nhẹ vào cuốn nhật ký làm kỷ niệm hiếm hoi không mùi máu.",
+            "Phía trước là bài Phán Xét tại Tháp Đại Dương để mở cánh cửa dẫn tới Khu Vực V: The End!"
         ],
         "actionbar": "» Xong The Aether! Khu Vực V: Hạ Trial Guardian rồi tiến vào The End «"
     },
     "novel_4": {
         "title": "CHƯƠNG IV: BIÊN NIÊN THIÊN GIỚI",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử The Aether",
+        "subtitle": "Nhật Ký Khu Vực IV • The Aether",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Từ Đền Đồng, Đền Bạc, Đền Vàng cho tới Thành Phố Vàng của Aether Dragon, bầu trời Thiên Giới đã ghi tên sáu chiến binh.",
-            "Đích đến tiếp theo là chiều không gian lơ lửng ngoài hư không: The End."
+            "Trên những hòn đảo lơ lửng không tro tàn, gió trời thổi mát cả vết sẹo cũ — dù chỉ là một buổi chiều ngắn ngủi giữa biển mây.",
+            "Cất cánh hoa xanh bạc vào trang sách cũ, kẻ lữ hành lại quay mũi kiếm hướng về vực thẳm không sao: The End."
         ],
         "actionbar": "» Tiến tới Khu Vực V: The End! «"
     },
@@ -474,21 +478,21 @@ const STORY_SCENES = {
         "subtitle": "Boss Phụ Aether • Lost Aether Content",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Aerwhale King hạ cánh xuống biển mây sau trận không chiến dữ dội trên bầu trời Thiên Giới."
+            "Bóng dáng khổng lồ của Aerwhale King chìm xuống lớp mây trắng sau trận không chiến nghẹt thở giữa trời cao."
         ],
         "actionbar": ""
     },
     "s4_mutated_aechor": {
-        "title": "ĐÓA HOA ĐỘC KHỔNG LỒ HÉO TÀN",
+        "title": "ĐÓA HOA ĐỘC HÉO TÀN",
         "titleColor": "aqua",
         "subtitle": "Boss Phụ Aether • Ancient Aether",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Mutated Aechor Plant héo rũ giữa rừng cổ đại Aether, giải tán màn sương độc chết người."
+            "Mutated Aechor Plant rũ cánh giữa rừng cổ thụ, để màn sương độc dần tan biến dưới gió trời Thiên Giới."
         ],
         "actionbar": ""
     },
@@ -498,9 +502,9 @@ const STORY_SCENES = {
         "subtitle": "Boss Phụ Aether • Deep Aether",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Eye of the Storm vỡ tan giữa tầng mây giông của Deep Aether, trả lại bầu trời trong xanh."
+            "Eye of the Storm vỡ tung giữa tầng giông Deep Aether, trả lại khoảng không trong trẻo cho những hòn đảo mây."
         ],
         "actionbar": ""
     },
@@ -510,49 +514,49 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực V • Cửa Ngõ The End (1/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.85,
+        "pitch": 0.82,
         "lines": [
-            "Người Phán Xét Trial Guardian quỳ gối trước mũi kiếm giữa lòng Tháp Đại Dương — đội quân Tro Tàn đã đủ tư cách đối mặt Rồng Hư Không!",
-            "Hãy tìm Stronghold, lắp 12 Eye of Ender và tiến vào THE END!"
+            "Trial Guardian hạ khiên quỳ xuống giữa lòng Tháp Đại Dương, thừa nhận kẻ lữ hành đã vượt qua mọi phép thử phàm nhân.",
+            "Mười hai Eye of Ender đang rung lên trong túi hành trang — cánh cổng bước vào khoảng không không sao đã sẵn sàng!"
         ],
         "actionbar": "» Tiếp theo: Vào The End hạ ★ Ender Dragon ★ «"
     },
     "w5_ender_dragon": {
-        "title": "RỒNG HƯ KHÔNG GỤC NGÃ — TAM ĐẠI CHIẾN TUYẾN MỞ!",
+        "title": "RỒNG HƯ KHÔNG GỤC NGÃ — HỒI KẾT GIẢ DỐI!",
         "titleColor": "light_purple",
         "subtitle": "Hoàn Tất Khu Vực V • The End (2/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.8,
+        "pitch": 0.78,
         "lines": [
-            "Tiếng gầm xé trời của Ender Dragon tan biến trong luồng ánh sáng tím chói lòa giữa trung tâm The End!",
-            "Phong ấn tối thượng trên Đại Lục vừa vỡ toang: Tam Đại Chiến Tuyến Hậu Chiến (Dungeons & Combat, Marium's Soulslike, Ultra Sniffer) đồng loạt thức tỉnh!",
-            "Phá đủ 3 Ổ Khóa tại Khu Vực VI để mở cánh cổng cuối cùng bước vào cõi Macabre!"
+            "Ender Dragon nổ tan thành ánh sáng tím giữa khoảng trời trống rỗng — nhưng chẳng có bình minh nào hé ra sau chiến thắng ấy.",
+            "Những trang giấy trắng cuối cuốn nhật ký bỗng tự rực chữ đỏ thẫm: sự sụp đổ của The End vừa đánh thức ba Cổ Thần bị phong ấn.",
+            "Ba Ổ Khóa tại Khu Vực VI đã mở ra — chỉ khi phá vỡ cả ba, cánh cổng máu vào Macabre mới hiện hình!"
         ],
         "actionbar": "» ĐÃ MỞ KHU VỰC VI: Phá 3 Ổ Khóa (Kamath, Chaos Monarch, Ultra Sniffer)! «"
     },
     "novel_5": {
         "title": "CHƯƠNG V: SỤP ĐỔ VÙNG TẬN CÙNG",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử The End",
+        "subtitle": "Nhật Ký Khu Vực V • The End",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Ender Dragon đã ngã xuống, nhưng đây chưa phải hồi kết — sự sụp đổ của The End đã đánh thức những Chiến Thần và Cô Vương cổ đại nhất.",
-            "Ba ổ khóa khổng lồ đang chờ đội quân Tro Tàn bẻ gãy trước cánh cổng Macabre."
+            "Kẻ thống trị hư không Ender Dragon đã gục ngã, nhưng phía sau nó chỉ là một hồi kết giả dối lạnh lẽo.",
+            "Cả đại lục đang rung chuyển khi Tam Đại Chiến Tuyến thức giấc — chặng đường khó khăn nhất vẫn còn ở phía trước."
         ],
         "actionbar": "» Tiến tới Khu Vực VI: Đại Lục Thức Tỉnh! «"
     },
     "s5_brood_eetle": {
-        "title": "TỔ ONG HƯ KHÔNG SỤP ĐỔ",
+        "title": "TỔ BỌ HƯ KHÔNG SỤP ĐỔ",
         "titleColor": "light_purple",
         "subtitle": "Boss Phụ The End • The Endergetic Expansion",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Nữ hoàng Brood Eetle đổ gục giữa tổ đá tím ngoài rìa The End, dập tắt bầy bọ hư không."
+            "Nữ hoàng Brood Eetle ngã gục giữa tổ đá tím rìa hư không, chặn đứng làn sóng bọ ăn mòn vùng tận cùng."
         ],
         "actionbar": ""
     },
@@ -562,45 +566,46 @@ const STORY_SCENES = {
         "subtitle": "Boss Phụ The End • Stalwart Dungeons",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Lớp vỏ giáp kiên cố của Shelterer vỡ nát giữa ngục tối End Dungeon."
+            "Lớp giáp Shulker dày cộp của Shelterer nứt vỡ hoàn toàn dưới liên kích thép lạnh trong ngục End Dungeon."
         ],
         "actionbar": ""
     },
     "s5_obliterator": {
-        "title": "CỖ MÁY HỦY DIỆT NGỪNG HOẠT ĐỘNG",
+        "title": "CỖ MÁY HỦY DIỆT TẮT NGUỒN",
         "titleColor": "gold",
         "subtitle": "Siêu Boss Phụ The End • Legendary Monsters",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.78,
+        "pitch": 0.75,
         "lines": [
-            "The Obliterator nổ tung giữa Trạm Không Gian lơ lửng ngoài hư không The End — mối họa diệt chủng ngoài không gian đã bị xóa sổ!"
+            "Lõi năng lượng của The Obliterator nổ sáng giữa trạm không gian lơ lửng — vũ khí diệt thế ngoài hư không đã hóa thành mảnh vụn!"
         ],
         "actionbar": ""
     },
     "w6_sunleia": {
-        "title": "ÁNH DƯƠNG THÁNH NỮ DỊU XUỐNG",
+        "title": "THÁNH NỮ ÁNH DƯƠNG HẠ KIẾM",
         "titleColor": "gold",
         "subtitle": "Khu Vực VI-A • Dungeons & Combat (1/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Thánh Nữ Ánh Dương Sunleia hạ kiếm giữa Đền Sa Mạc — con đường tới Chiến Thần Kamath đã mở."
+            "Ánh nắng rực lửa quanh Sunleia dịu xuống trên cát trắng sa mạc, nhường lại con đường dẫn vào Tàn Tích Kamath."
         ],
         "actionbar": "» 6A tiếp theo: Tìm dungeons_and_combat:the_ruins_of_kamath hạ Kamath «"
     },
     "w6_kamath": {
-        "title": "Ổ KHÓA 6A ĐÃ BỊ PHÁ!",
+        "title": "Ổ KHÓA 6A ĐÃ TAN VỠ!",
         "titleColor": "gold",
         "subtitle": "Hoàn Tất Nhánh 6A • Dungeons & Combat (2/2)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.85,
+        "pitch": 0.82,
         "lines": [
-            "Chiến Thần Tàn Tích Kamath gục ngã giữa chiến trường cổ — Ổ Khóa Thứ Nhất dẫn vào cõi Macabre đã vỡ tan!"
+            "Chiến Thần Kamath gục xuống giữa đống tàn tích cháy rụi — tiếng xích phong ấn Thứ Nhất dẫn tới Macabre vừa đứt tung!",
+            "Máu thấm dọc chuôi kiếm sứt mẻ, nhưng đôi chân vẫn tiếp tục bước qua gió cát."
         ],
         "actionbar": "» ✓ Đã phá Ổ Khóa 6A (Kamath)! Hoàn tất nốt 6B & 6C để mở Macabre «"
     },
@@ -610,33 +615,33 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực VI-B • Soulslike (1/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Di Hài Nhà Vô Địch Cũ khuỵu gối trong Champion's Graves, để lại linh hồn chiến binh cho chặng đường kế tiếp."
+            "Old Champion hạ kiếm giữa Champion's Graves, lặng lẽ trao lại mảnh linh hồn cổ cho kẻ kế tục đơn độc."
         ],
         "actionbar": "» 6B tiếp theo: Dùng Lost Soul lên Old Moon Altar gọi Returning Knight «"
     },
     "w6_returning": {
-        "title": "HIỆP SĨ TRỞ VỀ GỤC NGÃ",
+        "title": "LỜI THỀ HIỆP SĨ KHÉP LẠI",
         "titleColor": "gold",
         "subtitle": "Khu Vực VI-B • Soulslike (2/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Returning Knight tan biến trong ánh trăng bạc — bàn tế cổ đã sẵn sàng đón nhận Biểu Tượng Sa Ngã."
+            "Returning Knight tan biến dưới ánh trăng bạc — bàn tế Old Moon Altar lại rỏ máu, sẵn sàng đón Biểu Tượng Sa Ngã."
         ],
         "actionbar": "» 6B tiếp theo: Dùng Essence of Eventide lên Old Moon Altar gọi Fallen Icon «"
     },
     "w6_moonknight": {
-        "title": "SỨ GIẢ ÁNH TRĂNG TAN VỠ",
+        "title": "BIỂU TƯỢNG SA NGÃ VỠ TAN",
         "titleColor": "gold",
         "subtitle": "Khu Vực VI-B • Soulslike (3/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.84,
         "lines": [
-            "Biểu Tượng Sa Ngã và Sứ Giả Ánh Trăng gục ngã sau hai pha rực sáng — giờ hãy ném Chaos Orb gọi Song Thần Ngày Đêm!"
+            "Hai pha cuồng nộ của Fallen Icon tắt lịm dưới mưa kiếm — vầng trăng nứt vỡ, mở lối triệu hồi Song Thần Ngày Đêm!"
         ],
         "actionbar": "» 6B tiếp theo: Ném Chaos Orb triệu hồi Day Stalker & Night Prowler «"
     },
@@ -646,108 +651,110 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực VI-B • Soulslike (4/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Ánh sáng chói lòa của Day Stalker tắt ngấm — chỉ còn Night Prowler và Quân Vương Hỗn Mang."
+            "Tia nắng thiêu đốt của Day Stalker vụt tắt giữa trời — nửa bóng tối, Night Prowler, đang rít lên điên cuồng."
         ],
         "actionbar": ""
     },
     "w6_night_prowler": {
-        "title": "KẺ RÌNH ĐÊM GỤC NGÃ",
+        "title": "KẺ RÌNH ĐÊM ĐỨT HƠI",
         "titleColor": "light_purple",
         "subtitle": "Khu Vực VI-B • Soulslike (5/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.86,
         "lines": [
-            "Bóng đêm của Night Prowler tan rã — con đường tới Quân Vương Hỗn Mang Chaos Monarch đã mở!"
+            "Màn đêm quanh Night Prowler rách toạc, để lộ ngai vàng đen đang khát máu của Chaos Monarch!"
         ],
         "actionbar": ""
     },
     "w6_chaos_monarch": {
-        "title": "Ổ KHÓA 6B ĐÃ BỊ PHÁ!",
+        "title": "Ổ KHÓA 6B ĐÃ TAN VỠ!",
         "titleColor": "gold",
         "subtitle": "Hoàn Tất Nhánh 6B • Soulslike (6/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.82,
+        "pitch": 0.8,
         "lines": [
-            "Quân Vương Hỗn Mang Chaos Monarch đổ sụp giữa cơn bão năng lượng — Ổ Khóa Thứ Hai dẫn vào cõi Macabre đã tan vỡ!"
+            "Quân Vương Hỗn Mang Chaos Monarch đổ gục giữa tâm bão bóng tối — Ổ Khóa Thứ Hai dẫn vào Macabre đã vỡ nát!",
+            "Giữa khoảng sân hoang vắng, chỉ còn tiếng gió rít qua những vết sứt trên thanh thép lạnh."
         ],
         "actionbar": "» ✓ Đã phá Ổ Khóa 6B (Chaos Monarch)! Hoàn tất nốt 6A & 6C để mở Macabre «"
     },
     "w6_ultra_sniffer": {
-        "title": "Ổ KHÓA 6C ĐÃ BỊ PHÁ!",
+        "title": "Ổ KHÓA 6C ĐÃ TAN VỠ!",
         "titleColor": "gold",
         "subtitle": "Hoàn Tất Nhánh 6C • Terramity Đỉnh Cao",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.85,
+        "pitch": 0.82,
         "lines": [
-            "Siêu Cổ Thú Ultra Sniffer gục ngã giữa cơn bão sấm sét — Ổ Khóa Thứ Ba đã vỡ toang!",
-            "Khi cả 3 Ổ Khóa (Kamath, Chaos Monarch, Ultra Sniffer) đều vỡ, cánh cổng máu dẫn vào Khu Vực VII: MACABRE đã mở!"
+            "Cơn cuồng lôi của Ultra Sniffer tắt hẳn trên mặt đất cháy sém — Ổ Khóa Thứ Ba cuối cùng đã nổ tung!",
+            "Khi cả ba ổ khóa đều tan vỡ, vết nứt máu dẫn thẳng vào Cõi Thịt Ác Mộng Macabre sẽ mở ra đêm nay."
         ],
         "actionbar": "» ✓ Đã phá Ổ Khóa 6C (Ultra Sniffer)! Khi đủ 3 ổ khóa, tiến vào Macabre! «"
     },
     "novel_6": {
         "title": "CHƯƠNG VI: TAM ĐẠI CHIẾN TUYẾN",
         "titleColor": "gold",
-        "subtitle": "Biên Niên Sử Đại Lục Thức Tỉnh",
+        "subtitle": "Nhật Ký Khu Vực VI • Đại Lục Thức Tỉnh",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Chiến Thần Kamath, Quân Vương Hỗn Mang Chaos Monarch và Siêu Cổ Thú Ultra Sniffer — cả ba ổ khóa khổng lồ đã bị bẻ gãy.",
-            "Chỉ còn một cánh cổng cuối cùng phía trước: Khu Vực VII — Cõi Thịt Ác Mộng Macabre."
+            "Kamath, Chaos Monarch và Ultra Sniffer — ba cơn ác mộng từng chia cắt đại lục đã gục dưới một dấu chân không chịu dừng lại.",
+            "Bên lò rèn nhỏ của sảnh cũ, những người qua đường im lặng nhìn cánh cổng máu bật mở. Đêm nay, chỉ một người bước qua."
         ],
         "actionbar": "» Bước vào Khu Vực VII: Macabre — Trận Chiến Cuối Cùng! «"
     },
     "s6_virtue": {
-        "title": "HÀO QUANG THIÊN SỨ LỤI TÀN",
+        "title": "HÀO QUANG THIÊN SỨ RẠN VỠ",
         "titleColor": "yellow",
         "subtitle": "Boss Phụ Hậu Chiến • Terramity",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Vầng hào quang chói lòa của Virtue rạn nứt thành từng mảnh ánh sáng rơi xuống mặt đất."
+            "Đôi cánh ánh sáng của Virtue tan thành mưa tàn lấp lánh — ngay cả phán xét thiên sứ cũng không khuất phục được ý chí con người."
         ],
         "actionbar": ""
     },
     "s6_night_shade": {
-        "title": "BÓNG MA CUỒNG LOẠN TAN BIẾN",
+        "title": "BÓNG MA CUỒNG LOẠN TAN RÃ",
         "titleColor": "yellow",
         "subtitle": "Boss Phụ Hậu Chiến • Marium's Soulslike",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Làn sương đen bùng cháy điên cuồng quanh Frenzied Shade bị lưỡi thép chém tan thành tro lạnh."
+            "Frenzied Shade rít lên lần cuối rồi hóa thành làn khói xám bị gió cuốn đi không dấu vết."
         ],
         "actionbar": ""
     },
     "s6_dark_doppelganger": {
-        "title": "PHẢN CHIẾU HẮC ÁM VỠ TAN",
+        "title": "GƯƠNG ĐEN VỠ TAN",
         "titleColor": "red",
         "subtitle": "Siêu Boss Phụ Hậu Chiến • Dark Doppelganger",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.75,
+        "pitch": 0.72,
         "lines": [
-            "Qua ba giai đoạn sinh tử rực lửa phép thuật, bản thể hắc ám Dark Doppelganger cuối cùng cũng vỡ tan như tấm gương đen!",
-            "Vượt qua chính bóng tối phản chiếu của bản thân — đội quân Tro Tàn đã thực sự chạm tới đỉnh cao sức mạnh!"
+            "Qua ba pha phép thuật nghẹt thở, bản sao hắc ám Dark Doppelganger vỡ vụn như mặt gương đen phản chiếu nỗi sợ sâu nhất.",
+            "Kẻ đã vượt qua được chính bóng tối của lòng mình sẽ không còn gục ngã trước bất cứ vị thần nào nữa!"
         ],
         "actionbar": ""
     },
     "w7_morphegor": {
-        "title": "ẢO ẢNH PHÂN THÂN TAN VỠ",
+        "title": "ẢO ẢNH ĐẦU TIÊN TAN VỠ",
         "titleColor": "dark_red",
         "subtitle": "Khu Vực VII • Macabre (1/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.84,
         "lines": [
-            "Morphegor vỡ tan giữa cánh đồng Crawling Field — Sứ Giả Đầu Tiên của Macabre đã gục ngã."
+            "Một nhát chém đâm xuyên thân xác thật giữa hàng chục phân thân Morphegor trên cánh đồng thịt Crawling Field.",
+            "Trái Tim Sứ Giả thứ nhất rơi xuống mặt đất đang co giật. Đệ Thất Vực đã bắt đầu rỉ máu."
         ],
         "actionbar": "» Macabre (2/6): Tìm macabre:deathless_valley hạ Valamon «"
     },
@@ -757,21 +764,23 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực VII • Macabre (2/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.82,
         "lines": [
-            "Lưỡi dao khổng lồ của Valamon cắm phập xuống thung lũng Deathless Valley — Sứ Giả Thứ Hai đã bị hạ."
+            "Lưỡi rìu khổng lồ của Valamon cắm phập xuống thung lũng Deathless Valley sau đòn phản kích sinh tử.",
+            "Trái Tim Sứ Giả thứ hai đã nguội dần trong tay — sâu hơn trong đầm lầy, tiếng kinh máu của Gomoria đang vọng lại."
         ],
         "actionbar": "» Macabre (3/6): Tìm macabre:mortem_swamp hạ Gomoria «"
     },
     "w7_gomoria": {
-        "title": "TU SĨ HUYẾT NHỤC SỤP ĐỔ",
+        "title": "KINH TỤNG HUYẾT NHỤC ĐỨT ĐOẠN",
         "titleColor": "dark_red",
         "subtitle": "Khu Vực VII • Macabre (3/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.82,
         "lines": [
-            "Gomoria gục xuống giữa đầm lầy Mortem Swamp — trái tim thứ ba đã nằm trong tay đội quân Tro Tàn."
+            "Bản kinh đỏ sẫm cháy rụi giữa màn sương đặc quánh của Mortem Swamp ngay khoảnh khắc Gomoria ngã gục.",
+            "Ba trái tim đã hội tụ. Trước mặt giờ là cánh rừng răng nanh Teething Forest — nơi Baal đang chờ sẵn."
         ],
         "actionbar": "» Macabre (4/6): Tìm macabre:teething_forest hạ Baal «"
     },
@@ -781,52 +790,52 @@ const STORY_SCENES = {
         "subtitle": "Khu Vực VII • Macabre (4/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:entity.wither.spawn",
-        "pitch": 0.78,
+        "pitch": 0.74,
         "lines": [
-            "Baal nổ tung giữa rừng Teething Forest — Giai Đoạn Cuối của thế giới chính thức khai mở!",
-            "Chỉ còn Gargamaw đứng trước cánh cửa Trùm Cuối Dead God!"
+            "Trái tim mục rữa của Baal nổ tung giữa rừng Teething Forest sau trận đánh kéo cạn cả hơi thở.",
+            "Cả bầu trời Macabre rung chuyển dữ dội — chỉ còn Gargamaw đứng chắn trước ngai vàng của DEAD GOD!"
         ],
         "actionbar": "» Macabre (5/6): Tìm macabre:mountain_maw hạ Gargamaw «"
     },
     "w7_gargamaw": {
-        "title": "CƠN ĐÓI VÔ TẬN ĐÃ DỪNG",
+        "title": "CƠN ĐÓI VÔ TẬN KHÉP LẠI",
         "titleColor": "dark_red",
         "subtitle": "Khu Vực VII • Macabre (5/6)",
         "subtitleColor": "gray",
         "sound": "minecraft:block.bell.resonate",
-        "pitch": 0.72,
+        "pitch": 0.7,
         "lines": [
-            "Gargamaw gục xuống trên đỉnh Mountain Maw — đủ 5 Trái Tim Sứ Giả để ghép Perturbation!",
-            "Trận chiến định mệnh cuối cùng với DEAD GOD đã sẵn sàng!"
+            "Gargamaw gục xuống trên đỉnh Mountain Maw — cơn đói nghìn năm cuối cùng cũng dừng lại trước thép lạnh và ý chí con người.",
+            "Năm Trái Tim Sứ Giả đã hợp thành Perturbation. Đêm dài nhất sắp kết thúc: trận chiến với DEAD GOD đã điểm!"
         ],
         "actionbar": "» TRẬN CHIẾN CUỐI: Ghép Perturbation triệu hồi ☠ DEAD GOD ☠ «"
     },
     "w7_dead_god": {
-        "title": "BÌNH MINH LỤC GIỚI TRỞ LẠI!",
+        "title": "BÌNH MINH LỤC GIỚI TRỞ LẠI",
         "titleColor": "gold",
-        "subtitle": "★ PHÁ ĐẢO BIÊN NIÊN SỬ TRO TÀN ★",
+        "subtitle": "Hoàn Tất Khu Vực VII • Đệ Thất Vực Thanh Tẩy",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.85,
+        "pitch": 0.84,
         "lines": [
-            "DEAD GOD — nguồn cội của mọi ác mộng suốt bảy vùng đất — vỡ tan thành tro sáng giữa bầu trời Macabre!",
-            "Bầu trời tro tàn dần hé mở sắc xanh sau đêm trường tận thế. Từ Overworld tới Macabre, cả Lục Giới đã ghi khắc tên những vị anh hùng không khuất phục.",
-            "Hãy mở Chương VII — Lời Kết để khép lại Biên Niên Sử Lục Giới!"
+            "Giữa khoảnh khắc kiệt sức nhất, nhát chém cuối cùng xé nát linh hồn DEAD GOD — khép lại ác mộng suốt bảy vùng đất!",
+            "Màn trời đỏ máu rách toạc, để lọt tia nắng xanh dịu đầu tiên chiếu rọi xuống kẻ lữ hành đơn độc đứng giữa đống tro tàn.",
+            "Cuộc hành trình kết thúc. Hãy mở Chương VII — Lời Kết để khép lại trang cuối cuốn Biên Niên Sử!"
         ],
-        "actionbar": "★ CHÚC MỪNG PHÁ ĐẢO! Đọc Chương VII — Lời Kết! ★"
+        "actionbar": "★ DEAD GOD ĐÃ NGÃ XUỐNG! Đọc Chương VII — Lời Kết! ★"
     },
     "novel_7": {
         "title": "CHƯƠNG VII: BÌNH MINH SAU ĐÊM TẬN THẾ",
         "titleColor": "gold",
-        "subtitle": "Lời Kết Biên Niên Sử Lục Giới",
+        "subtitle": "Lời Kết • Biên Niên Sử Lục Giới",
         "subtitleColor": "gray",
         "sound": "minecraft:item.book.page_turn",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Các vị thần đã bỏ mặc thế giới từ rất lâu rồi. Chẳng có phép màu nào rơi xuống từ bầu trời cả.",
-            "Nhưng chúng ta có đồng đội, có ý chí, và đã tự tay viết lại bình minh cho cả Lục Giới."
+            "Các vị thần đã rời bỏ thế giới từ rất lâu rồi. Chẳng có phép màu nào rơi xuống, cũng chẳng có đạo quân nào theo sau.",
+            "Chỉ một kẻ lữ hành lặng lẽ bước hết bảy vùng đất — để tự tay trả lại bình minh cho những người còn sống."
         ],
-        "actionbar": "★ HOÀN TẤT TOÀN BỘ BIÊN NIÊN SỬ LỤC GIỚI! ★"
+        "actionbar": "★ KHÉP LẠI BIÊN NIÊN SỬ LỤC GIỚI — BÌNH MINH ĐÃ TRỞ LẠI! ★"
     },
     "s7_kusozu": {
         "title": "MIẾU CỔ KUSOZU TĨNH LẶNG",
@@ -834,21 +843,21 @@ const STORY_SCENES = {
         "subtitle": "Boss Phụ Macabre • Miếu Kusozu",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Bàn tế Kusozu nứt toác khi dị thể bên trong tan rã thành làn tro sẫm màu."
+            "Bàn tế Kusozu nứt toác khi dị thể bên trong rã thành làn tro sẫm màu trôi về hư vô."
         ],
         "actionbar": ""
     },
     "s7_hollow_man": {
-        "title": "KẺ RỖNG HỒN SỤP ĐỔ",
+        "title": "KẺ RỖNG HỒN TAN BIẾN",
         "titleColor": "dark_red",
         "subtitle": "Boss Phụ Macabre • Dị Thể Đêm Trường",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Thân hình cao gầy méo mó của The Hollow Man gãy gập rồi tan biến vào khoảng không."
+            "Bóng người cao gầy méo mó The Hollow Man gãy gập rồi tan vào khoảng không câm lặng của Macabre."
         ],
         "actionbar": ""
     },
@@ -858,9 +867,9 @@ const STORY_SCENES = {
         "subtitle": "Boss Phụ Macabre • Dị Thể Cuồng Loạn",
         "subtitleColor": "gray",
         "sound": "minecraft:ui.toast.challenge_complete",
-        "pitch": 0.9,
+        "pitch": 0.88,
         "lines": [
-            "Tiếng gào cuồng nộ của The Strangled Man im bặt sau cú kết liễu dứt khoát giữa đấu trường."
+            "Tiếng gào điên dại của The Strangled Man im bặt ngay khi lưỡi thép kết liễu xé ngang đấu trường máu."
         ],
         "actionbar": ""
     },
@@ -870,9 +879,9 @@ const STORY_SCENES = {
         "subtitle": "Siêu Boss Phụ Macabre • The Pit",
         "subtitleColor": "gray",
         "sound": "minecraft:block.end_portal.spawn",
-        "pitch": 0.72,
+        "pitch": 0.68,
         "lines": [
-            "Meshuggeneh — hóa thân của sự hủy diệt thuần túy — vỡ tung thành ánh sáng tím dưới đáy The Pit!"
+            "Dưới đáy The Pit, hóa thân hủy diệt thuần túy Meshuggeneh vỡ tung thành ánh sáng tím — minh chứng cho ý chí không thể khuất phục!"
         ],
         "actionbar": ""
     }

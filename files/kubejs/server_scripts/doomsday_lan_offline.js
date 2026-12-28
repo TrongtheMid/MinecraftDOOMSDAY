@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Tự động tắt xác thực tài khoản (online-mode=false) khi mở LAN / Singleplayer
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tự động tắt xác thực tài khoản (online-mode=false) khi mở LAN / Singleplayer
 // Cho phép bạn bè dùng TLauncher / tài khoản offline kết nối qua Radmin VPN, Hamachi hoặc LAN mà không bị lỗi
 // "Các máy chủ xác thực hiện không thể truy cập được".
 

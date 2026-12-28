@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Hiệu ứng tro tàn bay nhẹ ngoài trời (100% Client-side, 0 tải server)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Hiệu ứng tro tàn bay nhẹ ngoài trời (100% Client-side, 0 tải server)
 // Chỉ rơi ở Overworld khi đứng ngoài trời/gần trời sáng, không rơi trong hang kín hay trong nhà.
 
 var ddAshTried = false;

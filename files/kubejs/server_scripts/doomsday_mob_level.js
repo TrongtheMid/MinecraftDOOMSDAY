@@ -1,5 +1,5 @@
 // priority: 3
-// ASHFALL — Cơ chế Cấp Độ (Level) cho Quái Thường theo khoảng cách từ điểm Spawn
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Cơ chế Cấp Độ (Level) cho Quái Thường theo khoảng cách từ điểm Spawn
 // Càng đi xa khỏi spawn: quái càng mạnh (HP, sát thương), giáp càng trâu, rơi thêm 1 ít XP.
 // Chạy 100% phía Server (server_scripts) -> bạn bè KHÔNG cần cập nhật client!
 //
@@ -134,7 +134,7 @@ var ddMlErrOnce = {};
 function ddMlLogOnce(tag, err) {
     if (ddMlErrOnce[tag]) return;
     ddMlErrOnce[tag] = true;
-    try { console.error("[ASHFALL-MOBLV] Error (" + tag + "): " + err); } catch (e) {}
+    try { console.error("[LUCGIOI-MOBLV] Error (" + tag + "): " + err); } catch (e) {}
 }
 
 function ddMlEnsureClasses() {
@@ -151,7 +151,7 @@ function ddMlEnsureClasses() {
         ddMlAtkUuid = UUID.fromString(DD_ML_ATK_UUID_STR);
         ddMlArmUuid = UUID.fromString(DD_ML_ARM_UUID_STR);
         ddMlToughUuid = UUID.fromString(DD_ML_TOUGH_UUID_STR);
-        console.info("[ASHFALL-MOBLV] Loaded OK (step=" + DD_ML_CFG.stepBlocks + "m, maxLv=" + DD_ML_CFG.maxLevel + ").");
+        console.info("[LUCGIOI-MOBLV] Loaded OK (step=" + DD_ML_CFG.stepBlocks + "m, maxLv=" + DD_ML_CFG.maxLevel + ").");
         return true;
     } catch (e) {
         ddMlLogOnce("cls_init", e);
@@ -522,7 +522,7 @@ function ddMlSetLevelName(ent, lv, surge) {
 ServerEvents.loaded(function (event) {
     ddMlLoadConfig(event.server);
     ddMlEnsureClasses();
-    console.info("[ASHFALL-MOBLV] Config: enabled=" + DD_ML_CFG.enabled
+    console.info("[LUCGIOI-MOBLV] Config: enabled=" + DD_ML_CFG.enabled
         + " | step=" + DD_ML_CFG.stepBlocks + "m | maxLv=" + DD_ML_CFG.maxLevel
         + " | +HP=" + Math.round(DD_ML_CFG.hpPctPerLv * 100) + "%/lv"
         + " | +DMG=" + Math.round(DD_ML_CFG.dmgPctPerLv * 100) + "%/lv"

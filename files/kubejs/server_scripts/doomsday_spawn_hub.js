@@ -1,12 +1,12 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Kiến trúc "Sảnh Hội Tro Tàn" ở Spawn + 5 NPC thương nhân theo cốt truyện (Easy NPC)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Kiến trúc "Sảnh Lữ Khách" ở Spawn + 5 NPC thương nhân theo cốt truyện (Easy NPC)
 // Hoàn toàn xây dựng bằng lệnh fill/setblock gọn nhẹ (< 0.5s, 0 lag PikaMC), không phá hủy công trình khi chưa gọi lệnh.
 //
 // Lệnh OP:
-//   /doomsday_hub build spawn    — Xây Sảnh Hội Tro Tàn ngay tại World Spawn (-80, 64, 160 / spawn hiện tại)
-//   /doomsday_hub build here     — Xây Sảnh Hội Tro Tàn tại vị trí đang đứng (tâm quảng trường ở chân người chơi)
+//   /doomsday_hub build spawn    — Xây Sảnh Lữ Khách ngay tại World Spawn (-80, 64, 160 / spawn hiện tại)
+//   /doomsday_hub build here     — Xây Sảnh Lữ Khách tại vị trí đang đứng (tâm quảng trường ở chân người chơi)
 //   /doomsday_hub npcs           — Triệu hồi lại đúng 5 NPC thương nhân tại vị trí Sảnh Hội đã lưu
-//   /doomsday_hub remove_npcs    — Gỡ bỏ riêng 5 NPC Sảnh Hội (không đụng maid/pet/NPC khác)
+//   /doomsday_hub remove_npcs    — Gỡ bỏ riêng 5 NPC Sảnh Lữ Khách (không đụng maid/pet/NPC khác)
 //   /doomsday_hub clear          — Xóa toàn bộ công trình + 5 NPC, san phẳng bãi cỏ tại y=0 (không tạo hố sâu)
 //   /doomsday_hub status         — Xem tọa độ Sảnh Hội đã lưu và số NPC đang tồn tại
 
@@ -107,7 +107,7 @@ var DD_HUB_NPCS = [
         id: "torin",
         entity: "easy_npc:humanoid_slim",
         variant: "BLACKSMITH_01",
-        name: "Torin — Búa Rèn Tro Tàn",
+        name: "Torin — Thợ Rèn Sảnh Cũ",
         color: "#D97A3C",
         dx: -8, dy: 1, dz: -4,
         yaw: -90,
@@ -324,7 +324,7 @@ function ddHubBuildStructure(server, cx, by, cz) {
     ddHubFill(server, cx, by, cz, -12, 1, -12, 12, 17, 12, "minecraft:air");
     ddHubFill(server, cx, by, cz, -5, 1, 13, 5, 8, 16, "minecraft:air");
 
-    // 2. Sàn đá họa tiết "Sảnh Hội Tro Tàn" + thảm đỏ dẫn tới Tế Đàn
+    // 2. Sàn đá họa tiết "Sảnh Lữ Khách" + thảm đỏ dẫn tới Tế Đàn
     ddHubFill(server, cx, by, cz, -11, 0, -11, 11, 0, 11, "minecraft:deepslate_tiles");
     ddHubFill(server, cx, by, cz, -9, 0, -9, 9, 0, 9, "minecraft:cracked_deepslate_bricks");
     ddHubFill(server, cx, by, cz, -4, 0, -4, 4, 0, 4, "minecraft:polished_deepslate");
@@ -557,7 +557,7 @@ ServerEvents.commandRegistry(function (event) {
                 Commands.literal("status").executes(function (ctx) {
                     var a = ddHubGetAnchor(ctx.source.server);
                     var has = ctx.source.server.persistentData.getBoolean(DD_HUB_DATA_KEY + "_ok");
-                    ctx.source.sendSuccess(Text.gold("✦ Sảnh Hội Tro Tàn: ").append(Text.white(
+                    ctx.source.sendSuccess(Text.gold("✦ Sảnh Lữ Khách: ").append(Text.white(
                         (has ? "Đã xây tại (" : "Mặc định spawn (") + a.x + ", " + a.y + ", " + a.z + ")"
                     )), false);
                     return 1;
@@ -570,7 +570,7 @@ ServerEvents.commandRegistry(function (event) {
                             var srv = ctx.source.server;
                             var sp = ddHubGetWorldSpawn(srv);
                             ddHubBuildStructure(srv, sp.x, sp.y, sp.z);
-                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Hội Tro Tàn + 5 NPC tại Spawn (" + sp.x + ", " + sp.y + ", " + sp.z + ")!"), true);
+                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 5 NPC tại Spawn (" + sp.x + ", " + sp.y + ", " + sp.z + ")!"), true);
                             return 1;
                         })
                     )
@@ -585,7 +585,7 @@ ServerEvents.commandRegistry(function (event) {
                             var by = Math.floor(Number(p.y));
                             var cz = Math.floor(Number(p.z));
                             ddHubBuildStructure(ctx.source.server, cx, by, cz);
-                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Hội Tro Tàn + 5 NPC tại (" + cx + ", " + by + ", " + cz + ")!"), true);
+                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 5 NPC tại (" + cx + ", " + by + ", " + cz + ")!"), true);
                             return 1;
                         })
                     )
@@ -595,14 +595,14 @@ ServerEvents.commandRegistry(function (event) {
                     var srv = ctx.source.server;
                     var a = ddHubGetAnchor(srv);
                     ddHubSpawnNpcs(srv, a.x, a.y, a.z);
-                    ctx.source.sendSuccess(Text.green("✦ Đã triệu hồi lại 5 NPC thương nhân tại Sảnh Hội (" + a.x + ", " + a.y + ", " + a.z + ")."), true);
+                    ctx.source.sendSuccess(Text.green("✦ Đã triệu hồi lại 5 NPC thương nhân tại Sảnh Lữ Khách (" + a.x + ", " + a.y + ", " + a.z + ")."), true);
                     return 1;
                 })
             )
             .then(
                 Commands.literal("remove_npcs").executes(function (ctx) {
                     ddHubRemoveNpcs(ctx.source.server);
-                    ctx.source.sendSuccess(Text.yellow("✦ Đã gỡ bỏ 5 NPC Sảnh Hội (giữ nguyên kiến trúc & maid/pet)."), true);
+                    ctx.source.sendSuccess(Text.yellow("✦ Đã gỡ bỏ 5 NPC Sảnh Lữ Khách (giữ nguyên kiến trúc & maid/pet)."), true);
                     return 1;
                 })
             )
@@ -611,7 +611,7 @@ ServerEvents.commandRegistry(function (event) {
                     var srv = ctx.source.server;
                     var a = ddHubGetAnchor(srv);
                     ddHubClearStructure(srv, a.x, a.y, a.z);
-                    ctx.source.sendSuccess(Text.yellow("✦ Đã xóa Sảnh Hội Tro Tàn & 5 NPC tại (" + a.x + ", " + a.y + ", " + a.z + "), san phẳng thành bãi cỏ."), true);
+                    ctx.source.sendSuccess(Text.yellow("✦ Đã xóa Sảnh Lữ Khách & 5 NPC tại (" + a.x + ", " + a.y + ", " + a.z + "), san phẳng thành bãi cỏ."), true);
                     return 1;
                 })
             )

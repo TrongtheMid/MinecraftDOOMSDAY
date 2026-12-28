@@ -1,5 +1,5 @@
 // priority: 8
-// ASHFALL — Tăng máu riêng cho 6 Boss Chính Khu Vực VII (Macabre)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tăng máu riêng cho 6 Boss Chính Khu Vực VII (Macabre)
 // - 5 Sứ Giả Chính (Morphegor, Valamon, Gomoria, Baal, Gargamaw): ×2.0 HP (MULTIPLY_TOTAL +1.0)
 // - Trùm Cuối Dead God: ×4.0 HP (MULTIPLY_TOTAL +3.0 — đã cân bằng cho tổ đội 4 người)
 // - Không đụng vào 4 Boss Phụ Macabre (Kusozu Fetus, The Hollow Man, Tantrum, Meshuggeneh).
@@ -38,10 +38,10 @@ function ddMacEnsureClasses() {
         } catch (e1) {
             ddMacMaxHpAttr = null;
         }
-        console.info("[ASHFALL-MACABRE-HP] Loaded OK (5 Prophets x2, Dead God x4).");
+        console.info("[LUCGIOI-MACABRE-HP] Loaded OK (5 Prophets x2, Dead God x4).");
         return true;
     } catch (e) {
-        console.error("[ASHFALL-MACABRE-HP] Failed to load classes: " + e);
+        console.error("[LUCGIOI-MACABRE-HP] Failed to load classes: " + e);
         return false;
     }
 }
@@ -153,13 +153,13 @@ EntityEvents.spawned(function (event) {
                         if (typeof ent.setHealth === "function") ent.setHealth(newMax);
                         else if (typeof ent.m_21153_ === "function") ent.m_21153_(newMax);
                     }
-                    console.info("[ASHFALL-MACABRE-HP] Buffed " + typeId + " x" + (1 + addTotal) + ": " + Math.round(oldMax) + " -> " + Math.round(newMax) + " HP");
+                    console.info("[LUCGIOI-MACABRE-HP] Buffed " + typeId + " x" + (1 + addTotal) + ": " + Math.round(oldMax) + " -> " + Math.round(newMax) + " HP");
                 }
             } catch (ie) {
-                console.error("[ASHFALL-MACABRE-HP] Apply error on " + typeId + ": " + ie);
+                console.error("[LUCGIOI-MACABRE-HP] Apply error on " + typeId + ": " + ie);
             }
         });
     } catch (err) {
-        console.error("[ASHFALL-MACABRE-HP] Spawn error: " + err);
+        console.error("[LUCGIOI-MACABRE-HP] Spawn error: " + err);
     }
 });

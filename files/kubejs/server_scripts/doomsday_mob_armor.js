@@ -1,5 +1,5 @@
 // priority: 4
-// ASHFALL — Tăng giáp cho Quái thường trong Dungeon & bổ sung giáp cho các Boss đang có 0 / rất ít giáp
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tăng giáp cho Quái thường trong Dungeon & bổ sung giáp cho các Boss đang có 0 / rất ít giáp
 // Chạy 100% phía Server (server_scripts) -> bạn bè KHÔNG cần cập nhật client!
 //
 // 1. Bổ sung giáp + Armor Toughness (ADDITION vĩnh viễn) cho 24 boss đang có 0 giáp hoặc < 5 giáp gốc
@@ -160,7 +160,7 @@ var ddMaErrOnce = {};
 function ddMaLogOnce(tag, err) {
     if (ddMaErrOnce[tag]) return;
     ddMaErrOnce[tag] = true;
-    try { console.error("[ASHFALL-MOBARMOR] Error (" + tag + "): " + err); } catch (e) {}
+    try { console.error("[LUCGIOI-MOBARMOR] Error (" + tag + "): " + err); } catch (e) {}
 }
 
 function ddMaEnsureClasses() {
@@ -182,7 +182,7 @@ function ddMaEnsureClasses() {
         ddMaBossToughUuid = UUID.fromString(DD_MA_BOSS_TOUGH_UUID_STR);
         ddMaDungArmorUuid = UUID.fromString(DD_MA_DUNG_ARMOR_UUID_STR);
         ddMaDungToughUuid = UUID.fromString(DD_MA_DUNG_TOUGH_UUID_STR);
-        console.info("[ASHFALL-MOBARMOR] Loaded OK (24 low/0-armor bosses + dungeon mob armor +" + DD_MA_CFG.dungeonArmor + "/+" + DD_MA_CFG.dungeonToughness + ").");
+        console.info("[LUCGIOI-MOBARMOR] Loaded OK (24 low/0-armor bosses + dungeon mob armor +" + DD_MA_CFG.dungeonArmor + "/+" + DD_MA_CFG.dungeonToughness + ").");
         return true;
     } catch (e) {
         ddMaLogOnce("cls_init", e);
@@ -380,7 +380,7 @@ function ddMaAddPermMod(attr, uuid, name, amount) {
 ServerEvents.loaded(function (event) {
     ddMaLoadConfig(event.server);
     ddMaEnsureClasses();
-    console.info("[ASHFALL-MOBARMOR] Config: enabled=" + DD_MA_CFG.enabled
+    console.info("[LUCGIOI-MOBARMOR] Config: enabled=" + DD_MA_CFG.enabled
         + " | dungeonArmor=+" + DD_MA_CFG.dungeonArmor
         + " | dungeonToughness=+" + DD_MA_CFG.dungeonToughness);
 });

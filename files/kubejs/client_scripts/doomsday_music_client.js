@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Trình phát nhạc nền phía Client bằng SimpleSoundInstance.forMusic
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Trình phát nhạc nền phía Client bằng SimpleSoundInstance.forMusic
 // Không suy giảm theo khoảng cách (attenuation = NONE), phát stereo đầy đủ, tôn trọng thanh âm lượng Music (40%),
 // và tách nhịp 5 tick sau lệnh stop để tránh xung đột với Raise Sound Limit Simplified (rsls).
 

@@ -1,5 +1,5 @@
 // priority: 5
-// Biên Niên Sử Tro Tàn — Cầu nối KubeJS -> Mod Forge server-only "Doomsday Discord Bridge"
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Cầu nối KubeJS -> Mod Forge server-only "Doomsday Discord Bridge"
 // Lý do: KubeJS 1.20.1 chặn java.net / java.nio / java.lang.Thread qua ClassFilter,
 // nên toàn bộ Webhook HTTP PATCH, đọc file config/doomsday_discord.txt, đo RAM/CPU/TPS,
 // thông báo vào/ra và lệnh /doomsday_discord đều do mod server-only

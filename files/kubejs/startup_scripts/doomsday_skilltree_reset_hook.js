@@ -1,5 +1,5 @@
 // priority: 0
-// ASHFALL — Sắp xếp trang chọn Skill Tree (3 nhánh gốc ở trên, 4 nhánh mới ở dưới)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Sắp xếp trang chọn Skill Tree (3 nhánh gốc ở trên, 4 nhánh mới ở dưới)
 // + Gắn nút [Tẩy điểm (-20%)] ngay trên CẢ màn hình chọn nhánh lẫn bên trong từng trang Skill Tree.
 // Bấm lần 1 -> chuyển sang đỏ [Xác nhận tẩy (-20%)?] (tự hủy sau 5s)
 // Bấm lần 2 -> tẩy toàn bộ kỹ năng, mất 20% tổng điểm (giống hệt Amnesia Scroll), đồng bộ tức thì.
@@ -118,7 +118,7 @@
             try { conn.sendCommand("taydiem confirm"); return; } catch (es1) {}
             try { conn.m_246623_("taydiem confirm"); return; } catch (es2) {}
         } catch (e) {
-            console.error("[ASHFALL-RESPEC-UI] sendConfirm error: " + e);
+            console.error("[LUCGIOI-RESPEC-UI] sendConfirm error: " + e);
         }
     }
 
@@ -243,7 +243,7 @@
             }
             ddAddResetButton(event, bx, by, btnW, btnH);
         } catch (e) {
-            console.error("[ASHFALL-RESPEC-UI] init error: " + e);
+            console.error("[LUCGIOI-RESPEC-UI] init error: " + e);
         }
     });
 })();

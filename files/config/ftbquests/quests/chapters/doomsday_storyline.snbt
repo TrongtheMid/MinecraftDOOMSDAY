@@ -277,7 +277,7 @@
 				"&6&l⚔ CỘT TRÁI: BOSS PHỤ (26 BOSS • NHỎ)"
 				"&7Mỗi Boss Phụ nằm ngang hàng đúng Thế Giới nơi nó xuất hiện!"
 				"&a• KHÔNG bị khóa cốt truyện — tự do săn bất cứ lúc nào"
-				"&e• 100% đều có thanh máu Boss & hướng dẫn tìm + triệu hồi chuẩn"
+				"&e• 100% đều có thanh máu Boss và hướng dẫn tìm + triệu hồi chuẩn"
 				"&8(15 quái không thanh máu Boss đã chuyển thành quái thường)"
 			]
 			image: "minecraft:item/nether_star"
@@ -572,7 +572,7 @@
 			height: 0.64d
 			hover: [
 				"&a&lBOSS PHỤ OVERWORLD (10 BOSS • TỰ DO)"
-				"&7• Illage & Spillage (4 Raid Boss)"
+				"&7• Illage \\& Spillage (4 Raid Boss)"
 				"&7• Meet Your Fight+ (2) • DNL Đền Lưỡng Cực (2)"
 				"&7• Legendary Monsters Mặt Đất (2)"
 			]
@@ -1316,7 +1316,7 @@
 			hover: [
 				"&c&lKHU VỰC III — THE NETHER: BIỂN LỬA ĐỊA NGỤC"
 				"&7Giai đoạn: Giữa Game (40k – 60k HP Expert)"
-				"&fMở sau Conjunctivius: Wither → Tyros → Decaying King → Merlin & Circe → Archmage Gundalf"
+				"&fMở sau Conjunctivius: Wither → Tyros → Decaying King → Merlin và Circe → Archmage Gundalf"
 			]
 			image: "minecraft:block/netherrack"
 			order: -1
@@ -1879,9 +1879,9 @@
 			height: 0.84d
 			hover: [
 				"&5&lKHU VỰC V — THE END: VÙNG TẬN CÙNG"
-				"&7Giai đoạn: Hậu Game (64k – 105k HP Expert)"
+				"&7Giai đoạn: Hậu Game (64k – 82.5k HP Expert)"
 				"&fMở sau Aether Dragon: Trial Guardian → ★ Ender Dragon ★"
-				"&eHạ Rồng Hư Không để mở Tam Đại Chiến Tuyến & độ khó Master!"
+				"&eHạ Rồng Hư Không để mở Tam Đại Chiến Tuyến và độ khó Master!"
 			]
 			image: "minecraft:block/end_stone"
 			order: -1
@@ -2501,12 +2501,29 @@
 	quests: [
 		{
 			description: [
-				"&b&l[HƯỚNG DẪN CƠ BẢN ASHFALL]"
-				"&e• Phím ]: &fMở Sách Nhiệm Vụ Biên Niên Sử Lục Giới."
-				"&e• Phím F8 / /hud: &fBật hoặc tắt Bảng Nhiệm Vụ Chính trên màn hình."
-				"&e• Lệnh /phim: &fXem toàn bộ phím né đòn, đỡ đòn, kỹ năng vũ khí."
-				"&e• Lệnh /taydiem: &fTẩy điểm Passive Skill Tree (-20% tổng điểm)."
-				"&e• Lưu ý: &fBấm vào từng ô Boss để xem &aVị trí La Bàn Cổ, công thức ghép đồ & cách triệu hồi chính xác 100%&f!"
+				"&b&l✦ CẨM NANG SINH TỒN VÀ ĐIỀU KHIỂN — KẺ LỮ HÀNH CUỐI CÙNG ✦"
+				"&7Bản đồ này dẫn lối xuyên &f7 Khu Vực Thế Giới &7và &f62 Đại Trùm &7mang thanh máu Boss."
+				""
+				"&6▶ Cách đọc Sách Nhiệm Vụ (phím ]):"
+				"&7  • &bCột Trái (◆ Nhỏ): &f26 Boss Phụ — tự do săn bất cứ lúc nào."
+				"&7  • &eCột Giữa (⬡ To): &f36 Boss Chính — &ckhóa theo mũi tên&f, phải hạ đúng thứ tự."
+				"&7  • &aCột Phải (Ngũ Giác): &fNhật Ký Chương I → VII mở sau khi hạ Trùm mỗi cõi."
+				""
+				"&6▶ Phím tắt nhanh:"
+				"&7  • &e] &7: Mở Sách Nhiệm Vụ  |  &eF8 &7: Ẩn/hiện bảng HUD nhiệm vụ"
+				"&7  • &eM &7/ &e. &7: Bản đồ lớn Xaero / đánh dấu Waypoint  |  &eCtrl + P &7: Tổ đội và Claim đất"
+				""
+				"&6▶ Lệnh tiện ích:"
+				"&7  • &a/phim &7(hoặc &a/huongdan&7) : Xem đầy đủ phím né đòn, đỡ đòn, kỹ năng vũ khí"
+				"&7  • &a/hud &7(hoặc &a/nhiemvu&7) : Bật/tắt và chỉnh vị trí bảng nhiệm vụ"
+				"&7  • &a/taydiem &7: Tẩy điểm Passive Skill Tree (-20% tổng điểm)"
+				"&7  • &a/nhac &7: Chọn nhạc nền / lặp bài / tắt nhạc  |  &a/doomsday_intro &7: Xem lại mở màn"
+				""
+				"&6▶ Mẹo tìm Boss và sinh tồn:"
+				"&7  • Dùng &eLa Bàn Cổ &7(Explorer's Compass) tìm công trình, &eNature's Compass &7tìm biome Macabre."
+				"&7  • Bấm vào từng ô Boss để xem &evị trí, công thức triệu hồi và cảnh báo HP/cơ chế&7."
+				"&7  • Hạ &5Ender Dragon &7sẽ mở độ khó &cMaster &7— hãy ghé các NPC ở sảnh Spawn để chuẩn bị đồ!"
+				"&c  • Không khí The Pit (Macabre) làm thối rữa thức ăn thường — luôn mang thuốc và đồ ăn Macabre!"
 			]
 			icon: "minecraft:compass"
 			id: "188A087D531126B4"
@@ -2524,27 +2541,29 @@
 				}
 			]
 			shape: "gear"
-			size: 1.15d
-			subtitle: "Mở sổ tay lệnh & phím chiến đấu"
+			size: 1.70d
+			subtitle: "Cẩm nang phím tắt, lệnh, HUD và mẹo chinh phục 7 Khu Vực"
 			tasks: [{
 				id: "28BD89D9A39FC75B"
 				title: "Đã xem hướng dẫn phím tắt và HUD"
 				type: "checkmark"
 			}]
-			title: "&b&lHướng Dẫn Phím Tắt & HUD"
+			title: "&b&lCẩm Nang Hướng Dẫn và Phím Tắt"
 			x: 2.5d
 			y: -23.0d
 		}
 		{
 			description: [
-				"&6&l✦ CHÀO MỪNG ĐẾN VỚI ASHFALL — BIÊN NIÊN SỬ LỤC GIỚI ✦"
-				"&7Ấn Tín Bình Minh đã vỡ, 62 Đại Trùm mang thanh máu Boss đang chiếm giữ bảy vùng đất từ Overworld đến Macabre."
+				"&6&l✦ BIÊN NIÊN SỬ LỤC GIỚI — HÀNH TRÌNH ĐƠN ĐỘC ✦"
+				"&7Ngày Ấn Tín Bình Minh nứt vỡ, mưa tro xám phủ kín bảy cõi khi các vị thần ngoảnh mặt bỏ mặc thế gian."
+				"&7Chỉ còn một kẻ lữ hành cầm &eLa Bàn Cổ &7rời khỏi sảnh trú ẩn — nơi vài NPC qua đường giữ chút hơi ấm cuối cùng — để đi hết 62 Đại Trùm."
 				""
-				"&eThứ tự chinh phục Thế Giới:"
+				"&eThứ tự chinh phục 7 Khu Vực Thế Giới:"
 				"&aI. Overworld &7→ &2II. Mine Cells &7→ &cIII. The Nether &7→ &bIV. The Aether"
 				"&7→ &5V. The End &7→ &6VI. Đại Lục Thức Tỉnh &7→ &4VII. Macabre (Trùm Cuối)"
 				""
-				"&fNhấn xác nhận để nhận &eLa Bàn Cổ &fvà bắt đầu Khu Vực I!"
+				"&fNhấn xác nhận để nhận &eLa Bàn Cổ &fvà khai hỏa Khu Vực I!"
+				"&8(Đọc trọn bộ tiểu thuyết: export_share/Bien_Nien_Su_Luc_Gioi_Ke_Lu_Hanh_Cuoi_Cung.docx)"
 			]
 			icon: "explorerscompass:explorerscompass"
 			id: "2AA4A358861632BC"
@@ -2577,11 +2596,11 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.85d
+			size: 2.35d
 			subtitle: "Khởi đầu hành trình xuyên 7 Khu Vực Thế Giới"
 			tasks: [{
 				id: "3E56E2DC6A6C7B85"
-				title: "Nhận La Bàn Cổ & Khởi Hành"
+				title: "Nhận La Bàn Cổ và Khởi Hành"
 				type: "checkmark"
 			}]
 			title: "&6&lLời Thức Tỉnh — Biên Niên Sử Lục Giới"
@@ -2598,7 +2617,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Ghép &eHaunted Bell &7(Gold Ingot + Cobbled Deepslate)."
 				"&7  2. Cầm &eHaunted Bell &7bấm &fChuột Phải &7để gọi Boss ngay tại chỗ."
-				"&c▶ Lưu ý: &f~9,600 HP (Expert) — Boss hay tàng hình dịch chuyển quanh bạn."
+				"&c▶ Lưu ý: &f~9,600 HP (Expert) — Boss hay tàng hình rồi dịch chuyển quanh mục tiêu."
 			]
 			icon: "meetyourfight:haunted_bell"
 			id: "6EAF8D2DABED14C8"
@@ -2632,7 +2651,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • Overworld | Meet Your Fight (~9.6k HP)"
 			tasks: [{
 				entity: "meetyourfight:bellringer"
@@ -2690,7 +2709,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • Overworld | Meet Your Fight (~12k HP)"
 			tasks: [{
 				entity: "meetyourfight:swampjaw"
@@ -2749,7 +2768,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • Overworld | Dungeon Now Loading (~19.2k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:chaos_spawner"
@@ -2807,7 +2826,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • Overworld | Iron's Spells (~24k HP)"
 			tasks: [{
 				entity: "irons_spellbooks:dead_king"
@@ -2865,7 +2884,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Overworld | The Graveyard (~28.8k HP)"
 			tasks: [{
 				entity: "graveyard:lich"
@@ -2889,7 +2908,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Hạ lính Gnome hoặc mở rương tại Court of Gnomes để lấy &eRed Gnome Hat&7."
 				"&7  2. Cầm &eRed Gnome Hat &fChuột Phải &7vào &eGolden Gnome Statue &7ở giữa sân."
-				"&c▶ Lưu ý: &f~32,000 HP (Expert) — Rơi nguyên liệu & vũ khí mở đường Terramity."
+				"&c▶ Lưu ý: &f~32,000 HP (Expert) — Rơi nguyên liệu và vũ khí mở đường Terramity."
 			]
 			icon: "terramity:gobs_claymore"
 			id: "435D82069379B22A"
@@ -2922,7 +2941,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Overworld | Terramity (~32k HP)"
 			tasks: [{
 				entity: "terramity:gob"
@@ -2940,7 +2959,7 @@
 			dependencies: ["435D82069379B22A"]
 			description: [
 				"&a&l[TRÙM KHU VỰC I • OVERWORLD — 7/7]"
-				"&7Cổ thú thức tỉnh bởi lôi đình — chốt chặn cuối cùng của Overworld Sơ Khởi."
+				"&7Cổ thú thức tỉnh bởi lôi đình — chốt chặn cuối cùng của Khu Vực I — Overworld."
 				""
 				"&b▶ Vị trí: &fBãi đất trống trên &aOverworld&f."
 				"&e▶ Cách triệu hồi:"
@@ -2978,7 +2997,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.92d
 			subtitle: "Trùm Khu Vực I • Overworld | Terramity (~38k HP)"
 			tasks: [{
 				entity: "terramity:super_sniffer"
@@ -2996,9 +3015,11 @@
 			dependencies: ["4E79EAC45C2A942E"]
 			description: [
 				"&6&lCHƯƠNG I — ĐẠI LỤC ĐỔ NÁT"
-				"&7Ghi lại chặng mở màn thanh tẩy Overworld (7 Boss Chính + 10 Boss Phụ mặt đất)."
+				"&7Bảy cơn ác mộng mặt đất đã lần lượt tan thành tro: từ tiếng chuông Bellringer, bùn đen Swampjaw tới sấm sét cuối cùng của Super Sniffer."
+				"&7Giữa đường, kẻ lữ hành từng ghé vài ngôi làng đang cháy và nghe dăm lời truyền miệng — rồi lại lặng lẽ lên đường trước khi sương kịp tan."
+				"&8« Đêm nay tro vẫn rơi ngoài sảnh cũ. Chỉ một dấu chân quay lưng khỏi lửa, bước thẳng về cánh cổng không ánh nắng. »"
 				""
-				"&eMở khóa ngay sau khi hạ Super Sniffer."
+				"&eMở khóa ngay sau khi hạ Super Sniffer. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -3027,8 +3048,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Đại Lục Overworld"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực I • Overworld"
 			tasks: [{
 				id: "2BA518734DBBF680"
 				title: "Đọc xong Chương I"
@@ -3040,7 +3061,7 @@
 		}
 		{
 			description: [
-				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE & SPILLAGE]"
+				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE \\& SPILLAGE]"
 				"&7Đại pháp sư Raid bậc thầy dùng phân thân ảo ảnh, cầu lửa và chiêu hất tung."
 				""
 				"&b▶ Vị trí: &fNgôi Làng có &eĐột Kích (Raid) &ftrên Overworld."
@@ -3081,8 +3102,8 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
-			subtitle: "Phụ Overworld • Illage & Spillage (~24k HP)"
+			size: 1.30d
+			subtitle: "Phụ Overworld • Illage \\& Spillage (~24k HP)"
 			tasks: [{
 				entity: "illageandspillage:magispeller"
 				icon: "illageandspillage:spellbound_book"
@@ -3097,7 +3118,7 @@
 		}
 		{
 			description: [
-				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE & SPILLAGE]"
+				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE \\& SPILLAGE]"
 				"&7Pháp sư gọi hồn triệu hồi bàn tay linh hồn và chùm tia oán khí."
 				""
 				"&b▶ Vị trí: &fNgôi Làng bất kỳ trên &aOverworld&f."
@@ -3137,8 +3158,8 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
-			subtitle: "Phụ Overworld • Illage & Spillage (~18k HP)"
+			size: 1.30d
+			subtitle: "Phụ Overworld • Illage \\& Spillage (~18k HP)"
 			tasks: [{
 				entity: "illageandspillage:spiritcaller"
 				icon: "illageandspillage:totem_of_banishment"
@@ -3153,7 +3174,7 @@
 		}
 		{
 			description: [
-				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE & SPILLAGE]"
+				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE \\& SPILLAGE]"
 				"&7Tên hề Illager điên loạn ném bom bí ngô, lưỡi hái và cưỡi quái nhện Ragno."
 				""
 				"&b▶ Vị trí: &fNgôi Làng có &eĐột Kích (Raid) &ftrên Overworld."
@@ -3194,8 +3215,8 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
-			subtitle: "Phụ Overworld • Illage & Spillage (~19k HP)"
+			size: 1.30d
+			subtitle: "Phụ Overworld • Illage \\& Spillage (~19k HP)"
 			tasks: [{
 				entity: "illageandspillage:freakager"
 				icon: "illageandspillage:bag_of_horrors"
@@ -3210,7 +3231,7 @@
 		}
 		{
 			description: [
-				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE & SPILLAGE]"
+				"&a&l[BOSS PHỤ OVERWORLD • ILLAGE \\& SPILLAGE]"
 				"&7Quái nhện khổng lồ đồng hành cùng Freakager trong các trận Raid."
 				""
 				"&b▶ Vị trí: &fNgôi Làng có &eĐột Kích (Raid) &ftrên Overworld."
@@ -3251,8 +3272,8 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
-			subtitle: "Phụ Overworld • Illage & Spillage (~21k HP)"
+			size: 1.30d
+			subtitle: "Phụ Overworld • Illage \\& Spillage (~21k HP)"
 			tasks: [{
 				entity: "illageandspillage:ragno"
 				icon: "illageandspillage:freaky_disc"
@@ -3307,7 +3328,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.30d
 			subtitle: "Phụ Overworld • Meet Your Fight (~28.8k HP)"
 			tasks: [{
 				entity: "meetyourfight:dame_fortuna"
@@ -3363,7 +3384,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.30d
 			subtitle: "Phụ Overworld • Meet Your Fight (~28k HP)"
 			tasks: [{
 				entity: "meetyourfight:rosalyne"
@@ -3383,7 +3404,7 @@
 				"&7Xạ thủ đại diện cho Sức Mạnh canh giữ đại điện Tây Đền Lưỡng Cực."
 				""
 				"&b▶ Vị trí: &fOverworld (Rừng Rậm / Jungle) — &eLa Bàn Cổ &ftìm &edungeonnowloading:temple_of_duality&f."
-				"&e▶ Cách gặp & đánh thức:"
+				"&e▶ Cách gặp và đánh thức:"
 				"&7  1. Xuống hầm sâu của Đền Lưỡng Cực (độ cao Y ≈ 20)."
 				"&7  2. Vượt thử thách &fCánh Tây (West Wing) &7để vào đấu trường của Boros."
 				"&c▶ Lưu ý: &f~32,000 HP (Expert) — Dùng khiên hoặc cột đá chắn loạt tên năng lượng."
@@ -3420,7 +3441,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.78d
+			size: 1.30d
 			subtitle: "Phụ Overworld • DNL (~32k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_boros"
@@ -3441,7 +3462,7 @@
 				"&7Chiến binh đại diện cho Trí Tuệ trấn giữ đại điện Đông Đền Lưỡng Cực."
 				""
 				"&b▶ Vị trí: &fOverworld (Rừng Rậm / Jungle) — &eLa Bàn Cổ &ftìm &edungeonnowloading:temple_of_duality&f."
-				"&e▶ Cách gặp & đánh thức:"
+				"&e▶ Cách gặp và đánh thức:"
 				"&7  1. Vào Đền Lưỡng Cực, vượt thử thách &fCánh Đông (East Wing)&7."
 				"&7  2. Tiến vào đại điện trung tâm cánh Đông để đối đầu trực tiếp Ouros."
 				"&c▶ Lưu ý: &f~36,000 HP (Expert) — Chiến đấu cận chiến kết hợp đòn phép phản đòn."
@@ -3477,7 +3498,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Overworld • DNL (~36k HP)"
 			tasks: [{
 				entity: "dungeonnowloading:fairkeeper_ouros"
@@ -3497,7 +3518,7 @@
 				"&7Đại hiệp sĩ bị nguyền rủa ngủ yên dưới hầm Vương Quốc Sụp Đổ."
 				""
 				"&b▶ Vị trí: &fOverworld (Rừng / Đồng Bằng) — &eLa Bàn Cổ &ftìm &elegendary_monsters:collapsed_kingdom&f."
-				"&e▶ Cách mở khóa & đánh thức:"
+				"&e▶ Cách mở khóa và đánh thức:"
 				"&7  1. Hạ &eBeheaded Knight &7và &eResurrected Knight &7trong thành để nhặt &eSomber Key Blade &7+ &eSomber Key Ring&7."
 				"&7  2. Ghép 2 mảnh thành &eSomber Key &7→ &fChuột Phải vào Somber Trapdoor &7để mở khóa hầm."
 				"&7  3. Nhảy xuống hầm đánh vào hiệp sĩ đang ngủ để khai chiến."
@@ -3534,7 +3555,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Overworld • Legendary Monsters (~30.4k HP)"
 			tasks: [{
 				entity: "legendary_monsters:posessed_paladin"
@@ -3554,7 +3575,7 @@
 				"&7Cự nhân giông bão Cumulonimbus ngự trị trên ngôi đền lơ lửng giữa tầng mây."
 				""
 				"&b▶ Vị trí: &fOverworld (trên cao vùng Núi / Grove / Meadow) — &eLa Bàn Cổ &ftìm &elegendary_monsters:cloudy_temple&f."
-				"&e▶ Cách gặp & đánh thức:"
+				"&e▶ Cách gặp và đánh thức:"
 				"&7  1. Dựng khối hoặc bay lên ngôi đền mây lơ lửng trên không trung."
 				"&7  2. Tiến vào sân chính của Cloudy Temple để đối đầu trực tiếp Cumulonimbus."
 				"&c▶ Lưu ý: &f~33,600 HP (Expert) — Mang &eWater Bucket / Feather Falling &fphòng bị hất văng khỏi đền!"
@@ -3590,7 +3611,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Overworld • Legendary Monsters (~33.6k HP)"
 			tasks: [{
 				entity: "legendary_monsters:cloud_golem"
@@ -3611,7 +3632,7 @@
 				"&7Gã cai ngục khổng lồ canh giữ Cây Cầu Đen giữa nhà tù không bầu trời."
 				""
 				"&b▶ Vị trí: &fChiều không gian &2Mine Cells &f→ khu vực &eBlack Bridge &7(minecells:black_bridge)."
-				"&e▶ Cách vào & triệu hồi:"
+				"&e▶ Cách vào và triệu hồi:"
 				"&7  1. Ở Overworld, dùng &eLa Bàn Cổ &ftìm &eminecells:overworld_portal &7rồi bước vào &fPrisoner's Quarters&7."
 				"&7  2. Tìm cổng đi tiếp qua &fPromenade of the Condemned &7→ &fRamparts &7→ &eBlack Bridge&7."
 				"&7  3. Bước lên cầu (hoặc dùng &eConcierge Respawn Rune &7tại trụ đá nếu đánh lại)."
@@ -3648,7 +3669,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Mine Cells (~32.4k HP)"
 			tasks: [{
 				entity: "minecells:concierge"
@@ -3669,7 +3690,7 @@
 				"&7Quái vật mắt khổng lồ bị xiềng xích dưới đáy Insufferable Crypt."
 				""
 				"&b▶ Vị trí: &fChiều không gian &2Mine Cells &f→ khu vực &eInsufferable Crypt &7(minecells:insufferable_crypt)."
-				"&e▶ Cách vào & triệu hồi:"
+				"&e▶ Cách vào và triệu hồi:"
 				"&7  1. Từ &fPrisoner's Quarters &7(hoặc qua hầm cống/Ramparts), tìm cổng dẫn xuống &eInsufferable Crypt&7."
 				"&7  2. Tiến vào phòng giam đáy hầm (dùng &eConjunctivius Respawn Rune &7tại trụ nếu muốn gọi lại)."
 				"&c▶ Lưu ý: &f~44,000 HP (Expert) — Phá nhanh xúc tu mỗi khi Boss tạo khiên bất tử; rơi &eBoss Stem Cell &fmở The Nether!"
@@ -3705,7 +3726,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.92d
 			subtitle: "Trùm Khu Vực II • Mine Cells (~44k HP)"
 			tasks: [{
 				entity: "minecells:conjunctivius"
@@ -3723,9 +3744,11 @@
 			dependencies: ["6A913A272F8EFC16"]
 			description: [
 				"&6&lCHƯƠNG II — NHÀ TÙ KHÔNG BẦU TRỜI"
-				"&7Ghi lại cuộc vượt ngục tại chiều không gian Mine Cells."
+				"&7Dưới những vòm đá ẩm mốc và tiếng xích sắt rền rĩ của Mine Cells, gã cai ngục The Concierge đổ ầm trên Cây Cầu Đen."
+				"&7Đôi mắt vực sâu Conjunctivius khép lại giữa hầm tối Insufferable Crypt, để lại viên Boss Stem Cell còn ấm nhịp đập."
+				"&8« Không một bóng người giữa ngục tối — chỉ có hơi nóng của viên lõi đỏ thẫm dẫn lối xuống biển lửa The Nether. »"
 				""
-				"&eMở khóa sau khi hạ Conjunctivius."
+				"&eMở khóa sau khi hạ Conjunctivius. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -3754,8 +3777,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Ngục Tù Mine Cells"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực II • Mine Cells"
 			tasks: [{
 				id: "572E8F374AF2D28C"
 				title: "Đọc xong Chương II"
@@ -3808,7 +3831,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • The Nether | Minecraft (~45k HP)"
 			tasks: [{
 				entity: "minecraft:wither"
@@ -3865,7 +3888,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • The Nether | Iron's Spells (~52k HP)"
 			tasks: [{
 				entity: "irons_spellbooks:fire_boss"
@@ -3922,7 +3945,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • The Nether | Soulslike (~56k HP)"
 			tasks: [{
 				entity: "soulsweapons:accursed_lord_boss"
@@ -3979,7 +4002,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • The Nether | Terramity (~40k HP)"
 			tasks: [{
 				entity: "terramity:enchanter_merlin"
@@ -4036,7 +4059,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • The Nether | Terramity (~40k HP)"
 			tasks: [{
 				entity: "terramity:sorceress_circe"
@@ -4061,7 +4084,7 @@
 				""
 				"&b▶ Vị trí: &fThe Nether — ngay tại &eterramity:chthonic_cathedral&f."
 				"&e▶ Cách triệu hồi:"
-				"&7  1. Dùng &eOccult Fabric &7trên &eOffering Pedestal &7để gọi Merlin & Circe."
+				"&7  1. Dùng &eOccult Fabric &7trên &eOffering Pedestal &7để gọi Merlin và Circe."
 				"&7  2. Tiêu diệt &fcả hai người trong cùng trận chiến &7→ họ tự động hợp nhất triệu hồi &6Archmage Gundalf&7!"
 				"&c▶ Lưu ý: &f~60,000 HP (Expert) — Hạ xong hoàn tất The Nether, mở đường lên &bThe Aether&f!"
 			]
@@ -4096,7 +4119,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.42d
+			size: 1.96d
 			subtitle: "Trùm Khu Vực III • The Nether | Terramity (~60k HP)"
 			tasks: [{
 				entity: "terramity:gundalf"
@@ -4114,9 +4137,11 @@
 			dependencies: ["7F7E26A71B11117E"]
 			description: [
 				"&6&lCHƯƠNG III — BIỂN LỬA ĐỊA NGỤC"
-				"&7Ghi lại cuộc chinh phạt toàn bộ chiều không gian The Nether."
+				"&7Khói lưu huỳnh ám chặt áo choàng sau những trận sinh tử đơn độc trước Wither, Echo of Tyros, Decaying King và Tam Đại Pháp Sư Chthonic Cathedral."
+				"&7Giữa ngục lửa, ngay cả chiến xa thần thánh của siêu boss Azazel và các tháp lửa Stalwart Dungeons cũng phải khuất phục."
+				"&8« Trên đường về, một pháp sư qua đường từng nhắc về vùng mây không tro — bên kia khung đá phát sáng. »"
 				""
-				"&eMở khóa sau khi hạ Archmage Gundalf."
+				"&eMở khóa sau khi hạ Archmage Gundalf. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -4150,8 +4175,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Biển Lửa Nether"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực III • The Nether"
 			tasks: [{
 				id: "15E550B4ED8D123A"
 				title: "Đọc xong Chương III"
@@ -4204,7 +4229,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Nether • Stalwart Dungeons (~40k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:awful_ghast"
@@ -4223,7 +4248,7 @@
 				"&c&l[BOSS PHỤ NETHER • STALWART DUNGEONS]"
 				"&7Chiến binh giáp lửa khổng lồ canh giữ pháo đài Keeping Castle."
 				""
-				"&b▶ Vị trí: &fThe Nether (Crimson/Warped Forest & Wastes) — tìm tự nhiên lâu đài &eKeeping Castle&7."
+				"&b▶ Vị trí: &fThe Nether (Crimson/Warped Forest và Wastes) — tìm tự nhiên lâu đài &eKeeping Castle&7."
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Tiến vào đại sảnh lâu đài tìm khối &eNether Keeper Altar&7."
 				"&7  2. Cầm &eNether Star &fChuột Phải &7vào &eNether Keeper Altar &7để khai chiến!"
@@ -4260,7 +4285,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Nether • Stalwart Dungeons (~45k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:nether_keeper"
@@ -4317,7 +4342,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.98d
+			size: 1.58d
 			subtitle: "SIÊU BOSS PHỤ NETHER • Cult of Azazel (110k HP/phase!)"
 			tasks: [{
 				entity: "netherman:azazel"
@@ -4374,7 +4399,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính • The Aether (~44k HP)"
 			tasks: [{
 				entity: "aether:slider"
@@ -4398,7 +4423,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Đánh các chiến binh Valkyrie trong Silver Dungeon thu thập đủ &e10 Victory Medal&7."
 				"&7  2. Lên tầng ngai vàng, cầm 10 huy chương &fChuột Phải nói chuyện với Valkyrie Queen &7và chọn khiêu chiến."
-				"&c▶ Lưu ý: &f~54,000 HP (Expert) — Hay dịch chuyển tức thời & bắn cầu sấm."
+				"&c▶ Lưu ý: &f~54,000 HP (Expert) — Hay dịch chuyển tức thời và bắn cầu sấm."
 			]
 			icon: "aether:silver_dungeon_key"
 			id: "05408A420C798F39"
@@ -4431,7 +4456,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.24d
+			size: 1.70d
 			subtitle: "Chính • The Aether (~54k HP)"
 			tasks: [{
 				entity: "aether:valkyrie_queen"
@@ -4487,7 +4512,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • The Aether (~62k HP)"
 			tasks: [{
 				entity: "aether:sun_spirit"
@@ -4544,7 +4569,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.42d
+			size: 1.96d
 			subtitle: "Trùm Khu Vực IV • The Aether (~76k HP)"
 			tasks: [{
 				entity: "aether_dragon:aetherdragon"
@@ -4562,9 +4587,11 @@
 			dependencies: ["22B9B309E2A07055"]
 			description: [
 				"&6&lCHƯƠNG IV — BIÊN NIÊN THIÊN GIỚI"
-				"&7Ghi lại cuộc chinh phục The Aether và Rồng Thiên Giới."
+				"&7Qua Đền Đồng Slider, Đền Bạc Valkyrie Queen, Đền Vàng Sun Spirit và Thành Phố Vàng của Aether Dragon, bầu trời xanh hiếm hoi lại hiện ra."
+				"&7Một cánh hoa Aether nhỏ màu xanh bạc được ép lặng lẽ vào cuốn nhật ký cũ — kỷ niệm không mùi máu trước khi vào hư không."
+				"&8« Để sau này có lỡ quên mất màu trời thật, vẫn còn một mảnh xanh nhỏ ngủ yên giữa trang giấy. »"
 				""
-				"&eMở khóa sau khi hạ Aether Dragon."
+				"&eMở khóa sau khi hạ Aether Dragon. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -4593,8 +4620,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Thiên Giới Aether"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực IV • The Aether"
 			tasks: [{
 				id: "4CE1DC4215A52730"
 				title: "Đọc xong Chương IV"
@@ -4646,7 +4673,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Aether • Lost Aether (~48k HP)"
 			tasks: [{
 				entity: "lost_aether_content:aerwhale_king"
@@ -4702,7 +4729,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Aether • Ancient Aether (~48k HP)"
 			tasks: [{
 				entity: "ancient_aether:mutated_aechor_plant"
@@ -4757,7 +4784,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Aether • Deep Aether (~57.2k HP)"
 			tasks: [{
 				entity: "deep_aether:eots_controller"
@@ -4815,7 +4842,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.32d
+			size: 1.82d
 			subtitle: "Chính • Khảo Nghiệm Mở End | Terramity (~64k HP)"
 			tasks: [{
 				entity: "terramity:trial_guardian"
@@ -4833,7 +4860,7 @@
 			dependencies: ["05D5542830B5E723"]
 			description: [
 				"&5&l[TRÙM KHU VỰC V • THE END — 2/2]"
-				"&7Chúa tể chiều không gian The End — đánh bại để phá vỡ phong ấn mở Khu Vực VI!"
+				"&7Hồi kết giả dối giữa bầu trời không sao — đánh bại để phá phong ấn mở Tam Đại Chiến Tuyến!"
 				""
 				"&b▶ Vị trí: &fChiều không gian &5The End&f."
 				"&e▶ Cách vào:"
@@ -4873,7 +4900,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.75d
+			size: 2.20d
 			subtitle: "Trùm Khu Vực V • The End | Minecraft (~84k HP)"
 			tasks: [{
 				entity: "minecraft:ender_dragon"
@@ -4891,9 +4918,11 @@
 			dependencies: ["2185F61F65353E3D"]
 			description: [
 				"&6&lCHƯƠNG V — SỤP ĐỔ VÙNG TẬN CÙNG"
-				"&7Ghi lại trận đại chiến tại The End."
+				"&7Sau bài Phán Xét của Trial Guardian, Ender Dragon nổ tan giữa bầu trời tím đen không sao — nhưng chẳng có bình minh nào hé ra."
+				"&7Những trang giấy cuối cuốn nhật ký bỗng tự rực chữ đỏ thẫm: Rồng Hư Không chỉ là ổ khóa giam giữ Tam Đại Chiến Tuyến!"
+				"&8« Hồi kết giả dối đã khép lại — giờ mới là cơn bão thật sự trước cánh cổng Macabre. »"
 				""
-				"&eMở khóa sau khi hạ Ender Dragon."
+				"&eMở khóa sau khi hạ Ender Dragon. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -4921,8 +4950,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Vùng Tận Cùng The End"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực V • The End"
 			tasks: [{
 				id: "0424A7343F3D8953"
 				title: "Đọc xong Chương V"
@@ -4938,7 +4967,7 @@
 				"&7Nữ hoàng bọ khổng lồ phun trứng hư không và lao từ trên không xuống."
 				""
 				"&b▶ Vị trí: &fBãi trống bất kỳ tại chiều không gian &5The End&f."
-				"&e▶ Cách triệu hồi (Nghi thức máy chủ ASHFALL):"
+				"&e▶ Cách triệu hồi (Nghi thức riêng của máy chủ):"
 				"&7  1. Đặt &e1 khối Purpur Pillar &7xuống đất tại The End."
 				"&7  2. Đặt &e1 bông Chorus Flower &7lên ngay mặt trên của khối Purpur Pillar."
 				"&7  3. Cầm &eEye of Ender&7, giữ &fShift + Chuột Phải &7vào khối Purpur Pillar → Brood Eetle giáng lâm!"
@@ -4975,7 +5004,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ The End • Endergetic (~60k HP)"
 			tasks: [{
 				entity: "endergetic:brood_eetle"
@@ -5032,7 +5061,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ The End • Stalwart Dungeons (~68k HP)"
 			tasks: [{
 				entity: "stalwart_dungeons:shelterer"
@@ -5088,7 +5117,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.96d
+			size: 1.54d
 			subtitle: "SIÊU BOSS PHỤ THE END • Legendary Monsters (~82.5k HP)"
 			tasks: [{
 				entity: "legendary_monsters:the_obliterator"
@@ -5105,7 +5134,7 @@
 		{
 			dependencies: ["2185F61F65353E3D"]
 			description: [
-				"&6&l[KHU VỰC VI-A • DUNGEONS & COMBAT — 1/2]"
+				"&6&l[KHU VỰC VI-A • DUNGEONS \\& COMBAT — 1/2]"
 				"&7Thánh nữ ánh dương canh giữ ngôi đền cổ giữa biển cát sa mạc."
 				""
 				"&b▶ Vị trí: &fOverworld (Sa Mạc) — dùng &eLa Bàn Cổ &ftìm &edungeons_and_combat:the_pantheon_of_sunleia&f."
@@ -5146,8 +5175,8 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
-			subtitle: "Chính 6A • Dungeons & Combat (~72k HP)"
+			size: 1.74d
+			subtitle: "Chính 6A • Dungeons \\& Combat (~72k HP)"
 			tasks: [{
 				entity: "dungeons_and_combat:sunleia"
 				icon: "dungeons_and_combat:sunleia_light"
@@ -5163,7 +5192,7 @@
 		{
 			dependencies: ["176E594B638D0FEE"]
 			description: [
-				"&6&l[Ổ KHÓA 6A • DUNGEONS & COMBAT — 2/2]"
+				"&6&l[Ổ KHÓA 6A • DUNGEONS \\& COMBAT — 2/2]"
 				"&7Chiến thần tàn tích canh giữ The Ruins of Kamath — Ổ Khóa Thứ Nhất mở cõi Macabre!"
 				""
 				"&b▶ Vị trí: &fOverworld (Rừng / Đồng Bằng / Taiga / Dark Forest) — &eLa Bàn Cổ &ftìm &edungeons_and_combat:the_ruins_of_kamath&f."
@@ -5203,8 +5232,8 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.42d
-			subtitle: "Ổ KHÓA 6A • Dungeons & Combat (~90k HP)"
+			size: 1.96d
+			subtitle: "Ổ KHÓA 6A • Dungeons \\& Combat (~90k HP)"
 			tasks: [{
 				entity: "dungeons_and_combat:kamath"
 				icon: "dungeons_and_combat:champion_brazier"
@@ -5260,7 +5289,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính 6B • Soulslike (~64k HP)"
 			tasks: [{
 				entity: "soulsweapons:draugr_boss"
@@ -5318,7 +5347,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.2d
+			size: 1.66d
 			subtitle: "Chính 6B • Soulslike (~64k HP)"
 			tasks: [{
 				entity: "soulsweapons:returning_knight"
@@ -5376,7 +5405,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.24d
+			size: 1.70d
 			subtitle: "Chính 6B • Soulslike (~80k HP)"
 			tasks: [{
 				entity: "soulsweapons:moonknight"
@@ -5399,7 +5428,7 @@
 				"&b▶ Vị trí: &fBãi đất thật rộng trên &aOverworld&f."
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Ghép &eChaos Orb &7(Arkenstone + Chaos Crown + Essence of Luminescence + Withered Demon Heart)."
-				"&7  2. Cầm &eChaos Orb &fChuột Phải / Ném xuống đất &7→ triệu hồi &fcả Day Stalker & Night Prowler cùng lúc&7!"
+				"&7  2. Cầm &eChaos Orb &fChuột Phải / Ném xuống đất &7→ triệu hồi &fcả Day Stalker và Night Prowler cùng lúc&7!"
 				"&c▶ Lưu ý: &f~88,000 HP (Expert) — Nên rủ đồng đội chia nhau kéo 2 Boss ra 2 phía!"
 			]
 			icon: "soulsweapons:lord_soul_day_stalker"
@@ -5434,7 +5463,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.22d
+			size: 1.68d
 			subtitle: "Chính 6B • Soulslike (~88k HP)"
 			tasks: [{
 				entity: "soulsweapons:day_stalker"
@@ -5492,7 +5521,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.22d
+			size: 1.68d
 			subtitle: "Chính 6B • Soulslike (~88k HP)"
 			tasks: [{
 				entity: "soulsweapons:night_prowler"
@@ -5517,9 +5546,9 @@
 				""
 				"&b▶ Vị trí: &fOverworld (Đồi núi) — &eLa Bàn Cổ &ftìm &esoulsweapons:cathedral_of_resurrection &7(hoặc tự chế &eBlackstone Pedestal&7)."
 				"&e▶ Cách triệu hồi:"
-				"&7  1. Lấy &eShard of Uncertainty &7(rơi sau khi đánh bại Song Thần Day Stalker & Night Prowler)."
+				"&7  1. Lấy &eShard of Uncertainty &7(rơi sau khi đánh bại Song Thần Day Stalker và Night Prowler)."
 				"&7  2. Cầm &eShard of Uncertainty &fChuột Phải &7vào bàn tế &eBlackstone Pedestal&7!"
-				"&c▶ Lưu ý: &f~108,000 HP (Expert) — Rất nhiều đòn dịch chuyển & nổ hắc ám, đừng đứng tụm 1 chỗ!"
+				"&c▶ Lưu ý: &f~108,000 HP (Expert) — Rất nhiều đòn dịch chuyển và nổ hắc ám, đừng đứng tụm 1 chỗ!"
 			]
 			icon: "soulsweapons:chaos_crown"
 			id: "17D2F0391061E77A"
@@ -5552,7 +5581,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.42d
+			size: 1.96d
 			subtitle: "Ổ KHÓA 6B • Soulslike (~108k HP)"
 			tasks: [{
 				entity: "soulsweapons:chaos_monarch"
@@ -5576,7 +5605,7 @@
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Triệu hồi sẵn &eSuper Sniffer &7(dùng sét đánh trúng Sniffer thường)."
 				"&7  2. Tiếp tục &fcho Sét đánh trúng Super Sniffer thêm lần nữa &7(Đinh ba &eChanneling &7lúc giông / phép Sét) → tiến hóa thành &6Ultra Sniffer&7!"
-				"&c▶ Lưu ý: &f~96,000 HP (Expert) — Đòn dậm sấm nổ cực mạnh, nhớ mang hồi máu & kháng giật."
+				"&c▶ Lưu ý: &f~96,000 HP (Expert) — Đòn dậm sấm nổ cực mạnh, nhớ mang hồi máu và kháng giật."
 			]
 			icon: "terramity:virentium_alloy_ingot"
 			id: "3ED35D8CF275FECD"
@@ -5610,7 +5639,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.42d
+			size: 1.96d
 			subtitle: "Ổ KHÓA 6C • Terramity (~96k HP)"
 			tasks: [{
 				entity: "terramity:ultra_sniffer"
@@ -5632,9 +5661,11 @@
 			]
 			description: [
 				"&6&lCHƯƠNG VI — TAM ĐẠI CHIẾN TUYẾN"
-				"&7Ghi lại cuộc chinh phạt ba nhánh đại chiến hậu The End."
+				"&7Ba Ổ Khóa khổng lồ — Kamath (6A), Chaos Monarch (6B) và Ultra Sniffer (6C) — lần lượt tan vỡ dưới một lưỡi thép không lùi bước."
+				"&7Qua ba giai đoạn phép thuật nghẹt thở, bản sao hắc ám Dark Doppelganger cũng vỡ tan như mặt gương đen phản chiếu nỗi sợ sâu nhất."
+				"&8« Đêm trước cổng máu, lò rèn cũ nơi sảnh trú vẫn đỏ lửa — nhưng con đường bước qua khe nứt ấy chỉ đủ chỗ cho một người. »"
 				""
-				"&eMở khóa sau khi phá đủ 3 ổ khóa 6A, 6B, 6C."
+				"&eMở khóa sau khi phá đủ 3 ổ khóa 6A, 6B, 6C. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:writable_book"
@@ -5663,8 +5694,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.2d
-			subtitle: "Biên Niên Sử: Tam Đại Chiến Tuyến"
+			size: 1.66d
+			subtitle: "Nhật Ký Khu Vực VI • Đại Lục Thức Tỉnh"
 			tasks: [{
 				id: "2189AA3A5BA0B932"
 				title: "Đọc xong Chương VI"
@@ -5716,7 +5747,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Hậu Chiến • Terramity (~68k HP)"
 			tasks: [{
 				entity: "terramity:virtue"
@@ -5773,7 +5804,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Hậu Chiến • Soulslike (~72k HP)"
 			tasks: [{
 				entity: "soulsweapons:night_shade"
@@ -5830,7 +5861,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.98d
+			size: 1.58d
 			subtitle: "SIÊU BOSS PHỤ • Dark Doppelganger (~60k HP/pha • The End)"
 			tasks: [{
 				entity: "darkdoppelganger:dark_doppelganger"
@@ -5854,7 +5885,7 @@
 				"&4&l[KHU VỰC VII • MACABRE — SỨ GIẢ 1/6]"
 				"&7Chúa tể ảo ảnh phân thân — sứ giả mở màn của cõi ác mộng Macabre."
 				""
-				"&b▶ Cách vào Macabre & Vị trí:"
+				"&b▶ Cách vào Macabre và Vị trí:"
 				"&7  1. Ghép &eSacrificial Dirk &7(1 Netherite Ingot + 2 Nether Wart Block + 1 Gold Nugget + 1 Blaze Rod) → &fChuột Phải 4 lần &7vào cõi Macabre."
 				"&7  2. Tìm quần xã &emacabre:crawling_field &7(dùng Nature's Compass hoặc đi khám phá)."
 				"&e▶ Cách triệu hồi:"
@@ -5893,7 +5924,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Macabre (1/6 • ~227k HP Master)"
 			tasks: [{
 				entity: "macabre:morphegor_split"
@@ -5951,7 +5982,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Macabre (2/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:valamon"
@@ -6008,7 +6039,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.26d
+			size: 1.74d
 			subtitle: "Chính • Macabre (3/6 • ~325k HP Master)"
 			tasks: [{
 				entity: "macabre:gomoria"
@@ -6065,7 +6096,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.3d
+			size: 1.80d
 			subtitle: "Chính • Macabre (4/6 • ~278k HP Master)"
 			tasks: [{
 				entity: "macabre:baal"
@@ -6122,7 +6153,7 @@
 				}
 			]
 			shape: "octagon"
-			size: 1.3d
+			size: 1.80d
 			subtitle: "Chính • Macabre (5/6 • ~316k HP Master)"
 			tasks: [{
 				entity: "macabre:gargamaw"
@@ -6140,13 +6171,13 @@
 			dependencies: ["509006443F16A5DA"]
 			description: [
 				"&4&l[TRÙM CUỐI • KHU VỰC VII — MACABRE 6/6]"
-				"&7Chúa Tể Ác Mộng — nguồn cội tận thế của toàn bộ Lục Giới ASHFALL!"
+				"&7Chúa Tể Ác Mộng — nguồn cội tận thế của toàn bộ Lục Giới!"
 				""
 				"&b▶ Vị trí: &fĐấu trường riêng &4The Pit &7(macabre:the_pit — tự dịch chuyển khi kích hoạt)."
 				"&e▶ Cách triệu hồi:"
 				"&7  1. Thu thập đủ &e5 Trái Tim Sứ Giả &7(Morphegor, Valamon, Gomoria, Baal, Gargamaw) + &e4× Abhorrent&7."
 				"&7  2. Ghép thành &4Perturbation &7→ tập hợp cả tổ đội rồi bấm &fChuột Phải Perturbation&7!"
-				"&c▶ Cảnh báo: &f~864k HP (Expert) / ~1.21M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu & đồ ăn an toàn của Macabre)!"
+				"&c▶ Cảnh báo: &f~864k HP (Expert) / ~1.21M HP (Master) — Không khí The Pit làm &cthối rữa thức ăn thường&f (mang thuốc hồi máu và đồ ăn an toàn của Macabre)!"
 			]
 			icon: "macabre:perturbation"
 			id: "6BA06806046946E0"
@@ -6180,7 +6211,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.85d
+			size: 2.35d
 			subtitle: "TRÙM CUỐI LỤC GIỚI • Macabre (~1.21M HP Master)"
 			tasks: [{
 				entity: "macabre:dead_god"
@@ -6197,10 +6228,12 @@
 		{
 			dependencies: ["6BA06806046946E0"]
 			description: [
-				"&6&lCHƯƠNG VII — LỜI KẾT BIÊN NIÊN SỬ LỤC GIỚI"
-				"&7Khép lại hành trình chinh phục 7 Khu Vực Thế Giới và 62 Đại Trùm ASHFALL."
+				"&6&lCHƯƠNG VII — BÌNH MINH SAU ĐÊM TẬN THẾ"
+				"&7Đệ Thất Vực Macabre đã bị thanh tẩy: Morphegor, Valamon, Gomoria, Baal, Gargamaw và cuối cùng là DEAD GOD đều đã gục ngã."
+				"&7Trang giữa cuốn nhật ký vẫn giữ nguyên cánh hoa Aether xanh bạc — dưới tia nắng xanh đầu tiên chiếu xuống những người còn sống."
+				"&8« Các vị thần đã bỏ mặc thế giới từ rất lâu rồi. Chẳng có phép màu nào rơi xuống — chỉ một dấu chân lặng lẽ đi hết bảy cõi để trả lại bình minh. »"
 				""
-				"&eMở khóa sau khi đánh bại Dead God."
+				"&eMở khóa sau khi đánh bại Dead God. &8(Nhận thưởng để chiếu lại cảnh dẫn truyện)"
 			]
 			hide_dependency_lines: true
 			icon: "minecraft:enchanted_book"
@@ -6234,8 +6267,8 @@
 				}
 			]
 			shape: "pentagon"
-			size: 1.4d
-			subtitle: "Bình Minh Sau Ngày Tận Thế"
+			size: 1.92d
+			subtitle: "Bình Minh Sau Đêm Tận Thế"
 			tasks: [{
 				id: "27B1E85DDBEA5328"
 				title: "Đọc xong Lời Kết"
@@ -6253,7 +6286,7 @@
 				"&b▶ Vị trí: &fCõi &4Macabre &f— khám phá mặt đất các quần xã (&erotting_field, decaying_meadow, deathless_valley, gloom_forest, teething_forest...&f) tìm &eKusozu Shrine&f."
 				"&e▶ Cách triệu hồi:"
 				"&7  • Tiến lại gần bàn tế &eKusozu Altar &7bên trong miếu và bấm &fChuột Phải &7để đánh thức!"
-				"&c▶ Lưu ý: &f~78,000 HP (Expert) — Sức mạnh thay đổi theo cấp tiến độ Macabre của bạn."
+				"&c▶ Lưu ý: &f~78,000 HP (Expert) — Sức mạnh thay đổi theo cấp tiến độ Macabre của cả đội."
 			]
 			icon: "macabre:kusozu_altar"
 			id: "448A3CCAD7931113"
@@ -6287,7 +6320,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.8d
+			size: 1.32d
 			subtitle: "Phụ Macabre • Miếu Kusozu (~78k HP)"
 			tasks: [{
 				entity: "macabre:kusozu_fetus"
@@ -6308,7 +6341,7 @@
 				""
 				"&b▶ Vị trí: &fCõi &4Macabre &f— các hầm ngục tự nhiên (&eBig Bad Dungeon, Pyramid Labyrinth, Tower Dungeon, Dungeon Boss Room&f)."
 				"&e▶ Cách gặp:"
-				"&7  • Tiến sâu vào phòng Boss trong các hầm ngục trên mặt đất/lòng đất Macabre — Boss sẽ tự xuất hiện khi bạn lại gần!"
+				"&7  • Tiến sâu vào phòng Boss trong các hầm ngục trên mặt đất/lòng đất Macabre — Boss sẽ tự xuất hiện khi tiến lại gần!"
 				"&c▶ Lưu ý: &f~83,000 HP (Expert) — &eBắt buộc săn để lấy Root of Infestation &ftriệu hồi 5 Boss Chính Macabre!"
 			]
 			icon: "macabre:hollowman_wave"
@@ -6342,7 +6375,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Macabre • Dị Thể Đêm Trường (~83k HP)"
 			tasks: [{
 				entity: "macabre:the_hollow_man"
@@ -6359,12 +6392,12 @@
 		{
 			description: [
 				"&4&l[BOSS PHỤ MACABRE • DỊ THỂ CUỒNG LOẠN]"
-				"&7The Strangled Man — thực thể bùng nổ cơn thịnh nộ với chiêu nện & giam lồng khốc liệt."
+				"&7The Strangled Man — thực thể bùng nổ cơn thịnh nộ với chiêu nện và giam lồng khốc liệt."
 				""
 				"&b▶ Vị trí: &fCõi &4Macabre &f— tầng sâu của &eBig Bad Dungeon&f, &ePyramid Labyrinth &fhoặc &eTower Dungeon&f."
 				"&e▶ Cách gặp:"
 				"&7  • Vượt qua các tầng phòng hầm ngục Macabre tới đấu trường Boss tầng cuối — Tantrum sẽ tự xuất hiện khi áp sát!"
-				"&c▶ Lưu ý: &fĐòn túm bắt & nện đất gây sát thương cực lớn — mang Totem & giữ khoảng cách khi Boss gầm."
+				"&c▶ Lưu ý: &fĐòn túm bắt và nện đất gây sát thương cực lớn — mang Totem và giữ khoảng cách khi Boss gầm."
 			]
 			icon: "macabre:gorescythe"
 			id: "30A0BD1E9D9C507F"
@@ -6397,7 +6430,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 0.82d
+			size: 1.36d
 			subtitle: "Phụ Macabre • Dị Thể Cuồng Loạn"
 			tasks: [{
 				entity: "macabre:tantrum"
@@ -6454,7 +6487,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 0.96d
+			size: 1.54d
 			subtitle: "SIÊU BOSS PHỤ MACABRE • The Pit (~75k HP)"
 			tasks: [{
 				entity: "macabre:meshuggeneh"
@@ -6469,5 +6502,5 @@
 			y: 31.8d
 		}
 	]
-	title: "&6&lCốt Truyện: Biên Niên Sử Lục Giới&r"
+	title: "&6&lBiên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng&r"
 }

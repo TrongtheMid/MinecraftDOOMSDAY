@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Hiển thị thoại cốt truyện màu trắng lệch trái bằng KubeJS Painter
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Hiển thị thoại cốt truyện màu trắng lệch trái bằng KubeJS Painter
 // Chữ nhỏ gọn, tự xuống dòng bằng Font.width() (không bao giờ mất chữ), có nền tối mờ + vạch vàng
 // nên luôn đọc rõ ngay cả trên nền tuyết trắng và không che nhân vật ở giữa màn hình.
 

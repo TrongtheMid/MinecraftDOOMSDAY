@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Xử lý phía Client:
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Xử lý phía Client:
 // 1. Tự động đóng màn hình sách nhiệm vụ / túi đồ khi đoạn thoại cốt truyện bắt đầu (chỉ đóng 1 lần, sau đó người chơi tự do).
 // 2. Điều khiển góc nhìn mượt 60 FPS cho cutscene thức tỉnh khi nhân vật lần đầu bước vào thế giới.
 // 3. Bắt phím F8 để bật / tắt nhanh bảng theo dõi nhiệm vụ cốt truyện chính trên màn hình.

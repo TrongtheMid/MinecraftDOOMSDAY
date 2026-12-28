@@ -1,5 +1,5 @@
 // priority: 5
-// Biên Niên Sử Tro Tàn — Hệ thống Maid PvP tự động (server-only, KubeJS ES5 + đầy đủ fallback SRG Forge 1.20.1)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Hệ thống Maid PvP tự động (server-only, KubeJS ES5 + đầy đủ fallback SRG Forge 1.20.1)
 // Kích hoạt trong cả 3 trường hợp (khi PvP đang BẬT và không ở gần Boss 64 block):
 //   1. Người chơi khác đánh vào Maid -> Maid đó phản công trong 15 giây.
 //   2. Người chơi khác đánh vào Chủ nhân -> mọi Maid (không ngồi) của chủ trong 24 block lao vào bảo vệ chủ.

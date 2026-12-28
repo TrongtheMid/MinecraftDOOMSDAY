@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — HUD nhiệm vụ cố định GÓC TRÊN BÊN PHẢI (tự co giãn khít 100% theo chữ)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — HUD nhiệm vụ cố định GÓC TRÊN BÊN PHẢI (tự co giãn khít 100% theo chữ)
 // Dùng font.width() của Minecraft để đo đúng độ rộng thực tế từng dòng (tự thu gọn/nở rộng theo nhiệm vụ).
 // Đồng thời đặt dưới thanh FPS góc trên phải (baseY = 13) để không bao giờ bị đè chữ FPS.
 

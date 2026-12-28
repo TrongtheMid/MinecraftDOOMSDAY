@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Giữ nguyên 100% Kinh Nghiệm (XP + Level + thanh tiến trình) khi chết
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Giữ nguyên 100% Kinh Nghiệm (XP + Level + thanh tiến trình) khi chết
 // Hỗ trợ đồng bộ với You're in Grave Danger (YIGD):
 //   - Tắt mất XP & tắt cất XP vào mộ (giữ trực tiếp 100% XP khi hồi sinh)
 //   - Tắt cướp mộ (graveRobbing.enabled = false) để không ai lấy được đồ mộ người khác

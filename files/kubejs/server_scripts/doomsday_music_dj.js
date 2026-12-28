@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Tro Tàn — Hệ thống xoay tua nhạc Overworld mỗi 20 phút (24.000 ticks)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Hệ thống xoay tua nhạc Overworld mỗi 20 phút (24.000 ticks)
 // Gửi gói dữ liệu trực tiếp sang Client (SimpleSoundInstance.forMusic) để phát full stereo, không giảm âm theo tọa độ!
 
 var DD_OVERWORLD_PLAYLIST = [

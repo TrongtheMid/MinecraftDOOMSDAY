@@ -1,5 +1,5 @@
 // priority: 0
-// ASHFALL — Lệnh /taydiem tẩy toàn bộ Passive Skill Tree (mất 20% tổng điểm, giống hệt Amnesia Scroll)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Lệnh /taydiem tẩy toàn bộ Passive Skill Tree (mất 20% tổng điểm, giống hệt Amnesia Scroll)
 // Không cần OP; kết hợp với nút [Tẩy điểm (-20%)] ngay góc trên phải trong trang Skill Tree.
 
 var DD_RESPEC_PENALTY = 0.20;
@@ -65,7 +65,7 @@ function ddRespecPreview(player) {
         );
         return 1;
     } catch (e) {
-        console.error("[ASHFALL-RESPEC] preview error: " + e);
+        console.error("[LUCGIOI-RESPEC] preview error: " + e);
         player.tell(Text.red("[Tẩy điểm] Lỗi khi đọc điểm kỹ năng: " + e));
         return 0;
     }
@@ -114,7 +114,7 @@ function ddRespecExecute(player) {
         );
         return 1;
     } catch (e) {
-        console.error("[ASHFALL-RESPEC] execute error: " + e);
+        console.error("[LUCGIOI-RESPEC] execute error: " + e);
         player.tell(Text.red("[Tẩy điểm] Lỗi khi tẩy điểm: " + e));
         return 0;
     }
