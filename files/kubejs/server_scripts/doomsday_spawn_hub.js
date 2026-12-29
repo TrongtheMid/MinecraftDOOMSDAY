@@ -465,8 +465,8 @@ function ddHubSpawnNpcs(server, cx, by, cz) {
     }
 }
 
-function ddHubDrawRoseWindow(server, cx, by, cz, zPos, centerY, radius, backlit) {
-    // Vòng hoa hồng kính màu tím - hồng - cam - vàng kiểu Thánh Đường Gothic
+function ddHubDrawRoseWindow(server, cx, by, cz, zPos, centerY, radius, outerDir) {
+    // Vòng hoa hồng kính màu tím - hồng - cam - vàng kiểu Thánh Đường Gothic (có viền đá nổi bên ngoài, không lộ khối đèn)
     for (var dy = -radius; dy <= radius; dy++) {
         for (var dx = -radius; dx <= radius; dx++) {
             var d2 = dx * dx + dy * dy;
@@ -474,6 +474,10 @@ function ddHubDrawRoseWindow(server, cx, by, cz, zPos, centerY, radius, backlit)
             var block = null;
             if (d2 >= (radius - 1) * (radius - 1) + 2) {
                 block = "minecraft:polished_deepslate";
+                if (outerDir) {
+                    // Khung tròn đá khắc nổi mặt ngoài tạo chiều sâu cho cửa sổ hoa hồng
+                    ddHubSet(server, cx, by, cz, dx, centerY + dy, zPos + outerDir, "minecraft:deepslate_brick_wall");
+                }
             } else if (d2 <= 1) {
                 block = "minecraft:yellow_stained_glass";
             } else if (d2 <= 4) {
@@ -485,20 +489,8 @@ function ddHubDrawRoseWindow(server, cx, by, cz, zPos, centerY, radius, backlit)
             }
             if (block) {
                 ddHubSet(server, cx, by, cz, dx, centerY + dy, zPos, block);
-                if (backlit && d2 <= 4) {
-                    // Đèn chiếu hậu phía sau cửa sổ hoa hồng để rực sáng cả ban đêm
-                    ddHubSet(server, cx, by, cz, dx, centerY + dy, zPos - 1, "minecraft:shroomlight");
-                }
             }
         }
-    }
-    if (backlit) {
-        // Viền ốp che đèn chiếu hậu mặt ngoài phía Bắc
-        ddHubSet(server, cx, by, cz, 0, centerY, zPos - 2, "minecraft:chiseled_deepslate");
-        ddHubSet(server, cx, by, cz, -1, centerY, zPos - 2, "minecraft:deepslate_brick_wall");
-        ddHubSet(server, cx, by, cz, 1, centerY, zPos - 2, "minecraft:deepslate_brick_wall");
-        ddHubSet(server, cx, by, cz, 0, centerY - 1, zPos - 2, "minecraft:deepslate_brick_wall");
-        ddHubSet(server, cx, by, cz, 0, centerY + 1, zPos - 2, "minecraft:deepslate_brick_wall");
     }
 }
 
@@ -639,16 +631,39 @@ function ddHubBuildStructure(server, cx, by, cz) {
     ddHubSet(server, cx, by, cz, -6, 2, 20, "minecraft:deepslate_brick_wall");
     ddHubSet(server, cx, by, cz, 6, 2, 20, "minecraft:deepslate_brick_wall");
 
-    // 4. Tường ngoài hai cánh Đông/Tây (x=±15, y=1..14) & Tường Bắc/Nam (z=-20, z=18)
+    // 4. Tường ngoài hai cánh Đông/Tây (x=±15, y=1..14) & Tường Bắc/Nam kín hoàn toàn (z=-20, z=18)
     ddHubFill(server, cx, by, cz, -15, 2, -20, -15, 14, 18, "minecraft:deepslate_bricks");
     ddHubFill(server, cx, by, cz, 15, 2, -20, 15, 14, 18, "minecraft:deepslate_bricks");
     ddHubFill(server, cx, by, cz, -15, 2, -20, 15, 14, -20, "minecraft:deepslate_bricks");
+    ddHubFill(server, cx, by, cz, -9, 15, -20, 9, 22, -20, "minecraft:deepslate_bricks");
     ddHubFill(server, cx, by, cz, -10, 2, 18, 10, 22, 18, "minecraft:deepslate_bricks");
     // Dải đá chân tường & cổ tường
     ddHubFill(server, cx, by, cz, -15, 2, -20, -15, 2, 18, "minecraft:polished_deepslate");
     ddHubFill(server, cx, by, cz, 15, 2, -20, 15, 2, 18, "minecraft:polished_deepslate");
+    ddHubFill(server, cx, by, cz, -15, 2, -20, 15, 2, -20, "minecraft:polished_deepslate");
     ddHubFill(server, cx, by, cz, -15, 14, -20, -15, 14, 18, "minecraft:stone_bricks");
     ddHubFill(server, cx, by, cz, 15, 14, -20, 15, 14, 18, "minecraft:stone_bricks");
+    ddHubFill(server, cx, by, cz, -15, 14, -20, 15, 14, -20, "minecraft:stone_bricks");
+    ddHubFill(server, cx, by, cz, -9, 22, -20, 9, 22, -20, "minecraft:stone_bricks");
+    // Trụ ốp kiến trúc + cửa sổ lancet mặt sau phía Bắc (z=-21) cho mặt lưng uy nghi không bị phẳng
+    var northPils = [-15, -9, 9, 15];
+    for (var np = 0; np < northPils.length; np++) {
+        var npx = northPils[np];
+        var npTop = (Math.abs(npx) === 15) ? 14 : 22;
+        ddHubFill(server, cx, by, cz, npx, 1, -21, npx, npTop, -21, "minecraft:polished_deepslate");
+        ddHubSet(server, cx, by, cz, npx, 8, -21, "minecraft:stone_bricks");
+        ddHubSet(server, cx, by, cz, npx, npTop + 1, -21, "minecraft:deepslate_brick_wall");
+        ddHubSet(server, cx, by, cz, npx, npTop + 2, -21, "minecraft:oxidized_cut_copper_slab[type=bottom]");
+        ddHubSet(server, cx, by, cz, npx, 1, -22, "minecraft:deepslate_brick_stairs[facing=south]");
+    }
+    // 2 cửa sổ lancet mặt sau hai bên thư viện Lyra (x=±12, y=5..11, z=-20)
+    for (var nws = -1; nws <= 1; nws += 2) {
+        var nwx = nws * 12;
+        ddHubFill(server, cx, by, cz, nwx, 5, -20, nwx, 11, -20, "minecraft:purple_stained_glass");
+        ddHubFill(server, cx, by, cz, nwx, 7, -20, nwx, 9, -20, "minecraft:orange_stained_glass");
+        ddHubSet(server, cx, by, cz, nwx - 1, 11, -21, "minecraft:deepslate_brick_stairs[facing=east,half=top]");
+        ddHubSet(server, cx, by, cz, nwx + 1, 11, -21, "minecraft:deepslate_brick_stairs[facing=west,half=top]");
+    }
 
     // 5. Trụ ốp, Cửa sổ Lancet kính màu & Vòm Chống Bay (Flying Buttresses) dọc 6 nhịp
     var bayZs = [-18, -12, -6, 0, 6, 12];
@@ -773,10 +788,30 @@ function ddHubBuildStructure(server, cx, by, cz) {
     ddHubSet(server, cx, by, cz, -7, 6, 19, "minecraft:yellow_wall_banner[facing=south]");
     ddHubSet(server, cx, by, cz, 7, 6, 19, "minecraft:yellow_wall_banner[facing=south]");
 
-    // Cửa sổ hoa hồng mặt tiền Nam (bán kính 3, tâm y=16, z=18)
-    ddHubDrawRoseWindow(server, cx, by, cz, 18, 16, 3, false);
-    // ĐẠI CỬA SỔ HOA HỒNG BẮC phía sau Lyra (bán kính 5 = 11x11, tâm y=19, z=-20, phát sáng rực rỡ!)
-    ddHubDrawRoseWindow(server, cx, by, cz, -20, 19, 5, true);
+    // Cửa sổ hoa hồng mặt tiền Nam (bán kính 3, tâm y=16, z=18, khung đá nổi mặt ngoài +1)
+    ddHubDrawRoseWindow(server, cx, by, cz, 18, 16, 3, 1);
+    // Chỉ phào đá + cửa sổ vòm nhọn đỉnh tam giác mặt tiền Nam (y=21..27) cho mặt trước nhiều chiều sâu
+    ddHubFill(server, cx, by, cz, -8, 21, 19, 8, 21, 19, "minecraft:stone_brick_slab[type=bottom]");
+    ddHubFill(server, cx, by, cz, -5, 12, 19, -5, 20, 19, "minecraft:deepslate_brick_wall");
+    ddHubFill(server, cx, by, cz, 5, 12, 19, 5, 20, 19, "minecraft:deepslate_brick_wall");
+    ddHubFill(server, cx, by, cz, 0, 23, 18, 0, 27, 18, "minecraft:orange_stained_glass");
+    ddHubSet(server, cx, by, cz, 0, 25, 18, "minecraft:yellow_stained_glass");
+    ddHubSet(server, cx, by, cz, -1, 23, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, 1, 23, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, -1, 24, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, 1, 24, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, -1, 25, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, 1, 25, 19, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, 0, 28, 19, "minecraft:gilded_blackstone");
+
+    // ĐẠI CỬA SỔ HOA HỒNG BẮC phía sau Lyra (bán kính 5 = 11x11, tâm y=19, z=-20, khung đá nổi mặt ngoài -1)
+    ddHubDrawRoseWindow(server, cx, by, cz, -20, 19, 5, -1);
+    // Cửa sổ vòm nhọn đỉnh tam giác phía Bắc (y=26..29) + đèn nội thất chiếu nhẹ vào hoa hồng
+    ddHubFill(server, cx, by, cz, 0, 26, -20, 0, 28, -20, "minecraft:purple_stained_glass");
+    ddHubSet(server, cx, by, cz, 0, 27, -20, "minecraft:yellow_stained_glass");
+    ddHubSet(server, cx, by, cz, -3, 19, -18, "minecraft:lantern[hanging=true]");
+    ddHubSet(server, cx, by, cz, 3, 19, -18, "minecraft:lantern[hanging=true]");
+    ddHubSet(server, cx, by, cz, 0, 23, -18, "minecraft:soul_lantern[hanging=true]");
 
     // 9. HAI THÁP CHUÔNG ĐÔI GOTHIC PHÍA NAM (cao tới y=38, vượt đỉnh mái chính)
     ddHubBuildBellTower(server, cx, by, cz, -13, 16);
