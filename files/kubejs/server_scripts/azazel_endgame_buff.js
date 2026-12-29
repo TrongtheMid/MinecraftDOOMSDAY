@@ -1,18 +1,18 @@
 // priority: 10
-// Chỉ tăng máu & giáp cho Azazel cùng đội quân Cult of Azazel lên tầm End-Game (ngang Baal ~25.000 HP), giữ nguyên sát thương gốc.
+// Chỉ tăng máu & giáp cho Azazel (boss giữ 55,000 HP) cùng đội quân Cult of Azazel — hạ máu nền quân thường để khớp với cơ chế Level quái (doomsday_mob_level.js), giữ nguyên sát thương gốc.
 
 const AZAZEL_ENDGAME_STATS = {
     "netherman:azazel":          { hp:  55000.0, armor: 22.0 },
     "netherman:azazel_human":    { hp:  55000.0, armor: 24.0 },
-    "netherman:bell_guardian":   { hp:  3000.0, armor: 16.0 },
-    "netherman:gilded_golem":    { hp:  2500.0, armor: 16.0 },
-    "netherman:guardian":        { hp:  2000.0, armor: 14.0 },
-    "netherman:manipulator":     { hp:  1500.0, armor: 12.0 },
-    "netherman:statue_entity":   { hp:  1200.0, armor: 14.0 },
-    "netherman:statue_bossunit": { hp:   800.0, armor: 10.0 },
-    "netherman:believer":        { hp:   600.0, armor: 10.0 },
-    "netherman:ghastly":         { hp:   500.0, armor:  8.0 },
-    "netherman:welcomer":        { hp:   600.0, armor:  8.0 }
+    "netherman:bell_guardian":   { hp:    900.0, armor: 12.0 },
+    "netherman:gilded_golem":    { hp:    700.0, armor: 12.0 },
+    "netherman:guardian":        { hp:    550.0, armor: 10.0 },
+    "netherman:manipulator":     { hp:    400.0, armor:  8.0 },
+    "netherman:statue_entity":   { hp:    350.0, armor: 10.0 },
+    "netherman:statue_bossunit": { hp:    200.0, armor:  6.0 },
+    "netherman:believer":        { hp:    160.0, armor:  6.0 },
+    "netherman:ghastly":         { hp:    250.0, armor:  6.0 },
+    "netherman:welcomer":        { hp:    150.0, armor:  4.0 }
 };
 
 function ddAzazelNormalizeId(raw) {
