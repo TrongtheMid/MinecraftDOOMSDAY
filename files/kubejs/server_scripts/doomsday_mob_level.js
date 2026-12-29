@@ -98,6 +98,7 @@ var DD_ML_EXCLUDED = {
     "soulsweapons:night_shade": true, "soulsweapons:chaos_monarch": true,
     "legendary_monsters:posessed_paladin": true, "legendary_monsters:cloud_golem": true, "legendary_monsters:the_obliterator": true,
     "netherman:azazel": true, "netherman:azazel_human": true,
+    "netherman:believer_villager": true, "netherman:azazel_guide_book": true,
     // Boss mới bổ sung (có thanh máu Boss)
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
@@ -106,13 +107,18 @@ var DD_ML_EXCLUDED = {
     "illageandspillage:old_ragno": true
 };
 
-// Quái thù địch không kế thừa Monster/Enemy hoặc không thuộc MobCategory.MONSTER (vd: Aether dùng category riêng)
+// Quái thù địch không kế thừa Monster/Enemy hoặc không thuộc MobCategory.MONSTER (vd: Aether, Cult of Azazel, Iron's Spells, Friends & Foes)
 var DD_ML_HOSTILE_WHITELIST = {
     "aether:aechor_plant": true,
     "aether:evil_whirlwind": true,
     "aether_dragon:aether_naga": true,
     "illageandspillage:spirit_hand": true,
-    "illageandspillage:imp": true
+    "illageandspillage:imp": true,
+    "netherman:gilded_golem": true,
+    "netherman:believer": true,
+    "irons_spellbooks:cultist": true,
+    "irons_spellbooks:cursed_armor_stand": true,
+    "friendsandfoes:mauler": true
 };
 
 var ddMlClsTried = false;
@@ -539,7 +545,7 @@ EntityEvents.spawned(function (event) {
 
         var typeId = ddMlGetEntityId(entity);
         if (!typeId || DD_ML_EXCLUDED[typeId]) return;
-        if (typeId.indexOf("macabre:") === 0 || typeId.indexOf("netherman:") === 0) return;
+        if (typeId.indexOf("macabre:") === 0) return;
         if (typeId.indexOf("touhou_little_maid:") === 0 || typeId.indexOf("dummmmmmy:") === 0) return;
         if (typeId.indexOf("summon") !== -1) return;
         if ((typeId !== "dungeonnowloading:spawner_carrier" && typeId.indexOf("spawner") !== -1) || typeId.indexOf("_projectile") !== -1) return;

@@ -61,3 +61,13 @@ ForgeEvents.onEvent("net.minecraftforge.event.entity.living.LivingExperienceDrop
         ddBossCombatLogOnce("xpdrop", e);
     }
 });
+
+ForgeEvents.onEvent("net.minecraftforge.event.entity.player.PlayerXpEvent$XpChange", function (event) {
+    try {
+        if (typeof global !== "undefined" && global && global.doomsdayOnXpChange) {
+            global.doomsdayOnXpChange(event);
+        }
+    } catch (e) {
+        ddBossCombatLogOnce("xpchange", e);
+    }
+});

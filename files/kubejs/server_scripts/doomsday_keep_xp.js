@@ -172,10 +172,21 @@ PlayerEvents.respawned(function (event) {
 
         kxSrv.scheduleInTicks(5, function () {
             try {
+                if (typeof global !== "undefined" && global) {
+                    if (!global.doomsdayXpIgnorePlayers) global.doomsdayXpIgnorePlayers = {};
+                    global.doomsdayXpIgnorePlayers[kxRName] = true;
+                }
                 kxSrv.runCommandSilent("xp set " + kxRName + " " + kxSaved.lvl + " levels");
                 if (kxSaved.pts > 0) {
                     kxSrv.runCommandSilent("xp set " + kxRName + " " + kxSaved.pts + " points");
                 }
+                kxSrv.scheduleInTicks(2, function () {
+                    try {
+                        if (typeof global !== "undefined" && global && global.doomsdayXpIgnorePlayers) {
+                            delete global.doomsdayXpIgnorePlayers[kxRName];
+                        }
+                    } catch (igErr) {}
+                });
                 console.info("[DOOMSDAY-XP] Restored XP for " + kxRName + ": level=" + kxSaved.lvl + ", pts=" + kxSaved.pts);
             } catch (kxResErr) {
                 console.error("[DOOMSDAY-XP] Restore error: " + kxResErr);

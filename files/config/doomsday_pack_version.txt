@@ -1,3 +1,3 @@
-version=2026.12.28.2158
-released_at=2026-12-28 21:58:51
-note=Đổi tên toàn bộ sang Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng (by Noirius), làm mới hình nền menu 360° và icon server, viết lại cốt truyện đơn độc 70 phân cảnh + tiểu thuyết, phóng to icon & viết lại Cẩm Nang FTB Quests, sửa sạch 45 lỗi định dạng &, bật allowOpeningFromSlot balo và sửa giao diện/AppData Updater
+version=2026.12.29.1105
+released_at=2026-12-29 11:05:46
+note=Giam doi 3x va khat 20x (/drain), bat mo balo tu tui do (allowOpeningFromSlot=true), chuyen toan bo shop ve 5 NPC sanh Spawn (xoa shop.snbt/shop_2.snbt), nhan XP x1.5 (/xpmult) va giu XP khi chet
