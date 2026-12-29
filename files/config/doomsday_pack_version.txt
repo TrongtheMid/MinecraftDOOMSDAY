@@ -1,3 +1,3 @@
-version=2026.12.29.1140
-released_at=2026-12-29 11:40:31
-note=Bat bao ho Dai Thanh Duong (chi OP duoc dat/pha khoi, chong no 100%) va them NPC thu 6 Bram — Dau Bep Lu Quan ban 29 mon do an & nuoc uong Farmer's Delight
+version=2026.12.29.1143
+released_at=2026-12-29 11:43:20
+note=Ha gia do an & nuoc uong cua Bram va Kaelen xuong sieu re (1 Emerald = 12-32 mon an/nuoc uong, 2 Emerald = 8 Tao Vang)
