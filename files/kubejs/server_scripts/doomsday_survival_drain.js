@@ -1,20 +1,20 @@
 // priority: 1
 // Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Điều chỉnh tốc độ đói & khát nước
 // - Mặc định:
-//     * Độ đói (FoodData exhaustion): giảm 3x so với vanilla (tốc độ tụt = 1/3).
+//     * Độ đói (FoodData exhaustion): giảm 2x so với vanilla (tốc độ tụt = 1/2).
 //     * Độ khát (ThirstWasTaken): giảm 20x so với mặc định của mod (tốc độ tụt = 1/20).
 // - Lưu ý kỹ thuật:
 //     * ThirstWasTaken giới hạn sàn biome modifier = 0.5 + 0.5*mod (không thể chỉnh thấp hơn 0.5 bằng config thuần),
-//       đồng thời đọc trực tiếp delta exhaustion từ FoodData nên việc giảm đói 3x đã tự kéo khát giảm 3x.
+//       đồng thời đọc trực tiếp delta exhaustion từ FoodData nên việc giảm đói 2x đã tự kéo khát giảm 2x.
 //     * Script điều chỉnh độc lập cả FoodData.exhaustionLevel và IThirst.exhaustion, tự bù trừ hệ số
 //       thirstDepletionModifier đang nạp trong RAM để đạt đúng 1/20 ngay cả trước khi restart server.
 // - Lệnh OP (lưu vĩnh viễn): /drain status | hunger <hệ số chia> | thirst <hệ số chia> | on | off | reset
 
 var DD_DRAIN_DATA_KEY = "doomsday_survival_drain";
-var DD_DRAIN_CFG_VER = 1;
+var DD_DRAIN_CFG_VER = 2;
 var DD_DRAIN_DEFAULTS = {
     enabled: true,
-    hungerDiv: 3.0,
+    hungerDiv: 2.0,
     thirstDiv: 20.0
 };
 
@@ -312,7 +312,7 @@ ServerEvents.commandRegistry(function (event) {
                 DD_DRAIN_CFG.thirstDiv = DD_DRAIN_DEFAULTS.thirstDiv;
                 ddDrainState = {};
                 ddDrainSaveConfig(ctx.source.server);
-                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: Đói chậm x3.00 | Khát chậm x20.00."), false);
+                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: Đói chậm x2.00 | Khát chậm x20.00."), false);
                 return 1;
             }))
             .then(

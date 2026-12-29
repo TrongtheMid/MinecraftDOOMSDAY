@@ -3,16 +3,16 @@
 // - Hook PlayerXpEvent$XpChange nằm ở startup_scripts/doomsday_boss_combat_hook.js
 //   -> áp dụng cho TẤT CẢ điểm XP đi vào người chơi: quái, boss, đào quặng, nung lò, câu cá, nhân giống,
 //      giao dịch dân làng, bình kinh nghiệm, đá mài, thưởng FTB Quests (xp points), sự kiện giờ, lệnh /xp add ... points...
-// - Dùng bộ tích lũy phần lẻ theo từng người chơi để các viên 1 XP vẫn nhận đúng trung bình x1.5 (1 -> 1, 2 -> 3).
+// - Dùng bộ tích lũy phần lẻ theo từng người chơi để các viên 1 XP vẫn nhận đúng trung bình x2.0 (hỗ trợ cả hệ số lẻ).
 // - Không nhân XP âm (lúc tiêu XP) và không nhân khi doomsday_keep_xp.js khôi phục XP lúc hồi sinh.
 // - Không cần cập nhật client; cần restart server 1 lần để nạp hook startup_scripts.
 // - Lệnh OP (lưu vĩnh viễn): /xpmult status | set <hệ số> | on | off | reset
 
 var DD_XPMULT_DATA_KEY = "doomsday_xp_mult";
-var DD_XPMULT_CFG_VER = 1;
+var DD_XPMULT_CFG_VER = 2;
 var DD_XPMULT_DEFAULTS = {
     enabled: true,
-    mult: 1.5
+    mult: 2.0
 };
 
 var DD_XPMULT_CFG = {
@@ -155,7 +155,7 @@ ServerEvents.commandRegistry(function (event) {
                 DD_XPMULT_CFG.mult = DD_XPMULT_DEFAULTS.mult;
                 ddXpRemMap = {};
                 ddXpMultSaveConfig(ctx.source.server);
-                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, x1.50 XP."), false);
+                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, x2.00 XP."), false);
                 return 1;
             }))
             .then(
