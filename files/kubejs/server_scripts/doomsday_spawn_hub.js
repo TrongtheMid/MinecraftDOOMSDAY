@@ -1,13 +1,13 @@
 // priority: 0
-// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Kiến trúc "Sảnh Lữ Khách" ở Spawn + 5 NPC thương nhân theo cốt truyện (Easy NPC)
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Kiến trúc "Sảnh Lữ Khách" ở Spawn + 6 NPC thương nhân theo cốt truyện (Easy NPC)
 // Đại Thánh Đường Lục Giới (Grand Gothic Cathedral 49x49, cao 38 block) — tự chia chunk fill an toàn, 0 lag PikaMC, không phá hủy công trình khi chưa gọi lệnh.
 //
 // Lệnh OP:
 //   /doomsday_hub build spawn    — Xây Sảnh Lữ Khách ngay tại World Spawn (-80, 64, 160 / spawn hiện tại)
 //   /doomsday_hub build here     — Xây Sảnh Lữ Khách tại vị trí đang đứng (tâm quảng trường ở chân người chơi)
-//   /doomsday_hub npcs           — Triệu hồi lại đúng 5 NPC thương nhân tại vị trí Sảnh Hội đã lưu
-//   /doomsday_hub remove_npcs    — Gỡ bỏ riêng 5 NPC Sảnh Lữ Khách (không đụng maid/pet/NPC khác)
-//   /doomsday_hub clear          — Xóa toàn bộ công trình + 5 NPC, san phẳng bãi cỏ tại y=0 (không tạo hố sâu)
+//   /doomsday_hub npcs           — Triệu hồi lại đúng 6 NPC thương nhân tại vị trí Sảnh Hội đã lưu
+//   /doomsday_hub remove_npcs    — Gỡ bỏ riêng 6 NPC Sảnh Lữ Khách (không đụng maid/pet/NPC khác)
+//   /doomsday_hub clear          — Xóa toàn bộ công trình + 6 NPC, san phẳng bãi cỏ tại y=0 (không tạo hố sâu)
 //   /doomsday_hub status         — Xem tọa độ Sảnh Hội đã lưu và số NPC đang tồn tại
 
 var DD_HUB_TAG = "doomsday_spawn_hub_npc";
@@ -98,7 +98,7 @@ var DD_HUB_NPCS = [
         variant: "KNIGHT_01",
         name: "Kaelen — Đại Kiếm Sĩ",
         color: "#E6C26E",
-        dx: -11, dy: 2, dz: 4,
+        dx: -11, dy: 2, dz: 3,
         yaw: -90,
         mainHand: "dungeons_and_combat:crimson_blood_fire_katana",
         offHand: "dungeons_and_combat:blazing_shield",
@@ -146,7 +146,7 @@ var DD_HUB_NPCS = [
         variant: "BLACKSMITH_01",
         name: "Torin — Thợ Rèn Sảnh Cũ",
         color: "#D97A3C",
-        dx: -11, dy: 2, dz: -8,
+        dx: -11, dy: 2, dz: -9,
         yaw: -90,
         mainHand: "tdmweaponsreforged:molten_obsidian_hammer",
         offHand: "dungeons_and_combat:molten_dark_steel_ingot",
@@ -265,7 +265,7 @@ var DD_HUB_NPCS = [
         variant: "ALEX",
         name: "Sera — Trinh Sát Bóng Bạc",
         color: "#7CE0E8",
-        dx: 11, dy: 2, dz: -8,
+        dx: 11, dy: 2, dz: -9,
         yaw: 90,
         mainHand: "immersive_aircraft:telescope",
         offHand: "waystones:warp_stone",
@@ -307,7 +307,7 @@ var DD_HUB_NPCS = [
         variant: "PROFESSOR_01",
         name: "Ren — Thương Nhân Bóng Bạc",
         color: "#F5C242",
-        dx: 11, dy: 2, dz: 4,
+        dx: 11, dy: 2, dz: 3,
         yaw: 90,
         mainHand: "soulsweapons:chungus_emerald",
         offHand: "enigmaticdice:enigmatic_die",
@@ -339,6 +339,52 @@ var DD_HUB_NPCS = [
             ["soulsweapons:chungus_emerald_block", 100, "enigmaticdice:soul_eater", 1],
             ["minecraft:emerald", 5, "etched:blank_music_disc", 1],
             ["minecraft:emerald", 10, "etched:boombox", 1]
+        ]
+    },
+    {
+        id: "bram",
+        entity: "easy_npc:humanoid",
+        variant: "FARMER_01",
+        name: "Bram — Đầu Bếp Lữ Quán",
+        color: "#F2A65A",
+        dx: -11, dy: 2, dz: 9,
+        yaw: -90,
+        mainHand: "farmersdelight:skillet",
+        offHand: "farmersdelight:apple_cider",
+        armor: ["minecraft:leather_boots", "minecraft:leather_leggings", "minecraft:leather_chestplate", null],
+        greeting: "Bếp lửa ở góc sảnh chưa từng tắt dù sương lạnh phủ kín ngoài kia. Ghé lại làm chút thịt nướng, súp nóng và nước sạch mang theo đường dài nào, kẻ lữ hành.",
+        loreTitle: "Bếp Lửa Của Bram",
+        loreText: "Kiếm sắc tới mấy mà bụng đói cồn cào thì cũng khó trụ qua nửa canh giờ. Chảo gang của lão vẫn ngày đêm giữ nóng súp gà, thịt quay mật ong và rượu táo cho người bước qua ngưỡng cửa này.",
+        trades: [
+            ["minecraft:emerald", 1, "minecraft:bread", 8],
+            ["minecraft:emerald", 1, "minecraft:cooked_beef", 6],
+            ["minecraft:emerald", 1, "minecraft:cooked_porkchop", 6],
+            ["minecraft:emerald", 1, "minecraft:golden_carrot", 6],
+            ["minecraft:emerald", 1, "farmersdelight:hamburger", 4],
+            ["minecraft:emerald", 1, "farmersdelight:chicken_sandwich", 4],
+            ["minecraft:emerald", 1, "farmersdelight:bacon_sandwich", 4],
+            ["minecraft:emerald", 1, "farmersdelight:dumplings", 4],
+            ["minecraft:emerald", 1, "farmersdelight:barbecue_stick", 4],
+            ["minecraft:emerald", 1, "farmersdelight:sweet_berry_cheesecake_slice", 4],
+            ["minecraft:emerald", 1, "farmersdelight:apple_cider", 4],
+            ["minecraft:emerald", 1, "farmersdelight:melon_juice", 4],
+            ["minecraft:emerald", 1, "farmersdelight:hot_cocoa", 4],
+            ["minecraft:emerald", 1, "farmersdelight:milk_bottle", 4],
+            ["minecraft:emerald", 2, "farmersdelight:beef_stew", 4],
+            ["minecraft:emerald", 2, "farmersdelight:chicken_soup", 4],
+            ["minecraft:emerald", 2, "farmersdelight:noodle_soup", 4],
+            ["minecraft:emerald", 2, "farmersdelight:pasta_with_meatballs", 4],
+            ["minecraft:emerald", 2, "farmersdelight:grilled_salmon", 4],
+            ["minecraft:emerald", 2, "farmersdelight:fried_rice", 4],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:roast_chicken", 6],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:honey_glazed_ham", 6],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:shepherds_pie", 6],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:stuffed_pumpkin", 4],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:roast_chicken_block", 1],
+            ["soulsweapons:chungus_emerald", 1, "farmersdelight:honey_glazed_ham_block", 1],
+            ["soulsweapons:chungus_emerald", 1, "minecraft:golden_apple", 4],
+            ["soulsweapons:chungus_emerald", 2, "dungeons_and_combat:enchanted_fairy_dust_apple", 1],
+            ["soulsweapons:chungus_emerald", 5, "minecraft:enchanted_golden_apple", 1]
         ]
     }
 ];
@@ -888,112 +934,153 @@ function ddHubBuildStructure(server, cx, by, cz) {
     ddHubSet(server, cx, by, cz, 6, 5, -17, "minecraft:soul_lantern");
 
     // -------------------------------------------------------------------------
-    // KHU 2 — KAELEN (Vũ Khí Đường Tây-Nam: x=-14..-9, z=1..7, sàn y=1)
+    // KHU 2 — KAELEN (Vũ Khí Đường Tây-Giữa: x=-14..-9, z=1..5 — gọn giữa 2 cột z=0 & z=6)
     // -------------------------------------------------------------------------
-    ddHubFill(server, cx, by, cz, -14, 1, 1, -10, 1, 7, "minecraft:spruce_planks");
-    ddHubFill(server, cx, by, cz, -13, 2, 2, -10, 2, 6, "minecraft:red_carpet");
-    ddHubFill(server, cx, by, cz, -9, 2, 1, -9, 2, 7, "minecraft:spruce_slab[type=top]");
+    ddHubFill(server, cx, by, cz, -14, 1, 1, -10, 1, 5, "minecraft:spruce_planks");
+    ddHubFill(server, cx, by, cz, -13, 2, 2, -10, 2, 4, "minecraft:red_carpet");
+    ddHubFill(server, cx, by, cz, -9, 2, 1, -9, 2, 5, "minecraft:spruce_slab[type=top]");
+    ddHubSet(server, cx, by, cz, -9, 2, 2, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -9, 2, 3, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -9, 2, 4, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
-    ddHubSet(server, cx, by, cz, -9, 2, 5, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -14, 2, 1, "minecraft:anvil");
     ddHubSet(server, cx, by, cz, -14, 2, 2, "minecraft:smithing_table");
-    ddHubSet(server, cx, by, cz, -14, 2, 6, "minecraft:grindstone[face=floor,facing=east]");
-    ddHubSet(server, cx, by, cz, -14, 2, 7, "minecraft:barrel");
-    ddHubSet(server, cx, by, cz, -14, 3, 7, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, -14, 2, 4, "minecraft:grindstone[face=floor,facing=east]");
+    ddHubSet(server, cx, by, cz, -14, 2, 5, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, -14, 3, 5, "minecraft:lantern");
     ddHubSet(server, cx, by, cz, -13, 2, 1, "minecraft:barrel");
     ddHubSet(server, cx, by, cz, -13, 3, 1, "minecraft:lantern");
-    ddHubSet(server, cx, by, cz, -14, 5, 3, "minecraft:red_wall_banner[facing=east]");
-    ddHubSet(server, cx, by, cz, -14, 5, 5, "minecraft:black_wall_banner[facing=east]");
+    ddHubSet(server, cx, by, cz, -14, 5, 2, "minecraft:red_wall_banner[facing=east]");
+    ddHubSet(server, cx, by, cz, -14, 5, 4, "minecraft:black_wall_banner[facing=east]");
 
     // -------------------------------------------------------------------------
-    // KHU 3 — TORIN (Lò Rèn Hắc Đá Tây-Bắc + Xưởng Rèn & Ống Khói Ngoại Thất x=-22..-15)
+    // KHU 3 — TORIN (Lò Rèn Hắc Đá Tây-Bắc: z=-11..-7 + Xưởng Rèn & Ống Khói Ngoại Thất)
     // -------------------------------------------------------------------------
-    ddHubFill(server, cx, by, cz, -14, 1, -11, -10, 1, -5, "minecraft:polished_blackstone");
-    ddHubFill(server, cx, by, cz, -9, 2, -11, -9, 2, -5, "minecraft:polished_deepslate_slab[type=top]");
+    ddHubFill(server, cx, by, cz, -14, 1, -11, -10, 1, -7, "minecraft:polished_blackstone");
+    ddHubFill(server, cx, by, cz, -9, 2, -11, -9, 2, -7, "minecraft:polished_deepslate_slab[type=top]");
+    ddHubSet(server, cx, by, cz, -9, 2, -10, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -9, 2, -9, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -9, 2, -8, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
-    ddHubSet(server, cx, by, cz, -9, 2, -7, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, -14, 2, -11, "minecraft:blast_furnace[facing=east]");
-    ddHubSet(server, cx, by, cz, -14, 2, -10, "minecraft:blast_furnace[facing=east]");
     ddHubSet(server, cx, by, cz, -14, 3, -11, "minecraft:blast_furnace[facing=east]");
-    ddHubSet(server, cx, by, cz, -14, 2, -6, "minecraft:smithing_table");
-    ddHubSet(server, cx, by, cz, -14, 2, -5, "minecraft:water_cauldron[level=3]");
-    ddHubSet(server, cx, by, cz, -13, 2, -5, "minecraft:anvil");
-    ddHubSet(server, cx, by, cz, -13, 2, -11, "minecraft:coal_block");
-    ddHubSet(server, cx, by, cz, -13, 3, -11, "minecraft:lantern");
-    // Cửa vòm thông ra Xưởng Rèn Ngoại Thất phía Tây (x=-15, z=-9..-7)
-    ddHubFill(server, cx, by, cz, -15, 2, -9, -15, 5, -7, "minecraft:air");
-    ddHubSet(server, cx, by, cz, -15, 5, -9, "minecraft:deepslate_brick_stairs[facing=south,half=top]");
-    ddHubSet(server, cx, by, cz, -15, 5, -7, "minecraft:deepslate_brick_stairs[facing=north,half=top]");
-    // Xưởng Rèn Ngoại Thất (x=-22..-16, z=-11..-5) + Ống khói đá cao tới y=18
-    ddHubFill(server, cx, by, cz, -22, 1, -11, -16, 1, -5, "minecraft:deepslate_bricks");
-    ddHubFill(server, cx, by, cz, -21, 1, -10, -16, 1, -6, "minecraft:cobblestone");
+    ddHubSet(server, cx, by, cz, -14, 2, -7, "minecraft:smithing_table");
+    ddHubSet(server, cx, by, cz, -13, 2, -7, "minecraft:water_cauldron[level=3]");
+    ddHubSet(server, cx, by, cz, -13, 2, -11, "minecraft:anvil");
+    ddHubSet(server, cx, by, cz, -12, 2, -11, "minecraft:coal_block");
+    ddHubSet(server, cx, by, cz, -12, 3, -11, "minecraft:lantern");
+    // Cửa vòm thông ra Xưởng Rèn Ngoại Thất phía Tây (x=-15, z=-10..-8)
+    ddHubFill(server, cx, by, cz, -15, 2, -10, -15, 5, -8, "minecraft:air");
+    ddHubSet(server, cx, by, cz, -15, 5, -10, "minecraft:deepslate_brick_stairs[facing=south,half=top]");
+    ddHubSet(server, cx, by, cz, -15, 5, -8, "minecraft:deepslate_brick_stairs[facing=north,half=top]");
+    // Xưởng Rèn Ngoại Thất (x=-22..-16, z=-11..-7) + Ống khói đá cao tới y=18
+    ddHubFill(server, cx, by, cz, -22, 1, -11, -16, 1, -7, "minecraft:deepslate_bricks");
+    ddHubFill(server, cx, by, cz, -21, 1, -10, -16, 1, -8, "minecraft:cobblestone");
     ddHubFill(server, cx, by, cz, -21, 2, -11, -21, 5, -11, "minecraft:dark_oak_log");
-    ddHubFill(server, cx, by, cz, -21, 2, -5, -21, 5, -5, "minecraft:dark_oak_log");
-    ddHubFill(server, cx, by, cz, -21, 5, -10, -21, 5, -6, "minecraft:dark_oak_log[axis=z]");
-    ddHubFill(server, cx, by, cz, -22, 5, -12, -22, 5, -4, "minecraft:spruce_stairs[facing=east]");
-    ddHubFill(server, cx, by, cz, -21, 6, -12, -21, 6, -4, "minecraft:deepslate_tile_stairs[facing=east]");
-    ddHubFill(server, cx, by, cz, -20, 7, -12, -20, 7, -4, "minecraft:deepslate_tile_stairs[facing=east]");
-    ddHubFill(server, cx, by, cz, -19, 8, -12, -19, 8, -4, "minecraft:deepslate_tile_stairs[facing=east]");
-    ddHubFill(server, cx, by, cz, -18, 9, -12, -16, 9, -4, "minecraft:deepslate_tiles");
-    ddHubFill(server, cx, by, cz, -19, 2, -9, -18, 17, -8, "minecraft:stone_bricks");
-    ddHubFill(server, cx, by, cz, -19, 2, -9, -18, 3, -8, "minecraft:magma_block");
+    ddHubFill(server, cx, by, cz, -21, 2, -7, -21, 5, -7, "minecraft:dark_oak_log");
+    ddHubFill(server, cx, by, cz, -21, 5, -10, -21, 5, -8, "minecraft:dark_oak_log[axis=z]");
+    ddHubFill(server, cx, by, cz, -22, 5, -11, -22, 5, -7, "minecraft:spruce_stairs[facing=east]");
+    ddHubFill(server, cx, by, cz, -21, 6, -11, -21, 6, -7, "minecraft:deepslate_tile_stairs[facing=east]");
+    ddHubFill(server, cx, by, cz, -20, 7, -11, -20, 7, -7, "minecraft:deepslate_tile_stairs[facing=east]");
+    ddHubFill(server, cx, by, cz, -19, 8, -11, -19, 8, -7, "minecraft:deepslate_tile_stairs[facing=east]");
+    ddHubFill(server, cx, by, cz, -18, 9, -11, -16, 9, -7, "minecraft:deepslate_tiles");
+    ddHubFill(server, cx, by, cz, -19, 2, -10, -18, 17, -9, "minecraft:stone_bricks");
+    ddHubFill(server, cx, by, cz, -19, 2, -10, -18, 3, -9, "minecraft:magma_block");
+    ddHubSet(server, cx, by, cz, -20, 2, -10, "minecraft:campfire");
     ddHubSet(server, cx, by, cz, -20, 2, -9, "minecraft:campfire");
-    ddHubSet(server, cx, by, cz, -20, 2, -8, "minecraft:campfire");
+    ddHubSet(server, cx, by, cz, -20, 3, -10, "minecraft:iron_bars");
     ddHubSet(server, cx, by, cz, -20, 3, -9, "minecraft:iron_bars");
-    ddHubSet(server, cx, by, cz, -20, 3, -8, "minecraft:iron_bars");
-    ddHubSet(server, cx, by, cz, -21, 2, -8, "minecraft:anvil");
-    ddHubSet(server, cx, by, cz, -21, 2, -6, "minecraft:barrel");
-    ddHubSet(server, cx, by, cz, -21, 3, -6, "minecraft:lantern");
-    ddHubSet(server, cx, by, cz, -19, 18, -9, "minecraft:campfire");
-    ddHubSet(server, cx, by, cz, -18, 18, -8, "minecraft:deepslate_brick_wall");
-    ddHubSet(server, cx, by, cz, -19, 18, -8, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, -21, 2, -9, "minecraft:anvil");
+    ddHubSet(server, cx, by, cz, -21, 2, -8, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, -21, 3, -8, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, -19, 18, -10, "minecraft:campfire");
     ddHubSet(server, cx, by, cz, -18, 18, -9, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, -19, 18, -9, "minecraft:deepslate_brick_wall");
+    ddHubSet(server, cx, by, cz, -18, 18, -10, "minecraft:deepslate_brick_wall");
 
     // -------------------------------------------------------------------------
-    // KHU 4 — SERA (Gian Hàng Không & Thám Hiểm Đông-Bắc: x=9..14, z=-11..-5)
+    // KHU 4 — SERA (Gian Hàng Không & Thám Hiểm Đông-Bắc: x=9..14, z=-11..-7)
     // -------------------------------------------------------------------------
-    ddHubFill(server, cx, by, cz, 10, 1, -11, 14, 1, -5, "minecraft:spruce_planks");
-    ddHubFill(server, cx, by, cz, 10, 2, -10, 13, 2, -6, "minecraft:light_blue_carpet");
-    ddHubFill(server, cx, by, cz, 9, 2, -11, 9, 2, -5, "minecraft:spruce_slab[type=top]");
+    ddHubFill(server, cx, by, cz, 10, 1, -11, 14, 1, -7, "minecraft:spruce_planks");
+    ddHubFill(server, cx, by, cz, 10, 2, -10, 13, 2, -8, "minecraft:light_blue_carpet");
+    ddHubFill(server, cx, by, cz, 9, 2, -11, 9, 2, -7, "minecraft:spruce_slab[type=top]");
+    ddHubSet(server, cx, by, cz, 9, 2, -10, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 9, 2, -9, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 9, 2, -8, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
-    ddHubSet(server, cx, by, cz, 9, 2, -7, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 14, 2, -11, "minecraft:cartography_table");
     ddHubSet(server, cx, by, cz, 14, 2, -10, "minecraft:fletching_table");
-    ddHubSet(server, cx, by, cz, 14, 2, -6, "minecraft:loom[facing=west]");
-    ddHubSet(server, cx, by, cz, 14, 2, -5, "minecraft:barrel");
-    ddHubSet(server, cx, by, cz, 14, 3, -5, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, 14, 2, -8, "minecraft:loom[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 2, -7, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, 14, 3, -7, "minecraft:lantern");
     ddHubSet(server, cx, by, cz, 13, 2, -11, "minecraft:oxidized_copper");
     ddHubSet(server, cx, by, cz, 13, 3, -11, "minecraft:lantern");
-    ddHubSet(server, cx, by, cz, 14, 5, -9, "minecraft:cyan_wall_banner[facing=west]");
-    ddHubSet(server, cx, by, cz, 14, 5, -7, "minecraft:light_blue_wall_banner[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 5, -10, "minecraft:cyan_wall_banner[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 5, -8, "minecraft:light_blue_wall_banner[facing=west]");
 
     // -------------------------------------------------------------------------
-    // KHU 5 — REN (Kho Bạc Hoàng Kim Đông-Nam: x=9..14, z=1..7)
+    // KHU 5 — REN (Kho Bạc Hoàng Kim Đông-Giữa: x=9..14, z=1..5)
     // -------------------------------------------------------------------------
-    ddHubFill(server, cx, by, cz, 10, 1, 1, 14, 1, 7, "minecraft:polished_blackstone");
-    ddHubFill(server, cx, by, cz, 10, 2, 2, 13, 2, 6, "minecraft:yellow_carpet");
-    ddHubFill(server, cx, by, cz, 9, 2, 1, 9, 2, 7, "minecraft:polished_blackstone_slab[type=top]");
+    ddHubFill(server, cx, by, cz, 10, 1, 1, 14, 1, 5, "minecraft:polished_blackstone");
+    ddHubFill(server, cx, by, cz, 10, 2, 2, 13, 2, 4, "minecraft:yellow_carpet");
+    ddHubFill(server, cx, by, cz, 9, 2, 1, 9, 2, 5, "minecraft:polished_blackstone_slab[type=top]");
     ddHubSet(server, cx, by, cz, 9, 2, 1, "minecraft:gilded_blackstone");
-    ddHubSet(server, cx, by, cz, 9, 2, 7, "minecraft:gilded_blackstone");
+    ddHubSet(server, cx, by, cz, 9, 2, 5, "minecraft:gilded_blackstone");
+    ddHubSet(server, cx, by, cz, 9, 2, 2, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 9, 2, 3, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 9, 2, 4, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
-    ddHubSet(server, cx, by, cz, 9, 2, 5, "minecraft:spruce_trapdoor[facing=west,open=false,half=bottom]");
     ddHubSet(server, cx, by, cz, 14, 2, 1, "minecraft:gold_block");
     ddHubSet(server, cx, by, cz, 14, 3, 1, "minecraft:gold_block");
     ddHubSet(server, cx, by, cz, 14, 2, 2, "minecraft:emerald_block");
     ddHubSet(server, cx, by, cz, 13, 2, 1, "minecraft:gilded_blackstone");
     ddHubSet(server, cx, by, cz, 13, 3, 1, "minecraft:lantern");
-    ddHubSet(server, cx, by, cz, 14, 2, 6, "minecraft:chest[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 2, 4, "minecraft:chest[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 2, 5, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, 14, 3, 5, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, 13, 2, 5, "minecraft:lectern[facing=north]");
+    ddHubSet(server, cx, by, cz, 14, 5, 2, "minecraft:yellow_wall_banner[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 5, 4, "minecraft:orange_wall_banner[facing=west]");
+
+    // -------------------------------------------------------------------------
+    // KHU 6 — BRAM (Bếp Lữ Quán Tây-Nam ngay sát Cổng Chính: x=-14..-9, z=7..11)
+    // -------------------------------------------------------------------------
+    ddHubFill(server, cx, by, cz, -14, 1, 7, -10, 1, 11, "minecraft:spruce_planks");
+    ddHubFill(server, cx, by, cz, -13, 2, 8, -10, 2, 10, "minecraft:orange_carpet");
+    ddHubFill(server, cx, by, cz, -9, 2, 7, -9, 2, 11, "minecraft:spruce_slab[type=top]");
+    ddHubSet(server, cx, by, cz, -9, 2, 8, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
+    ddHubSet(server, cx, by, cz, -9, 2, 9, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
+    ddHubSet(server, cx, by, cz, -9, 2, 10, "minecraft:spruce_trapdoor[facing=east,open=false,half=bottom]");
+    // Quầy bếp ấm cúng với lò hun khói, bếp lửa, thùng rượu táo & bánh tiệc
+    ddHubSet(server, cx, by, cz, -14, 2, 7, "minecraft:smoker[facing=east,lit=true]");
+    ddHubSet(server, cx, by, cz, -14, 2, 8, "minecraft:campfire");
+    ddHubSet(server, cx, by, cz, -14, 2, 10, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, -14, 2, 11, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, -14, 3, 10, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, -13, 2, 7, "minecraft:crafting_table");
+    ddHubSet(server, cx, by, cz, -13, 2, 11, "minecraft:hay_block");
+    ddHubSet(server, cx, by, cz, -12, 2, 11, "minecraft:barrel");
+    ddHubSet(server, cx, by, cz, -9, 3, 7, "minecraft:cake");
+    ddHubSet(server, cx, by, cz, -9, 3, 11, "minecraft:lantern");
+    ddHubSet(server, cx, by, cz, -14, 5, 8, "minecraft:orange_wall_banner[facing=east]");
+    ddHubSet(server, cx, by, cz, -14, 5, 10, "minecraft:brown_wall_banner[facing=east]");
+
+    // GÓC TIỆC LỮ QUÁN đối diện Bram (Đông-Nam: x=10..14, z=7..11) — Bàn tiệc & lò sưởi ấm
+    ddHubFill(server, cx, by, cz, 10, 1, 7, 14, 1, 11, "minecraft:spruce_planks");
+    ddHubSet(server, cx, by, cz, 12, 2, 9, "minecraft:dark_oak_fence");
+    ddHubSet(server, cx, by, cz, 12, 3, 9, "minecraft:spruce_pressure_plate");
+    ddHubSet(server, cx, by, cz, 12, 2, 8, "minecraft:dark_oak_fence");
+    ddHubSet(server, cx, by, cz, 12, 3, 8, "minecraft:spruce_pressure_plate");
+    ddHubSet(server, cx, by, cz, 12, 2, 10, "minecraft:dark_oak_fence");
+    ddHubSet(server, cx, by, cz, 12, 3, 10, "minecraft:spruce_pressure_plate");
+    ddHubSet(server, cx, by, cz, 11, 2, 8, "minecraft:spruce_stairs[facing=east]");
+    ddHubSet(server, cx, by, cz, 11, 2, 10, "minecraft:spruce_stairs[facing=east]");
+    ddHubSet(server, cx, by, cz, 13, 2, 8, "minecraft:spruce_stairs[facing=west]");
+    ddHubSet(server, cx, by, cz, 13, 2, 10, "minecraft:spruce_stairs[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 2, 9, "minecraft:campfire");
+    ddHubSet(server, cx, by, cz, 14, 3, 9, "minecraft:iron_bars");
     ddHubSet(server, cx, by, cz, 14, 2, 7, "minecraft:barrel");
     ddHubSet(server, cx, by, cz, 14, 3, 7, "minecraft:lantern");
-    ddHubSet(server, cx, by, cz, 13, 2, 7, "minecraft:lectern[facing=north]");
-    ddHubSet(server, cx, by, cz, 14, 5, 3, "minecraft:yellow_wall_banner[facing=west]");
-    ddHubSet(server, cx, by, cz, 14, 5, 5, "minecraft:orange_wall_banner[facing=west]");
+    ddHubSet(server, cx, by, cz, 14, 2, 11, "minecraft:bookshelf");
+    ddHubSet(server, cx, by, cz, 14, 3, 11, "minecraft:lantern");
 
-    // 15. Lưu tọa độ neo Sảnh Hội & triệu hồi 5 NPC
+    // 15. Lưu tọa độ neo Sảnh Hội & triệu hồi 6 NPC
     server.persistentData.putInt(DD_HUB_DATA_KEY + "_x", cx);
     server.persistentData.putInt(DD_HUB_DATA_KEY + "_y", by);
     server.persistentData.putInt(DD_HUB_DATA_KEY + "_z", cz);
@@ -1041,6 +1128,129 @@ function ddHubGetWorldSpawn(server) {
     return { x: -80, y: 64, z: 160 };
 }
 
+
+// =============================================================================
+// BẢO HỘ ĐẠI THÁNH ĐƯỜNG (chỉ OP quyền >= 2 mới được đặt/phá/sửa block, chống nổ 100%)
+// =============================================================================
+var DD_HUB_PROTECT_KEY = "doomsday_hub_protect";
+var ddHubWarnCooldown = {};
+
+function ddHubIsProtected(server) {
+    if (!server || !server.persistentData) return false;
+    if (!server.persistentData.getBoolean(DD_HUB_DATA_KEY + "_ok")) return false;
+    if (server.persistentData.contains(DD_HUB_PROTECT_KEY)) {
+        return Boolean(server.persistentData.getBoolean(DD_HUB_PROTECT_KEY));
+    }
+    return true; // Mặc định BẬT bảo hộ ngay khi đã dựng Thánh Đường
+}
+
+function ddHubIsPlayerOp(player) {
+    if (!player) return false;
+    try {
+        if (typeof player.hasPermissions === "function") return Boolean(player.hasPermissions(2));
+        if (typeof player.m_20310_ === "function") return Boolean(player.m_20310_(2));
+        if (typeof player.hasPermission === "function") return Boolean(player.hasPermission(2));
+        if (typeof player.isOp === "function") return Boolean(player.isOp());
+    } catch (e) {}
+    return false;
+}
+
+function ddHubIsInsideCathedral(server, level, x, y, z, pad) {
+    if (!server || !level || !ddHubIsProtected(server)) return false;
+    try {
+        if (String(level.dimension) !== "minecraft:overworld") return false;
+    } catch (e) { return false; }
+    var a = ddHubGetAnchor(server);
+    var p = pad || 0;
+    return (
+        x >= (a.x - 25 - p) && x <= (a.x + 25 + p) &&
+        z >= (a.z - 25 - p) && z <= (a.z + 25 + p) &&
+        y >= (a.y - 12 - p) && y <= (a.y + 42 + p)
+    );
+}
+
+function ddHubWarnProtected(player, actionText) {
+    if (!player) return;
+    try {
+        var now = Date.now();
+        var key = String(player.stringUUID || player.uuid || player.username || "p");
+        var last = ddHubWarnCooldown[key] || 0;
+        if (now - last < 1800) return;
+        ddHubWarnCooldown[key] = now;
+        player.tell(Text.red("✦ Đại Thánh Đường Lục Giới được Ấn Tín bảo hộ — chỉ OP mới có thể " + actionText + "!"));
+    } catch (e) {}
+}
+
+function ddHubIsDestructiveUseItem(itemId, blockId) {
+    if (!itemId) return false;
+    var id = String(itemId);
+    if (id.indexOf("bucket") >= 0 && id !== "minecraft:milk_bucket") return true;
+    if (id === "minecraft:flint_and_steel" || id === "minecraft:fire_charge" ||
+        id === "minecraft:end_crystal" || id === "minecraft:tnt" ||
+        id === "minecraft:tnt_minecart" || id === "minecraft:bone_meal" ||
+        id === "minecraft:honeycomb" || id === "minecraft:shears" ||
+        id === "minecraft:armor_stand" || id === "minecraft:item_frame" ||
+        id === "minecraft:glow_item_frame" || id === "minecraft:painting" ||
+        id.indexOf("spawn_egg") >= 0) {
+        return true;
+    }
+    // Chặn rìu gọt vỏ gỗ / cạo rỉ đồng và cuốc/xẻng cày nền Thánh Đường
+    var b = String(blockId || "");
+    if (id.indexOf("_axe") >= 0 && (b.indexOf("log") >= 0 || b.indexOf("wood") >= 0 || b.indexOf("copper") >= 0)) return true;
+    if ((id.indexOf("_shovel") >= 0 || id.indexOf("_hoe") >= 0) && (b.indexOf("grass") >= 0 || b.indexOf("dirt") >= 0 || b.indexOf("campfire") >= 0)) return true;
+    return false;
+}
+
+BlockEvents.broken(function (event) {
+    try {
+        var pos = event.block.pos;
+        if (!ddHubIsInsideCathedral(event.server, event.level, pos.x, pos.y, pos.z, 0)) return;
+        var ent = event.player || event.entity;
+        if (ent && ddHubIsPlayerOp(ent)) return;
+        ddHubWarnProtected(ent, "phá khối tại đây");
+        event.cancel();
+    } catch (e) {}
+});
+
+BlockEvents.placed(function (event) {
+    try {
+        var pos = event.block.pos;
+        if (!ddHubIsInsideCathedral(event.server, event.level, pos.x, pos.y, pos.z, 0)) return;
+        var ent = event.entity;
+        if (ent && ddHubIsPlayerOp(ent)) return;
+        ddHubWarnProtected(ent, "đặt khối tại đây");
+        event.cancel();
+    } catch (e) {}
+});
+
+BlockEvents.rightClicked(function (event) {
+    try {
+        var pos = event.block.pos;
+        if (!ddHubIsInsideCathedral(event.server, event.level, pos.x, pos.y, pos.z, 0)) return;
+        var player = event.player || event.entity;
+        if (player && ddHubIsPlayerOp(player)) return;
+        var itemId = (event.item && !event.item.empty) ? String(event.item.id) : "";
+        var blockId = String(event.block.id || "");
+        if (ddHubIsDestructiveUseItem(itemId, blockId)) {
+            ddHubWarnProtected(player, "sửa đổi công trình tại đây");
+            event.cancel();
+        }
+    } catch (e) {}
+});
+
+LevelEvents.afterExplosion(function (event) {
+    try {
+        var pos = event.pos || (event.block ? event.block.pos : null);
+        var px = pos ? Number(pos.x) : Number(event.x);
+        var py = pos ? Number(pos.y) : Number(event.y);
+        var pz = pos ? Number(pos.z) : Number(event.z);
+        if (isNaN(px) || isNaN(py) || isNaN(pz)) return;
+        if (ddHubIsInsideCathedral(event.server, event.level, px, py, pz, 12)) {
+            event.removeAllAffectedBlocks();
+        }
+    } catch (e) {}
+});
+
 ServerEvents.commandRegistry(function (event) {
     var Commands = event.commands;
     event.register(
@@ -1063,7 +1273,7 @@ ServerEvents.commandRegistry(function (event) {
                             var srv = ctx.source.server;
                             var sp = ddHubGetWorldSpawn(srv);
                             ddHubBuildStructure(srv, sp.x, sp.y, sp.z);
-                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 5 NPC tại Spawn (" + sp.x + ", " + sp.y + ", " + sp.z + ")!"), true);
+                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 6 NPC tại Spawn (" + sp.x + ", " + sp.y + ", " + sp.z + ")!"), true);
                             return 1;
                         })
                     )
@@ -1078,7 +1288,7 @@ ServerEvents.commandRegistry(function (event) {
                             var by = Math.floor(Number(p.y));
                             var cz = Math.floor(Number(p.z));
                             ddHubBuildStructure(ctx.source.server, cx, by, cz);
-                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 5 NPC tại (" + cx + ", " + by + ", " + cz + ")!"), true);
+                            ctx.source.sendSuccess(Text.gold("✦ Đã dựng Sảnh Lữ Khách + 6 NPC tại (" + cx + ", " + by + ", " + cz + ")!"), true);
                             return 1;
                         })
                     )
@@ -1088,23 +1298,41 @@ ServerEvents.commandRegistry(function (event) {
                     var srv = ctx.source.server;
                     var a = ddHubGetAnchor(srv);
                     ddHubSpawnNpcs(srv, a.x, a.y, a.z);
-                    ctx.source.sendSuccess(Text.green("✦ Đã triệu hồi lại 5 NPC thương nhân tại Sảnh Lữ Khách (" + a.x + ", " + a.y + ", " + a.z + ")."), true);
+                    ctx.source.sendSuccess(Text.green("✦ Đã triệu hồi lại 6 NPC thương nhân tại Sảnh Lữ Khách (" + a.x + ", " + a.y + ", " + a.z + ")."), true);
                     return 1;
                 })
             )
             .then(
                 Commands.literal("remove_npcs").executes(function (ctx) {
                     ddHubRemoveNpcs(ctx.source.server);
-                    ctx.source.sendSuccess(Text.yellow("✦ Đã gỡ bỏ 5 NPC Sảnh Lữ Khách (giữ nguyên kiến trúc & maid/pet)."), true);
+                    ctx.source.sendSuccess(Text.yellow("✦ Đã gỡ bỏ 6 NPC Sảnh Lữ Khách (giữ nguyên kiến trúc & maid/pet)."), true);
                     return 1;
                 })
+            )
+            .then(
+                Commands.literal("protect")
+                    .executes(function (ctx) {
+                        var on = ddHubIsProtected(ctx.source.server);
+                        ctx.source.sendSuccess(Text.gold("✦ Bảo hộ Đại Thánh Đường: ").append(Text.white(on ? "ĐANG BẬT (chỉ OP đặt/phá khối, chống nổ)" : "ĐANG TẮT")), false);
+                        return 1;
+                    })
+                    .then(Commands.literal("on").executes(function (ctx) {
+                        ctx.source.server.persistentData.putBoolean(DD_HUB_PROTECT_KEY, true);
+                        ctx.source.sendSuccess(Text.green("✓ ĐÃ BẬT bảo hộ Đại Thánh Đường (chỉ OP được đặt/phá khối)."), true);
+                        return 1;
+                    }))
+                    .then(Commands.literal("off").executes(function (ctx) {
+                        ctx.source.server.persistentData.putBoolean(DD_HUB_PROTECT_KEY, false);
+                        ctx.source.sendSuccess(Text.yellow("Đã TẮT bảo hộ Đại Thánh Đường."), true);
+                        return 1;
+                    }))
             )
             .then(
                 Commands.literal("clear").executes(function (ctx) {
                     var srv = ctx.source.server;
                     var a = ddHubGetAnchor(srv);
                     ddHubClearStructure(srv, a.x, a.y, a.z);
-                    ctx.source.sendSuccess(Text.yellow("✦ Đã xóa Sảnh Lữ Khách & 5 NPC tại (" + a.x + ", " + a.y + ", " + a.z + "), san phẳng thành bãi cỏ."), true);
+                    ctx.source.sendSuccess(Text.yellow("✦ Đã xóa Sảnh Lữ Khách & 6 NPC tại (" + a.x + ", " + a.y + ", " + a.z + "), san phẳng thành bãi cỏ."), true);
                     return 1;
                 })
             )
