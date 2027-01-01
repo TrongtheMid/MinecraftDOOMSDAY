@@ -119,7 +119,7 @@
           "max_health": 22000.0,
           "knockback_resistance": 1.0,
           "follow_range": 48.0,
-          "attack_damage": 16.0,
+          "attack_damage": 65.0,
           "armor_toughness": 10.0,
           "armor": 10.0,
           "attack_knockback": 1.5,
