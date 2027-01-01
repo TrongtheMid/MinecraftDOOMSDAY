@@ -102,6 +102,7 @@ var DD_ML_EXCLUDED = {
     // Boss mới bổ sung (có thanh máu Boss)
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
+    "ec_ad:sculksaur": true,
     "illageandspillage:old_magispeller": true,
     "illageandspillage:old_freakager": true,
     "illageandspillage:old_ragno": true

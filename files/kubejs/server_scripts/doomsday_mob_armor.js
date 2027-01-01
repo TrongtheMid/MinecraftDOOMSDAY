@@ -56,7 +56,9 @@ var DD_MA_BOSS_ARMOR_TABLE = {
     // Chặng 5 (65-70)
     "terramity:virtue":                    { armor: 65.0, tough: 16.0 }, // 0 gốc -> 65
     "soulsweapons:night_shade":            { armor: 63.0, tough: 16.0 }, // 2 gốc -> 65
-    "soulsweapons:chaos_monarch":          { armor: 66.0, tough: 18.0 }  // 4 gốc -> 70
+    "soulsweapons:chaos_monarch":          { armor: 66.0, tough: 18.0 }, // 4 gốc -> 70
+    // Archie's Dinosaurs
+    "ec_ad:sculksaur":                     { armor: 45.0, tough: 10.0 }  // 10 gốc -> 55, tough 20
 };
 
 // Mod thuần hầm ngục/chiến đấu -> mob thường luôn nhận giáp dungeon (tránh lọt ngoài rìa cổng hoặc spawner)
@@ -138,6 +140,7 @@ var DD_MA_ALL_BOSSES = {
     // Boss mới bổ sung (có thanh máu Boss)
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
+    "ec_ad:sculksaur": true,
     "illageandspillage:old_magispeller": true,
     "illageandspillage:old_freakager": true,
     "illageandspillage:old_ragno": true

@@ -1,8 +1,8 @@
 // priority: 5
 // MODDOOMSDAY — Cơ chế tăng máu Boss theo số người chơi ONLINE trong server (tăng một chiều, KHÔNG BAO GIỜ giảm)
 // - Chạy 100% phía Server (KubeJS ES5 + fallback SRG Forge 1.20.1) -> bạn bè KHÔNG cần cập nhật client.
-// - Công thức mặc định: +15% máu tối đa cho mỗi người chơi online thêm (từ người thứ 2 trở đi):
-//     1 người = x1.0 | 2 người = x1.15 | 3 người = x1.30 | 4 người = x1.45 | 5 người = x1.60 | 6 người = x1.75
+// - Công thức mặc định: +50% máu tối đa cho mỗi người chơi online thêm (từ người thứ 2 trở đi):
+//     1 người = x1.0 | 2 người = x1.50 | 3 người = x2.00 | 4 người = x2.50 | 5 người = x3.00 | 6 người = x3.50
 // - Cơ chế "đỉnh một chiều" (high-water mark):
 //     + Khi số người online TĂNG lên vượt đỉnh cũ của Boss -> tăng max_health & giữ nguyên % máu hiện tại.
 //     + Khi người chơi THOÁT server -> KHÔNG BAO GIỜ giảm máu của Boss nữa.
@@ -10,14 +10,14 @@
 // - Lệnh OP (lưu vĩnh viễn): /bosshp status | on | off | bonus <%> | reset
 
 var DD_BHS_DATA_KEY = "doomsday_boss_hp_scale";
-var DD_BHS_CFG_VER = 2; // v2: mặc định +15%/người online thêm (tự nâng từ save cũ v1 +30%)
+var DD_BHS_CFG_VER = 3; // v3: mặc định +50%/người online thêm (tự nâng từ save cũ v2 +15%)
 var DD_BHS_PEAK_TAG = "dd_bhs_peak_players";
 var DD_BHS_UUID_STR = "c7e5a2b4-1d8f-4e6a-9b30-2f8d4c6e7a11";
 var DD_BHS_MOD_NAME = "doomsday_boss_player_scale";
 
 var DD_BHS_DEFAULTS = {
     enabled: true,
-    bonusPerPlayer: 0.15 // +15% máu tối đa cho mỗi người chơi thêm (trên 1 người)
+    bonusPerPlayer: 0.50 // +50% máu tối đa cho mỗi người chơi thêm (trên 1 người)
 };
 
 var DD_BHS_CFG = {
@@ -106,6 +106,7 @@ var DD_BHS_BOSSES = {
     // Boss mới bổ sung (có thanh máu Boss)
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
+    "ec_ad:sculksaur": true,
     "illageandspillage:old_magispeller": true,
     "illageandspillage:old_freakager": true,
     "illageandspillage:old_ragno": true,
@@ -199,7 +200,7 @@ function ddBhsLoadConfig(server) {
         }
         var savedVer = tag.contains("cfgVer") ? Number(tag.getInt("cfgVer")) : 1;
         if (savedVer < DD_BHS_CFG_VER) {
-            // Tự nâng save cũ (bản +30%) sang mặc định mới +15%, vẫn giữ trạng thái enabled
+            // Tự nâng save cũ (bản +15%/+30%) sang mặc định mới +50%, vẫn giữ trạng thái enabled
             DD_BHS_CFG.bonusPerPlayer = DD_BHS_DEFAULTS.bonusPerPlayer;
             ddBhsSaveConfig(server);
             console.info("[DOOMSDAY-BOSSHP] Migrated config cfgVer " + savedVer + " -> " + DD_BHS_CFG_VER + " (bonusPerPlayer=" + Math.round(DD_BHS_CFG.bonusPerPlayer * 100) + "%).");
@@ -621,9 +622,10 @@ ServerEvents.commandRegistry(function (event) {
             )
             .then(Commands.literal("reset").executes(function (ctx) {
                 DD_BHS_CFG.enabled = true;
-                DD_BHS_CFG.bonusPerPlayer = 0.15;
+                DD_BHS_CFG.bonusPerPlayer = DD_BHS_DEFAULTS.bonusPerPlayer;
                 ddBhsSaveConfig(ctx.source.server);
-                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, +15%/người online thêm (chỉ tăng, không giảm)."), false);
+                var scaled = ddBhsScanLoadedBosses(ctx.source.server, "cmd_reset");
+                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, +50%/người online thêm (đã cập nhật " + scaled + " boss đang sống; chỉ tăng, không giảm)."), false);
                 return 1;
             }))
     );

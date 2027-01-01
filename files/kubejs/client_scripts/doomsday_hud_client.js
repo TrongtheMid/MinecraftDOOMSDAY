@@ -10,6 +10,7 @@ var hcClassesTried = false;
 var hcState = null;
 var hcLastW = -1;
 var hcPrevHasL3 = false;
+var hcDrawnIds = {};
 var hcIds = [
     "dd_hud_header_bg",
     "dd_hud_header_txt",
@@ -44,12 +45,17 @@ function hcClearPaint() {
     if (!hcEnsureClasses()) return;
     try {
         var rmRoot = new hcTagCls();
+        var any = false;
         for (var i = 0; i < hcIds.length; i++) {
+            var id = hcIds[i];
+            if (!hcDrawnIds[id]) continue;
             var rmObj = new hcTagCls();
             rmObj.putBoolean("remove", true);
-            rmRoot.put(hcIds[i], rmObj);
+            rmRoot.put(id, rmObj);
+            delete hcDrawnIds[id];
+            any = true;
         }
-        hcPainterCls.INSTANCE.paint(rmRoot);
+        if (any) hcPainterCls.INSTANCE.paint(rmRoot);
     } catch (hcClrErr) {}
 }
 
@@ -231,27 +237,38 @@ function hcDrawTopRight() {
 
         // Thanh tiêu đề (#66000000 giống Scoreboard Sidebar gốc)
         root.put("dd_hud_header_bg", hcMakeRect(baseX, baseY, boxW, headerH, "#66000000", 0));
+        hcDrawnIds["dd_hud_header_bg"] = true;
         root.put("dd_hud_header_txt", hcMakeText(headerTxt, Math.round(baseX + boxW / 2), baseY + 2, sHeader, "#FFFFAA00", 2, true));
+        hcDrawnIds["dd_hud_header_txt"] = true;
 
         // Thân bảng bán trong suốt (#4D000000) ôm khít chiều rộng & chiều cao
         root.put("dd_hud_bg", hcMakeRect(baseX, bodyY, boxW, bodyH, "#4D000000", 0));
+        hcDrawnIds["dd_hud_bg"] = true;
 
         // Đường kẻ mảnh tự co giãn đúng bằng bề rộng khung
         root.put("dd_hud_div", hcMakeRect(baseX + padX, divY, Math.max(10, boxW - padX * 2), 1, "#55AAAAAA", 2));
+        hcDrawnIds["dd_hud_div"] = true;
 
         root.put("dd_hud_stage", hcMakeText(stageTxt, textX, yStage, sStage, accent, 2, false));
+        hcDrawnIds["dd_hud_stage"] = true;
         root.put("dd_hud_title", hcMakeText(titleTxt, textX, yTitle, sTitle, "#FFFFFFFF", 2, false));
+        hcDrawnIds["dd_hud_title"] = true;
         root.put("dd_hud_line1", hcMakeText(line1Txt, textX, yLine1, sLine, "#FFAAAAAA", 2, false));
+        hcDrawnIds["dd_hud_line1"] = true;
         root.put("dd_hud_line2", hcMakeText(line2Txt, textX, yLine2, sLine, "#FFAAAAAA", 2, false));
+        hcDrawnIds["dd_hud_line2"] = true;
         if (hasL3) {
             root.put("dd_hud_line3", hcMakeText(line3Txt, textX, yLine3, sLine, "#FFAAAAAA", 2, false));
-        } else if (hcPrevHasL3) {
+            hcDrawnIds["dd_hud_line3"] = true;
+        } else if (hcDrawnIds["dd_hud_line3"]) {
             var rm3 = new hcTagCls();
             rm3.putBoolean("remove", true);
             root.put("dd_hud_line3", rm3);
+            delete hcDrawnIds["dd_hud_line3"];
         }
         hcPrevHasL3 = hasL3;
         root.put("dd_hud_footer", hcMakeText(footerTxt, textX, yFooter, sFooter, "#FFAAAAAA", 2, false));
+        hcDrawnIds["dd_hud_footer"] = true;
 
         hcPainterCls.INSTANCE.paint(root);
     } catch (hcDrawErr) {

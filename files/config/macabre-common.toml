@@ -80,7 +80,7 @@
 	#Damage of the boss signature weapons (hemorrhage sword, the cleave, soaked gorescythe...),
 	#before weaponDamageMultiplier. Hubris hits for twice this.
 	#Range: 1.0 ~ 1000.0
-	bossWeaponDamage = 32.0
+	bossWeaponDamage = 24.0
 	#Extra multiplier on the five boss armour sets only (on top of armorMultiplier).
 	#Range: 0.1 ~ 10.0
 	bossArmorMultiplier = 3.0

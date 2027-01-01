@@ -416,7 +416,7 @@
     D:EldritchPanArmorValue=4.0
 
     # The base attack damage of The Voracious Pan. [range: 0.0 ~ 32768.0, default: 31.0, synchronized: yes]
-    D:EldritchPanAttackDamage=204.0
+    D:EldritchPanAttackDamage=48.0
 
     # The base attack speed of The Voracious Pan. [range: -32768.0 ~ 32768.0, default: -3.2, synchronized: yes]
     D:EldritchPanAttackSpeed=-3.2
@@ -679,7 +679,7 @@
     D:TheInfinitumAttackSpeed=-2.0
 
     # Attack damage bonus of The Infinitum against players and bosses. [range: 0 ~ 32768, default: 200, synchronized: yes]
-    I:TheInfinitumBossDamageBonus=200
+    I:TheInfinitumBossDamageBonus=100
 
     # Knockback bonus of The Infinitum. For Phantoms, this value is multiplied by 1.5. [range: 0 ~ 32768, default: 200, synchronized: yes]
     I:TheInfinitumKnockbackPowerBonus=200
@@ -697,7 +697,7 @@
     D:TheTwistAttackSpeed=-1.8
 
     # Attack damage bonus of The Twist against players and bossess. [range: 0 ~ 32768, default: 300, synchronized: yes]
-    I:TheTwistBossDamageBonus=300
+    I:TheTwistBossDamageBonus=125
 
     # Knockback bonus of The Twist. For Phantoms, this value is multiplied by 1.5. [range: 0 ~ 32768, default: 300, synchronized: yes]
     I:TheTwistKnockbackPowerBonus=300

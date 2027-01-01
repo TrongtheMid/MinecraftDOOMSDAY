@@ -3,13 +3,13 @@
 // Hook từ kubejs/startup_scripts/doomsday_boss_combat_hook.js (100% server-side).
 //
 // 4 cơ chế kết hợp (đã cân chỉnh theo công thức giáp ApothicAttributes & đồ thực tế của team):
-//   1. Nhân x2.4 sát thương thực tế của Boss Chặng 1-5 & Phụ 1-5 (gồm cận chiến, đạn, phép, skill — tăng x1.5 từ x1.6).
-//      Ngoại lệ: Corrupted Lich (graveyard:lich, 30/70 dame gốc) nhân riêng x1.5 -> 45/105 dame;
-//      Macabre (Chặng 6, đã có sẵn bossDamageMultiplier = 3.5 -> 168-350+ dame) giữ x1.0 để tránh one-shot khi lên Master.
+//   1. Nhân x3.1 sát thương thực tế của Boss Chặng 1-6 & Phụ (gồm cận chiến, đạn, phép, skill — tăng +30% từ x2.4).
+//      Ngoại lệ: Corrupted Lich (graveyard:lich, 30/70 dame gốc) nhân riêng x1.95 -> 58.5/136.5 dame;
+//      Macabre (Chặng 7, đã có sẵn bossDamageMultiplier = 3.6) nhân thêm x1.3 (+30%).
 //   2. Xuyên Giáp Tối Thiểu (LivingDamageEvent, sau khi trừ giáp & Protection):
 //      - Né (dodge) hoặc đỡ (guard/parry/khiên) thành công -> 0 sát thương, không dính hiệu ứng.
-//      - Ăn đòn cận chiến (<= 5.5 block hoặc đánh trực tiếp): tối thiểu 12% máu tối đa / đòn.
-//      - Ăn đòn tầm xa (> 5.5 block): tối thiểu 7% máu tối đa / đòn.
+//      - Ăn đòn cận chiến (<= 5.5 block hoặc đánh trực tiếp): tối thiểu 15% máu tối đa / đòn.
+//      - Ăn đòn tầm xa (> 5.5 block): tối thiểu 9% máu tối đa / đòn.
 //      - Cooldown 1.0s/người để tránh tia/lửa multi-hit gây chết tức thì.
 //   3. Phá Thủ — Áp lực cận chiến khi đứng lì ăn đòn liên tiếp (duy trì 6 giây, tối đa 4 tầng):
 //      - Tầng 1: x1.0 | Tầng 2: x1.15 | Tầng 3: x1.30 | Tầng 4: x1.45 sát thương sau giáp.
@@ -30,15 +30,15 @@
 // Lệnh OP (lưu vĩnh viễn): /bossdmg status | on | off | mult <số> | macabre <số> | killheal <%> | meleecap <số> | pctcap <%> | reset
 
 var DD_BC_DATA_KEY = "doomsday_boss_combat";
-var DD_BC_CFG_VER = 9;
+var DD_BC_CFG_VER = 10;
 
 var DD_BC_DEFAULTS = {
     enabled: true,
-    bossMult: 2.4,          // Hệ số nhân dame cho boss Chặng 1-5 & Phụ (tăng x1.5 từ x1.6)
-    macabreMult: 1.0,       // Giữ x1.0 cho Macabre (vốn đã có bossDamageMultiplier = 3.5 -> 168-350+ dame)
-    lichMult: 1.5,          // Corrupted Lich (30/70 gốc) x1.5 -> 45/105 dame
-    meleeFloorPct: 0.12,    // Tối thiểu 12% maxHP sau giáp khi ăn đòn cận chiến (<= 5.5m)
-    rangedFloorPct: 0.07,   // Tối thiểu 7% maxHP sau giáp khi ăn đòn tầm xa (> 5.5m)
+    bossMult: 3.1,          // Hệ số nhân dame cho boss Chặng 1-6 & Phụ (tăng ~+30% từ x2.4)
+    macabreMult: 1.3,       // Tăng +30% cho Macabre (trên nền bossDamageMultiplier = 3.6)
+    lichMult: 1.95,         // Corrupted Lich (30/70 gốc) x1.95 -> 58.5/136.5 dame (+30% từ x1.5)
+    meleeFloorPct: 0.15,    // Tối thiểu 15% maxHP sau giáp khi ăn đòn cận chiến (<= 5.5m)
+    rangedFloorPct: 0.09,   // Tối thiểu 9% maxHP sau giáp khi ăn đòn tầm xa (> 5.5m)
     stackBonusPct: 0.15,    // +15% sát thương sau giáp mỗi tầng Phá Thủ (từ tầng 2)
     maxStacks: 4,           // Tối đa 4 tầng (+45% ở tầng 4)
     stackWindowMs: 6000,    // 6 giây không dính đòn -> xóa stack
@@ -264,6 +264,7 @@ var DD_BC_BOSS_ENTITIES = {
     // Boss mới bổ sung (có thanh máu Boss)
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
+    "ec_ad:sculksaur": true,
     "illageandspillage:old_magispeller": true,
     "illageandspillage:old_freakager": true,
     "illageandspillage:old_ragno": true,
@@ -340,6 +341,32 @@ var DD_BC_LETHALITY_PCT_WEAPONS = {
     "lethality:vehemence": true,
     "lethality:violence": true
 };
+
+// Vũ khí EFN gọi thẳng player.setHealth(maxHealth) + removeNegativeEffects() trong Zandatsu,
+// bỏ qua LivingHealEvent và xóa Vết Thương Sâu của Boss.
+var DD_BC_EFN_HEAL_BYPASS_WEAPONS = {
+    "efn:hf_blade": true,
+    "efn:hf_murasama": true,
+    "efn:hf_murasama_blade": true,
+    "efn:hf_murasama_sheath": true
+};
+
+function ddBcHoldsEfnHealBypassWeapon(ent) {
+    var held = ddBcGetHeldItemIds(ent);
+    for (var i = 0; i < held.length; i++) {
+        if (DD_BC_EFN_HEAL_BYPASS_WEAPONS[held[i]]) return true;
+    }
+    return false;
+}
+
+function ddBcGetAbsorption(ent) {
+    if (!ent) return 0.0;
+    try {
+        if (typeof ent.m_6103_ === "function") return Math.max(0.0, Number(ent.m_6103_()) || 0.0);
+        if (typeof ent.getAbsorptionAmount === "function") return Math.max(0.0, Number(ent.getAbsorptionAmount()) || 0.0);
+    } catch (e) {}
+    return 0.0;
+}
 
 function ddBcHasEfnBroadbladeTag(source) {
     if (!source) return false;
@@ -1270,15 +1297,21 @@ global.doomsdayOnBossDamage = function (event) {
             if (dSpec) {
                 var dSt = ddBcPlayerState[rUuid];
                 if (!dSt) {
-                    dSt = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
+                    dSt = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, rawKeep: 1.0, grievAmp: 0, lastHp: null, legitHealTick: 0.0, lethalRiskUntil: 0, lastBypassLogMs: 0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
                     ddBcPlayerState[rUuid] = dSt;
                 }
                 if (!ddBcDeadlyCd[rUuid] || (rNow - ddBcDeadlyCd[rUuid]) >= DD_BC_DEFAULTS.hitCooldownMs) {
                     ddBcDeadlyCd[rUuid] = rNow;
                     var dMaxHp = Math.max(20.0, ddBcGetMaxHp(victim));
                     var dFloor = dMaxHp * dSpec.floorPct;
+                    var dFinal = Math.max(afterArmor, dFloor);
                     if (dFloor > afterArmor && typeof event.setAmount === "function") {
                         event.setAmount(dFloor);
+                    }
+                    var dCurHp = ddBcGetHp(victim);
+                    if (dSt.lastHp == null) dSt.lastHp = dCurHp;
+                    if (dFinal >= (dCurHp + ddBcGetAbsorption(victim) - 0.5)) {
+                        dSt.lethalRiskUntil = rNow + 300;
                     }
                     ddBcEnsureEffects();
                     var dSunderApplied = false;
@@ -1291,13 +1324,15 @@ global.doomsdayOnBossDamage = function (event) {
                         var dGrievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, dSpec.grievAmp);
                         dSt.nativeGrievous = dGrievOk;
                         dSt.isBossAntiHeal = true; // Bảo vệ khỏi bị quái thường -40% ghi đè làm yếu đi
+                        dSt.grievAmp = dSpec.grievAmp;
+                        dSt.rawKeep = (dSpec.grievAmp >= 1) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
                         dSt.antiHealUntil = Math.max(dSt.antiHealUntil, rNow + DD_BC_DEFAULTS.antiHealDurationMs);
                         if (dGrievOk) {
                             dSt.antiHealKeep = (dSpec.grievAmp >= 1)
                                 ? (DD_BC_DEFAULTS.antiHealKeep2 / 0.20)
                                 : (DD_BC_DEFAULTS.antiHealKeep1 / 0.60);
                         } else {
-                            dSt.antiHealKeep = (dSpec.grievAmp >= 1) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
+                            dSt.antiHealKeep = dSt.rawKeep;
                         }
                     }
                     if ((rNow - dSt.lastNotifyMs) >= 1200 && typeof victim.displayClientMessage === "function") {
@@ -1362,7 +1397,7 @@ global.doomsdayOnBossDamage = function (event) {
 
         var st = ddBcPlayerState[uuid];
         if (!st) {
-            st = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
+            st = { stacks: 0, lastHitMs: 0, lastStackMs: 0, antiHealUntil: 0, antiHealKeep: 1.0, rawKeep: 1.0, grievAmp: 0, lastHp: null, legitHealTick: 0.0, lethalRiskUntil: 0, lastBypassLogMs: 0, nativeGrievous: false, isBossAntiHeal: false, lastNotifyMs: 0, lastBossEnt: null, lastBossId: "", lastBossHitMs: 0 };
             ddBcPlayerState[uuid] = st;
         }
         // Ghi nhận boss cuối cùng đánh trúng người chơi để tính hồi máu khi người chơi tử trận
@@ -1376,11 +1411,20 @@ global.doomsdayOnBossDamage = function (event) {
 
         ddBcEnsureEffects();
 
+        var curHpBeforeHit = ddBcGetHp(victim);
+        var absBeforeHit = ddBcGetAbsorption(victim);
+        if (st.lastHp == null) st.lastHp = curHpBeforeHit;
+
         // Cooldown 1.0s chống multi-hit beam/lửa ăn 4 tầng trong nháy mắt
         if ((now - st.lastHitMs) < DD_BC_DEFAULTS.hitCooldownMs) {
             if (afterArmor >= 1.0) {
+                if (afterArmor >= (curHpBeforeHit + absBeforeHit - 0.5)) {
+                    st.lethalRiskUntil = now + 300;
+                }
                 st.antiHealUntil = Math.max(st.antiHealUntil, now + DD_BC_DEFAULTS.antiHealDurationMs);
                 var cdGrievAmp = (st.stacks >= 2) ? 1 : 0;
+                st.grievAmp = cdGrievAmp;
+                st.rawKeep = (st.stacks >= 2) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
                 if (ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, cdGrievAmp)) {
                     st.nativeGrievous = true;
                     st.isBossAntiHeal = true;
@@ -1389,7 +1433,7 @@ global.doomsdayOnBossDamage = function (event) {
                         : (DD_BC_DEFAULTS.antiHealKeep1 / 0.60);
                 } else {
                     st.isBossAntiHeal = true;
-                    st.antiHealKeep = (st.stacks >= 2) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
+                    st.antiHealKeep = st.rawKeep;
                 }
             }
             return;
@@ -1418,6 +1462,9 @@ global.doomsdayOnBossDamage = function (event) {
         if (finalDmg > afterArmor && typeof event.setAmount === "function") {
             event.setAmount(finalDmg);
         }
+        if (finalDmg >= (curHpBeforeHit + absBeforeHit - 0.5)) {
+            st.lethalRiskUntil = now + 300;
+        }
 
         // Gắn icon thật lên HUD & túi đồ (ApothicAttributes):
         //   - Vết Thương Sâu:
@@ -1428,13 +1475,15 @@ global.doomsdayOnBossDamage = function (event) {
         var grievOk = ddBcApplyEffect(victim, ddBcGrievousFx, "attributeslib:grievous", 60, grievAmp);
         st.nativeGrievous = grievOk;
         st.isBossAntiHeal = true;
+        st.grievAmp = grievAmp;
+        st.rawKeep = (st.stacks >= 2) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
         st.antiHealUntil = now + DD_BC_DEFAULTS.antiHealDurationMs;
         if (grievOk) {
             st.antiHealKeep = (st.stacks >= 2)
                 ? (DD_BC_DEFAULTS.antiHealKeep2 / 0.20)   // 0.10 / 0.20 = 0.50 -> tổng còn 10% (-90%)
                 : (DD_BC_DEFAULTS.antiHealKeep1 / 0.60);  // 0.30 / 0.60 = 0.50 -> tổng còn 30% (-70%)
         } else {
-            st.antiHealKeep = (st.stacks >= 2) ? DD_BC_DEFAULTS.antiHealKeep2 : DD_BC_DEFAULTS.antiHealKeep1;
+            st.antiHealKeep = st.rawKeep;
         }
 
         var sunderLevel = 0;
@@ -1491,19 +1540,110 @@ global.doomsdayOnBossHeal = function (event) {
         if (!st) return;
 
         var now = Date.now();
+        var finalHeal = amount;
         if (now < st.antiHealUntil && st.antiHealKeep < 0.999) {
             // Nếu dùng native Grievous Wounds mà người chơi đã giải hiệu ứng (uống sữa/totem) thì tôn trọng việc giải hiệu ứng
             if (st.nativeGrievous && ddBcGrievousFx && !ddBcHasEffect(entity, ddBcGrievousFx)) {
+                st.legitHealTick = (st.legitHealTick || 0.0) + finalHeal;
                 return;
             }
+            finalHeal = amount * st.antiHealKeep;
             if (typeof event.setAmount === "function") {
-                event.setAmount(amount * st.antiHealKeep);
+                event.setAmount(finalHeal);
             }
+        }
+        if (now < st.antiHealUntil) {
+            st.legitHealTick = (st.legitHealTick || 0.0) + finalHeal;
         }
     } catch (e) {
         ddBcLogErrOnce("heal", e);
     }
 };
+
+// 3b. PlayerEvents.tick: chặn lỗ hổng EFN (HF-Blade / HF-Murasama Zandatsu) gọi thẳng player.setHealth(maxHp)
+//     và removeNegativeEffects() bỏ qua LivingHealEvent & Vết Thương Sâu của Boss / Quái Ác Mộng.
+//     Chỉ chạy trong cửa sổ 3 giây người chơi đang dính Vết Thương Sâu từ Boss -> 0 lag, 0 ảnh hưởng hồi sinh/totem/uống sữa.
+PlayerEvents.tick(function (event) {
+    if (!DD_BC_CFG.enabled || !event) return;
+    try {
+        var player = event.player;
+        if (!player || ddBcIsClient(player) || ddBcIsCreativeOrSpec(player)) return;
+
+        var uuid = ddBcGetUuid(player);
+        if (!uuid) return;
+        var st = ddBcPlayerState[uuid];
+        if (!st || !st.isBossAntiHeal) return;
+
+        var now = Date.now();
+        if (now >= st.antiHealUntil) {
+            st.lastHp = null;
+            st.legitHealTick = 0.0;
+            return;
+        }
+
+        if (!ddBcIsAlive(player)) {
+            st.lastHp = 0.0;
+            st.legitHealTick = 0.0;
+            return;
+        }
+
+        var curHp = ddBcGetHp(player);
+        if (curHp <= 0.01) {
+            st.lastHp = 0.0;
+            st.legitHealTick = 0.0;
+            return;
+        }
+
+        if (typeof st.lastHp !== "number" || st.lastHp <= 0.01) {
+            st.lastHp = curHp;
+            st.legitHealTick = 0.0;
+            return;
+        }
+
+        var legit = (typeof st.legitHealTick === "number" && st.legitHealTick > 0.0) ? st.legitHealTick : 0.0;
+        st.legitHealTick = 0.0;
+
+        var bypassJump = (curHp - st.lastHp) - legit;
+        if (bypassJump > 1.5 && now >= (st.lethalRiskUntil || 0)) {
+            if (ddBcHoldsEfnHealBypassWeapon(player)) {
+                var keep = (typeof st.rawKeep === "number" && st.rawKeep > 0.0 && st.rawKeep < 1.0)
+                    ? st.rawKeep
+                    : DD_BC_DEFAULTS.antiHealKeep1;
+                var maxHp = Math.max(20.0, ddBcGetMaxHp(player));
+                var allowedHp = Math.min(maxHp, st.lastHp + legit + bypassJump * keep);
+                if (allowedHp < curHp - 0.1) {
+                    ddBcSetHp(player, allowedHp);
+                    curHp = allowedHp;
+                }
+                // Nếu Zandatsu vừa xóa mất icon Vết Thương Sâu bằng removeNegativeEffects(), gắn lại cho phần thời gian còn lại
+                ddBcEnsureEffects();
+                if (st.nativeGrievous && ddBcGrievousFx && !ddBcHasEffect(player, ddBcGrievousFx)) {
+                    var remTicks = Math.max(10, Math.ceil((st.antiHealUntil - now) / 50.0));
+                    ddBcApplyEffect(player, ddBcGrievousFx, "attributeslib:grievous", remTicks, st.grievAmp || 0);
+                }
+                if (!st.lastBypassLogMs || (now - st.lastBypassLogMs) >= 30000) {
+                    st.lastBypassLogMs = now;
+                    console.info("[DOOMSDAY-BOSSDMG] Clamped EFN setHealth bypass for "
+                        + ddBcGetDisplayName(player, "player")
+                        + " | jump=+" + bypassJump.toFixed(1)
+                        + " -> allowed=+" + (bypassJump * keep).toFixed(1)
+                        + " (keep=" + Math.round(keep * 100) + "%)");
+                }
+                if ((now - st.lastNotifyMs) >= 1200 && typeof player.displayClientMessage === "function") {
+                    st.lastNotifyMs = now;
+                    player.displayClientMessage(
+                        Text.red("☠ Vết Thương Sâu chặn hồi máu trực tiếp (còn " + Math.round(keep * 100) + "%)"),
+                        true
+                    );
+                }
+            }
+        }
+
+        st.lastHp = curHp;
+    } catch (e) {
+        ddBcLogErrOnce("tick_antiheal", e);
+    }
+});
 
 // 4. Lệnh OP /bossdmg để xem & chỉnh nóng trực tiếp trong game
 ServerEvents.commandRegistry(function (event) {

@@ -1,5 +1,5 @@
 // priority: 0
-// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tỉ lệ 0.5% rơi Chungus Emerald từ quái thường khi người chơi tiêu diệt
+// Biên Niên Sử Lục Giới: Kẻ Lữ Hành Cuối Cùng — Tỉ lệ 1% rơi Chungus Emerald từ quái thường khi người chơi tiêu diệt
 // Chạy 100% phía Server (server_scripts) -> không cần cập nhật client!
 // - Áp dụng cho mọi quái thù địch thường (Vanilla, Mod, Macabre thường, Cult of Azazel thường).
 // - Loại trừ toàn bộ Boss, Big Chungus (đã có rule rơi 1-5 CE riêng), pet/maid/dân làng, thực thể triệu hồi/vô tri.
@@ -7,10 +7,10 @@
 // - Lệnh OP (lưu vĩnh viễn): /cedrop status | on | off | chance <phần trăm> | reset
 
 var DD_CD_DATA_KEY = "doomsday_chungus_drop";
-var DD_CD_CFG_VER = 1;
+var DD_CD_CFG_VER = 3;
 var DD_CD_CFG = {
     enabled: true,
-    chance: 0.005 // 0.5%
+    chance: 0.01 // 1%
 };
 
 var DD_CD_EXCLUDED = {
@@ -57,6 +57,7 @@ var DD_CD_EXCLUDED = {
     "netherman:azazel": true, "netherman:azazel_human": true,
     "darkdoppelganger:dark_doppelganger": true,
     "endergetic:brood_eetle": true,
+    "ec_ad:sculksaur": true,
     "macabre:morphegor": true, "macabre:morphegor_split": true,
     "macabre:valamon": true, "macabre:gomoria": true, "macabre:gomoria_clone": true,
     "macabre:baal": true, "macabre:gargamaw": true, "macabre:dead_god": true,
@@ -247,9 +248,9 @@ ServerEvents.commandRegistry(function (event) {
             }))
             .then(Commands.literal("reset").executes(function (ctx) {
                 DD_CD_CFG.enabled = true;
-                DD_CD_CFG.chance = 0.005;
+                DD_CD_CFG.chance = 0.01;
                 ddCdSaveCfg(ctx.source.server);
-                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, 0.50%."), false);
+                ctx.source.sendSuccess(Text.gold("↺ Đã đặt lại mặc định: BẬT, 1.00%."), false);
                 return 1;
             }))
             .then(
